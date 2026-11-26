@@ -6,10 +6,13 @@
 // towards the list. `pos` is the animated position; `sel` is where it is heading.
 
 import type { WheelCitation, WheelData, WheelItem, WheelSource } from "./wheel-types";
+import markUrl from "../assets/a-mark.svg?url";
 
 const SPAN = Math.PI * 2 * 0.93; // the arc the events occupy; the rest is the seam between last and first
 const TAU = Math.PI * 2;
 const WHEEL_STEP = 40; // scroll delta per event step
+const HUB = 0.36; // radius of the open hub, as a fraction of the rim
+const MARK_ASPECT = 515 / 361; // width / height of the అ mark's viewBox
 
 export function startWheel() {
   const data: WheelData = JSON.parse(document.getElementById("wheel-data")!.textContent!);
@@ -50,6 +53,10 @@ export function startWheel() {
   let hover = -1;
   let size = { w: 0, h: 0 };
   let frame = 0;
+  const mark = new Image();
+  mark.decoding = "async";
+  mark.addEventListener("load", () => draw());
+  mark.src = markUrl;
 
   // ---------- list ----------
   const items = events.map((e, i) => {
@@ -105,17 +112,18 @@ export function startWheel() {
     glow.addColorStop(1, "rgba(232, 149, 74, 0)");
     ctx.fillStyle = glow;
     ctx.beginPath(); ctx.arc(cx, cy, R * 1.1, 0, TAU); ctx.fill();
-    ctx.strokeStyle = "rgba(232, 149, 74, 0.14)";
+    // the chakra: short spokes around an open hub
+    ctx.strokeStyle = "rgba(232, 149, 74, 0.16)";
     ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.arc(cx, cy, R * 0.38, 0, TAU); ctx.stroke();
-    ctx.beginPath(); ctx.arc(cx, cy, R * 0.12, 0, TAU); ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, R * (HUB + 0.05), 0, TAU); ctx.stroke();
     for (let s = 0; s < 24; s++) {
       const a = (s / 24) * TAU - pos * step * 0.25; // the hub turns slower than the rim
       ctx.beginPath();
-      ctx.moveTo(cx + R * 0.12 * Math.cos(a), cy + R * 0.12 * Math.sin(a));
-      ctx.lineTo(cx + R * 0.38 * Math.cos(a), cy + R * 0.38 * Math.sin(a));
+      ctx.moveTo(cx + R * HUB * Math.cos(a), cy + R * HUB * Math.sin(a));
+      ctx.lineTo(cx + R * (HUB + 0.05) * Math.cos(a), cy + R * (HUB + 0.05) * Math.sin(a));
       ctx.stroke();
     }
+    ctx.beginPath(); ctx.arc(cx, cy, R * HUB, 0, TAU); ctx.stroke();
 
     // ring guides
     ctx.strokeStyle = "rgba(255, 255, 255, 0.045)";
@@ -182,19 +190,69 @@ export function startWheel() {
     ctx.beginPath(); ctx.arc(p.x, p.y, 6, 0, TAU); ctx.stroke();
     ctx.lineWidth = 1;
 
-    // the hub
+    drawHub(cx, cy, R);
+  }
+
+  /** The hub: అ, the first letter, over the selected event's date, era and place in the sequence. */
+  function drawHub(cx: number, cy: number, R: number) {
     const ev = events[sel];
+    const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
+    const markH = R * 0.24;
+    const gap = R * 0.04;
+    const dateSize = Math.round(clamp(R * 0.1, 14, 30));
+    const eraSize = Math.round(clamp(R * 0.048, 10.5, 12.5));
+    const countSize = Math.round(clamp(R * 0.05, 10, 12));
+    const width = (dy: number) => 2 * Math.sqrt(Math.max(0, (R * HUB) ** 2 - dy ** 2)) - 12;
+    type Line = { text: string; h: number; font: string; fill: string };
+    const date: Line = { text: ev.when, h: dateSize * 1.15, font: `600 ${dateSize}px "Source Serif 4", serif`, fill: color("--w-accent") };
+    const eraFont = `${eraSize}px "Source Serif 4", serif`;
+    const full: Line[] = [
+      date,
+      ...wrapTwo(eraById.get(ev.era)?.title ?? "", eraFont, width(R * HUB * 0.6))
+        .map((text) => ({ text, h: eraSize * 1.35, font: eraFont, fill: color("--w-ink-soft") })),
+      { text: `${sel + 1} of ${N}`, h: countSize * 1.5, font: `${countSize}px "Source Serif 4", serif`, fill: color("--w-muted") },
+    ];
+    // Where each line's centre falls, with the stack centred in the hub.
+    const layout = (lines: Line[]) => {
+      let y = cy - (markH + gap + lines.reduce((a, l) => a + l.h, 0)) / 2;
+      const top = y;
+      y += markH + gap;
+      return { top, mids: lines.map((l) => { y += l.h; return y - l.h / 2; }) };
+    };
+    const fits = (lines: Line[], mids: number[]) => lines.every((l, i) => {
+      ctx.font = l.font;
+      return ctx.measureText(l.text).width <= width(Math.abs(mids[i] - cy) + l.h / 2);
+    });
+    // The era and count only when they fit whole; small wheels show the mark and the date.
+    let lines = full;
+    let { top, mids } = layout(lines);
+    if (!fits(lines, mids)) ({ top, mids } = layout((lines = [date])));
+    if (mark.complete && mark.naturalWidth) {
+      const markW = markH * MARK_ASPECT;
+      ctx.drawImage(mark, cx - markW / 2, top, markW, markH);
+    }
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    ctx.fillStyle = accent;
-    ctx.font = `600 ${Math.round(Math.max(18, Math.min(32, R * 0.11)))}px "Source Serif 4", serif`;
-    ctx.fillText(fit(ev.when, R * 0.66), cx, cy - R * 0.05);
-    ctx.fillStyle = color("--w-ink-soft");
-    ctx.font = `13px "Source Serif 4", serif`;
-    ctx.fillText(fit(eraById.get(ev.era)?.title ?? "", R * 0.66), cx, cy + R * 0.07);
-    ctx.fillStyle = muted;
-    ctx.font = `12px "Source Serif 4", serif`;
-    ctx.fillText(`${sel + 1} of ${N}`, cx, cy + R * 0.15);
+    lines.forEach(({ text, h, font, fill }, i) => {
+      ctx.fillStyle = fill;
+      ctx.font = font;
+      ctx.fillText(fit(text, width(Math.abs(mids[i] - cy) + h / 2)), cx, mids[i]);
+    });
+  }
+
+  /** Splits text at the word break nearest its middle when it is wider than max. */
+  function wrapTwo(text: string, font: string, max: number): string[] {
+    ctx.font = font;
+    if (ctx.measureText(text).width <= max) return [text];
+    const words = text.split(" ");
+    let best = [text];
+    let bestW = Infinity;
+    for (let k = 1; k < words.length; k++) {
+      const parts = [words.slice(0, k).join(" "), words.slice(k).join(" ")];
+      const w = Math.max(...parts.map((p) => ctx.measureText(p).width));
+      if (w < bestW) { bestW = w; best = parts; }
+    }
+    return best;
   }
 
   /** Text along a circle, kept upright in the lower half. */
