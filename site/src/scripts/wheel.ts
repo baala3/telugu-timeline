@@ -193,51 +193,59 @@ export function startWheel() {
     drawHub(cx, cy, R);
   }
 
-  /** The hub: అ, the first letter, over the selected event's date, era and place in the sequence. */
+  /** The hub: the selected event's date, era and place in the sequence, over a soft అ. */
   function drawHub(cx: number, cy: number, R: number) {
     const ev = events[sel];
     const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
-    const markH = R * 0.24;
-    const gap = R * 0.04;
     const dateSize = Math.round(clamp(R * 0.1, 14, 30));
     const eraSize = Math.round(clamp(R * 0.048, 10.5, 12.5));
     const countSize = Math.round(clamp(R * 0.05, 10, 12));
     const width = (dy: number) => 2 * Math.sqrt(Math.max(0, (R * HUB) ** 2 - dy ** 2)) - 12;
+
+    // అ, the first letter of the alphabet, fills the hub behind the text, softened so the text reads.
+    if (mark.complete && mark.naturalWidth) {
+      const markW = R * HUB * 1.7;
+      const markH = markW / MARK_ASPECT;
+      ctx.save();
+      ctx.globalAlpha = 0.22;
+      ctx.filter = `blur(${Math.max(1.5, R * 0.009).toFixed(1)}px)`;
+      ctx.drawImage(mark, cx - markW / 2, cy - markH / 2, markW, markH);
+      ctx.restore();
+    }
+
     type Line = { text: string; h: number; font: string; fill: string };
-    const date: Line = { text: ev.when, h: dateSize * 1.15, font: `600 ${dateSize}px "Source Serif 4", serif`, fill: color("--w-accent") };
+    const date: Line = { text: ev.when, h: dateSize * 1.2, font: `600 ${dateSize}px "Source Serif 4", serif`, fill: color("--w-accent") };
     const eraFont = `${eraSize}px "Source Serif 4", serif`;
     const full: Line[] = [
       date,
-      ...wrapTwo(eraById.get(ev.era)?.title ?? "", eraFont, width(R * HUB * 0.6))
-        .map((text) => ({ text, h: eraSize * 1.35, font: eraFont, fill: color("--w-ink-soft") })),
-      { text: `${sel + 1} of ${N}`, h: countSize * 1.5, font: `${countSize}px "Source Serif 4", serif`, fill: color("--w-muted") },
+      ...wrapTwo(eraById.get(ev.era)?.title ?? "", eraFont, width(R * HUB * 0.45))
+        .map((text) => ({ text, h: eraSize * 1.35, font: eraFont, fill: color("--w-ink") })),
+      { text: `${sel + 1} of ${N}`, h: countSize * 1.6, font: `${countSize}px "Source Serif 4", serif`, fill: color("--w-ink-soft") },
     ];
     // Where each line's centre falls, with the stack centred in the hub.
     const layout = (lines: Line[]) => {
-      let y = cy - (markH + gap + lines.reduce((a, l) => a + l.h, 0)) / 2;
-      const top = y;
-      y += markH + gap;
-      return { top, mids: lines.map((l) => { y += l.h; return y - l.h / 2; }) };
+      let y = cy - lines.reduce((a, l) => a + l.h, 0) / 2;
+      return lines.map((l) => { y += l.h; return y - l.h / 2; });
     };
     const fits = (lines: Line[], mids: number[]) => lines.every((l, i) => {
       ctx.font = l.font;
       return ctx.measureText(l.text).width <= width(Math.abs(mids[i] - cy) + l.h / 2);
     });
-    // The era and count only when they fit whole; small wheels show the mark and the date.
+    // The era and count only when they fit whole; small wheels show the date alone.
     let lines = full;
-    let { top, mids } = layout(lines);
-    if (!fits(lines, mids)) ({ top, mids } = layout((lines = [date])));
-    if (mark.complete && mark.naturalWidth) {
-      const markW = markH * MARK_ASPECT;
-      ctx.drawImage(mark, cx - markW / 2, top, markW, markH);
-    }
+    let mids = layout(lines);
+    if (!fits(lines, mids)) mids = layout((lines = [date]));
+    ctx.save();
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
+    ctx.shadowColor = color("--w-bg");
+    ctx.shadowBlur = 10;
     lines.forEach(({ text, h, font, fill }, i) => {
       ctx.fillStyle = fill;
       ctx.font = font;
       ctx.fillText(fit(text, width(Math.abs(mids[i] - cy) + h / 2)), cx, mids[i]);
     });
+    ctx.restore();
   }
 
   /** Splits text at the word break nearest its middle when it is wider than max. */
