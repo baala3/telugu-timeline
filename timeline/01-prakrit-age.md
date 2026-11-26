@@ -175,12 +175,31 @@ Kind: Language · Region: The Sātavāhana Deccan · Tags: `scholarly` `disputed
 
 <a id="ikshvaku-nagarjunakonda"></a>
 
-People: Ikṣvāku dynasty
+People: Ikṣvāku dynasty, Vīrapuruṣadatta
 
-The Ikṣvāku kings of the Krishna valley leave Prakrit and early Sanskrit inscriptions at their Buddhist complex.
-Their names and place names add to the record of Telugu in the region.
+In March 1926 A.
+R.
+Sarasvati, the Telugu assistant in the Madras office of epigraphy, found inscribed marble pillars among the ruins of a Buddhist site at Nāgārjunakoṇḍa, on the Krishna.
+Excavations over the next two years turned up many more, and J.
+Ph.
+Vogel edited them together in Epigraphia Indica.
+They are in Prakrit, in Brāhmī letters.
+Most record Buddhist foundations made by the queens and princesses of a royal house that called itself Ikhāku, after Ikṣvāku of legend.
+Vogel noted that here was "a line of rulers, settled in the Telugu country", claiming that ancestry.
+He accepted Bühler's placing of its king Siri-Vīrapurisadata in the third century CE.
+Later study puts the dynasty's rule from Vijayapuri, the ancient name of the site, in the third and early fourth centuries.
+Nothing in these records is written in Telugu.
+What shows through is a title, mahātalavara, borne by the husbands of the royal princesses.
+Vogel judged that its second part "is not a Sanskrit word, but seems to be a term borrowed from some Dravidian language".
+Budaraju Radhakrishna lists talavara, with a few personal and place names, among the Telugu words found in the Nāgārjunakoṇḍa inscriptions.
 
-Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sources: [Salomon 1998](../SOURCES.md#salomon1998) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+Image: [A rubbing of an āyaka-pillar inscription from Nāgārjunakoṇḍa, of the reign of Vīrapuruṣadatta.](https://commons.wikimedia.org/wiki/File:Nagarjunakonda_Ayaka_pillar_inscription_of_the_time_of_Vira-Purushadatta.jpg) (Rubbing of an Ikṣvāku-period inscription, no named creator, Public domain).
+
+- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+- *Brāhmī:* The script of Aśoka's edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
+- *Stūpa:* A Buddhist mound built over relics. The Krishna valley was full of them, at Amarāvatī, Bhaṭṭiprolu and Nāgārjunakoṇḍa among other places, and their inscriptions are some of the oldest writing in the region.
+
+Kind: Script & inscriptions · Region: Nāgārjunakoṇḍa (ancient Vijayapuri), on the Krishna in today's Palnadu district · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [Vogel 1929](../SOURCES.md#vogel1929), pp. 1, 4, 6–7; [Budaraju 1971](../SOURCES.md#budaraju1971), B-series no. 4, p. 168; [Wikipedia: Andhra Ikshvaku](../SOURCES.md#wp-andhra-ikshvaku), lead; Rulers · Further reading (not checked for this event): [Salomon 1998](../SOURCES.md#salomon1998) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
@@ -188,7 +207,21 @@ Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sour
 
 <a id="shift-to-sanskrit"></a>
 
-Under the Śālaṅkāyanas and Viṣṇukuṇḍins, as across India, royal grants switch from Prakrit to Sanskrit.
-Telugu remains a spoken language, visible only in names and boundary descriptions.
+From Aśoka's edicts onward, the inscriptions of the Telugu country are in Prakrit.
+From the late third century CE Sanskrit begins to take its place.
+At Nāgārjunakoṇḍa, Sanskrit records stand beside Prakrit ones: they are the earliest substantial Sanskrit inscriptions in South India, probably from the late third or early fourth century.
+The Śālaṅkāyanas, who ruled from Vēṅgi between the Godavari and the Krishna from about 300 CE, show the change inside one dynasty.
+Nine of their ten known inscriptions are copper-plate grants of land to Brahmins or to temples.
+The earliest four, of about 300 to 350 or 400, are in Prakrit with Sanskrit passages; the later ones are in Sanskrit.
+Telugu appears in these records only in names, above all the names of villages.
+Budaraju Radhakrishna collects them.
+A grant from Pedavegi of about 400 names tanks called cenceruva and kamburan ceruva, with ceruvu, the Telugu word for a tank, which he traces to Proto-Dravidian *keray.
+A grant of 426 from Chandaluru in Nellore district gives the village's name as Cendalūra.
 
-Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sources: [Salomon 1998](../SOURCES.md#salomon1998) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+Image: [A Sanskrit inscription in Brāhmī letters from the Aṣṭabhujasvāmin temple at Nāgārjunakoṇḍa, of the third or fourth century CE.](https://commons.wikimedia.org/wiki/File:3rd_to_4th_century_CE_inscription%2C_Sanskrit%2C_Brahmi_script%2C_Ashtabhujaswami_temple%2C_Nagarjunakonda_Andhra_Pradesh%2C_India.jpg) (Ms Sarah Welch, CC0).
+
+- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+- *Copper-plate grant:* A royal gift of land or a village, engraved on copper plates strung together on a ring that carries the king's seal. The plates were kept by the receiving family or temple as their title deed. Most of what is known about the early dynasties of the Telugu country comes from them.
+- *Vēṅgi (వేంగి):* The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru. The Śālaṅkāyanas and later the Eastern Cāḷukyas ruled from it.
+
+Kind: Script & inscriptions · Region: The Krishna and Godavari valleys · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [Wikipedia: Nagarjunakonda](../SOURCES.md#wp-nagarjunakonda), Inscriptions; [Wikipedia: Salankayana dynasty](../SOURCES.md#wp-salankayana), lead; Political history; Inscriptions; [Budaraju 1971](../SOURCES.md#budaraju1971), B-series nos. 8 and 9, pp. 169–170; p. lxxvii · Further reading (not checked for this event): [Salomon 1998](../SOURCES.md#salomon1998) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)

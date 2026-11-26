@@ -5,21 +5,24 @@
 
 ## Before written Telugu: names in Prakrit records
 
-- **Prakrit is the language of record.** Under the Sātavāhanas, Ikṣvākus and their contemporaries, inscriptions in the Telugu country are in Prakrit, and later in Sanskrit. ([Salomon 1998](../../SOURCES.md#salomon1998)) → [event](../../timeline/01-prakrit-age.md#satavahana-names)
-- **Telugu shows through the names.** Personal names, place names and a few common words in these records have Dravidian and specifically Telugu forms. This is the main evidence that Telugu was spoken in the region before it was written. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003))
+- **Prakrit is the language of record.** Under the Sātavāhanas, Ikṣvākus and their contemporaries, inscriptions in the Telugu country are in Prakrit, and later in Sanskrit. ([Vogel 1929](../../SOURCES.md#vogel1929), p. 1; [Wikipedia: Salankayana dynasty](../../SOURCES.md#wp-salankayana), Inscriptions) → [event](../../timeline/01-prakrit-age.md#satavahana-names)
+- **Telugu shows through the names.** Personal names, place names and a few common words in these records have Telugu forms, and Budaraju collects them as a separate series of "Telugu vocabulary" in Prakrit, Sanskrit and Kannada inscriptions. ([Budaraju 1971](../../SOURCES.md#budaraju1971), B-series, p. 167)
   - *Examples:* the village Vepuraka in a Prakrit inscription of the Sātavāhana king Siri-Pulumāvi near Myakadoni ([Sukthankar 1917](../../SOURCES.md#sukthankar1917), pp. 153–155), the place name *kudūra* and the title *talavara*, "village headman", in third-century records. ([Budaraju 1971](../../SOURCES.md#budaraju1971), B-series nos. 1, 2 and 4)
-- **Nāgārjunakoṇḍa.** The Ikṣvāku inscriptions of the third century CE add more names to this record. ([Salomon 1998](../../SOURCES.md#salomon1998)) → [event](../../timeline/01-prakrit-age.md#ikshvaku-nagarjunakonda)
+- **Nāgārjunakoṇḍa.** The Prakrit inscriptions of the Ikṣvākus, "a line of rulers, settled in the Telugu country" in the third century CE, were found in 1926 and edited by Vogel. ([Vogel 1929](../../SOURCES.md#vogel1929), pp. 1, 6) → [event](../../timeline/01-prakrit-age.md#ikshvaku-nagarjunakonda)
+  - *The title mahātalavara:* its second part "is not a Sanskrit word, but seems to be a term borrowed from some Dravidian language". ([Vogel 1929](../../SOURCES.md#vogel1929), pp. 6–7) Budaraju lists *talavara* among the Telugu words of these records. ([Budaraju 1971](../../SOURCES.md#budaraju1971), B-series no. 4, p. 168)
 - **The "nāgabu" claim.** A Brāhmī label from Amarāvatī read as *nāgabu* is often cited as the earliest Telugu word, dated to around 200 BCE. Its first editor dated it between 200 BCE and 200 CE. ([Budaraju 1971](../../SOURCES.md#budaraju1971), A-series no. 1) `disputed` → [event](../../timeline/01-prakrit-age.md#nagabu-claim)
   - *Variant:* Budaraju calls a "-bu" without a preceding nasal "either a scribal mistake or an editorial mistake", since the Old Telugu suffix is *-mbu*. ([Budaraju 1971](../../SOURCES.md#budaraju1971), p. lxxxvii)
 - **The Gāhā Sattasaī.** The Prakrit anthology attributed to the Sātavāhana king Hāla contains words that Telugu scholars identify as Telugu, such as *attā*, "mother-in-law". ([Hāla, Sattasaī](../../SOURCES.md#hala-weber1881), HSS 8; [తెలుగు వికీపీడియా: గాథా సప్తశతి](../../SOURCES.md#tewp-gatha-saptashati)) `disputed` → [event](../../timeline/01-prakrit-age.md#gatha-saptashati)
-- **Sanskrit replaces Prakrit.** From around the fourth century, royal grants move to Sanskrit, and Telugu appears only in names and boundary descriptions. ([Salomon 1998](../../SOURCES.md#salomon1998)) → [event](../../timeline/01-prakrit-age.md#shift-to-sanskrit)
+- **Sanskrit replaces Prakrit.** The Nāgārjunakoṇḍa inscriptions of the late third or early fourth century are the earliest substantial Sanskrit inscriptions in South India. ([Wikipedia: Nagarjunakonda](../../SOURCES.md#wp-nagarjunakonda), Inscriptions) The Śālaṅkāyanas' first four grants (c. 300–350/400) are in Prakrit with Sanskrit passages, and the later ones in Sanskrit. ([Wikipedia: Salankayana dynasty](../../SOURCES.md#wp-salankayana), Inscriptions) → [event](../../timeline/01-prakrit-age.md#shift-to-sanskrit)
+  - *Telugu in the names:* a Pedavegi grant of about 400 names tanks with the Telugu word *ceruvu*, and a grant of 426 calls Chandaluru *Cendalūra*. ([Budaraju 1971](../../SOURCES.md#budaraju1971), B-series nos. 8 and 9, pp. 169–170; p. lxxvii)
 
 ## The first Telugu inscriptions
 
-- **Kalamalla, c. 575.** An inscription of the Reṇāṭi Cōḷa king Erikal Mutturāju Dhanañjaya at Kalamalla in the Kadapa region is the earliest dated inscription written wholly in Telugu. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)) → [event](../../timeline/02-inscriptional-age.md#kalamalla-inscription)
-  - *Variant:* An inscription of the same king at Erragudipadu is sometimes treated as equally early.
-- **The Reṇāṭi Cōḷa series.** A run of Telugu prose inscriptions from the Rayalaseema region through the sixth and seventh centuries. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)) → [event](../../timeline/02-inscriptional-age.md#renati-chola-records)
-- **The Eastern Cāḷukyas.** From the seventh century the Vēṅgi kings issue grants that are mostly Sanskrit with Telugu portions, and their court will later commission the Telugu Mahābhārata. ([Talbot 2001](../../SOURCES.md#talbot2001)) → [event](../../timeline/02-inscriptional-age.md#eastern-chalukyas-vengi)
+- **Kalamalla, c. 575.** An inscription of Erikal-Mutturāju Dhanañjaya, ruler of Rēnāḍu, at Kalamalla in Kadapa district is, in its editors' words, "the first complete inscription in Telugu so far known". It is undated; they place it in the last quarter of the sixth century by its letters, and the king "about c. 575 A.D.". ([Nilakanta Sastri & Venkataramayya 1947](../../SOURCES.md#nilakanta-venkataramayya1947), p. 221) → [event](../../timeline/02-inscriptional-age.md#kalamalla-inscription)
+  - *Variant:* An Erikal-Mutturāju inscription at Erragudipadu is assigned to the same period "or slightly later" ([Nilakanta Sastri & Venkataramayya 1947](../../SOURCES.md#nilakanta-venkataramayya1947), p. 225), and Budaraju dates both 575–600 and prints Erragudipadu first. ([Budaraju 1971](../../SOURCES.md#budaraju1971), A-series nos. 2 and 3, pp. 1–2)
+- **The Rēnāḍu Cōḷa series.** Twelve records of the Cōḷas of Rēnāḍu from Cuddapah and Anantapur, all "in the early Telugu language", run by their letters from the second half of the sixth century to the end of the eighth. None is dated in an era. ([Nilakanta Sastri & Venkataramayya 1947](../../SOURCES.md#nilakanta-venkataramayya1947), pp. 220, 250) → [event](../../timeline/02-inscriptional-age.md#renati-chola-records)
+- **The Eastern Cāḷukyas.** Kubja Viṣṇuvardhana, brother of Pulakēśin II, founds the Vēṅgi line; 624 is a computed date, adopted "as a working hypothesis". ([Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950), pp. 54–57) Their grants are in Sanskrit, a few partly in Telugu ([Wikipedia: Eastern Chalukyas](../../SOURCES.md#wp-eastern-chalukyas), Literature), and their court later commissions the Telugu Mahābhārata. ([Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950), pp. 292–293) `disputed` → [event](../../timeline/02-inscriptional-age.md#eastern-chalukyas-vengi)
+  - *Variant:* 624 may instead be the year he was made governor, with independence coming later. ([Wikipedia: Eastern Chalukyas](../../SOURCES.md#wp-eastern-chalukyas), Origin)
 
 ## The first Telugu verse
 
@@ -35,6 +38,12 @@ These inscriptions matter for literary history because they show Telugu poetry, 
 - [Salomon 1998](../../SOURCES.md#salomon1998)
 - [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)
 - [Talbot 2001](../../SOURCES.md#talbot2001)
+- [Vogel 1929](../../SOURCES.md#vogel1929)
+- [Nilakanta Sastri & Venkataramayya 1947](../../SOURCES.md#nilakanta-venkataramayya1947)
+- [Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950)
+- [Wikipedia: Nagarjunakonda](../../SOURCES.md#wp-nagarjunakonda)
+- [Wikipedia: Salankayana dynasty](../../SOURCES.md#wp-salankayana)
+- [Wikipedia: Eastern Chalukyas](../../SOURCES.md#wp-eastern-chalukyas)
 - [Budaraju 1971](../../SOURCES.md#budaraju1971)
 - [Sukthankar 1917](../../SOURCES.md#sukthankar1917)
 - [Hāla, Sattasaī](../../SOURCES.md#hala-weber1881)

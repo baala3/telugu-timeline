@@ -4,35 +4,73 @@
   kind: script
   year: 575
   approx: true
-  title: The Kalamalla inscription, the earliest dated record in Telugu
+  title: The Kalamalla inscription, the first complete inscription in Telugu
   te: కలమళ్ళ శాసనం
   summary: >-
-    A stone inscription of the Reṇāṭi Cōḷa king Erikal Mutturāju Dhanañjaya at Kalamalla in the Kadapa region
-    is written in Telugu prose. It is generally taken as the start of written Telugu.
-  actors: [Erikal Mutturāju Dhanañjaya]
+    A broken pillar in the courtyard of the Cennakēśava temple at Kalamalla, in today's Kadapa district, carries one of the oldest inscriptions written wholly in Telugu.
+    It seems to record a gift to, or by, one Rēvaṇakālu of Cirumbūru, at a time when Erikal-Mutturāju Dhanañjaya was ruling Rēnāṇḍu.
+    Much of it is worn away: several lines are effaced, and the second face is too damaged to read.
+
+    K. A. Nilakanta Sastri and M. Venkataramayya, who edited it in 1947, wrote that although earlier Pallava records contain Telugu words,
+    "this is the first complete inscription in Telugu so far known".
+
+    The inscription carries no date.
+    Its editors placed it in the last quarter of the sixth century because its letters resemble those of a Western Gaṅga record of that time,
+    and on other grounds they assigned king Dhanañjaya a date "about c. 575 A.D.".
+    The year 575 often given for it is that estimate.
+  actors: [Erikal-Mutturāju Dhanañjaya]
   tags: [scholarly]
   variants:
     - claim: >-
-        Another inscription of the same king, from Erragudipadu, is sometimes ranked as equally early,
-        so "the first Telugu inscription" is better read as a small group of Dhanañjaya-period records.
-      sources: [krishnamurti2003]
-  sources: [krishnamurti2003]
+        An inscription of an Erikal-Mutturāju at Erragudipadu, also in Kamalapuram taluk, resembles it "in almost every detail" of its letters,
+        and its editors assign it to the same period "or slightly later".
+        Budaraju Radhakrishna dates both to 575–600 and prints Erragudipadu first,
+        so "the first Telugu inscription" is better read as a pair of records than as one.
+      sources:
+        - { key: nilakanta-venkataramayya1947, loc: "p. 225" }
+        - { key: budaraju1971, loc: "A-series nos. 2 and 3, pp. 1–2" }
+  sources:
+    - { key: nilakanta-venkataramayya1947, loc: "pp. 221, 224–225" }
+    - { key: budaraju1971, loc: "A-series no. 3, pp. 2–3" }
+    - { key: wp-old-telugu, loc: "Attestation" }
+  reading: [krishnamurti2003]
+  region: Kalamalla, Kamalapuram taluk, Kadapa district
+  terms: [palaeography, renadu]
   detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: renati-chola-records
   kind: script
   year: 600
   approx: true
-  title: Reṇāṭi Cōḷa records establish Telugu prose
+  title: The Cōḷas of Rēnāḍu leave the first run of Telugu inscriptions
   summary: >-
-    Through the late sixth and seventh centuries the Reṇāṭi Cōḷas of the Rayalaseema region issue a series of Telugu inscriptions.
-    The language is plain prose, recording gifts and grants.
-  actors: [Reṇāṭi Cōḷas]
+    The Kalamalla record is not alone.
+    In 1947 K. A. Nilakanta Sastri and M. Venkataramayya edited twelve records of the Cōḷas of Rēnāḍu from the Cuddapah and Anantapur districts.
+    "All the twelve records are in the early Telugu language", they wrote, in an early form of the Telugu-Kannada script like that of the Cāḷukyas of Bādāmi.
+    By the shapes of their letters they run from the second half of the sixth century to the end of the eighth.
+
+    They are short, practical records of gifts.
+    The Erragudipadu stone records a gift and names the princes who stood witness (sākṣi).
+    The legible part of the Kalamalla stone breaks off at the words pañcamahāpātaka, "the five great sins".
+
+    None of them is dated in any era, so their order rests on palaeography and on genealogy, counted at twenty-five years a generation.
+    The family tree comes from the Sanskrit Malepadu plates of Puṇyakumāra:
+    three sons of one Nandivarman ruled at once in different places, and the line of the youngest, Dhanañjaya, the king of the Kalamalla record, held Rēnāḍu.
+    The family claimed descent from Karikāla, the Tamil Cōḷa hero.
+  actors: [Dhanañjaya, Puṇyakumāra]
   tags: [scholarly]
-  sources: [krishnamurti2003]
+  sources:
+    - { key: nilakanta-venkataramayya1947, loc: "pp. 220, 224–225, 249–250" }
+    - { key: budaraju1971, loc: "A-series nos. 2 and 3, pp. 1–3" }
+    - { key: wp-telugu-chodas, loc: "Language and legacy; Renati Chodas" }
+  reading: [krishnamurti2003]
+  region: Rēnāḍu, in today's Kadapa and Anantapur districts
+  terms: [renadu, palaeography, copper-plate-grant]
   detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: eastern-chalukyas-vengi
   kind: polity
@@ -40,13 +78,43 @@
   approx: true
   title: The Eastern Cāḷukyas establish themselves at Vēṅgi
   summary: >-
-    Kubja Viṣṇuvardhana founds the Vēṅgi branch of the Cāḷukyas in the Godavari and Krishna deltas.
-    Over four centuries their court becomes the cradle of Telugu literature. Their grants are mostly Sanskrit with Telugu portions.
-  actors: [Kubja Viṣṇuvardhana]
-  tags: [scholarly]
-  sources: [narayanarao-shulman2002, talbot2001]
+    In the early seventh century the Cāḷukya king Pulakēśin II of Bādāmi conquered the coastal Telugu country and set his younger brother, Kubja Viṣṇuvardhana, to govern it.
+    The Kopparam plates of Pulakēśin's twenty-first year, 631, still call Viṣṇuvardhana only yuvarāja, heir.
+    In his own later grants he styles himself Mahārāja, the same rank as his brother.
+    His line, the Eastern Cāḷukyas or Cāḷukyas of Vēṅgi, ruled the Godavari and Krishna deltas from Piṣṭapura, then Vēṅgi, then Rājamahēndravaram.
+
+    The founding year is a calculation.
+    The early records give regnal years, not dates in an era, so N. Venkataramanayya worked back from Viṣṇuvardhana II, who came to the throne in 673:
+    his two predecessors ruled 17 and 32 years, which gives 624.
+    He adopted the date "as a working hypothesis" and set out the facts that tell against it.
+
+    The dynasty's copper-plate grants are in Sanskrit, a few of them partly in Telugu.
+    Telugu verse first appears in inscriptions of the reign of Guṇaga Vijayāditya III (849–892), and Nannaya began the Telugu Mahābhārata at the court of Rājarāja Narēndra in the eleventh century.
+    Venkataramanayya puts it plainly: "Telugu literature owes its origin to the Calukyas."
+  actors: [Kubja Viṣṇuvardhana, Pulakēśin II]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        The Kopparam plates show Viṣṇuvardhana still a subordinate yuvarāja in 631, which does not fit a kingdom founded in 624.
+        Venkataramanayya concludes that he ruled as his brother's subordinate for his first seven or eight years and became sovereign only later.
+      sources: [{ key: venkataramanayya1950, loc: "pp. 56–57" }]
+    - claim: >-
+        On another reading, 624 is the year Viṣṇuvardhana was made governor, and the kingdom became independent later, possibly after Pulakēśin II died fighting the Pallavas.
+      sources: [{ key: wp-eastern-chalukyas, loc: "Origin" }]
+  sources:
+    - { key: venkataramanayya1950, loc: "pp. 54–57, 292–293" }
+    - { key: wp-eastern-chalukyas, loc: "lead; Origin; Literature" }
+  reading: [narayanarao-shulman2002, talbot2001]
+  region: Vēṅgi, the Godavari and Krishna deltas
+  terms: [vengi, copper-plate-grant]
+  image:
+    file: Inscriptions of Vengi Chalukyas found at Kotadibba (Eluru Fort).jpg
+    caption: A pillared hall at Kotadibba, the old fort of Eluru near Vēṅgi, whose pillars carry inscriptions of the Cāḷukyas of Vēṅgi.
+    credit: Vamsi Janga
+    license: CC BY-SA 4.0
   detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: telugu-kannada-script
   kind: script

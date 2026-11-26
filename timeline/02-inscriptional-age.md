@@ -9,31 +9,57 @@ Telugu becomes a language of record before it becomes a language of literature.
 
 ---
 
-## c. 575 CE: The Kalamalla inscription, the earliest dated record in Telugu
+## c. 575 CE: The Kalamalla inscription, the first complete inscription in Telugu
 
 <a id="kalamalla-inscription"></a>
 
-**కలమళ్ళ శాసనం** · People: Erikal Mutturāju Dhanañjaya
+**కలమళ్ళ శాసనం** · People: Erikal-Mutturāju Dhanañjaya
 
-A stone inscription of the Reṇāṭi Cōḷa king Erikal Mutturāju Dhanañjaya at Kalamalla in the Kadapa region is written in Telugu prose.
-It is generally taken as the start of written Telugu.
+A broken pillar in the courtyard of the Cennakēśava temple at Kalamalla, in today's Kadapa district, carries one of the oldest inscriptions written wholly in Telugu.
+It seems to record a gift to, or by, one Rēvaṇakālu of Cirumbūru, at a time when Erikal-Mutturāju Dhanañjaya was ruling Rēnāṇḍu.
+Much of it is worn away: several lines are effaced, and the second face is too damaged to read.
+K.
+A.
+Nilakanta Sastri and M.
+Venkataramayya, who edited it in 1947, wrote that although earlier Pallava records contain Telugu words, "this is the first complete inscription in Telugu so far known".
+The inscription carries no date.
+Its editors placed it in the last quarter of the sixth century because its letters resemble those of a Western Gaṅga record of that time, and on other grounds they assigned king Dhanañjaya a date "about c. 575 A.D.".
+The year 575 often given for it is that estimate.
 
-- *Variant:* Another inscription of the same king, from Erragudipadu, is sometimes ranked as equally early, so "the first Telugu inscription" is better read as a small group of Dhanañjaya-period records. ([Krishnamurti 2003](../SOURCES.md#krishnamurti2003))
+- *Variant:* An inscription of an Erikal-Mutturāju at Erragudipadu, also in Kamalapuram taluk, resembles it "in almost every detail" of its letters, and its editors assign it to the same period "or slightly later". Budaraju Radhakrishna dates both to 575–600 and prints Erragudipadu first, so "the first Telugu inscription" is better read as a pair of records than as one. ([Nilakanta Sastri & Venkataramayya 1947](../SOURCES.md#nilakanta-venkataramayya1947), p. 225; [Budaraju 1971](../SOURCES.md#budaraju1971), A-series nos. 2 and 3, pp. 1–2)
 
-Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sources: [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+- *Palaeography:* The dating of a document by the shapes of its letters. Scripts change slowly and in recognisable steps, so an undated inscription can be placed by comparing it with dated ones. The result is a range of decades, not a year.
+- *Rēnāḍu (రేనాడు):* The country between the Chitravati and the Cheyyēru, two tributaries of the Penna: most of today's Kadapa district, with parts of Kolar and Chittoor. From the sixth to the eighth century it was ruled by the Cōḷas of Rēnāḍu, who claimed descent from the Tamil king Karikāla.
+
+Kind: Script & inscriptions · Region: Kalamalla, Kamalapuram taluk, Kadapa district · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [Nilakanta Sastri & Venkataramayya 1947](../SOURCES.md#nilakanta-venkataramayya1947), pp. 221, 224–225; [Budaraju 1971](../SOURCES.md#budaraju1971), A-series no. 3, pp. 2–3; [Wikipedia: Old Telugu](../SOURCES.md#wp-old-telugu), Attestation · Further reading (not checked for this event): [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
-## c. 600 CE: Reṇāṭi Cōḷa records establish Telugu prose
+## c. 600 CE: The Cōḷas of Rēnāḍu leave the first run of Telugu inscriptions
 
 <a id="renati-chola-records"></a>
 
-People: Reṇāṭi Cōḷas
+People: Dhanañjaya, Puṇyakumāra
 
-Through the late sixth and seventh centuries the Reṇāṭi Cōḷas of the Rayalaseema region issue a series of Telugu inscriptions.
-The language is plain prose, recording gifts and grants.
+The Kalamalla record is not alone.
+In 1947 K.
+A.
+Nilakanta Sastri and M.
+Venkataramayya edited twelve records of the Cōḷas of Rēnāḍu from the Cuddapah and Anantapur districts.
+"All the twelve records are in the early Telugu language", they wrote, in an early form of the Telugu-Kannada script like that of the Cāḷukyas of Bādāmi.
+By the shapes of their letters they run from the second half of the sixth century to the end of the eighth.
+They are short, practical records of gifts.
+The Erragudipadu stone records a gift and names the princes who stood witness (sākṣi).
+The legible part of the Kalamalla stone breaks off at the words pañcamahāpātaka, "the five great sins".
+None of them is dated in any era, so their order rests on palaeography and on genealogy, counted at twenty-five years a generation.
+The family tree comes from the Sanskrit Malepadu plates of Puṇyakumāra: three sons of one Nandivarman ruled at once in different places, and the line of the youngest, Dhanañjaya, the king of the Kalamalla record, held Rēnāḍu.
+The family claimed descent from Karikāla, the Tamil Cōḷa hero.
 
-Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sources: [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+- *Rēnāḍu (రేనాడు):* The country between the Chitravati and the Cheyyēru, two tributaries of the Penna: most of today's Kadapa district, with parts of Kolar and Chittoor. From the sixth to the eighth century it was ruled by the Cōḷas of Rēnāḍu, who claimed descent from the Tamil king Karikāla.
+- *Palaeography:* The dating of a document by the shapes of its letters. Scripts change slowly and in recognisable steps, so an undated inscription can be placed by comparing it with dated ones. The result is a range of decades, not a year.
+- *Copper-plate grant:* A royal gift of land or a village, engraved on copper plates strung together on a ring that carries the king's seal. The plates were kept by the receiving family or temple as their title deed. Most of what is known about the early dynasties of the Telugu country comes from them.
+
+Kind: Script & inscriptions · Region: Rēnāḍu, in today's Kadapa and Anantapur districts · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [Nilakanta Sastri & Venkataramayya 1947](../SOURCES.md#nilakanta-venkataramayya1947), pp. 220, 224–225, 249–250; [Budaraju 1971](../SOURCES.md#budaraju1971), A-series nos. 2 and 3, pp. 1–3; [Wikipedia: List of Telugu chodas](../SOURCES.md#wp-telugu-chodas), Language and legacy; Renati Chodas · Further reading (not checked for this event): [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
@@ -41,13 +67,29 @@ Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sour
 
 <a id="eastern-chalukyas-vengi"></a>
 
-People: Kubja Viṣṇuvardhana
+People: Kubja Viṣṇuvardhana, Pulakēśin II
 
-Kubja Viṣṇuvardhana founds the Vēṅgi branch of the Cāḷukyas in the Godavari and Krishna deltas.
-Over four centuries their court becomes the cradle of Telugu literature.
-Their grants are mostly Sanskrit with Telugu portions.
+In the early seventh century the Cāḷukya king Pulakēśin II of Bādāmi conquered the coastal Telugu country and set his younger brother, Kubja Viṣṇuvardhana, to govern it.
+The Kopparam plates of Pulakēśin's twenty-first year, 631, still call Viṣṇuvardhana only yuvarāja, heir.
+In his own later grants he styles himself Mahārāja, the same rank as his brother.
+His line, the Eastern Cāḷukyas or Cāḷukyas of Vēṅgi, ruled the Godavari and Krishna deltas from Piṣṭapura, then Vēṅgi, then Rājamahēndravaram.
+The founding year is a calculation.
+The early records give regnal years, not dates in an era, so N.
+Venkataramanayya worked back from Viṣṇuvardhana II, who came to the throne in 673: his two predecessors ruled 17 and 32 years, which gives 624.
+He adopted the date "as a working hypothesis" and set out the facts that tell against it.
+The dynasty's copper-plate grants are in Sanskrit, a few of them partly in Telugu.
+Telugu verse first appears in inscriptions of the reign of Guṇaga Vijayāditya III (849–892), and Nannaya began the Telugu Mahābhārata at the court of Rājarāja Narēndra in the eleventh century.
+Venkataramanayya puts it plainly: "Telugu literature owes its origin to the Calukyas."
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002); [Talbot 2001](../SOURCES.md#talbot2001) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+Image: [A pillared hall at Kotadibba, the old fort of Eluru near Vēṅgi, whose pillars carry inscriptions of the Cāḷukyas of Vēṅgi.](https://commons.wikimedia.org/wiki/File:Inscriptions_of_Vengi_Chalukyas_found_at_Kotadibba_(Eluru_Fort).jpg) (Vamsi Janga, CC BY-SA 4.0).
+
+- *Variant:* The Kopparam plates show Viṣṇuvardhana still a subordinate yuvarāja in 631, which does not fit a kingdom founded in 624. Venkataramanayya concludes that he ruled as his brother's subordinate for his first seven or eight years and became sovereign only later. ([Venkataramanayya 1950](../SOURCES.md#venkataramanayya1950), pp. 56–57)
+- *Variant:* On another reading, 624 is the year Viṣṇuvardhana was made governor, and the kingdom became independent later, possibly after Pulakēśin II died fighting the Pallavas. ([Wikipedia: Eastern Chalukyas](../SOURCES.md#wp-eastern-chalukyas), Origin)
+
+- *Vēṅgi (వేంగి):* The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru. The Śālaṅkāyanas and later the Eastern Cāḷukyas ruled from it.
+- *Copper-plate grant:* A royal gift of land or a village, engraved on copper plates strung together on a ring that carries the king's seal. The plates were kept by the receiving family or temple as their title deed. Most of what is known about the early dynasties of the Telugu country comes from them.
+
+Kind: States & movements · Region: Vēṅgi, the Godavari and Krishna deltas · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Venkataramanayya 1950](../SOURCES.md#venkataramanayya1950), pp. 54–57, 292–293; [Wikipedia: Eastern Chalukyas](../SOURCES.md#wp-eastern-chalukyas), lead; Origin; Literature · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002); [Talbot 2001](../SOURCES.md#talbot2001) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 

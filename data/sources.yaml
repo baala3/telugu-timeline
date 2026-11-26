@@ -130,6 +130,25 @@
   year: 1917
   url: https://archive.org/details/in.ernet.dli.2015.180702
 
+- key: vogel1929
+  short: "Vogel 1929"
+  kind: primary
+  author: J. Ph. Vogel
+  title: Prakrit Inscriptions from a Buddhist Site at Nagarjunikonda
+  publisher: Epigraphia Indica 20, pp. 1–37
+  year: 1929
+  url: https://archive.org/details/in.ernet.dli.2015.56671
+
+- key: nilakanta-venkataramayya1947
+  short: "Nilakanta Sastri & Venkataramayya 1947"
+  kind: primary
+  author: K. A. Nilakanta Sastri and M. Venkataramayya
+  title: Telugu Chola Records from Anantapur and Cuddapah
+  publisher: Epigraphia Indica 27, pp. 220–252
+  year: 1947
+  url: https://archive.org/details/in.ernet.dli.2015.56527
+  note: Edits twelve Telugu inscriptions of the Cōḷas of Rēnāḍu, the Kalamalla and Erragudipadu records among them, and discusses their dates.
+
 - key: budaraju1971
   short: "Budaraju 1971"
   kind: primary
@@ -266,6 +285,15 @@
   note: Multi-volume history of Telugu literature, the fullest survey in Telugu.
 
 # --- History and society ---
+
+- key: venkataramanayya1950
+  short: "Venkataramanayya 1950"
+  kind: secondary
+  author: N. Venkataramanayya
+  title: The Eastern Calukyas of Vengi
+  publisher: Vedam Venkataraya Sastry & Bros., Madras
+  year: 1950
+  url: https://archive.org/details/venkataramanayya-n.-the-eastern-calukyas-of-vengi
 
 - key: talbot2001
   short: "Talbot 2001"
@@ -415,6 +443,41 @@
   title: Old Telugu
   publisher: Wikipedia, revision of 2 September 2026
   url: https://en.wikipedia.org/w/index.php?title=Old_Telugu&oldid=1372869916
+
+- key: wp-andhra-ikshvaku
+  short: "Wikipedia: Andhra Ikshvaku"
+  kind: reference
+  title: Andhra Ikshvaku
+  publisher: Wikipedia, revision of 1 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Andhra_Ikshvaku&oldid=1383163891
+
+- key: wp-nagarjunakonda
+  short: "Wikipedia: Nagarjunakonda"
+  kind: reference
+  title: Nagarjunakonda
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Nagarjunakonda&oldid=1387727265
+
+- key: wp-salankayana
+  short: "Wikipedia: Salankayana dynasty"
+  kind: reference
+  title: Salankayana dynasty
+  publisher: Wikipedia, revision of 6 May 2026
+  url: https://en.wikipedia.org/w/index.php?title=Salankayana_dynasty&oldid=1352899757
+
+- key: wp-telugu-chodas
+  short: "Wikipedia: List of Telugu chodas"
+  kind: reference
+  title: List of Telugu chodas
+  publisher: Wikipedia, revision of 23 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=List_of_Telugu_chodas&oldid=1387261972
+
+- key: wp-eastern-chalukyas
+  short: "Wikipedia: Eastern Chalukyas"
+  kind: reference
+  title: Eastern Chalukyas
+  publisher: Wikipedia, revision of 21 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Eastern_Chalukyas&oldid=1386903317
 
 - key: wp-telugu-people
   short: "Wikipedia: Telugu people"
