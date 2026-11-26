@@ -102,6 +102,57 @@
   title: Rock Edict XIII
   note: Lists the Andhras among peoples within the emperor's dominions.
 
+- key: hultzsch1925
+  short: "Hultzsch 1925"
+  kind: primary
+  author: E. Hultzsch (editor and translator)
+  title: "Inscriptions of Asoka (Corpus Inscriptionum Indicarum, vol. 1, new edition)"
+  publisher: Clarendon Press, Oxford
+  year: 1925
+  url: https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch
+
+- key: buhler1894
+  short: "Bühler 1894"
+  kind: primary
+  author: G. Bühler
+  title: The Bhattiprolu Inscriptions
+  publisher: Epigraphia Indica 2, pp. 323–329
+  year: 1894
+  url: https://archive.org/details/epigraphiaindica02bhan
+  note: The first edition of the relic-casket inscriptions, with a table of the alphabet.
+
+- key: sukthankar1917
+  short: "Sukthankar 1917"
+  kind: primary
+  author: V. S. Sukthankar
+  title: A New Andhra Inscription of Siri-Pulumavi
+  publisher: Epigraphia Indica 14, pp. 153–155
+  year: 1917
+  url: https://archive.org/details/in.ernet.dli.2015.180702
+
+- key: budaraju1971
+  short: "Budaraju 1971"
+  kind: primary
+  author: Budaraju Radhakrishna
+  title: "Early Telugu Inscriptions (up to 1100 A.D.), with texts, glossary and brief linguistic history"
+  te: ప్రాచీనాంధ్ర శాసనాలు
+  publisher: Andhra Pradesh Sahitya Akademi, Hyderabad
+  year: 1971
+  url: https://archive.org/details/in.ernet.dli.2015.493129
+  note: >-
+    The texts of every published Telugu inscription to 1100 CE (A-series),
+    and the Telugu words found in Prakrit, Sanskrit and Kannada inscriptions (B-series), with a glossary.
+
+- key: hala-weber1881
+  short: "Hāla, Sattasaī"
+  kind: primary
+  author: Hāla (attributed)
+  title: "Gāhā Sattasaī, ed. Albrecht Weber, Das Saptaçatakam des Hâla"
+  publisher: Brockhaus, Leipzig; digital text by Andrew Ollett for GRETIL
+  year: 1881
+  url: https://web.archive.org/web/20101110111335/http://www.sub.uni-goettingen.de/ebene_1/fiindolo/gretil/2_prakrt/halsatsu.htm
+  note: Cited by verse number (HSS).
+
 - key: pliny-nh
   short: "Pliny, Natural History 6"
   kind: primary
@@ -392,3 +443,53 @@
   title: Indica (Megasthenes)
   publisher: Wikipedia, revision of 23 November 2026
   url: https://en.wikipedia.org/w/index.php?title=Indica_(Megasthenes)&oldid=1387341363
+
+- key: wp-major-rock-edicts
+  short: "Wikipedia: Major Rock Edicts"
+  kind: reference
+  title: Major Rock Edicts
+  publisher: Wikipedia, revision of 8 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Major_Rock_Edicts&oldid=1384540493
+
+- key: wp-edicts-of-ashoka
+  short: "Wikipedia: Edicts of Ashoka"
+  kind: reference
+  title: Edicts of Ashoka
+  publisher: Wikipedia, revision of 22 August 2026
+  url: https://en.wikipedia.org/w/index.php?title=Edicts_of_Ashoka&oldid=1370762019
+
+- key: wp-bhattiprolu-script
+  short: "Wikipedia: Bhattiprolu script"
+  kind: reference
+  title: Bhattiprolu script
+  publisher: Wikipedia, revision of 29 June 2026
+  url: https://en.wikipedia.org/w/index.php?title=Bhattiprolu_script&oldid=1361699772
+
+- key: wp-telugu-script
+  short: "Wikipedia: Telugu script"
+  kind: reference
+  title: Telugu script
+  publisher: Wikipedia, revision of 21 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Telugu_script&oldid=1386902690
+
+- key: wp-satavahana
+  short: "Wikipedia: Satavahana dynasty"
+  kind: reference
+  title: Satavahana dynasty
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Satavahana_dynasty&oldid=1387752232
+
+- key: wp-gaha-sattasai
+  short: "Wikipedia: Gaha Sattasai"
+  kind: reference
+  title: Gaha Sattasai
+  publisher: Wikipedia, revision of 24 October 2026
+  url: https://en.wikipedia.org/w/index.php?title=Gaha_Sattasai&oldid=1381745419
+
+- key: tewp-gatha-saptashati
+  short: "తెలుగు వికీపీడియా: గాథా సప్తశతి"
+  kind: reference
+  title: Gāthā Saptaśati (Telugu Wikipedia)
+  te: గాథా సప్తశతి
+  publisher: Telugu Wikipedia, revision of 18 April 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=4804936

@@ -19,10 +19,10 @@
     - claim: >-
         A Bayesian study of the basic vocabulary of 20 Dravidian languages puts the family at about 4,500 years old,
         but its 95% interval runs from about 3,000 to 6,500 years ago.
-      sources: [{ key: kolipakam2018, loc: "§3.4, §4.3" }]
+      sources: [{ key: kolipakam2018, loc: "§3.4; §4.3" }]
     - claim: >-
         Krishnamurti places Proto-Dravidian around the early third millennium BCE and associates it with the Indus civilization.
-      sources: [{ key: kolipakam2018, loc: "§1 and §4.3, citing Krishnamurti 2003, p. 501" }]
+      sources: [{ key: kolipakam2018, loc: "§4.3, citing Krishnamurti 2003, p. 501" }]
     - claim: >-
         A study by Pagel and colleagues proposed a much older Proto-Dravidian, around 13,000 years ago.
       sources: [{ key: kolipakam2018, loc: "§4.3" }]
@@ -65,9 +65,9 @@
         A study of basic vocabulary recovers the four branches but cannot settle how they relate to each other.
         It also places the Central language Kolami, and Koya, often counted a dialect of Gondi, next to Telugu,
         which its authors put down partly to long Telugu influence on both.
-      sources: [{ key: kolipakam2018, loc: "§3.3, §4.1, §4.2" }]
+      sources: [{ key: kolipakam2018, loc: "§3.3; §4.1; §4.2" }]
   sources:
-    - { key: kolipakam2018, loc: "§1, table 2" }
+    - { key: kolipakam2018, loc: "§1; table 2" }
     - { key: glottolog, loc: "South Dravidian II" }
     - { key: wp-dravidian-languages, loc: "Classification; Distribution; Literature" }
   reading: [krishnamurti2003]

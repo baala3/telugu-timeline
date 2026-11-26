@@ -24,8 +24,8 @@ The family it belongs to is spoken by over 200 million people today.
 
 Image: [The Dravidian languages as mapped in the Linguistic Survey of India (1906).](https://commons.wikimedia.org/wiki/File:LSI_map_of_Dravidian_languages.jpg) (George A. Grierson, Public domain).
 
-- *Variant:* A Bayesian study of the basic vocabulary of 20 Dravidian languages puts the family at about 4,500 years old, but its 95% interval runs from about 3,000 to 6,500 years ago. ([Kolipakam et al. 2018](../SOURCES.md#kolipakam2018), §3.4, §4.3)
-- *Variant:* Krishnamurti places Proto-Dravidian around the early third millennium BCE and associates it with the Indus civilization. ([Kolipakam et al. 2018](../SOURCES.md#kolipakam2018), §1 and §4.3, citing Krishnamurti 2003, p. 501)
+- *Variant:* A Bayesian study of the basic vocabulary of 20 Dravidian languages puts the family at about 4,500 years old, but its 95% interval runs from about 3,000 to 6,500 years ago. ([Kolipakam et al. 2018](../SOURCES.md#kolipakam2018), §3.4; §4.3)
+- *Variant:* Krishnamurti places Proto-Dravidian around the early third millennium BCE and associates it with the Indus civilization. ([Kolipakam et al. 2018](../SOURCES.md#kolipakam2018), §4.3, citing Krishnamurti 2003, p. 501)
 - *Variant:* A study by Pagel and colleagues proposed a much older Proto-Dravidian, around 13,000 years ago. ([Kolipakam et al. 2018](../SOURCES.md#kolipakam2018), §4.3)
 
 - *Proto-language:* The reconstructed ancestor of a family of languages. No text of it survives: linguists recover its sounds, words and grammar by comparing what its descendants share. Forms marked with an asterisk, such as Old Telugu *awanḏu "he", are reconstructions, not attested words.
@@ -50,12 +50,12 @@ Krishnamurti goes on to join South-Central and South Dravidian in one larger bra
 Image: [The four branches of Dravidian; South-Central, Telugu's branch, is in orange. After Krishnamurti 2003, map 1.1.](https://commons.wikimedia.org/wiki/File:Dravidian_subgroups.png) (BishkekRocks, recoloured by Kanguole, CC BY-SA 3.0).
 
 - *Variant:* Earlier classifications put Central and South-Central Dravidian together in a single branch. ([Wikipedia: Dravidian languages](../SOURCES.md#wp-dravidian-languages), Classification)
-- *Variant:* A study of basic vocabulary recovers the four branches but cannot settle how they relate to each other. It also places the Central language Kolami, and Koya, often counted a dialect of Gondi, next to Telugu, which its authors put down partly to long Telugu influence on both. ([Kolipakam et al. 2018](../SOURCES.md#kolipakam2018), §3.3, §4.1, §4.2)
+- *Variant:* A study of basic vocabulary recovers the four branches but cannot settle how they relate to each other. It also places the Central language Kolami, and Koya, often counted a dialect of Gondi, next to Telugu, which its authors put down partly to long Telugu influence on both. ([Kolipakam et al. 2018](../SOURCES.md#kolipakam2018), §3.3; §4.1; §4.2)
 
 - *South-Central Dravidian (South Dravidian II):* The branch of the Dravidian family that Telugu belongs to. Its other members, among them Gondi, Koya, Konda, Kui, Kuvi, Pengo and Manda, are spoken in central and eastern India, mostly without a long written tradition.
 - *Shared innovation:* A change that several languages went through together, inherited from a common intermediate ancestor. Linguists group languages into branches by shared innovations, not by shared old features, which any member might keep.
 
-Kind: Language · Region: Andhra Pradesh, Telangana and central and eastern India · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Kolipakam et al. 2018](../SOURCES.md#kolipakam2018), §1, table 2; [Glottolog 5.4](../SOURCES.md#glottolog), South Dravidian II; [Wikipedia: Dravidian languages](../SOURCES.md#wp-dravidian-languages), Classification; Distribution; Literature · Further reading (not checked for this event): [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
+Kind: Language · Region: Andhra Pradesh, Telangana and central and eastern India · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Kolipakam et al. 2018](../SOURCES.md#kolipakam2018), §1; table 2; [Glottolog 5.4](../SOURCES.md#glottolog), South Dravidian II; [Wikipedia: Dravidian languages](../SOURCES.md#wp-dravidian-languages), Classification; Distribution; Literature · Further reading (not checked for this event): [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
 
 ---
 

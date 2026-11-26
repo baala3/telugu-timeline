@@ -52,3 +52,35 @@
   note: >-
     An account of India by Megasthenes, the Seleucid envoy to the court of Chandragupta Maurya around 300 BCE.
     The book is lost; what survives are quotations and paraphrases in later Greek and Latin writers such as Strabo, Arrian and Pliny.
+
+- key: brahmi
+  term: Brāhmī
+  note: >-
+    The script of Aśoka's edicts and the ancestor of almost every later Indian script, Telugu's included.
+    Each consonant sign carries a vowel a unless another vowel sign is attached to it.
+
+- key: prakrit
+  term: Prakrit
+  note: >-
+    The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas.
+    Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+
+- key: stupa
+  term: Stūpa
+  note: >-
+    A Buddhist mound built over relics.
+    The Krishna valley was full of them, at Amarāvatī, Bhaṭṭiprolu and Nāgārjunakoṇḍa among other places, and their inscriptions are some of the oldest writing in the region.
+
+- key: satavahanas
+  term: The Sātavāhanas
+  note: >-
+    The dynasty that ruled much of the Deccan from about the first century BCE into the early third century CE.
+    The Purāṇas call them Andhras, but their inscriptions and coins are in Prakrit.
+
+- key: desya
+  term: Dēśya words
+  te: దేశ్యము
+  note: >-
+    Words that come neither from Sanskrit nor by regular sound change from it.
+    Prakrit grammarians listed them separately as "local", and some of them are Dravidian.
+

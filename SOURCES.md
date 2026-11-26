@@ -20,6 +20,12 @@
   Cited by: [vemana](timeline/06-southern-courts.md#vemana), [brown-vemana](timeline/07-print-age.md#brown-vemana).
 - <a id="brown1852"></a>**Brown 1852**: C. P. Brown, *A Dictionary, Telugu and English*. 1852.
   Cited by: [brown-dictionary](timeline/07-print-age.md#brown-dictionary).
+- <a id="budaraju1971"></a>**Budaraju 1971**: Budaraju Radhakrishna, *Early Telugu Inscriptions (up to 1100 A.D.), with texts, glossary and brief linguistic history* (ప్రాచీనాంధ్ర శాసనాలు). Andhra Pradesh Sahitya Akademi, Hyderabad, 1971. <https://archive.org/details/in.ernet.dli.2015.493129>
+  The texts of every published Telugu inscription to 1100 CE (A-series), and the Telugu words found in Prakrit, Sanskrit and Kannada inscriptions (B-series), with a glossary.
+  Cited by: [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati).
+- <a id="buhler1894"></a>**Bühler 1894**: G. Bühler, *The Bhattiprolu Inscriptions*. Epigraphia Indica 2, pp. 323–329, 1894. <https://archive.org/details/epigraphiaindica02bhan>
+  The first edition of the relic-casket inscriptions, with a table of the alphabet.
+  Cited by: [bhattiprolu-script](timeline/01-prakrit-age.md#bhattiprolu-script).
 - <a id="caldwell1856"></a>**Caldwell 1856**: Robert Caldwell, *A Comparative Grammar of the Dravidian or South-Indian Family of Languages*. Harrison, London, 1856. <https://archive.org/details/cu31924023009966>
   Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [caldwell-comparative-grammar](timeline/07-print-age.md#caldwell-comparative-grammar).
 - <a id="campbell1816"></a>**Campbell 1816**: A. D. Campbell, *A Grammar of the Teloogoo Language*. College Press, Madras, 1816.
@@ -29,6 +35,11 @@
   Cited by: [carey-grammar](timeline/07-print-age.md#carey-grammar).
 - <a id="chinnayasuri-balavyakaranamu"></a>**Cinnayasūri, Bāla Vyākaraṇamu**: Paravastu Cinnayasūri, *Bāla Vyākaraṇamu* (బాల వ్యాకరణము).
   Cited by: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu).
+- <a id="hala-weber1881"></a>**Hāla, Sattasaī**: Hāla (attributed), *Gāhā Sattasaī, ed. Albrecht Weber, Das Saptaçatakam des Hâla*. Brockhaus, Leipzig; digital text by Andrew Ollett for GRETIL, 1881. <https://web.archive.org/web/20101110111335/http://www.sub.uni-goettingen.de/ebene_1/fiindolo/gretil/2_prakrt/halsatsu.htm>
+  Cited by verse number (HSS).
+  Cited by: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati).
+- <a id="hultzsch1925"></a>**Hultzsch 1925**: E. Hultzsch (editor and translator), *Inscriptions of Asoka (Corpus Inscriptionum Indicarum, vol. 1, new edition)*. Clarendon Press, Oxford, 1925. <https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch>
+  Cited by: [ashoka-andhras](timeline/01-prakrit-age.md#ashoka-andhras).
 - <a id="keith1920"></a>**Keith 1920**: Arthur Berriedale Keith (translator), *Rigveda Brahmanas: The Aitareya and Kauṣītaki Brāhmaṇas of the Rigveda*. Harvard Oriental Series 25, Harvard University Press, 1920. <https://archive.org/details/rigvedabrahmana00keitgoog>
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="nannaya-bharatamu"></a>**Nannaya, Bhāratamu**: Nannaya, *Āndhra Mahābhāratamu (Ādi, Sabhā and part of Araṇya parvas)* (ఆంధ్ర మహాభారతము).
@@ -36,6 +47,8 @@
 - <a id="pliny-nh"></a>**Pliny, Natural History 6**: Pliny the Elder, *Natural History, book 6*. Translated by John Bostock and H. T. Riley, Henry G. Bohn, London, 1855. <https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=6:chapter=22>
   Preserves material traced to Megasthenes' lost Indica, including the Andarae.
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
+- <a id="sukthankar1917"></a>**Sukthankar 1917**: V. S. Sukthankar, *A New Andhra Inscription of Siri-Pulumavi*. Epigraphia Indica 14, pp. 153–155, 1917. <https://archive.org/details/in.ernet.dli.2015.180702>
+  Cited by: [satavahana-names](timeline/01-prakrit-age.md#satavahana-names).
 
 ## Scholarship
 
@@ -52,8 +65,8 @@
   Cited by: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [krishnamurti-gwynn-grammar](timeline/09-modern-age.md#krishnamurti-gwynn-grammar).
 - <a id="krishnamurti2003"></a>**Krishnamurti 2003**: Bhadriraju Krishnamurti, *The Dravidian Languages*. Cambridge University Press, 2003.
   The standard comparative reference. Covers subgrouping, Proto-Dravidian reconstruction and the early attestation of Telugu.
-  Cited by: [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [renati-chola-records](timeline/02-inscriptional-age.md#renati-chola-records), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani), [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
-  Further reading for: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement).
+  Cited by: [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [renati-chola-records](timeline/02-inscriptional-age.md#renati-chola-records), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani), [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
+  Further reading for: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names).
 - <a id="mccrindle1877"></a>**McCrindle 1877**: J. W. McCrindle, *Ancient India as Described by Megasthenês and Arrian*. Trübner, London, 1877. <https://archive.org/details/ancientindiaasd02mccrgoog>
   Translates the fragments of Megasthenes collected by Schwanbeck, with notes.
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
@@ -62,7 +75,8 @@
   Further reading for: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="narayanarao-shulman2002"></a>**Narayana Rao & Shulman 2002**: Velcheru Narayana Rao and David Shulman, *Classical Telugu Poetry: An Anthology*. University of California Press, 2002.
   Translations with a long historical introduction covering Nannaya to the nineteenth century.
-  Cited by: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati), [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada), [kurkyala-inscription](timeline/02-inscriptional-age.md#kurkyala-inscription), [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam), [rajaraja-narendra](timeline/03-kavitraya-age.md#rajaraja-narendra), [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu), [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha), [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu), [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu), [vijayanagara-founded](timeline/03-kavitraya-age.md#vijayanagara-founded), [errana-completes-bharatamu](timeline/03-kavitraya-age.md#errana-completes-bharatamu), [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet), [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign), [manucharitramu](timeline/05-prabandha-age.md#manucharitramu), [ashtadiggajas](timeline/05-prabandha-age.md#ashtadiggajas), [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [kalapurnodayamu](timeline/05-prabandha-age.md#kalapurnodayamu), [yayati-charitramu](timeline/05-prabandha-age.md#yayati-charitramu), [talikota](timeline/05-prabandha-age.md#talikota), [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [viveka-vardhini](timeline/07-print-age.md#viveka-vardhini).
+  Cited by: [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada), [kurkyala-inscription](timeline/02-inscriptional-age.md#kurkyala-inscription), [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam), [rajaraja-narendra](timeline/03-kavitraya-age.md#rajaraja-narendra), [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu), [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha), [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu), [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu), [vijayanagara-founded](timeline/03-kavitraya-age.md#vijayanagara-founded), [errana-completes-bharatamu](timeline/03-kavitraya-age.md#errana-completes-bharatamu), [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet), [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign), [manucharitramu](timeline/05-prabandha-age.md#manucharitramu), [ashtadiggajas](timeline/05-prabandha-age.md#ashtadiggajas), [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [kalapurnodayamu](timeline/05-prabandha-age.md#kalapurnodayamu), [yayati-charitramu](timeline/05-prabandha-age.md#yayati-charitramu), [talikota](timeline/05-prabandha-age.md#talikota), [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [viveka-vardhini](timeline/07-print-age.md#viveka-vardhini).
+  Further reading for: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati).
 - <a id="narayanarao-shulman2005"></a>**Narayana Rao & Shulman 2005**: Velcheru Narayana Rao and David Shulman, *God on the Hill: Temple Poems from Tirupati*. Oxford University Press, 2005.
   Annamayya's songs in translation, with an account of the Tallapaka copper plates.
   Cited by: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas), [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
@@ -75,7 +89,8 @@
 - <a id="reddy2010"></a>**Reddy 2010**: Srinivas Reddy (translator), *Giver of the Worn Garland: Krishnadevaraya's Amuktamalyada*. Penguin, 2010.
   Cited by: [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign), [amuktamalyada](timeline/05-prabandha-age.md#amuktamalyada).
 - <a id="salomon1998"></a>**Salomon 1998**: Richard Salomon, *Indian Epigraphy: A Guide to the Study of Inscriptions in Sanskrit, Prakrit, and the Other Indo-Aryan Languages*. Oxford University Press, 1998.
-  Cited by: [bhattiprolu-script](timeline/01-prakrit-age.md#bhattiprolu-script), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [ikshvaku-nagarjunakonda](timeline/01-prakrit-age.md#ikshvaku-nagarjunakonda), [shift-to-sanskrit](timeline/01-prakrit-age.md#shift-to-sanskrit), [telugu-kannada-script](timeline/02-inscriptional-age.md#telugu-kannada-script).
+  Cited by: [ikshvaku-nagarjunakonda](timeline/01-prakrit-age.md#ikshvaku-nagarjunakonda), [shift-to-sanskrit](timeline/01-prakrit-age.md#shift-to-sanskrit), [telugu-kannada-script](timeline/02-inscriptional-age.md#telugu-kannada-script).
+  Further reading for: [bhattiprolu-script](timeline/01-prakrit-age.md#bhattiprolu-script), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names).
 - <a id="schmitthenner2001"></a>**Schmitthenner 2001**: Peter L. Schmitthenner, *Telugu Resurgence: C. P. Brown and Cultural Consolidation in Nineteenth-Century South India*. Manohar, 2001.
   Cited by: [vemana](timeline/06-southern-courts.md#vemana), [schultze-bible](timeline/06-southern-courts.md#schultze-bible), [brown-vemana](timeline/07-print-age.md#brown-vemana), [brown-dictionary](timeline/07-print-age.md#brown-dictionary).
 - <a id="talbot2001"></a>**Talbot 2001**: Cynthia Talbot, *Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra*. Oxford University Press, 2001.
@@ -110,15 +125,29 @@
   Cited by: [unicode-telugu](timeline/09-modern-age.md#unicode-telugu).
 - <a id="wp-aitareya-brahmana"></a>**Wikipedia: Aitareya Brahmana**: *Aitareya Brahmana*. Wikipedia, revision of 15 September 2026. <https://en.wikipedia.org/w/index.php?title=Aitareya_Brahmana&oldid=1375035182>
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
+- <a id="wp-bhattiprolu-script"></a>**Wikipedia: Bhattiprolu script**: *Bhattiprolu script*. Wikipedia, revision of 29 June 2026. <https://en.wikipedia.org/w/index.php?title=Bhattiprolu_script&oldid=1361699772>
+  Cited by: [bhattiprolu-script](timeline/01-prakrit-age.md#bhattiprolu-script).
 - <a id="wp-dravidian-languages"></a>**Wikipedia: Dravidian languages**: *Dravidian languages*. Wikipedia, revision of 24 November 2026. <https://en.wikipedia.org/w/index.php?title=Dravidian_languages&oldid=1387573640>
   Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian).
+- <a id="wp-edicts-of-ashoka"></a>**Wikipedia: Edicts of Ashoka**: *Edicts of Ashoka*. Wikipedia, revision of 22 August 2026. <https://en.wikipedia.org/w/index.php?title=Edicts_of_Ashoka&oldid=1370762019>
+  Cited by: [ashoka-andhras](timeline/01-prakrit-age.md#ashoka-andhras).
+- <a id="wp-gaha-sattasai"></a>**Wikipedia: Gaha Sattasai**: *Gaha Sattasai*. Wikipedia, revision of 24 October 2026. <https://en.wikipedia.org/w/index.php?title=Gaha_Sattasai&oldid=1381745419>
+  Cited by: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati).
 - <a id="wp-indica"></a>**Wikipedia: Indica (Megasthenes)**: *Indica (Megasthenes)*. Wikipedia, revision of 23 November 2026. <https://en.wikipedia.org/w/index.php?title=Indica_(Megasthenes)&oldid=1387341363>
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
+- <a id="wp-major-rock-edicts"></a>**Wikipedia: Major Rock Edicts**: *Major Rock Edicts*. Wikipedia, revision of 8 November 2026. <https://en.wikipedia.org/w/index.php?title=Major_Rock_Edicts&oldid=1384540493>
+  Cited by: [ashoka-andhras](timeline/01-prakrit-age.md#ashoka-andhras).
 - <a id="wp-megasthenes"></a>**Wikipedia: Megasthenes**: *Megasthenes*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Megasthenes&oldid=1387722330>
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
 - <a id="wp-old-telugu"></a>**Wikipedia: Old Telugu**: *Old Telugu*. Wikipedia, revision of 2 September 2026. <https://en.wikipedia.org/w/index.php?title=Old_Telugu&oldid=1372869916>
   Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement).
+- <a id="wp-satavahana"></a>**Wikipedia: Satavahana dynasty**: *Satavahana dynasty*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Satavahana_dynasty&oldid=1387752232>
+  Cited by: [satavahana-names](timeline/01-prakrit-age.md#satavahana-names).
 - <a id="wp-telugu-language"></a>**Wikipedia: Telugu language**: *Telugu language*. Wikipedia, revision of 24 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_language&oldid=1387571769>
-  Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement).
+  Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names).
 - <a id="wp-telugu-people"></a>**Wikipedia: Telugu people**: *Telugu people*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_people&oldid=1387761275>
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
+- <a id="wp-telugu-script"></a>**Wikipedia: Telugu script**: *Telugu script*. Wikipedia, revision of 21 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_script&oldid=1386902690>
+  Cited by: [bhattiprolu-script](timeline/01-prakrit-age.md#bhattiprolu-script).
+- <a id="tewp-gatha-saptashati"></a>**తెలుగు వికీపీడియా: గాథా సప్తశతి**: *Gāthā Saptaśati (Telugu Wikipedia)* (గాథా సప్తశతి). Telugu Wikipedia, revision of 18 April 2026. <https://te.wikipedia.org/w/index.php?oldid=4804936>
+  Cited by: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati).

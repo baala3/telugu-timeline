@@ -7,10 +7,11 @@
 
 - **Prakrit is the language of record.** Under the Sātavāhanas, Ikṣvākus and their contemporaries, inscriptions in the Telugu country are in Prakrit, and later in Sanskrit. ([Salomon 1998](../../SOURCES.md#salomon1998)) → [event](../../timeline/01-prakrit-age.md#satavahana-names)
 - **Telugu shows through the names.** Personal names, place names and a few common words in these records have Dravidian and specifically Telugu forms. This is the main evidence that Telugu was spoken in the region before it was written. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003))
+  - *Examples:* the village Vepuraka in a Prakrit inscription of the Sātavāhana king Siri-Pulumāvi near Myakadoni ([Sukthankar 1917](../../SOURCES.md#sukthankar1917), pp. 153–155), the place name *kudūra* and the title *talavara*, "village headman", in third-century records. ([Budaraju 1971](../../SOURCES.md#budaraju1971), B-series nos. 1, 2 and 4)
 - **Nāgārjunakoṇḍa.** The Ikṣvāku inscriptions of the third century CE add more names to this record. ([Salomon 1998](../../SOURCES.md#salomon1998)) → [event](../../timeline/01-prakrit-age.md#ikshvaku-nagarjunakonda)
-- **The "nāgabu" claim.** A word read as *nāgabu* in an early inscription from the Amaravati region is often cited as the earliest Telugu word. `disputed` → [event](../../timeline/01-prakrit-age.md#nagabu-claim)
-  - *Variant:* The reading, the date and the identification as Telugu rather than Prakrit are all contested. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003))
-- **The Gāhā Sattasaī.** The Prakrit anthology attributed to the Sātavāhana king Hāla contains a few words often identified as Telugu loans. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) `disputed` → [event](../../timeline/01-prakrit-age.md#gatha-saptashati)
+- **The "nāgabu" claim.** A Brāhmī label from Amarāvatī read as *nāgabu* is often cited as the earliest Telugu word, dated to around 200 BCE. Its first editor dated it between 200 BCE and 200 CE. ([Budaraju 1971](../../SOURCES.md#budaraju1971), A-series no. 1) `disputed` → [event](../../timeline/01-prakrit-age.md#nagabu-claim)
+  - *Variant:* Budaraju calls a "-bu" without a preceding nasal "either a scribal mistake or an editorial mistake", since the Old Telugu suffix is *-mbu*. ([Budaraju 1971](../../SOURCES.md#budaraju1971), p. lxxxvii)
+- **The Gāhā Sattasaī.** The Prakrit anthology attributed to the Sātavāhana king Hāla contains words that Telugu scholars identify as Telugu, such as *attā*, "mother-in-law". ([Hāla, Sattasaī](../../SOURCES.md#hala-weber1881), HSS 8; [తెలుగు వికీపీడియా: గాథా సప్తశతి](../../SOURCES.md#tewp-gatha-saptashati)) `disputed` → [event](../../timeline/01-prakrit-age.md#gatha-saptashati)
 - **Sanskrit replaces Prakrit.** From around the fourth century, royal grants move to Sanskrit, and Telugu appears only in names and boundary descriptions. ([Salomon 1998](../../SOURCES.md#salomon1998)) → [event](../../timeline/01-prakrit-age.md#shift-to-sanskrit)
 
 ## The first Telugu inscriptions
@@ -34,3 +35,7 @@ These inscriptions matter for literary history because they show Telugu poetry, 
 - [Salomon 1998](../../SOURCES.md#salomon1998)
 - [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)
 - [Talbot 2001](../../SOURCES.md#talbot2001)
+- [Budaraju 1971](../../SOURCES.md#budaraju1971)
+- [Sukthankar 1917](../../SOURCES.md#sukthankar1917)
+- [Hāla, Sattasaī](../../SOURCES.md#hala-weber1881)
+- [తెలుగు వికీపీడియా: గాథా సప్తశతి](../../SOURCES.md#tewp-gatha-saptashati)
