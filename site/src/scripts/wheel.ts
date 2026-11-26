@@ -5,7 +5,7 @@
 // centuries stay readable), one ring per kind. The wheel turns so the selected event points east,
 // towards the list. `pos` is the animated position; `sel` is where it is heading.
 
-import type { WheelData, WheelItem } from "./wheel-types";
+import type { WheelCitation, WheelData, WheelItem } from "./wheel-types";
 
 const SPAN = Math.PI * 2 * 0.93; // the arc the events occupy; the rest is the seam between last and first
 const TAU = Math.PI * 2;
@@ -274,7 +274,9 @@ export function startWheel() {
   function renderDetail(e: WheelItem) {
     const kind = kindById.get(e.kind);
     const era = eraById.get(e.era)!;
-    const links = (ls: { label: string; href: string }[]) => ls.map((l) => `<a href="${attr(l.href)}">${esc(l.label)}</a>`).join("; ");
+    const label = (c: WheelCitation) => esc(data.sources[c.key].short + (c.loc ? `, ${c.loc}` : ""));
+    // Every source the event relies on, its own and its variants', given in full in place.
+    const cited = [...new Map([...e.sources, ...e.variants.flatMap((v) => v.sources)].map((c) => [c.key + "|" + (c.loc ?? ""), c])).values()];
     detail.style.setProperty("--c", kind?.color ?? "#fff");
     detail.innerHTML = `
       <p class="kind"><span class="dot"></span>${esc(kind?.label ?? e.kind)}</p>
@@ -284,19 +286,21 @@ export function startWheel() {
       <p class="d-summary">${esc(e.summary)}</p>
       ${e.actors.length ? `<p class="d-people"><span class="label">People</span>${e.actors.map(esc).join(" · ")}</p>` : ""}
       ${e.variants.length ? `<h3>Where the sources disagree</h3><ul class="d-variants">${e.variants.map((v) =>
-        `<li>${esc(v.claim)} <span class="cite">(${links(v.sources)})</span></li>`).join("")}</ul>` : ""}
+        `<li>${esc(v.claim)} <span class="cite">(${v.sources.map(label).join("; ")})</span></li>`).join("")}</ul>` : ""}
       <div class="d-chips">
         ${e.tags.map((t) => `<span class="w-chip ${attr(t)}">${esc(t)}</span>`).join("")}
         <span class="w-chip status-${attr(e.status)}" title="${e.status === "verified" ? "Checked against its sources" : "Not yet checked against the cited sources"}">${esc(e.status)}</span>
       </div>
-      <p class="d-sources"><span class="label">Sources</span>${links(e.sources)}</p>
-      <p class="d-actions">
-        ${e.detail ? `<a href="${attr(e.detail)}">Read the full story →</a>` : ""}
-        <a href="${attr(e.timeline)}">In the timeline →</a>
-      </p>
+      <h3>Sources</h3>
+      <ul class="d-sources">${cited.map((c) => {
+        const s = data.sources[c.key];
+        return `<li><span class="s-short">${label(c)}</span><span class="s-full">${esc(s.full)}</span>${
+          s.note ? `<span class="s-note">${esc(s.note)}</span>` : ""}${
+          s.url ? `<a class="s-url" href="${attr(s.url)}" target="_blank" rel="noopener">${esc(new URL(s.url).host)} ↗</a>` : ""}</li>`;
+      }).join("")}</ul>
       <section class="d-era">
         <p class="label">The era</p>
-        <p class="d-era-title"><a href="${attr(era.href)}">${esc(era.title)}</a> <span lang="te">${esc(era.te)}</span></p>
+        <p class="d-era-title">${esc(era.title)} <span lang="te">${esc(era.te)}</span></p>
         <p class="d-era-span">${esc(era.span)}</p>
         <p>${esc(era.summary)}</p>
       </section>`;
@@ -432,7 +436,12 @@ export function startWheel() {
   }
   app.querySelector(".enter")!.addEventListener("click", enter);
   app.querySelector(".intro")!.addEventListener("click", enter);
+  const method = app.querySelector<HTMLDialogElement>(".method")!;
+  app.querySelector(".method-open")!.addEventListener("click", () => method.showModal());
+  method.addEventListener("click", (e) => { if (e.target === method) method.close(); }); // click on the backdrop
+
   document.addEventListener("keydown", (e) => {
+    if (method.open) return;
     if (app.dataset.state === "intro") { e.preventDefault(); enter(); return; }
     if (e.target === search) {
       if (e.key === "Escape") { search.value = ""; applyFilter(); search.blur(); }

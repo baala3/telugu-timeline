@@ -1,6 +1,6 @@
-// The data contract between wheel.astro (which builds it) and wheel.ts (which draws it).
+// The data contract between index.astro (which builds it) and wheel.ts (which draws it).
 
-export interface WheelLink { label: string; href: string }
+export interface WheelCitation { key: string; loc: string | null }
 
 export interface WheelItem {
   id: string;
@@ -13,14 +13,21 @@ export interface WheelItem {
   actors: string[];
   tags: string[];
   status: string;
-  variants: { claim: string; sources: WheelLink[] }[];
-  sources: WheelLink[];
-  detail: string | null;
-  timeline: string;
+  variants: { claim: string; sources: WheelCitation[] }[];
+  sources: WheelCitation[];
+}
+
+export interface WheelSource {
+  short: string;
+  /** The full reference as plain text: author, title, publisher, year. */
+  full: string;
+  url: string | null;
+  note: string | null;
 }
 
 export interface WheelData {
   kinds: { id: string; label: string; color: string }[];
-  eras: { id: string; title: string; te: string; span: string; summary: string; href: string }[];
+  eras: { id: string; title: string; te: string; span: string; summary: string }[];
   events: WheelItem[];
+  sources: Record<string, WheelSource>;
 }

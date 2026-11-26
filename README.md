@@ -48,7 +48,7 @@ TIMELINE.md            generated: the chronology hub
 timeline/<era>.md      generated: one readable file per era
 SOURCES.md             generated: the bibliography
 tools/                 generator, checker and tests (Node)
-site/                  the website (Astro), built from data/ and corpus/; /wheel/ is the interactive wheel
+site/                  the website (Astro): one page, the కాలచక్రం wheel, built from data/
 ```
 
 Start with the [corpus](corpus/README.md) to read by topic, or with the [timeline](TIMELINE.md) to read in order.

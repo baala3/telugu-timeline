@@ -1,106 +1,190 @@
 ---
-import Base from "../layouts/Base.astro";
-import EraBand from "../components/EraBand.astro";
-import { data } from "../lib/data";
-import { corpusTree } from "../lib/corpus-nav";
-import { withBase, corpusIdToRoute } from "../lib/routes.mjs";
+// The whole website: కాలచక్రం, every event on one wheel. Nothing here links to another page;
+// sources, eras and the method are all shown in place. src/scripts/wheel.ts drives it from the JSON below.
+import "@fontsource/source-serif-4/400.css";
+import "@fontsource/source-serif-4/400-italic.css";
+import "@fontsource/source-serif-4/600.css";
+import "@fontsource/noto-serif-telugu/400.css";
+import "@fontsource/noto-serif-telugu/600.css";
+import "@fontsource/ramaraja/400.css";
+import { data, KINDS, TAGS } from "../lib/data";
+import type { WheelData } from "../scripts/wheel-types";
 
-const { events, sources } = data();
-const { sections } = await corpusTree();
-const verified = events.filter((e) => e.status === "verified").length;
-const disputed = events.filter((e) => e.tags?.includes("disputed")).length;
+const { eras, events, sources } = data();
 const base = import.meta.env.BASE_URL;
-const href = (r: string) => withBase(base, r);
-const pct = Math.round((verified / events.length) * 100);
+const verified = events.filter((e) => e.status === "verified").length;
+const cite = (c: { key: string; loc?: string }) => ({ key: c.key, loc: c.loc ?? null });
+
+// Colours for the rings, chosen to stay distinct from each other on the dark ground.
+const KIND_COLORS: Record<string, string> = {
+  language: "#e9c46a",
+  script: "#8ecae6",
+  scholarship: "#b9a7ee",
+  literature: "#f4a261",
+  song: "#ef7f9b",
+  polity: "#7fcfa3",
+};
+
+const payload: WheelData = {
+  kinds: Object.entries(KINDS).map(([id, label]) => ({ id, label, color: KIND_COLORS[id] })),
+  eras: eras.map((e) => ({ id: e.id, title: e.title, te: e.te, span: e.span, summary: e.summary.trim() })),
+  events: events.map((e) => ({
+    id: e.id,
+    kind: e.kind,
+    era: e.era,
+    when: e.when,
+    title: e.title,
+    te: e.te ?? null,
+    summary: e.summary.trim(),
+    actors: e.actors ?? [],
+    tags: e.tags ?? [],
+    status: e.status,
+    variants: (e.variants ?? []).map((v) => ({ claim: v.claim.trim(), sources: v.sources.map(cite) })),
+    sources: e.sources.map(cite),
+  })),
+  sources: Object.fromEntries(sources.map((s) => [s.key, {
+    short: s.short,
+    full: [
+      [s.author, s.title + (s.te ? ` (${s.te})` : "")].filter(Boolean).join(", "),
+      [s.publisher, s.year].filter((x) => x !== undefined).join(", "),
+    ].filter(Boolean).join(". ") + ".",
+    url: s.url ?? null,
+    note: s.note?.trim() ?? null,
+  }])),
+};
+// Safe to embed in a <script> element: no "</script>" can appear in the output.
+const json = JSON.stringify(payload).replace(/</g, "\\u003c");
 ---
-<Base title="తెలుగు కాలరేఖ">
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">A history of the Telugu language</p>
-      <h1><span class="te-display" lang="te">తెలుగు కాలరేఖ</span><span class="en">The Telugu Timeline</span></h1>
-      <p class="lede measure">
-        From a Dravidian ancestor no one wrote down, through the first inscriptions and a thousand years of poetry,
-        to a language of two states and some eighty million speakers.
-        Every event is cited, and where the sources disagree, every side is kept.
-      </p>
-      <p class="actions">
-        <a class="button primary" href={href("/wheel/")}>Turn the wheel <span lang="te">కాలచక్రం</span></a>
-        <a class="button" href={href("/timeline/")}>Read the timeline</a>
-        <a class="button" href={href("/read/")}>Browse by topic</a>
-      </p>
-    </div>
-  </section>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>కాలచక్రం · The Telugu Timeline</title>
+    <meta name="description" content={`${events.length} moments in the history of the Telugu language on one wheel of time.`} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="app" data-state="intro">
+      <header class="top">
+        <div class="brand">
+          <span class="brand-te" lang="te">కాలచక్రం</span>
+          <span class="brand-en">{events.length} moments of Telugu on one wheel</span>
+        </div>
+        <label class="search">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5 14 14" /></svg>
+          <span class="visually-hidden">Search events</span>
+          <input type="search" placeholder="Search a name, work, place or kind" autocomplete="off" />
+          <kbd>/</kbd>
+        </label>
+        <nav class="jumps" aria-label="Jump">
+          <button type="button" data-jump="first">First</button>
+          <button type="button" data-jump="last">Latest</button>
+          <button type="button" data-jump="random">Surprise me</button>
+          <button type="button" class="method-open">Method</button>
+        </nav>
+      </header>
 
-  <section class="wrap">
-    <div class="section-head">
-      <h2>Ten eras</h2>
-      <p class="muted">The cut points follow the usual literary periods, adjusted for the history of the language. <a href={href("/read/00-foundations/03-periodization/")}>Why these eras?</a></p>
-    </div>
-    <EraBand />
-  </section>
+      <main class="panes">
+        <section class="wheel-pane" aria-label="Wheel of events">
+          <p class="hint">Scroll or drag to travel · click a point to jump · ← → to step</p>
+          <div class="stage">
+            <canvas aria-label="A wheel with one ring for each kind of event. Use the list or the arrow keys to move between events."></canvas>
+            <div class="tooltip" hidden></div>
+          </div>
+          <fieldset class="legend">
+            <legend class="visually-hidden">Show kinds</legend>
+            {payload.kinds.map((k) => (
+              <label style={`--c: ${k.color}`}>
+                <input type="checkbox" value={k.id} checked />
+                <span class="swatch" aria-hidden="true"></span>
+                {k.label}
+              </label>
+            ))}
+          </fieldset>
+        </section>
 
-  <section class="wrap two-col">
-    <div>
-      <h2>Read by topic</h2>
-      <ul class="topics">
-        {sections.map((s) => (
-          <li>
-            <a href={href(corpusIdToRoute(s.readme.id))}>{s.title}</a>
-            <span class="muted">{s.docs.length ? `${s.docs.length} ${s.docs.length === 1 ? "file" : "files"}` : "planned"}</span>
-          </li>
+        <section class="list-pane" aria-label="Events in order">
+          <ol class="list"></ol>
+          <p class="no-results" hidden>Nothing matches. <button type="button" class="clear">Clear the search</button></p>
+        </section>
+
+        <section class="detail-pane" aria-live="polite">
+          <article class="detail"></article>
+        </section>
+      </main>
+
+      <nav class="eras" aria-label="Eras">
+        {payload.eras.map((e) => (
+          <button type="button" data-era={e.id}><span class="era-span">{e.span}</span><span class="era-title">{e.title}</span></button>
         ))}
-      </ul>
-    </div>
-    <div>
-      <h2>The state of the corpus</h2>
-      <dl class="stats">
-        <div><dt>Events</dt><dd>{events.length}</dd></div>
-        <div><dt>Disputed</dt><dd>{disputed}</dd></div>
-        <div><dt>Sources</dt><dd>{sources.length}</dd></div>
-      </dl>
-      <div class="progress" role="img" aria-label={`${verified} of ${events.length} events verified`}>
-        <div class="bar"><span style={`width: ${pct}%`}></span></div>
-        <p><strong>{verified} of {events.length}</strong> events verified against their sources.</p>
-      </div>
-      <p class="muted small">
-        This is a seed corpus. Its events were drafted first and are being checked one by one;
-        an event is marked verified only once each claim has been confirmed in the cited source.{" "}
-        <a href={href("/about/")}>How it works</a>.
-      </p>
-    </div>
-  </section>
-</Base>
+      </nav>
 
-<style>
-  .hero { padding: 4.5rem 0 3.5rem; border-bottom: 1px solid var(--rule); margin-bottom: 3rem;
-    background: radial-gradient(ellipse at 85% 0%, var(--accent-soft), transparent 55%); }
-  h1 { display: flex; flex-direction: column; gap: 0.5rem; margin: 0.75rem 0 1.25rem; }
-  .te-display { font-family: var(--display-telugu); font-weight: 400; font-size: clamp(3rem, 9vw, 5.5rem); line-height: 1.1; color: var(--accent); }
-  .en { font-size: clamp(1.3rem, 3vw, 1.7rem); font-weight: 400; color: var(--ink-soft); }
-  .lede { font-size: 1.15rem; color: var(--ink-soft); margin: 0; }
-  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0 0; }
-  .button { display: inline-block; padding: 0.6rem 1.1rem; border: 1px solid var(--rule-strong); border-radius: var(--radius);
-    text-decoration: none; color: var(--ink); background: var(--surface); font-weight: 600; font-size: 0.95rem; }
-  .button:hover { border-color: var(--accent); color: var(--accent); }
-  .button.primary { background: var(--accent); border-color: var(--accent); color: var(--paper); }
-  .button.primary:hover { filter: brightness(1.08); color: var(--paper); }
-  .section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 2rem; margin-bottom: 1rem; }
-  .section-head h2 { margin: 0; }
-  .section-head p { margin: 0; font-size: 0.92rem; }
-  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 1rem; }
-  .topics { list-style: none; padding: 0; margin: 0; }
-  .topics li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.65rem 0; border-bottom: 1px solid var(--rule); }
-  .topics a { text-decoration: none; font-weight: 600; }
-  .topics a:hover { text-decoration: underline; }
-  .topics .muted { font-size: 0.85rem; white-space: nowrap; }
-  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden; margin: 0; }
-  .stats div { background: var(--surface); padding: 0.85rem 1rem; }
-  .stats dt { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-  .stats dd { margin: 0.1rem 0 0; font-size: 1.8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
-  .progress { margin: 1.25rem 0 0; }
-  .progress .bar { height: 8px; border-radius: 999px; background: var(--warn-soft); border: 1px dashed var(--warn); overflow: hidden; }
-  .progress .bar span { display: block; height: 100%; background: var(--ok); }
-  .progress p { margin: 0.5rem 0 0; font-size: 0.92rem; }
-  .small { font-size: 0.88rem; }
-  @media (max-width: 52rem) { .two-col { grid-template-columns: 1fr; gap: 1rem; } }
+      <div class="intro" role="dialog" aria-label="Introduction">
+        <div class="intro-inner">
+          <p class="intro-te" lang="te">కాలచక్రం</p>
+          <p class="intro-en">The wheel of Telugu time</p>
+          <p class="intro-lede">
+            {events.length} moments in the life of the Telugu language, from its Dravidian roots to the present,
+            each with its sources and its disagreements.
+          </p>
+          <button type="button" class="enter">Enter the wheel</button>
+          <p class="intro-hint">or press any key</p>
+        </div>
+      </div>
+
+      <dialog class="method" aria-labelledby="method-title">
+        <form method="dialog" class="method-close"><button type="submit" aria-label="Close">✕</button></form>
+        <p class="label">Method</p>
+        <h2 id="method-title">How this wheel is built</h2>
+        <p>
+          Each point is one moment in the history of the Telugu language.
+          Points run clockwise in order, from the Dravidian roots to the present, and the wheel closes where the latest meets the first.
+          They are spaced by sequence, not by year, so that crowded centuries stay readable.
+          Each ring holds one kind of event.
+        </p>
+        <h3>Four rules</h3>
+        <ul>
+          <li><strong>Cite everything.</strong> Every event names its sources, given in full beside it.</li>
+          <li><strong>Keep the disagreements.</strong> Where scholars or traditions disagree, each position is shown with its own source. The wheel never quietly picks a winner.</li>
+          <li><strong>Say what kind of claim it is.</strong> Each event carries reliability tags.</li>
+          <li><strong>Separate drafting from checking.</strong> An event is marked verified only after its claims are confirmed in the cited sources.</li>
+        </ul>
+        <h3>Reliability tags</h3>
+        <dl class="tags">
+          {Object.entries(TAGS).map(([tag, meaning]) => (
+            <div><dt><span class={`w-chip ${tag}`}>{tag}</span></dt><dd>{meaning}</dd></div>
+          ))}
+        </dl>
+        <h3>Verification</h3>
+        <p>
+          <strong>{verified} of {events.length}</strong> events are verified.
+          The rest are a first draft, sourced but not yet checked page by page.
+          Read anything marked <span class="w-chip status-unverified">unverified</span> as a lead to follow, not a settled fact.
+        </p>
+        <h3>Dates</h3>
+        <p>
+          Years before the common era are marked BCE, and years before 1000 are marked CE.
+          A "c." means the year is an estimate or a convention.
+        </p>
+        <h3>Inspiration</h3>
+        <p>
+          The method follows <a href="https://github.com/thekoalaperson/the-Hindu-timeline" target="_blank" rel="noopener">The Hindu Timeline</a>,
+          a source-cited corpus that keeps variant traditions side by side.
+          The wheel takes its idea of one ring per kind of event, spaced by sequence, from
+          <a href="https://timeline.tryambakmedia.in/" target="_blank" rel="noopener">The Hindu Time Machine</a>.
+        </p>
+      </dialog>
+    </div>
+
+    <script type="application/json" id="wheel-data" set:html={json} />
+    <script>
+      import { startWheel } from "../scripts/wheel";
+      startWheel();
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  @import "../styles/wheel.css";
 </style>

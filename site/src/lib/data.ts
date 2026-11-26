@@ -15,23 +15,11 @@ export function data(): Data {
   return cached;
 }
 
-export function era(id: string): Era | undefined {
-  return data().eras.find((e) => e.id === id);
-}
-
 export function source(key: string): Source {
   const s = data().sources.find((x) => x.key === key);
   if (!s) throw new Error(`Unknown source ${key}`);
   return s;
 }
-
-export function event(id: string): TimelineEvent {
-  const e = data().events.find((x) => x.id === id);
-  if (!e) throw new Error(`Unknown event ${id}`);
-  return e;
-}
-
-export const eraNumber = (e: Era) => Number(e.id.slice(0, 2)) + 1;
 
 export { TAGS, KINDS };
 export type { Data, Era, Source, TimelineEvent };

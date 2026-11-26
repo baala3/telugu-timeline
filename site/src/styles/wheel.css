@@ -92,8 +92,8 @@ button { font: inherit; color: inherit; }
   white-space: nowrap;
 }
 .jumps button:hover { background: var(--w-raise); color: var(--w-ink); }
-.jumps a { border: 1px solid var(--w-line-strong); margin-left: 0.5rem; }
-.jumps a:hover { border-color: var(--w-accent); color: var(--w-accent); }
+.jumps .method-open { border: 1px solid var(--w-line-strong); margin-left: 0.5rem; }
+.jumps .method-open:hover { border-color: var(--w-accent); color: var(--w-accent); background: none; }
 
 /* ---------- panes ---------- */
 .panes {
@@ -207,15 +207,17 @@ button { font: inherit; color: inherit; }
 .w-chip.disputed { border-color: var(--w-accent); color: var(--w-accent); }
 .w-chip.status-unverified { border-style: dashed; border-color: var(--w-warn); color: var(--w-warn); }
 .w-chip.status-verified { border-color: var(--w-ok); color: var(--w-ok); }
-.d-sources { margin: 0.9rem 0 0; font-size: 0.88rem; color: var(--w-ink-soft); line-height: 1.6; }
-.d-actions { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 1rem 0 0; font-size: 0.92rem; font-weight: 600; }
-.d-actions a { text-decoration: none; }
-.d-actions a:hover { text-decoration: underline; }
+.d-sources { list-style: none; margin: 0; padding: 0; font-size: 0.88rem; line-height: 1.5; }
+.d-sources li { display: flex; flex-direction: column; gap: 0.1rem; padding: 0.55rem 0; border-top: 1px solid var(--w-line); }
+.d-sources li:first-child { border-top: 0; padding-top: 0.1rem; }
+.s-short { font-weight: 600; color: var(--w-ink); }
+.s-full { color: var(--w-ink-soft); }
+.s-note { color: var(--w-muted); font-size: 0.82rem; }
+.s-url { font-size: 0.82rem; text-decoration: none; }
+.s-url:hover { text-decoration: underline; }
 .d-era { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--w-line); font-size: 0.92rem; color: var(--w-ink-soft); line-height: 1.55; }
 .d-era p { margin: 0.25rem 0 0; }
 .d-era-title { font-size: 1.05rem; font-weight: 600; }
-.d-era-title a { color: var(--w-ink); text-decoration: none; }
-.d-era-title a:hover { color: var(--w-accent); }
 .d-era-title span { font-weight: 400; color: var(--w-accent); margin-left: 0.35rem; white-space: nowrap; }
 .d-era-span { color: var(--w-muted); font-size: 0.85rem; }
 
@@ -279,6 +281,33 @@ button { font: inherit; color: inherit; }
 .enter:hover { filter: brightness(1.08); }
 .intro-hint { margin: 0.75rem 0 0; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--w-muted); }
 
+/* ---------- method dialog ---------- */
+.method {
+  width: min(40rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 4rem);
+  padding: 2rem 2.25rem 2.25rem;
+  border: 1px solid var(--w-line-strong);
+  border-radius: 10px;
+  background: var(--w-panel);
+  color: var(--w-ink);
+  line-height: 1.6;
+  box-shadow: 0 24px 80px rgb(0 0 0 / 0.6);
+}
+.method::backdrop { background: rgb(8 6 4 / 0.7); backdrop-filter: blur(2px); }
+.method h2 { margin: 0.25rem 0 0.75rem; font-size: 1.6rem; line-height: 1.25; }
+.method h3 { margin: 1.5rem 0 0.4rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--w-muted); }
+.method p, .method li { color: var(--w-ink-soft); }
+.method p { margin: 0.5rem 0 0; }
+.method ul { margin: 0; padding-left: 1.1rem; }
+.method li { margin: 0.35rem 0; }
+.method strong { color: var(--w-ink); }
+.method .tags { margin: 0; }
+.method .tags div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; align-items: baseline; padding: 0.4rem 0; border-bottom: 1px solid var(--w-line); }
+.method .tags dd { margin: 0; color: var(--w-ink-soft); font-size: 0.92rem; }
+.method-close { position: absolute; top: 0.9rem; right: 0.9rem; margin: 0; }
+.method-close button { width: 2rem; height: 2rem; border: 1px solid var(--w-line-strong); border-radius: 50%; background: none; color: var(--w-ink-soft); cursor: pointer; }
+.method-close button:hover { border-color: var(--w-accent); color: var(--w-accent); }
+
 /* ---------- smaller screens ---------- */
 @media (max-width: 70rem) {
   .panes { grid-template-columns: minmax(0, 1fr) minmax(19rem, 0.8fr); }
@@ -291,7 +320,6 @@ button { font: inherit; color: inherit; }
   .top { flex-wrap: wrap; gap: 0.6rem; padding: 0.6rem 1rem; }
   .search { order: 3; flex-basis: 100%; max-width: none; }
   .jumps { margin-left: 0; }
-  .jumps a { display: none; }
   .panes { display: block; }
   .stage { flex: none; height: min(100vw, 26rem); }
   .hint { display: none; }
