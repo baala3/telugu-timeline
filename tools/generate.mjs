@@ -24,9 +24,11 @@ function cite(c, sourcesByKey, prefix) {
 }
 
 const eraFile = (era) => `timeline/${era.id}.md`;
+/** The Commons page for an image file; the file name is also its title there. */
+export const commonsPage = (file) => `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replace(/ /g, "_"))}`;
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
-function eraDoc(era, i, eras, sourcesByKey) {
+function eraDoc(era, i, eras, sourcesByKey, termsByKey) {
   const prev = eras[i - 1], next = eras[i + 1];
   const nav = [
     "[All eras](../TIMELINE.md)",
@@ -47,6 +49,10 @@ function eraDoc(era, i, eras, sourcesByKey) {
     const meta = [ev.te && `**${ev.te}**`, ev.actors?.length && `People: ${ev.actors.join(", ")}`].filter(Boolean);
     if (meta.length) out.push("", meta.join(" · "));
     out.push("", sentences(ev.summary));
+    if (ev.image) {
+      const img = ev.image;
+      out.push("", `Image: [${img.caption.trim()}](${commonsPage(img.file)}) (${img.credit.trim()}, ${img.license}).`);
+    }
     if (ev.variants?.length) {
       out.push("");
       for (const v of ev.variants) {
@@ -54,11 +60,20 @@ function eraDoc(era, i, eras, sourcesByKey) {
         out.push(`- *Variant:* ${v.claim.trim()} (${cites})`);
       }
     }
+    if (ev.terms?.length) {
+      out.push("");
+      for (const t of ev.terms) {
+        const g = termsByKey.get(t);
+        out.push(`- *${g.term}${g.te ? ` (${g.te})` : ""}:* ${g.note.trim().replace(/\s+/g, " ")}`);
+      }
+    }
     const foot = [
       `Kind: ${KINDS[ev.kind]}`,
+      ev.region && `Region: ${ev.region}`,
       ev.tags?.length && `Tags: ${ev.tags.map((t) => `\`${t}\``).join(" ")}`,
       `Status: \`${ev.status}\`${ev.verified_on ? ` (${ev.verified_on})` : ""}`,
       `Sources: ${ev.sources.map((c) => cite(c, sourcesByKey, "../")).join("; ")}`,
+      ev.reading?.length && `Further reading (not checked for this event): ${ev.reading.map((k) => cite({ key: k }, sourcesByKey, "../")).join("; ")}`,
       ev.detail && `More: [${ev.detailTitle}](../${ev.detail})`,
     ].filter(Boolean);
     out.push("", foot.join(" · "));
@@ -123,14 +138,18 @@ function sourcesDoc(sources, eventsById) {
         });
         out.push(`  Cited by: ${refs.join(", ")}.`);
       }
+      if (s.readBy.length) {
+        const refs = s.readBy.map((id) => `[${id}](timeline/${eventsById.get(id).era}.md#${id})`);
+        out.push(`  Further reading for: ${refs.join(", ")}.`);
+      }
     }
   }
   return out.join("\n") + "\n";
 }
 
 function eventsJsonl(events) {
-  const pick = ({ id, era, kind, year, end, approx, when, title, te, summary, actors, tags, variants, sources, detail, status, verified_on }) =>
-    ({ id, era, kind, year, end, approx, when, title, te, summary: summary.trim(), actors, tags, variants, sources, detail, status, verified_on });
+  const pick = ({ id, era, kind, year, end, approx, when, title, te, summary, actors, tags, variants, sources, reading, region, terms, image, detail, status, verified_on }) =>
+    ({ id, era, kind, year, end, approx, when, title, te, summary: summary.trim(), actors, tags, variants, sources, reading, region, terms, image, detail, status, verified_on });
   return events.map((e) => JSON.stringify(pick(e))).join("\n") + "\n";
 }
 
@@ -171,13 +190,14 @@ export function buildOutputs(data = loadData()) {
   const { eras, sources, events } = data;
   const sourcesByKey = new Map(sources.map((s) => [s.key, s]));
   const eventsById = new Map(events.map((e) => [e.id, e]));
+  const termsByKey = new Map(data.glossary.map((g) => [g.key, g]));
   for (const ev of events) {
     if (ev.detail) ev.detailTitle = h1(fs.readFileSync(path.join(ROOT, ev.detail), "utf8")) ?? ev.detail;
   }
 
   const outputs = new Map();
   outputs.set("TIMELINE.md", timelineHub(eras, events));
-  eras.forEach((era, i) => outputs.set(eraFile(era), eraDoc(era, i, eras, sourcesByKey)));
+  eras.forEach((era, i) => outputs.set(eraFile(era), eraDoc(era, i, eras, sourcesByKey, termsByKey)));
   outputs.set("SOURCES.md", sourcesDoc(sources, eventsById));
   outputs.set("data/events.jsonl", eventsJsonl(events));
 

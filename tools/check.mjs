@@ -105,7 +105,7 @@ export function runChecks() {
 
   // Every source earns its place.
   for (const s of data.sources) {
-    if (!s.citedBy.length && !citedInDocs.has(s.key)) errors.push(`data/sources.yaml (${s.key}): never cited`);
+    if (!s.citedBy.length && !s.readBy.length && !citedInDocs.has(s.key)) errors.push(`data/sources.yaml (${s.key}): never cited`);
   }
 
   const unverified = data.events.filter((e) => e.status !== "verified").length;

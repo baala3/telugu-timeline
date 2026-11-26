@@ -20,11 +20,12 @@ const event = (over = {}) => ({
 });
 
 /** Write a throwaway repository with the given data and return its root. */
-function fixture({ eras = ERAS, sources = SOURCES, events = {}, files = {} } = {}) {
+function fixture({ eras = ERAS, sources = SOURCES, glossary, events = {}, files = {} } = {}) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "telugu-timeline-test-"));
   fs.mkdirSync(path.join(root, "data/events"), { recursive: true });
   fs.writeFileSync(path.join(root, "data/eras.yaml"), YAML.stringify(eras));
   fs.writeFileSync(path.join(root, "data/sources.yaml"), YAML.stringify(sources));
+  if (glossary) fs.writeFileSync(path.join(root, "data/glossary.yaml"), YAML.stringify(glossary));
   for (const era of eras) {
     fs.writeFileSync(path.join(root, `data/events/${era.id}.yaml`), YAML.stringify(events[era.id] ?? []));
   }
@@ -81,7 +82,36 @@ test("ids are unique across eras", () => {
 
 test("verified events need a verification date", () => {
   expectError({ events: { "01-late": [event({ status: "verified" })] } }, /verified_on/);
-  assert.deepEqual(errorsFor({ events: { "01-late": [event({ status: "verified", verified_on: "2026-11-26" })] } }), []);
+  const sources = [{ key: "src-a", loc: "p. 4" }];
+  assert.deepEqual(errorsFor({ events: { "01-late": [event({ status: "verified", verified_on: "2026-11-26", sources })] } }), []);
+});
+
+test("verified events give a location for every citation, variants included", () => {
+  const base = { status: "verified", verified_on: "2026-11-26" };
+  expectError({ events: { "01-late": [event({ ...base })] } }, /citation of "src-a" has no loc/);
+  const variants = [{ claim: "Other view.", sources: ["src-b"] }];
+  expectError({ events: { "01-late": [event({ ...base, sources: [{ key: "src-a", loc: "p. 1" }], variants })] } }, /citation of "src-b" has no loc/);
+});
+
+test("further reading must name known sources and counts as use", () => {
+  expectError({ events: { "01-late": [event({ reading: ["nope"] })] } }, /unknown reading source "nope"/);
+  const data = loadData({ root: fixture({ events: { "01-late": [event({ reading: ["src-b"] })] } }) });
+  assert.deepEqual(data.errors, []);
+  assert.deepEqual(data.sources.find((s) => s.key === "src-b").readBy, ["an-event"]);
+});
+
+test("terms must exist in the glossary, and every glossary term must be used", () => {
+  const glossary = [{ key: "brahmana", term: "Brāhmaṇa", note: "A Vedic prose text." }];
+  expectError({ glossary, events: { "01-late": [event({ terms: ["nope"] })] } }, /unknown term "nope"/);
+  expectError({ glossary, events: { "01-late": [event()] } }, /brahmana\): no event uses this term/);
+  assert.deepEqual(errorsFor({ glossary, events: { "01-late": [event({ terms: ["brahmana"] })] } }), []);
+});
+
+test("images are credited Commons files", () => {
+  const image = { file: "Map.png", caption: "A map.", credit: "Someone", license: "CC BY-SA 4.0" };
+  assert.deepEqual(errorsFor({ events: { "01-late": [event({ image })] } }), []);
+  expectError({ events: { "01-late": [event({ image: { ...image, file: "File:Map.png" } })] } }, /Commons file name/);
+  expectError({ events: { "01-late": [event({ image: { ...image, credit: undefined } })] } }, /image needs credit/);
 });
 
 test("detail must point at an existing corpus file", () => {

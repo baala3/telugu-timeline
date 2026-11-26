@@ -44,11 +44,25 @@ Events live in `data/events/<era-id>.yaml`, one list per era, kept in year order
     - claim: What the other position says.
       sources: [some-key]
   sources: [krishnamurti2003, { key: salomon1998, loc: "ch. 4" }]
+  reading: [mitchell2009]          # optional; relevant sources NOT used to check this event
+  region: Krishna delta            # optional; where it happened, in a few words
+  terms: [brahmana]                # optional; keys in data/glossary.yaml, shown as background notes
+  image:                           # optional; a Wikimedia Commons file, credited as its licence requires
+    file: Dravidian subgroups.png  #   the Commons file name, without "File:"
+    caption: One sentence on what the picture shows.
+    credit: The creator, as Commons gives it
+    license: CC BY-SA 3.0          #   or "Public domain"
   detail: corpus/02-inscriptions/early-telugu-inscriptions.md   # optional
   status: unverified               # or verified, with verified_on: YYYY-MM-DD
 ```
 
+A summary may run to several short paragraphs: separate them with a blank line inside the `>-` block.
+
 Sources live in `data/sources.yaml`: `key`, `short` (the citation label), `kind` (`primary`, `secondary` or `reference`), `title`, and optionally `author`, `te`, `publisher`, `year`, `url`, `note`.
+Prefer a `url` to an openly readable copy; for Wikipedia, link the exact revision (`oldid`) that was checked.
+
+Background notes live in `data/glossary.yaml`: `key`, `term`, optional `te`, and a two- or three-sentence `note`.
+Every term must be used by some event.
 
 ## 4. Corpus documents
 
@@ -77,7 +91,10 @@ Sources live in `data/sources.yaml`: `key`, `short` (the citation label), `kind`
 Verification is the main open work on this corpus.
 
 1. Open each cited source and confirm the claim, the date and the names, including diacritics.
-2. Add a `loc` (page, chapter or verse) to each citation you checked.
+2. Add a `loc` (page, section, entry or verse) to each citation you checked. The checker refuses a verified event with any citation lacking a `loc`, variants included.
 3. Correct the event if needed. If a claim cannot be confirmed, remove it or move it into a variant with the source that does support it.
-4. Set `status: verified` and `verified_on: YYYY-MM-DD`, then regenerate and check.
-5. Apply the same check to the corpus bullets that make the same claim.
+4. A source you could not open is not a citation of a verified event. Find an openly readable source that supports the claim, or move the unread one to `reading`.
+5. Set `status: verified` and `verified_on: YYYY-MM-DD`, then regenerate and check.
+6. Apply the same check to the corpus bullets that make the same claim.
+
+When you work on an event, also bring it up to the standard of the website: a summary of a few paragraphs, a `region`, the `terms` a newcomer needs, and an `image` when Commons has a fitting one with a clear licence.

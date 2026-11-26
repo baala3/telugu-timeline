@@ -6,6 +6,10 @@ export type Status = "unverified" | "verified";
 
 export interface Citation { key: string; loc?: string }
 export interface Variant { claim: string; sources: Citation[] }
+/** A Wikimedia Commons file and the credit its licence requires. */
+export interface EventImage { file: string; caption: string; credit: string; license: string }
+
+export interface Term { key: string; term: string; te?: string; note: string; usedBy: string[] }
 
 export interface TimelineEvent {
   id: string;
@@ -22,6 +26,12 @@ export interface TimelineEvent {
   tags?: Tag[];
   variants?: Variant[];
   sources: Citation[];
+  /** Further reading: relevant sources not checked for this event's claims. */
+  reading?: string[];
+  region?: string;
+  /** Glossary keys explained beside the event. */
+  terms?: string[];
+  image?: EventImage;
   detail?: string;
   status: Status;
   verified_on?: string;
@@ -50,9 +60,10 @@ export interface Source {
   url?: string;
   note?: string;
   citedBy: string[];
+  readBy: string[];
 }
 
-export interface Data { eras: Era[]; sources: Source[]; events: TimelineEvent[]; errors: string[] }
+export interface Data { eras: Era[]; sources: Source[]; glossary: Term[]; events: TimelineEvent[]; errors: string[] }
 
 export const ROOT: string;
 export const TAGS: Record<Tag, string>;

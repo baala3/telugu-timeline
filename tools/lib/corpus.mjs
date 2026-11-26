@@ -1,4 +1,5 @@
-// Loads and validates the structured data layer (data/eras.yaml, data/sources.yaml, data/events/*.yaml).
+// Loads and validates the structured data layer
+// (data/eras.yaml, data/sources.yaml, data/glossary.yaml, data/events/*.yaml).
 // Every other tool and the website read the data through this module, so the rules live in one place.
 
 import fs from "node:fs";
@@ -29,8 +30,10 @@ export const SOURCE_KINDS = ["primary", "secondary", "reference"];
 const ERA_KEYS = new Set(["id", "title", "te", "start", "end", "summary"]);
 const EVENT_KEYS = new Set([
   "id", "kind", "year", "end", "approx", "title", "te", "summary", "actors", "tags",
-  "variants", "sources", "detail", "status", "verified_on",
+  "variants", "sources", "reading", "region", "terms", "image", "detail", "status", "verified_on",
 ]);
+const IMAGE_KEYS = new Set(["file", "caption", "credit", "license"]);
+const TERM_KEYS = new Set(["key", "term", "te", "note"]);
 const SOURCE_KEYS = new Set(["key", "short", "kind", "author", "title", "te", "publisher", "year", "url", "note"]);
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ERA_ID_RE = /^\d\d-[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -141,7 +144,32 @@ function validateCitations(list, where, sourceKeys, errors) {
   }
 }
 
-function validateEvent(root, ev, era, where, sourceKeys, errors) {
+function validateGlossary(glossary, errors) {
+  const keys = new Set();
+  glossary.forEach((g, i) => {
+    const where = `data/glossary.yaml[${i}]${g?.key ? ` (${g.key})` : ""}`;
+    if (typeof g !== "object" || g === null) return errors.push(`${where}: must be a mapping`);
+    unknownKeys(g, TERM_KEYS, where, errors);
+    if (!isText(g.key) || !ID_RE.test(g.key)) errors.push(`${where}: key must be kebab-case`);
+    if (keys.has(g.key)) errors.push(`${where}: duplicate key`);
+    keys.add(g.key);
+    for (const f of ["term", "note"]) if (!isText(g[f])) errors.push(`${where}: missing ${f}`);
+    if (g.te !== undefined && (!isText(g.te) || !TELUGU_RE.test(g.te))) errors.push(`${where}: te must be Telugu script`);
+  });
+  return keys;
+}
+
+/** An image is a Wikimedia Commons file, credited as its licence requires. */
+function validateImage(img, where, errors) {
+  if (typeof img !== "object" || img === null) return errors.push(`${where}: image must be a mapping`);
+  unknownKeys(img, IMAGE_KEYS, `${where} image`, errors);
+  for (const f of IMAGE_KEYS) if (!isText(img[f])) errors.push(`${where}: image needs ${f}`);
+  if (isText(img.file) && (/^File:/i.test(img.file) || !/\.(jpe?g|png|svg|gif|tiff?|webp)$/i.test(img.file))) {
+    errors.push(`${where}: image file must be a Commons file name such as "Map.png", without "File:"`);
+  }
+}
+
+function validateEvent(root, ev, era, where, sourceKeys, termKeys, errors) {
   if (typeof ev !== "object" || ev === null) return errors.push(`${where}: must be a mapping`);
   unknownKeys(ev, EVENT_KEYS, where, errors);
   if (!isText(ev.id) || !ID_RE.test(ev.id)) errors.push(`${where}: id must be kebab-case`);
@@ -166,6 +194,17 @@ function validateEvent(root, ev, era, where, sourceKeys, errors) {
   if (!Array.isArray(tags)) errors.push(`${where}: tags must be a list`);
   else for (const t of tags) if (!(t in TAGS)) errors.push(`${where}: unknown tag "${t}" (allowed: ${Object.keys(TAGS).join(", ")})`);
 
+  if (ev.region !== undefined && !isText(ev.region)) errors.push(`${where}: region must be text`);
+  if (ev.image !== undefined) validateImage(ev.image, where, errors);
+  if (ev.terms !== undefined) {
+    if (!Array.isArray(ev.terms)) errors.push(`${where}: terms must be a list`);
+    else for (const t of ev.terms) if (!termKeys.has(t)) errors.push(`${where}: unknown term "${t}" (add it to data/glossary.yaml)`);
+  }
+  if (ev.reading !== undefined) {
+    if (!Array.isArray(ev.reading)) errors.push(`${where}: reading must be a list of source keys`);
+    else for (const k of ev.reading) if (!sourceKeys.has(k)) errors.push(`${where}: unknown reading source "${k}"`);
+  }
+
   validateCitations(ev.sources, `${where} sources`, sourceKeys, errors);
   if (ev.variants !== undefined) {
     if (!Array.isArray(ev.variants)) errors.push(`${where}: variants must be a list`);
@@ -189,12 +228,18 @@ function validateEvent(root, ev, era, where, sourceKeys, errors) {
     errors.push(`${where}: verified events need verified_on: YYYY-MM-DD`);
   }
   if (ev.status !== "verified" && ev.verified_on !== undefined) errors.push(`${where}: verified_on is only for verified events`);
+  // Verified means each cited source was opened, so each citation says where the claim is found.
+  if (ev.status === "verified") {
+    const all = [...(ev.sources ?? []), ...(ev.variants ?? []).flatMap((v) => v?.sources ?? [])].map(normalizeCitation);
+    for (const c of all) if (c && !isText(c.loc)) errors.push(`${where}: verified, but the citation of "${c.key}" has no loc`);
+  }
 }
 
 /**
  * Load everything and validate it. `root` defaults to the repository; tests point it at fixtures.
- * Returns { eras, sources, events, errors }. Each era carries its own `events` list in file order;
- * each event carries `era` (the era id). Sources carry `citedBy` (event ids).
+ * Returns { eras, sources, glossary, events, errors }. Each era carries its own `events` list in file order;
+ * each event carries `era` (the era id). Sources carry `citedBy` and `readBy` (event ids);
+ * glossary terms carry `usedBy`.
  */
 export function loadData({ root = ROOT } = {}) {
   const errors = [];
@@ -202,6 +247,8 @@ export function loadData({ root = ROOT } = {}) {
   validateEras(eras, errors);
   const sources = readYaml(root, "data/sources.yaml", errors);
   const sourceKeys = validateSources(sources, errors);
+  const glossary = fs.existsSync(path.join(root, "data/glossary.yaml")) ? readYaml(root, "data/glossary.yaml", errors) : [];
+  const termKeys = validateGlossary(glossary, errors);
 
   const eventDir = path.join(root, "data/events");
   const expected = new Set(eras.map((e) => `${e.id}.yaml`));
@@ -222,7 +269,7 @@ export function loadData({ root = ROOT } = {}) {
     let prev = -Infinity;
     list.forEach((ev, i) => {
       const where = `${rel}[${i}]${ev?.id ? ` (${ev.id})` : ""}`;
-      validateEvent(root, ev, era, where, sourceKeys, errors);
+      validateEvent(root, ev, era, where, sourceKeys, termKeys, errors);
       if (ev?.id) {
         if (ids.has(ev.id)) errors.push(`${where}: duplicate id, also in ${ids.get(ev.id)}`);
         ids.set(ev.id, rel);
@@ -241,10 +288,14 @@ export function loadData({ root = ROOT } = {}) {
     events.push(...list);
   }
 
-  const byKey = new Map(sources.map((s) => [s.key, { ...s, citedBy: [] }]));
+  const byKey = new Map(sources.map((s) => [s.key, { ...s, citedBy: [], readBy: [] }]));
+  const terms = new Map(glossary.map((g) => [g.key, { ...g, usedBy: [] }]));
   for (const ev of events) {
     const keys = new Set([...ev.sources, ...(ev.variants ?? []).flatMap((v) => v.sources)].map((c) => c.key));
     for (const k of keys) byKey.get(k)?.citedBy.push(ev.id);
+    for (const k of new Set(Array.isArray(ev.reading) ? ev.reading : [])) byKey.get(k)?.readBy.push(ev.id);
+    for (const t of new Set(Array.isArray(ev.terms) ? ev.terms : [])) terms.get(t)?.usedBy.push(ev.id);
   }
-  return { eras, sources: [...byKey.values()], events, errors };
+  for (const g of terms.values()) if (!g.usedBy.length) errors.push(`data/glossary.yaml (${g.key}): no event uses this term`);
+  return { eras, sources: [...byKey.values()], glossary: [...terms.values()], events, errors };
 }

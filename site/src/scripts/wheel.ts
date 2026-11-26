@@ -5,7 +5,7 @@
 // centuries stay readable), one ring per kind. The wheel turns so the selected event points east,
 // towards the list. `pos` is the animated position; `sel` is where it is heading.
 
-import type { WheelCitation, WheelData, WheelItem } from "./wheel-types";
+import type { WheelCitation, WheelData, WheelItem, WheelSource } from "./wheel-types";
 
 const SPAN = Math.PI * 2 * 0.93; // the arc the events occupy; the rest is the seam between last and first
 const TAU = Math.PI * 2;
@@ -271,41 +271,97 @@ export function startWheel() {
   const move = (dir: number) => select(nextVisible(sel, dir));
 
   // ---------- detail panel ----------
+  const SOURCE_GROUPS: [WheelSource["kind"], string][] = [
+    ["primary", "Primary sources"],
+    ["secondary", "Scholarship"],
+    ["reference", "Reference"],
+  ];
+
   function renderDetail(e: WheelItem) {
+    const i = events.indexOf(e);
     const kind = kindById.get(e.kind);
     const era = eraById.get(e.era)!;
     const label = (c: WheelCitation) => esc(data.sources[c.key].short + (c.loc ? `, ${c.loc}` : ""));
+    const link = (s: WheelSource) =>
+      s.url ? ` <a class="s-url" href="${attr(s.url)}" target="_blank" rel="noopener">${esc(new URL(s.url).host.replace(/^www\./, ""))} ↗</a>` : "";
     // Every source the event relies on, its own and its variants', given in full in place.
     const cited = [...new Map([...e.sources, ...e.variants.flatMap((v) => v.sources)].map((c) => [c.key + "|" + (c.loc ?? ""), c])).values()];
+    const groups = SOURCE_GROUPS.map(([k, heading]) => {
+      const list = cited.filter((c) => data.sources[c.key].kind === k);
+      return list.length ? `<p class="s-group">${heading}</p><ul class="d-sources">${list.map((c) => {
+        const s = data.sources[c.key];
+        return `<li><span class="s-short">${label(c)}</span><span class="s-full">${esc(s.full)}${link(s)}</span>${
+          s.note ? `<span class="s-note">${esc(s.note)}</span>` : ""}</li>`;
+      }).join("")}</ul>` : "";
+    }).join("");
+    const reading = e.reading.length ? `<p class="s-group">Further reading <span>not checked for this entry</span></p><ul class="d-sources">${
+      e.reading.map((k) => { const s = data.sources[k]; return `<li><span class="s-short">${esc(s.short)}</span><span class="s-full">${esc(s.full)}${link(s)}</span></li>`; }).join("")}</ul>` : "";
+    const badge = e.when === "Undated" ? "Undated: placed in sequence, without a year"
+      : e.when.startsWith("c. ") ? "Approximate date: an estimate or a convention" : "";
+    const prev = nextVisible(i, -1), next = nextVisible(i, 1);
+    // Re-rendering the same event (a filter change, the start-up pass) keeps the figure,
+    // so an image that is still downloading is not thrown away and restarted.
+    const oldFigure = detail.querySelector<HTMLElement>(".d-figure");
+    const keepFigure = oldFigure && oldFigure.dataset.id === e.id ? oldFigure : null;
     detail.style.setProperty("--c", kind?.color ?? "#fff");
     detail.innerHTML = `
       <p class="kind"><span class="dot"></span>${esc(kind?.label ?? e.kind)}</p>
       <p class="d-when">${esc(e.when)}</p>
+      ${badge ? `<p class="d-badge">${esc(badge)}</p>` : ""}
       <h2>${esc(e.title)}</h2>
       ${e.te ? `<p class="d-te" lang="te">${esc(e.te)}</p>` : ""}
-      <p class="d-summary">${esc(e.summary)}</p>
+      ${e.image ? `<figure class="d-figure" data-id="${attr(e.id)}">
+        <a href="${attr(e.image.page)}" target="_blank" rel="noopener"><img src="${attr(e.image.src)}" alt="${attr(e.image.caption)}" decoding="async"></a>
+        <figcaption>${esc(e.image.caption)} <span class="credit">${esc(e.image.credit)} · ${esc(e.image.license)} <span class="nowrap">· <a href="${attr(e.image.page)}" target="_blank" rel="noopener">Wikimedia Commons ↗</a></span></span></figcaption>
+      </figure>` : ""}
+      <div class="d-summary">${e.summary.split(/\n+/).map((p) => `<p>${esc(p)}</p>`).join("")}</div>
       ${e.actors.length ? `<p class="d-people"><span class="label">People</span>${e.actors.map(esc).join(" · ")}</p>` : ""}
       ${e.variants.length ? `<h3>Where the sources disagree</h3><ul class="d-variants">${e.variants.map((v) =>
         `<li>${esc(v.claim)} <span class="cite">(${v.sources.map(label).join("; ")})</span></li>`).join("")}</ul>` : ""}
+      <h3>The age</h3>
+      <div class="d-note"><p class="d-note-title">${esc(era.title)} <span lang="te">${esc(era.te)}</span> <span class="d-era-span">${esc(era.span)}</span></p><p>${esc(era.summary)}</p></div>
+      ${e.terms.length ? `<h3>Background</h3>${e.terms.map((t) =>
+        `<div class="d-note"><p class="d-note-title">${esc(t.term)}${t.te ? ` <span lang="te">${esc(t.te)}</span>` : ""}</p><p>${esc(t.note)}</p></div>`).join("")}` : ""}
+      <dl class="d-meta">
+        ${e.region ? `<dt>Region</dt><dd>${esc(e.region)}</dd>` : ""}
+        <dt>Era</dt><dd>${esc(era.title)}</dd>
+        <dt>Position</dt><dd>${i + 1} of ${N}</dd>
+      </dl>
       <div class="d-chips">
         ${e.tags.map((t) => `<span class="w-chip ${attr(t)}">${esc(t)}</span>`).join("")}
-        <span class="w-chip status-${attr(e.status)}" title="${e.status === "verified" ? "Checked against its sources" : "Not yet checked against the cited sources"}">${esc(e.status)}</span>
+        <span class="w-chip status-${attr(e.status)}" title="${e.status === "verified" ? "Checked against the sources below, at the places given" : "Not yet checked against the cited sources"}">${esc(e.status)}</span>
       </div>
-      <h3>Sources</h3>
-      <ul class="d-sources">${cited.map((c) => {
-        const s = data.sources[c.key];
-        return `<li><span class="s-short">${label(c)}</span><span class="s-full">${esc(s.full)}</span>${
-          s.note ? `<span class="s-note">${esc(s.note)}</span>` : ""}${
-          s.url ? `<a class="s-url" href="${attr(s.url)}" target="_blank" rel="noopener">${esc(new URL(s.url).host)} ↗</a>` : ""}</li>`;
-      }).join("")}</ul>
-      <section class="d-era">
-        <p class="label">The era</p>
-        <p class="d-era-title">${esc(era.title)} <span lang="te">${esc(era.te)}</span></p>
-        <p class="d-era-span">${esc(era.span)}</p>
-        <p>${esc(era.summary)}</p>
+      ${e.related.length ? `<h3>Travel onward to related moments</h3><div class="d-related">${e.related.map((j) =>
+        `<button type="button" data-go="${j}"><small>${esc(events[j].when)}</small><span>${esc(events[j].title)}</span></button>`).join("")}</div>` : ""}
+      <div class="d-nav">
+        <button type="button" data-go="${prev}" ${prev === i ? "disabled" : ""}>← Earlier</button>
+        <button type="button" class="copy-link">Copy link</button>
+        <button type="button" data-go="${next === i ? nextVisible(-1, 1) : next}">${next === i ? "↻ Begin again" : "Later →"}</button>
+      </div>
+      <section class="d-src" aria-label="Sources">
+        <h3>Sources</h3>
+        ${groups}${reading}
       </section>`;
-    detail.parentElement!.scrollTop = 0;
+    const figure = detail.querySelector<HTMLElement>(".d-figure");
+    if (figure && keepFigure) figure.replaceWith(keepFigure);
+    else figure?.querySelector("img")?.addEventListener("error", () => { figure.hidden = true; }, { once: true });
+    if (!keepFigure) detail.parentElement!.scrollTop = 0;
   }
+
+  detail.addEventListener("click", async (ev) => {
+    const b = (ev.target as HTMLElement).closest<HTMLButtonElement>("button");
+    if (!b) return;
+    if (b.dataset.go !== undefined) {
+      const j = Number(b.dataset.go);
+      if (!visible[j]) { search.value = ""; kindBoxes.forEach((x) => (x.checked = true)); applyFilter(); }
+      select(j);
+    } else if (b.classList.contains("copy-link")) {
+      let ok = false;
+      try { await navigator.clipboard.writeText(location.href); ok = true; } catch { /* clipboard blocked */ }
+      b.textContent = ok ? "Copied ✓" : "Copy failed";
+      setTimeout(() => (b.textContent = "Copy link"), 1600);
+    }
+  });
 
   // ---------- filtering ----------
   function applyFilter() {

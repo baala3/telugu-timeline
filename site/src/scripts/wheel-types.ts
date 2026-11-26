@@ -2,6 +2,18 @@
 
 export interface WheelCitation { key: string; loc: string | null }
 
+export interface WheelImage {
+  /** A Commons thumbnail, sized for the panel. */
+  src: string;
+  /** The file's page on Wikimedia Commons, with its full licence. */
+  page: string;
+  caption: string;
+  credit: string;
+  license: string;
+}
+
+export interface WheelTerm { term: string; te: string | null; note: string }
+
 export interface WheelItem {
   id: string;
   kind: string;
@@ -15,10 +27,18 @@ export interface WheelItem {
   status: string;
   variants: { claim: string; sources: WheelCitation[] }[];
   sources: WheelCitation[];
+  /** Source keys offered as further reading, not checked for this event. */
+  reading: string[];
+  region: string | null;
+  terms: WheelTerm[];
+  image: WheelImage | null;
+  /** Indexes of related events, in wheel order. */
+  related: number[];
 }
 
 export interface WheelSource {
   short: string;
+  kind: "primary" | "secondary" | "reference";
   /** The full reference as plain text: author, title, publisher, year. */
   full: string;
   url: string | null;

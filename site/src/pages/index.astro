@@ -10,7 +10,30 @@ import "@fontsource/ramaraja/400.css";
 import { data, KINDS, TAGS } from "../lib/data";
 import type { WheelData } from "../scripts/wheel-types";
 
-const { eras, events, sources } = data();
+const { eras, events, sources, glossary } = data();
+const termsByKey = new Map(glossary.map((g) => [g.key, g]));
+const commons = (file: string, width?: number) => {
+  const name = encodeURIComponent(file.replace(/ /g, "_"));
+  return width
+    ? `https://commons.wikimedia.org/wiki/Special:FilePath/${name}?width=${width}`
+    : `https://commons.wikimedia.org/wiki/File:${name}`;
+};
+
+// Related moments: events that share background terms, people or a corpus file, nearest first on ties.
+function related(i: number) {
+  const e = events[i];
+  const score = (o: (typeof events)[number]) =>
+    3 * (o.terms ?? []).filter((t) => e.terms?.includes(t)).length +
+    2 * (o.actors ?? []).filter((a) => e.actors?.includes(a)).length +
+    (o.detail && o.detail === e.detail ? 1 : 0);
+  return events
+    .map((o, j) => ({ j, s: j === i ? 0 : score(o) }))
+    .filter((x) => x.s > 0)
+    .sort((a, b) => b.s - a.s || Math.abs(a.j - i) - Math.abs(b.j - i))
+    .slice(0, 6)
+    .map((x) => x.j)
+    .sort((a, b) => a - b);
+}
 const base = import.meta.env.BASE_URL;
 const verified = events.filter((e) => e.status === "verified").length;
 const cite = (c: { key: string; loc?: string }) => ({ key: c.key, loc: c.loc ?? null });
@@ -28,7 +51,7 @@ const KIND_COLORS: Record<string, string> = {
 const payload: WheelData = {
   kinds: Object.entries(KINDS).map(([id, label]) => ({ id, label, color: KIND_COLORS[id] })),
   eras: eras.map((e) => ({ id: e.id, title: e.title, te: e.te, span: e.span, summary: e.summary.trim() })),
-  events: events.map((e) => ({
+  events: events.map((e, i) => ({
     id: e.id,
     kind: e.kind,
     era: e.era,
@@ -41,9 +64,20 @@ const payload: WheelData = {
     status: e.status,
     variants: (e.variants ?? []).map((v) => ({ claim: v.claim.trim(), sources: v.sources.map(cite) })),
     sources: e.sources.map(cite),
+    reading: e.reading ?? [],
+    region: e.region ?? null,
+    terms: (e.terms ?? []).map((k) => {
+      const g = termsByKey.get(k)!;
+      return { term: g.term, te: g.te ?? null, note: g.note.trim() };
+    }),
+    image: e.image
+      ? { src: commons(e.image.file, 720), page: commons(e.image.file), caption: e.image.caption.trim(), credit: e.image.credit, license: e.image.license }
+      : null,
+    related: related(i),
   })),
   sources: Object.fromEntries(sources.map((s) => [s.key, {
     short: s.short,
+    kind: s.kind,
     full: [
       [s.author, s.title + (s.te ? ` (${s.te})` : "")].filter(Boolean).join(", "),
       [s.publisher, s.year].filter((x) => x !== undefined).join(", "),
@@ -159,8 +193,18 @@ const json = JSON.stringify(payload).replace(/</g, "\\u003c");
         <h3>Verification</h3>
         <p>
           <strong>{verified} of {events.length}</strong> events are verified.
+          A <span class="w-chip status-verified">verified</span> event was checked claim by claim against the sources listed with it,
+          and each citation gives the page, section or entry where the claim is found.
+          Sources under "Further reading" are relevant but were not used to check that event.
+        </p>
+        <p>
           The rest are a first draft, sourced but not yet checked page by page.
           Read anything marked <span class="w-chip status-unverified">unverified</span> as a lead to follow, not a settled fact.
+        </p>
+        <h3>Images</h3>
+        <p>
+          Pictures come from Wikimedia Commons and are shown with their creator and licence.
+          Each one links to its page on Commons, where the full licence terms are given.
         </p>
         <h3>Dates</h3>
         <p>
