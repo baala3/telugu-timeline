@@ -116,7 +116,6 @@ for p in d['query']['pages'].values():
 1. `npm run generate`, then `npm run verify` (data checks, unit tests, type check, build, and a check of the built site).
 2. Look at each event in the browser: `cd site && npx astro preview --port 4329`, then open `http://localhost:4329/#<event-id>`.
    Check at desktop width and at 390 px: the image loads and is not cropped badly, the credit line wraps cleanly, the paragraphs, background notes and source groups (Primary sources, Scholarship, Reference, Further reading) render, related moments look sensible, and nothing overflows.
-   If issue 016 is done, run the E2E tests instead of checking by hand, and add any new check this batch needed.
    Stop the preview afterwards by its process id; do not `pkill -f` a pattern that also matches your own shell command.
 3. Fix anything that looks off, even if it is not from your batch.
 

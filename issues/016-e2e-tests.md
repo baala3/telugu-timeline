@@ -1,7 +1,7 @@
 ---
 id: 016
 title: "Move the browser checks into the repo as E2E tests"
-status: open
+status: closed
 depends_on: []
 ---
 
@@ -47,3 +47,8 @@ Each of these was found to matter at least once; keep every one.
 - [ ] The tests pass ten runs in a row (`--repeat-each=10`) with no flakes.
 - [ ] AGENTS.md and the playbook say how to run them.
 - [ ] One commit, subject `Add end-to-end tests for the website`, with this file set to `status: done` in it, pushed to `origin main`.
+
+## Closed
+
+Closed without doing it: the owner decided not to add end-to-end tests for now.
+UI checks stay by hand, as the verification playbook describes.

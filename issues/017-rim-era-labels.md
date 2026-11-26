@@ -32,6 +32,5 @@ A label must never be a lone article such as "The…".
 
 - [ ] At 390 x 844, 1024 x 700 and 1440 x 900, every era label on the rim is either a whole word or phrase or deliberately hidden, and none overlap.
 - [ ] Screenshots at the three sizes have been looked at.
-- [ ] If issue 016 is done, an E2E check covers it.
 - [ ] `npm run verify` passes.
 - [ ] One commit, subject `Keep era names on the rim readable on small wheels`, with this file set to `status: done` in it, pushed to `origin main`.

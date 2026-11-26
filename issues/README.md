@@ -17,6 +17,7 @@ Each issue is one Markdown file with a small front matter block.
 
 If you find new work while on an issue, add a new file here with the next free number rather than widening the issue you are on.
 If an issue turns out to be wrong or impossible, set `status: blocked` and say why under a `## Blocked` heading.
+If the owner decides against an issue, set `status: closed` and say why under a `## Closed` heading.
 
 ## Index
 
@@ -37,8 +38,7 @@ If an issue turns out to be wrong or impossible, set `status: blocked` and say w
 | 013 | [Verify events 71-75: the Official Language Act to Krishnamurti & Gwynn](013-verify-events-71-75.md) | |
 | 014 | [Verify events 76-80: Telugu University to Telugu Wikipedia](014-verify-events-76-80.md) | |
 | 015 | [Verify events 81-84: classical status to Telangana](015-verify-events-81-84.md) | |
-| 016 | [Move the browser checks into the repo as E2E tests](016-e2e-tests.md) | |
+| 016 | [Move the browser checks into the repo as E2E tests](016-e2e-tests.md) (closed) | |
 | 017 | [Era names on the rim are cut short on small wheels](017-rim-era-labels.md) | |
 
 The verification issues are independent of each other, but doing them in order keeps the corpus documents consistent, because neighbouring events share documents and sources.
-Issue 016 is worth doing early: every later issue then gets a real UI test instead of hand-run scripts.
