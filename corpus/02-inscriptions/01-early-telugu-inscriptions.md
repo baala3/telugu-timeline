@@ -28,16 +28,17 @@
 
 These inscriptions matter for literary history because they show Telugu poetry, in native metres, before Nannaya.
 
-- **Addanki, c. 848.** An inscription of Paṇḍaraṅga, general of Guṇaga Vijayāditya III, contains a poem in the *taruvōja* metre. It is usually counted as the oldest dated Telugu verse. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/02-inscriptional-age.md#addanki-inscription)
-- **Bezawada.** Yuddhamalla's inscription at Bezawada (Vijayawada) is composed in the *madhyākkara* metre. `disputed` date. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/02-inscriptional-age.md#yuddhamalla-bezawada)
-- **Kurkyāla, c. 945.** Jinavallabha, brother of the Kannada poet Pampa, leaves a trilingual inscription on Bommalagutta hill with Telugu verses in the *kanda* metre. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/02-inscriptional-age.md#kurkyala-inscription)
+- **Addanki, c. 848.** An inscription of Paṇḍaraṅga, general of the Eastern Cāḷukyas, whose lines 2 to 8 are a Telugu verse. ([Lakshmana Rao 1928](../../SOURCES.md#lakshmanarao1928), pp. 271, 274–275; [Ramayya 1928](../../SOURCES.md#ramayya1928), pp. 275–277) The king, whose name is lost, is taken to be Guṇaga Vijayāditya III, in the first year of his reign. ([Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950), pp. 21, 92–93) Its metre is usually given as *taruvōja*. ([Wikipedia: Old Telugu](../../SOURCES.md#wp-old-telugu), Attestation) `disputed` → [event](../../timeline/02-inscriptional-age.md#addanki-inscription)
+  - *Variant:* The Epigraphia Indica edition dates it 844–45. ([Budaraju 1971](../../SOURCES.md#budaraju1971), A-series no. 81, p. 58 n. 96)
+  - *Variant:* A Kandukūru inscription of 848–49, also naming Paṇḍuraṅgu, is likewise in verse. ([Budaraju 1971](../../SOURCES.md#budaraju1971), p. xix n. 11; A-series no. 82, pp. 59–60)
+- **Bezawada.** Yuddhamalla's pillar inscription at Bezawada (Vijayawada) is Telugu verse in the *madhyākkara* metre, recording a temple to Kumārasvāmin and a tower added to his grandfather's temple. ([Ramayya 1920](../../SOURCES.md#ramayya1920), pp. 152–153) It writes the sound ḻ, otherwise known from Tamil, Malayalam and old Kannada. ([Lakshmana Rao 1920](../../SOURCES.md#lakshmanarao1920), pp. 366–367) Venkataramanayya credits it to Yuddhamalla II, c. 930. ([Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950), pp. 167–168) `disputed` → [event](../../timeline/02-inscriptional-age.md#yuddhamalla-bezawada)
+  - *Variant:* The first part belongs to Yuddhamalla I, about 890, and the verse on the tower about forty years later. ([Ramayya 1920](../../SOURCES.md#ramayya1920), p. 154)
+  - *Variant:* 898–934, a range covering both Yuddhamallas. ([Budaraju 1971](../../SOURCES.md#budaraju1971), A-series no. 89, pp. 71–72 n. 108)
+- **Kurkyāla, c. 945.** Jinavallabha, brother of the Kannada poet Pampa, leaves an undated inscription on Bommalagutta hill in the reign of Arikēsari II of Vēmulavāḍa; three verses in it are in Telugu, the first headed *kandaṁ*. ([Parabrahma Sastry 1974](../../SOURCES.md#parabrahmasastry1974), No. 3, pp. 10–11) The date 945 is the usual estimate. ([Wikipedia: Bommalagutta](../../SOURCES.md#wp-bommalagutta), History) `disputed` → [event](../../timeline/02-inscriptional-age.md#kurkyala-inscription)
+  - *Variant:* Arikēsari II's sons appear to have ruled from about 941. ([Wikipedia: Arikesari II](../../SOURCES.md#wp-arikesari-ii), Successors)
 
 ## Sources
 
-- [Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)
-- [Salomon 1998](../../SOURCES.md#salomon1998)
-- [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)
-- [Talbot 2001](../../SOURCES.md#talbot2001)
 - [Vogel 1929](../../SOURCES.md#vogel1929)
 - [Nilakanta Sastri & Venkataramayya 1947](../../SOURCES.md#nilakanta-venkataramayya1947)
 - [Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950)
@@ -45,6 +46,14 @@ These inscriptions matter for literary history because they show Telugu poetry, 
 - [Wikipedia: Salankayana dynasty](../../SOURCES.md#wp-salankayana)
 - [Wikipedia: Eastern Chalukyas](../../SOURCES.md#wp-eastern-chalukyas)
 - [Budaraju 1971](../../SOURCES.md#budaraju1971)
+- [Lakshmana Rao 1928](../../SOURCES.md#lakshmanarao1928)
+- [Ramayya 1928](../../SOURCES.md#ramayya1928)
+- [Ramayya 1920](../../SOURCES.md#ramayya1920)
+- [Lakshmana Rao 1920](../../SOURCES.md#lakshmanarao1920)
+- [Parabrahma Sastry 1974](../../SOURCES.md#parabrahmasastry1974)
+- [Wikipedia: Old Telugu](../../SOURCES.md#wp-old-telugu)
+- [Wikipedia: Bommalagutta](../../SOURCES.md#wp-bommalagutta)
+- [Wikipedia: Arikesari II](../../SOURCES.md#wp-arikesari-ii)
 - [Sukthankar 1917](../../SOURCES.md#sukthankar1917)
 - [Hāla, Sattasaī](../../SOURCES.md#hala-weber1881)
 - [తెలుగు వికీపీడియా: గాథా సప్తశతి](../../SOURCES.md#tewp-gatha-saptashati)

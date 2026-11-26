@@ -112,3 +112,26 @@
     The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru.
     The Śālaṅkāyanas and later the Eastern Cāḷukyas ruled from it.
 
+
+- key: jati-metre
+  term: Jāti metres
+  te: జాతులు
+  note: >-
+    Telugu prosody sorts its metres into two kinds.
+    Vṛttas, taken from Sanskrit, fix the order of long and short syllables; jātis count morae (mātrās), so one foot can stand in for another of the same length.
+    Jāti metres seem to have begun as popular forms, and several, such as the sīsa and the akkaras, have no Sanskrit model.
+
+- key: akkara
+  term: Akkara
+  te: అక్కర
+  note: >-
+    A family of five native metres shared by Telugu and Kannada, built from mora feet.
+    The great akkara (mahākkara) has seven feet to the line, and each smaller one has a foot fewer, down to the little akkara (alpākkara) with three.
+    The madhyākkara, the "middle" one, is the metre of the Bezawada pillar inscription.
+
+- key: kanda
+  term: Kanda
+  te: కందము
+  note: >-
+    A four-line verse form counted in feet of four morae, with short and long lines alternating.
+    It came into Telugu and Kannada from Prakrit and Sanskrit, and became one of the commonest metres of Telugu poetry.

@@ -97,37 +97,92 @@ Kind: States & movements · Region: Vēṅgi, the Godavari and Krishna deltas ·
 
 <a id="telugu-kannada-script"></a>
 
-From southern Brāhmī descends a script used for both Telugu and Kannada.
-The two languages are written with essentially one script for centuries before their forms diverge.
+For several centuries Telugu and Kannada were written in one script, used from the coast of Kanara to Rajahmundry.
+A.
+C.
+Burnell, in his Elements of South-Indian Palaeography of 1878, called it the Telugu-Canarese alphabet.
+Like almost every Indian script it descends from Brāhmī, and it took its regional forms from the dynasties whose grants it was written in.
+Burnell found the letters of the Eastern Cāḷukyas of Vēṅgi "remarkably square and upright", against the rightward slope of their western cousins' inscriptions, a difference that after about 650 is enough to tell where an inscription came from.
+About 700, he wrote, began the change that set the Telugu-Canarese alphabets apart from Grantha in the south: vowel signs started to move from the side of the consonant to its top.
+Budaraju Radhakrishna, following Bühler and Burnell, describes three stages of the common script: an archaic one (c. 578 to 668), a middle or Cāḷukya one (c. 650 to 950) and a transitional one (c. 1000 to 1300).
+The first two are the scripts of the earliest Telugu inscriptions.
+Burnell held that the two alphabets diverged only after 1300, a divergence that printing widened, though already about 1030 Al-Bīrūnī distinguished a Karnāṭa character from an Andhri one.
 
-Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sources: [Salomon 1998](../SOURCES.md#salomon1998) · More: [From Brāhmī to Unicode: The Evolution of the Telugu Script](../corpus/01-script/01-script-evolution.md)
+Image: [Burnell's 1878 map of the alphabets of South India, with the Cāḷukya alphabet shaded across both the Kannada and the Telugu country.](https://commons.wikimedia.org/wiki/File:South_Indian_script_Burnell.png) (A. C. Burnell, Public domain).
+
+- *Variant:* Another account has the Eastern Cāḷukyas bring the Kadamba script to the Telugu country, where it became the Telugu-Kannada script, in use from the seventh to the eleventh century, with the two scripts separating between 1100 and 1400. ([Wikipedia: Telugu-Kannada alphabet](../SOURCES.md#wp-telugu-kannada-alphabet), History)
+- *Variant:* K. V. Lakshmana Rao ends the transitional stage at 1200, and Bühler saw the move towards separate scripts already in the eighth to tenth centuries. ([Budaraju 1971](../SOURCES.md#budaraju1971), p. xx)
+
+- *Brāhmī:* The script of Aśoka's edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
+- *Palaeography:* The dating of a document by the shapes of its letters. Scripts change slowly and in recognisable steps, so an undated inscription can be placed by comparing it with dated ones. The result is a range of decades, not a year.
+- *Vēṅgi (వేంగి):* The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru. The Śālaṅkāyanas and later the Eastern Cāḷukyas ruled from it.
+
+Kind: Script & inscriptions · Region: The Telugu and Kannada country, from the Kanara coast to the Godavari delta · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [Burnell 1878](../SOURCES.md#burnell1878), pp. 15, 20, 25; [Budaraju 1971](../SOURCES.md#budaraju1971), pp. xix–xxi; [Wikipedia: Telugu script](../SOURCES.md#wp-telugu-script), History · Further reading (not checked for this event): [Salomon 1998](../SOURCES.md#salomon1998) · More: [From Brāhmī to Unicode: The Evolution of the Telugu Script](../corpus/01-script/01-script-evolution.md)
 
 ---
 
-## c. 848 CE: The Addanki inscription, the earliest Telugu verse
+## c. 848 CE: The Addanki inscription of Paṇḍaraṅga, among the first Telugu verse
 
 <a id="addanki-inscription"></a>
 
 **అద్దంకి శాసనం** · People: Paṇḍaraṅga, Guṇaga Vijayāditya III
 
-An inscription of Paṇḍaraṅga, general of the Eastern Cāḷukya king Guṇaga Vijayāditya III, at Addanki contains a poem in the native taruvōja metre.
-It is usually counted as the first datable Telugu verse.
+A stone at Addanki, south of the Krishna, records the deeds of Paṇḍaraṅga, a general of the Eastern Cāḷukyas.
+In the first year after his coronation the king, proud of his strength, made Paṇḍaraṅga commander of the army and sent him out.
+Paṇḍaraṅga took the twelve strongholds (koṭṭams) of the Bōyas and destroyed the fort of Kaṭṭem; what the verse says of the Vēṅgi country, Kandukūru and Bejavāḍa is read in several ways.
+The record ends with his gift of land at Dammavuram to the Sun god, Āditya-bhaṭāra.
+Lines 2 to 8 are a Telugu verse.
+The stone was first published, with an indistinct plate, in the Nellore Inscriptions; K.
+V.
+Lakshmana Rao edited it again in Epigraphia Indica in 1928, and J.
+Ramayya Pantulu called it "so valuable from the point of view of the history of the Telugu language and literature".
+Its metre is usually given as taruvōja, and Budaraju Radhakrishna counts it among the six early Telugu inscriptions composed in verse.
+The opening lines, with the king's name, are lost.
+N.
+Venkataramanayya takes the king to be Guṇaga Vijayāditya III, who came to the throne about 848–49, so the campaign falls in the first year of his reign.
+Ramayya Pantulu had called the Bezawada pillar of Yuddhamalla the earliest Telugu poetry known; once he had read Addanki, he argued from the placing of the nasal sign that Addanki is the older of the two.
 
-Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sources: [Krishnamurti 2003](../SOURCES.md#krishnamurti2003); [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+- *Variant:* The Epigraphia Indica edition dates the inscription 844–45, not 848. ([Budaraju 1971](../SOURCES.md#budaraju1971), A-series no. 81, p. 58 n. 96)
+- *Variant:* Addanki is not alone: an inscription at Kandukūru dated 848–49, which also names Paṇḍuraṅgu, is likewise composed in verse, so the first Telugu verse is better spoken of as a pair of records. ([Budaraju 1971](../SOURCES.md#budaraju1971), p. xix n. 11; A-series no. 82, pp. 59–60)
+
+- *Jāti metres (జాతులు):* Telugu prosody sorts its metres into two kinds. Vṛttas, taken from Sanskrit, fix the order of long and short syllables; jātis count morae (mātrās), so one foot can stand in for another of the same length. Jāti metres seem to have begun as popular forms, and several, such as the sīsa and the akkaras, have no Sanskrit model.
+- *Vēṅgi (వేంగి):* The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru. The Śālaṅkāyanas and later the Eastern Cāḷukyas ruled from it.
+
+Kind: Script & inscriptions · Region: Addanki, then in Ongole taluk of Guntur district · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Lakshmana Rao 1928](../SOURCES.md#lakshmanarao1928), pp. 271, 274–275; [Ramayya 1928](../SOURCES.md#ramayya1928), pp. 275–277; [Ramayya 1920](../SOURCES.md#ramayya1920), p. 154; [Budaraju 1971](../SOURCES.md#budaraju1971), A-series no. 81, pp. 58–59; pp. xix, lxxxiii; [Venkataramanayya 1950](../SOURCES.md#venkataramanayya1950), pp. 21, 92–93; [Wikipedia: Old Telugu](../SOURCES.md#wp-old-telugu), Attestation · Further reading (not checked for this event): [Krishnamurti 2003](../SOURCES.md#krishnamurti2003); [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
-## c. 930 CE: Yuddhamalla's Bezawada inscription in madhyākkara verse
+## c. 930 CE: Yuddhamalla's Bezawada pillar in madhyākkara verse
 
 <a id="yuddhamalla-bezawada"></a>
 
-People: Yuddhamalla
+**యుద్ధమల్లుని బెజవాడ శాసనం** · People: Yuddhamalla
 
-An Eastern Cāḷukya inscription at Bezawada (Vijayawada) is composed in the native madhyākkara metre, evidence that a tradition of Telugu court verse existed before Nannaya.
+A square stone pillar from the Mallēśvara temple at Bezawada (Vijayawada) carries a Telugu inscription in verse.
+Its editor, J.
+Ramayya Pantulu, read five verses, part of a sixth and a short prose passage.
+They praise a king Yuddhamalla, "lord of the Cāḷukya land", who built a temple to Kumārasvāmin (Kārttikēya) at Bejavāḍa with a monastery (maṭha) reserved for Śaiva devotees, and later a front tower for a temple built by his grandfather, Mallapa-rāju.
+The lines on the second face of the pillar run from the bottom up.
+The verses are in madhyākkara, a metre of mora feet that Telugu shares with Kannada.
+Ramayya noted that it is "non-Sanskritic", and that its caesura falls where Nannaya places it, not where later poets do.
+K.
+V.
+Lakshmana Rao pointed out three words written with ḻ, a sound otherwise known from Tamil, Malayalam and old Kannada, so the Telugu of the time had it too.
+Writing in 1920, before Addanki was known as verse, Ramayya called the pillar "the earliest specimen of Telugu poetry yet discovered".
+Which Yuddhamalla is meant decides the date.
+Ramayya read two records on the pillar: the temple under Yuddhamalla I about 890, and the tower some forty years later under his grandson.
+N.
+Venkataramanayya gives both to Yuddhamalla II, who held part of the Vēṅgi country for about five years in the fighting between 922 and 935.
+The year 930 follows him.
 
-- *Variant:* Its date depends on which Yuddhamalla issued it. Proposals fall between the late ninth and early tenth century. ([Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002))
+- *Variant:* The temple and the first four verses belong to Yuddhamalla I, about 890, towards the close of Guṇaga Vijayāditya III's reign; only the verse on the tower is about forty years later. ([Ramayya 1920](../SOURCES.md#ramayya1920), p. 154)
+- *Variant:* Budaraju Radhakrishna dates the inscription 898–934, a range covering both Yuddhamallas, and reports an earlier dating to Śaka 820 (898). ([Budaraju 1971](../SOURCES.md#budaraju1971), A-series no. 89, pp. 71–72 n. 108)
 
-Kind: Script & inscriptions · Tags: `scholarly` `disputed` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+- *Akkara (అక్కర):* A family of five native metres shared by Telugu and Kannada, built from mora feet. The great akkara (mahākkara) has seven feet to the line, and each smaller one has a foot fewer, down to the little akkara (alpākkara) with three. The madhyākkara, the "middle" one, is the metre of the Bezawada pillar inscription.
+- *Jāti metres (జాతులు):* Telugu prosody sorts its metres into two kinds. Vṛttas, taken from Sanskrit, fix the order of long and short syllables; jātis count morae (mātrās), so one foot can stand in for another of the same length. Jāti metres seem to have begun as popular forms, and several, such as the sīsa and the akkaras, have no Sanskrit model.
+- *Vēṅgi (వేంగి):* The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru. The Śālaṅkāyanas and later the Eastern Cāḷukyas ruled from it.
+
+Kind: Script & inscriptions · Region: Bezawada (Vijayawada), on the Krishna · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Ramayya 1920](../SOURCES.md#ramayya1920), pp. 150–156, 159; [Lakshmana Rao 1920](../SOURCES.md#lakshmanarao1920), pp. 366–367; [Venkataramanayya 1950](../SOURCES.md#venkataramanayya1950), pp. 166–168; [Budaraju 1971](../SOURCES.md#budaraju1971), A-series no. 89, pp. 71–74; p. xix · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
@@ -135,12 +190,29 @@ Kind: Script & inscriptions · Tags: `scholarly` `disputed` · Status: `unverifi
 
 <a id="kurkyala-inscription"></a>
 
-People: Jinavallabha
+**కుర్క్యాల శాసనం** · People: Jinavallabha, Pampa, Arikēsari II
 
-On the Bommalagutta hill near Vemulawada, an inscription of Jinavallabha, brother of the Kannada poet Pampa, mixes Sanskrit, Kannada and Telugu.
-Its Telugu verses in the kanda metre are among the oldest Telugu poems.
+On Bommalagutta, a rocky hill near Kurkyāla in Karimnagar district, a long inscription is cut into the rock beside reliefs of Jain figures.
+It records that Jinavallabha, younger brother of the Kannada poet Pampa, installed images of the first and last Jain Tīrthaṅkaras and built a shrine (basadi) called Tribhuvanatilaka, a tank called Kavitāguṇārṇava and a garden called Madanavilāsa.
+It also gives the family's genealogy: Pampa's forebears came from Vaṅgipaṟṟu in Kammanāḍu, near Addanki, in the Telugu country.
+Most of the inscription is in Kannada and Sanskrit.
+Three verses in lines 9 and 10 are in Telugu, and the first is headed kandaṁ.
+It asks which followers of the Jain faith could match Jinavallabha in raising Jain temples, worshipping the Jina and feeding Jain monks.
+They are counted the oldest kanda verses in Telugu, and the inscription was among the evidence put forward for Telugu's classical status.
+The record is undated.
+Its editor, P.
+V.
+Parabrahma Sastry, places it in the reign of Arikēsari II of the Cāḷukyas of Vēmulavāḍa, Pampa's patron, and it already names Pampa's Vikramārjunavijaya.
+The year 945 is the date usually given.
 
-Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+Image: [Part of the inscribed rock face at Bommalagutta, painted red by state officials to make the reliefs and letters stand out.](https://commons.wikimedia.org/wiki/File:10th_century_Bommalagutta_Jain_bas-reliefs_and_inscription%2C_Telangana_-_12.jpg) (P. Madhusudan, CC0).
+
+- *Variant:* Arikēsari II's sons Vāgarāja and Bhadradēva appear to have ruled from about 941, which would put an inscription of his reign before 945. ([Wikipedia: Arikesari II](../SOURCES.md#wp-arikesari-ii), Kurikyala inscription; Successors)
+
+- *Kanda (కందము):* A four-line verse form counted in feet of four morae, with short and long lines alternating. It came into Telugu and Kannada from Prakrit and Sanskrit, and became one of the commonest metres of Telugu poetry.
+- *Jāti metres (జాతులు):* Telugu prosody sorts its metres into two kinds. Vṛttas, taken from Sanskrit, fix the order of long and short syllables; jātis count morae (mātrās), so one foot can stand in for another of the same length. Jāti metres seem to have begun as popular forms, and several, such as the sīsa and the akkaras, have no Sanskrit model.
+
+Kind: Script & inscriptions · Region: Bommalagutta, near Kurkyāla, Karimnagar district · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Parabrahma Sastry 1974](../SOURCES.md#parabrahmasastry1974), No. 3, pp. 10–11; p. xiv; [Wikipedia: Bommalagutta](../SOURCES.md#wp-bommalagutta), History; [Wikipedia: Arikesari II](../SOURCES.md#wp-arikesari-ii), Kurikyala inscription · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
@@ -148,12 +220,29 @@ Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sour
 
 <a id="kavijanasrayam"></a>
 
-**కవిజనాశ్రయము** · People: Malliya Rēcana
+**కవిజనాశ్రయము** · People: Malliya Rēcana, Vēmulavāḍa Bhīmakavi
 
-A Jain-influenced treatise on Telugu metre attributed to Malliya Rēcana.
-If its early date holds, it shows a developed theory of Telugu verse before Nannaya.
+Kavijanāśrayamu, "the refuge of poets", is the oldest surviving manual of Telugu metre.
+It sets out the metres Telugu took from Sanskrit and then the jātis "peculiar to Telugu", among them the akkaras.
+Its first complete edition, by Jayanti Ramayya Pantulu in 1917, was collated from ten manuscripts, and he found Appakavi's complaint that "perverse poets have interpolated many curious things" into it "fully borne out".
+The book presents itself as the work of Malliya Rēcana and is dedicated to him.
+One manuscript adds seven verses saying that Vēmulavāḍa Bhīmakavi wrote it and gave it to Rēcana, and tradition credits Bhīmakavi.
+Ramayya Pantulu accepted that tradition.
+Nidadavolu Venkata Rao, introducing the 1950 Vavilla edition, takes the author to be Malliya Rēcana, a Jain, and Ramayya himself had noted it as perhaps the one Telugu book that can be traced to the Jains.
+Its date is open.
+Ramayya put it after Nannaya, at the end of the eleventh century or a little later.
+Venkata Rao argued that it follows the Kannada Chandōmbudhi of Nāgavarma, of about 990, and that a verse of it reappears, slightly changed, in Nannecōḍa's Kumārasambhavamu, and so put it about 1100.
+P.
+V.
+Parabrahma Sastry has argued for about 950, identifying the Vācakābharaṇa it names with Jinavallabha of the Kurkyāla inscription.
+The year 950 here follows him, so the book's place in the Inscriptional Age is itself in dispute.
 
-- *Variant:* Traditionally placed in the tenth century, before Nannaya. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra))
-- *Variant:* Several scholars date it after Nannaya, on the basis of its language and the works it seems to know. ([Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002))
+- *Variant:* Vēmulavāḍa Bhīmakavi wrote it about the close of the eleventh or the beginning of the twelfth century, after Nannaya. ([Kavijanāśrayamu, ed. Ramayya 1917](../SOURCES.md#ramayya1917), Preface, pp. 1–3; [Ramayya 1920](../SOURCES.md#ramayya1920), p. 155)
+- *Variant:* Malliya Rēcana wrote it about 1100, after Nāgavarma's Chandōmbudhi (c. 990); a Tamil prosody before the twelfth century already refers to a vaḍuga, that is Telugu, prosody by Rēci. ([Kavijanāśrayamu, ed. Vavilla 1950](../SOURCES.md#venkatarao1950), pp. 8, 19–21)
+- *Variant:* Malliya Rēcana wrote it about 950, in the circle of Jinavallabha at Vēmulavāḍa. ([Wikipedia: Malliya Rechana](../SOURCES.md#wp-malliya-rechana), Literary career)
 
-Kind: Grammar & scholarship · Tags: `disputed` · Status: `unverified` · Sources: [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra); [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [The Kavitrayam: Nannaya, Tikkana and Errana](../corpus/03-literature/01-kavitrayam.md)
+- *Jāti metres (జాతులు):* Telugu prosody sorts its metres into two kinds. Vṛttas, taken from Sanskrit, fix the order of long and short syllables; jātis count morae (mātrās), so one foot can stand in for another of the same length. Jāti metres seem to have begun as popular forms, and several, such as the sīsa and the akkaras, have no Sanskrit model.
+- *Akkara (అక్కర):* A family of five native metres shared by Telugu and Kannada, built from mora feet. The great akkara (mahākkara) has seven feet to the line, and each smaller one has a foot fewer, down to the little akkara (alpākkara) with three. The madhyākkara, the "middle" one, is the metre of the Bezawada pillar inscription.
+- *Kanda (కందము):* A four-line verse form counted in feet of four morae, with short and long lines alternating. It came into Telugu and Kannada from Prakrit and Sanskrit, and became one of the commonest metres of Telugu poetry.
+
+Kind: Grammar & scholarship · Region: The Telugu country; tradition links it with Vēmulavāḍa, Karimnagar district · Tags: `disputed` · Status: `verified` (2026-11-26) · Sources: [Kavijanāśrayamu, ed. Ramayya 1917](../SOURCES.md#ramayya1917), Preface, pp. 1–3; [Kavijanāśrayamu, ed. Vavilla 1950](../SOURCES.md#venkatarao1950), pp. 8, 19–21; [Ramayya 1920](../SOURCES.md#ramayya1920), pp. 155–156; [Wikipedia: Malliya Rechana](../SOURCES.md#wp-malliya-rechana), Early life; Literary career · Further reading (not checked for this event): [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra); [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [The Kavitrayam: Nannaya, Tikkana and Errana](../corpus/03-literature/01-kavitrayam.md)

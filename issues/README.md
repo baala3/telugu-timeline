@@ -40,5 +40,6 @@ If the owner decides against an issue, set `status: closed` and say why under a 
 | 015 | [Verify events 81-84: classical status to Telangana](015-verify-events-81-84.md) | |
 | 016 | [Move the browser checks into the repo as E2E tests](016-e2e-tests.md) (closed) | |
 | 017 | [Era names on the rim are cut short on small wheels](017-rim-era-labels.md) | |
+| 018 | [The event picture pushes the panel down when it loads](018-image-layout-shift.md) | |
 
 The verification issues are independent of each other, but doing them in order keeps the corpus documents consistent, because neighbouring events share documents and sources.

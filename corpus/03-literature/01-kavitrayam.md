@@ -6,9 +6,10 @@
 ## Before Nannaya
 
 - **Verse already existed in stone.** The Addanki, Bezawada and Kurkyāla inscriptions show Telugu verse in native metres before the eleventh century. See [Early Telugu inscriptions](../02-inscriptions/01-early-telugu-inscriptions.md).
-- **Kavijanāśrayamu.** A manual of Telugu prosody attributed to Malliya Rēcana. `disputed` → [event](../../timeline/02-inscriptional-age.md#kavijanasrayam)
-  - *Variant (traditional):* Tenth century, before Nannaya. ([Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra))
-  - *Variant (scholarly):* After Nannaya, on internal evidence. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002))
+- **Kavijanāśrayamu.** The oldest surviving manual of Telugu prosody, naming Malliya Rēcana as its author; tradition credits Vēmulavāḍa Bhīmakavi. ([Kavijanāśrayamu, ed. Ramayya 1917](../../SOURCES.md#ramayya1917), Preface, pp. 1–3) `disputed` → [event](../../timeline/02-inscriptional-age.md#kavijanasrayam)
+  - *Variant:* By Bhīmakavi, about the end of the eleventh century, after Nannaya. ([Kavijanāśrayamu, ed. Ramayya 1917](../../SOURCES.md#ramayya1917), Preface, pp. 1–3; [Ramayya 1920](../../SOURCES.md#ramayya1920), p. 155)
+  - *Variant:* By Malliya Rēcana, about 1100, after Nāgavarma's Chandōmbudhi. ([Kavijanāśrayamu, ed. Vavilla 1950](../../SOURCES.md#venkatarao1950), pp. 8, 19–21)
+  - *Variant:* About 950, in the circle of Jinavallabha. ([Wikipedia: Malliya Rechana](../../SOURCES.md#wp-malliya-rechana), Literary career)
 
 ## Nannaya (eleventh century)
 
@@ -41,3 +42,7 @@
 - [Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu)
 - [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)
 - [Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)
+- [Kavijanāśrayamu, ed. Ramayya 1917](../../SOURCES.md#ramayya1917)
+- [Kavijanāśrayamu, ed. Vavilla 1950](../../SOURCES.md#venkatarao1950)
+- [Ramayya 1920](../../SOURCES.md#ramayya1920)
+- [Wikipedia: Malliya Rechana](../../SOURCES.md#wp-malliya-rechana)

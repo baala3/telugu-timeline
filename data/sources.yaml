@@ -162,6 +162,64 @@
     The texts of every published Telugu inscription to 1100 CE (A-series),
     and the Telugu words found in Prakrit, Sanskrit and Kannada inscriptions (B-series), with a glossary.
 
+- key: burnell1878
+  short: "Burnell 1878"
+  kind: secondary
+  author: A. C. Burnell
+  title: "Elements of South-Indian Palaeography, from the Fourth to the Seventeenth Century A.D."
+  publisher: Trübner, London, 2nd edition
+  year: 1878
+  url: https://archive.org/details/cu31924022927507
+  note: A survey of the scripts of South India from the fourth century; its first section treats the Telugu-Canarese alphabets.
+
+- key: ramayya1920
+  short: "Ramayya 1920"
+  kind: primary
+  author: J. Ramayya Pantulu
+  title: The Bezwada Pillar Inscription of Yuddhamalla
+  publisher: Epigraphia Indica 15, pp. 150–159
+  year: 1920
+  url: https://archive.org/details/mpl.411.754.epi.15.2928
+  note: The first edition in Epigraphia Indica, with the text, a translation and a discussion of the metre and the date.
+
+- key: lakshmanarao1920
+  short: "Lakshmana Rao 1920"
+  kind: primary
+  author: K. V. Lakshmana Rao
+  title: A Note on the Bezwada Pillar Inscription of Yuddhamalla
+  publisher: Epigraphia Indica 15, pp. 366–367
+  year: 1920
+  url: https://archive.org/details/mpl.411.754.epi.15.2928
+
+- key: lakshmanarao1928
+  short: "Lakshmana Rao 1928"
+  kind: primary
+  author: K. V. Lakshmana Rao
+  title: The Addanki Stone Inscription of Pandaranga
+  publisher: Epigraphia Indica 19, pp. 271–275
+  year: 1928
+  url: https://archive.org/details/mpl.411.754.epi.19.1049
+  note: The archive.org scan lacks pp. 272–273; the text, translation and pp. 271, 274–275 are present.
+
+- key: ramayya1928
+  short: "Ramayya 1928"
+  kind: primary
+  author: J. Ramayya Pantulu
+  title: A Note on the Addanki Inscription of Pandaranga
+  publisher: Epigraphia Indica 19, pp. 275–277
+  year: 1928
+  url: https://archive.org/details/mpl.411.754.epi.19.1049
+
+- key: parabrahmasastry1974
+  short: "Parabrahma Sastry 1974"
+  kind: primary
+  author: P. V. Parabrahma Sastry (ed.)
+  title: "Inscriptions of Andhra Pradesh: Karimnagar District"
+  publisher: Government of Andhra Pradesh, Hyderabad
+  year: 1974
+  url: https://archive.org/details/InscriptionsOfAPKarimnagarDistrict
+  note: Prints the Kurkyāla inscription as No. 3, with a historical introduction on the Cāḷukyas of Vēmulavāḍa.
+
 - key: hala-weber1881
   short: "Hāla, Sattasaī"
   kind: primary
@@ -200,6 +258,28 @@
   author: Nannaya
   title: Āndhra Mahābhāratamu (Ādi, Sabhā and part of Araṇya parvas)
   te: ఆంధ్ర మహాభారతము
+
+- key: ramayya1917
+  short: "Kavijanāśrayamu, ed. Ramayya 1917"
+  kind: primary
+  author: Jayanti Ramayya Pantulu (ed.)
+  title: Kavijanāśrayamu
+  te: కవిజనాశ్రయము
+  publisher: Andhra Sahitya Parishat, Madras
+  year: 1917
+  url: https://archive.org/details/in.ernet.dli.2015.333291
+  note: The first complete edition, collated from ten manuscripts, with an English preface on the author and date.
+
+- key: venkatarao1950
+  short: "Kavijanāśrayamu, ed. Vavilla 1950"
+  kind: primary
+  author: Malliya Rēcana; introduction by Nidadavolu Venkata Rao
+  title: Kavijanāśrayamu
+  te: కవిజనాశ్రయము
+  publisher: Vavilla Ramaswamy Sastrulu & Sons, Madras
+  year: 1950
+  url: https://archive.org/details/in.ernet.dli.2015.333847
+  note: Its Telugu introduction surveys the Telugu prosody manuals and argues for Malliya Rēcana's authorship and an early date.
 
 - key: amuktamalyada
   short: "Āmuktamālyada"
@@ -534,6 +614,34 @@
   title: Telugu script
   publisher: Wikipedia, revision of 21 November 2026
   url: https://en.wikipedia.org/w/index.php?title=Telugu_script&oldid=1386902690
+
+- key: wp-telugu-kannada-alphabet
+  short: "Wikipedia: Telugu-Kannada alphabet"
+  kind: reference
+  title: Telugu-Kannada alphabet
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Telugu-Kannada_alphabet&oldid=1387761255
+
+- key: wp-bommalagutta
+  short: "Wikipedia: Bommalagutta"
+  kind: reference
+  title: Bommalagutta
+  publisher: Wikipedia, revision of 26 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Bommalagutta&oldid=1387985164
+
+- key: wp-arikesari-ii
+  short: "Wikipedia: Arikesari II"
+  kind: reference
+  title: Arikesari II
+  publisher: Wikipedia, revision of 7 October 2025
+  url: https://en.wikipedia.org/w/index.php?title=Arikesari_II&oldid=1315615578
+
+- key: wp-malliya-rechana
+  short: "Wikipedia: Malliya Rechana"
+  kind: reference
+  title: Malliya Rechana
+  publisher: Wikipedia, revision of 4 May 2026
+  url: https://en.wikipedia.org/w/index.php?title=Malliya_Rechana&oldid=1352515286
 
 - key: wp-satavahana
   short: "Wikipedia: Satavahana dynasty"
