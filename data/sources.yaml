@@ -1,0 +1,291 @@
+# Bibliography. Every citation in data/events/*.yaml and in the corpus refers to a key here.
+# short: the label used in citations, e.g. "Krishnamurti 2003".
+# kind: primary   - the text, inscription or document itself
+#       secondary - scholarship about it
+#       reference - official records, standards and registries
+# SOURCES.md is generated from this file. Do not edit SOURCES.md by hand.
+
+# --- Linguistics and the Dravidian family ---
+
+- key: krishnamurti2003
+  short: "Krishnamurti 2003"
+  kind: secondary
+  author: Bhadriraju Krishnamurti
+  title: The Dravidian Languages
+  publisher: Cambridge University Press
+  year: 2003
+  note: The standard comparative reference. Covers subgrouping, Proto-Dravidian reconstruction and the early attestation of Telugu.
+
+- key: krishnamurti-gwynn1985
+  short: "Krishnamurti & Gwynn 1985"
+  kind: secondary
+  author: Bhadriraju Krishnamurti and J. P. L. Gwynn
+  title: A Grammar of Modern Telugu
+  publisher: Oxford University Press
+  year: 1985
+
+- key: caldwell1856
+  short: "Caldwell 1856"
+  kind: primary
+  author: Robert Caldwell
+  title: A Comparative Grammar of the Dravidian or South-Indian Family of Languages
+  publisher: Harrison, London
+  year: 1856
+
+- key: trautmann2006
+  short: "Trautmann 2006"
+  kind: secondary
+  author: Thomas R. Trautmann
+  title: "Languages and Nations: The Dravidian Proof in Colonial Madras"
+  publisher: University of California Press
+  year: 2006
+
+- key: salomon1998
+  short: "Salomon 1998"
+  kind: secondary
+  author: Richard Salomon
+  title: "Indian Epigraphy: A Guide to the Study of Inscriptions in Sanskrit, Prakrit, and the Other Indo-Aryan Languages"
+  publisher: Oxford University Press
+  year: 1998
+
+# --- Ancient witnesses ---
+
+- key: aitareya-brahmana
+  short: "Aitareya Brāhmaṇa"
+  kind: primary
+  title: Aitareya Brāhmaṇa
+  note: Late Vedic prose text. The Andhras are named in 7.18.
+
+- key: ashoka-re13
+  short: "Aśoka, Rock Edict XIII"
+  kind: primary
+  author: Aśoka
+  title: Rock Edict XIII
+  note: Lists the Andhras among peoples within the emperor's dominions.
+
+- key: pliny-nh
+  short: "Pliny, Natural History 6"
+  kind: primary
+  author: Pliny the Elder
+  title: Natural History, book 6
+  note: Preserves material traced to Megasthenes' lost Indica, including the Andarae.
+
+# --- Literature: primary texts ---
+
+- key: nannaya-bharatamu
+  short: "Nannaya, Bhāratamu"
+  kind: primary
+  author: Nannaya
+  title: Āndhra Mahābhāratamu (Ādi, Sabhā and part of Araṇya parvas)
+  te: ఆంధ్ర మహాభారతము
+
+- key: amuktamalyada
+  short: "Āmuktamālyada"
+  kind: primary
+  author: Kṛṣṇadevarāya
+  title: Āmuktamālyada
+  te: ఆముక్తమాల్యద
+
+- key: reddy2010
+  short: "Reddy 2010"
+  kind: secondary
+  author: Srinivas Reddy (translator)
+  title: "Giver of the Worn Garland: Krishnadevaraya's Amuktamalyada"
+  publisher: Penguin
+  year: 2010
+
+# --- Literature: scholarship and anthologies ---
+
+- key: narayanarao-shulman2002
+  short: "Narayana Rao & Shulman 2002"
+  kind: secondary
+  author: Velcheru Narayana Rao and David Shulman
+  title: "Classical Telugu Poetry: An Anthology"
+  publisher: University of California Press
+  year: 2002
+  note: Translations with a long historical introduction covering Nannaya to the nineteenth century.
+
+- key: narayanarao-shulman2005
+  short: "Narayana Rao & Shulman 2005"
+  kind: secondary
+  author: Velcheru Narayana Rao and David Shulman
+  title: "God on the Hill: Temple Poems from Tirupati"
+  publisher: Oxford University Press
+  year: 2005
+  note: Annamayya's songs in translation, with an account of the Tallapaka copper plates.
+
+- key: ramanujan-et-al1994
+  short: "Ramanujan et al. 1994"
+  kind: secondary
+  author: A. K. Ramanujan, Velcheru Narayana Rao and David Shulman
+  title: "When God Is a Customer: Telugu Courtesan Songs by Kṣetrayya and Others"
+  publisher: University of California Press
+  year: 1994
+
+- key: narayanarao2003
+  short: "Narayana Rao 2003"
+  kind: secondary
+  author: Velcheru Narayana Rao
+  title: "Hibiscus on the Lake: Twentieth-Century Telugu Poetry from India"
+  publisher: University of Wisconsin Press
+  year: 2003
+
+- key: narayanarao2007
+  short: "Narayana Rao 2007"
+  kind: secondary
+  author: Velcheru Narayana Rao (translator)
+  title: "Girls for Sale: Kanyasulkam, a Play from Colonial India"
+  publisher: Indiana University Press
+  year: 2007
+
+- key: jackson1991
+  short: "Jackson 1991"
+  kind: secondary
+  author: William J. Jackson
+  title: "Tyāgarāja: Life and Lyrics"
+  publisher: Oxford University Press
+  year: 1991
+
+- key: chenchiah-bhujangarao1928
+  short: "Chenchiah & Bhujanga Rao 1928"
+  kind: secondary
+  author: P. Chenchiah and Raja M. Bhujanga Rao
+  title: A History of Telugu Literature
+  publisher: Oxford University Press (Heritage of India series)
+  year: 1928
+
+- key: arudra-samagra
+  short: "Arudra, Samagra Āndhra Sāhityam"
+  kind: secondary
+  author: Arudra
+  title: Samagra Āndhra Sāhityam
+  te: సమగ్ర ఆంధ్ర సాహిత్యం
+  note: Multi-volume history of Telugu literature, the fullest survey in Telugu.
+
+# --- History and society ---
+
+- key: talbot2001
+  short: "Talbot 2001"
+  kind: secondary
+  author: Cynthia Talbot
+  title: "Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra"
+  publisher: Oxford University Press
+  year: 2001
+
+- key: schmitthenner2001
+  short: "Schmitthenner 2001"
+  kind: secondary
+  author: Peter L. Schmitthenner
+  title: "Telugu Resurgence: C. P. Brown and Cultural Consolidation in Nineteenth-Century South India"
+  publisher: Manohar
+  year: 2001
+
+- key: mitchell2009
+  short: "Mitchell 2009"
+  kind: secondary
+  author: Lisa Mitchell
+  title: "Language, Emotion, and Politics in South India: The Making of a Mother Tongue"
+  publisher: Indiana University Press
+  year: 2009
+
+# --- Colonial-era grammars and dictionaries ---
+
+- key: carey1814
+  short: "Carey 1814"
+  kind: primary
+  author: William Carey
+  title: A Grammar of the Telinga Language
+  publisher: Mission Press, Serampore
+  year: 1814
+
+- key: campbell1816
+  short: "Campbell 1816"
+  kind: primary
+  author: A. D. Campbell
+  title: A Grammar of the Teloogoo Language
+  publisher: College Press, Madras
+  year: 1816
+  note: Includes F. W. Ellis's prefatory note arguing for a family of South Indian languages.
+
+- key: brown1829
+  short: "Brown 1829"
+  kind: primary
+  author: C. P. Brown
+  title: Verses of Vemana
+  year: 1829
+
+- key: brown1852
+  short: "Brown 1852"
+  kind: primary
+  author: C. P. Brown
+  title: A Dictionary, Telugu and English
+  year: 1852
+
+- key: chinnayasuri-balavyakaranamu
+  short: "Cinnayasūri, Bāla Vyākaraṇamu"
+  kind: primary
+  author: Paravastu Cinnayasūri
+  title: Bāla Vyākaraṇamu
+  te: బాల వ్యాకరణము
+
+# --- Official records and registries ---
+
+- key: andhra-state-act1953
+  short: "Andhra State Act 1953"
+  kind: reference
+  title: The Andhra State Act, 1953
+  publisher: Government of India
+
+- key: states-reorganisation-act1956
+  short: "States Reorganisation Act 1956"
+  kind: reference
+  title: The States Reorganisation Act, 1956
+  publisher: Government of India
+
+- key: ap-reorganisation-act2014
+  short: "AP Reorganisation Act 2014"
+  kind: reference
+  title: The Andhra Pradesh Reorganisation Act, 2014
+  publisher: Government of India
+
+- key: ap-official-language-act1966
+  short: "AP Official Language Act 1966"
+  kind: reference
+  title: The Andhra Pradesh Official Language Act, 1966
+  publisher: Government of Andhra Pradesh
+
+- key: moc-classical2008
+  short: "Ministry of Culture 2008"
+  kind: reference
+  title: Declaration of Telugu and Kannada as classical languages
+  publisher: Ministry of Culture, Government of India
+  year: 2008
+
+- key: census2011-language
+  short: "Census of India 2011"
+  kind: reference
+  title: "Census of India 2011: Language (Paper 1 of 2018)"
+  publisher: Office of the Registrar General, India
+  year: 2018
+  url: https://censusindia.gov.in/
+
+- key: unicode-telugu
+  short: "Unicode, Telugu block"
+  kind: reference
+  title: "The Unicode Standard: Telugu block, U+0C00–U+0C7F"
+  publisher: Unicode Consortium
+  url: https://www.unicode.org/charts/PDF/U0C00.pdf
+
+- key: jnanpith-laureates
+  short: "Jnanpith laureates"
+  kind: reference
+  title: Jnanpith Award, list of laureates
+  publisher: Bharatiya Jnanpith
+  url: https://jnanpith.net/
+
+- key: wikimedia-te
+  short: "Telugu Wikipedia"
+  kind: reference
+  title: Telugu Wikipedia, project history
+  publisher: Wikimedia Foundation
+  url: https://te.wikipedia.org/

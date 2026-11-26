@@ -1,0 +1,477 @@
+// Draws the కాలచక్రం wheel on a canvas and keeps the wheel, the list, the detail panel,
+// the era tabs and the URL hash in step with one selected event.
+//
+// Geometry: events sit around the circle in order (spaced by sequence, not by year, so crowded
+// centuries stay readable), one ring per kind. The wheel turns so the selected event points east,
+// towards the list. `pos` is the animated position; `sel` is where it is heading.
+
+import type { WheelData, WheelItem } from "./wheel-types";
+
+const SPAN = Math.PI * 2 * 0.93; // the arc the events occupy; the rest is the seam between last and first
+const TAU = Math.PI * 2;
+const WHEEL_STEP = 40; // scroll delta per event step
+
+export function startWheel() {
+  const data: WheelData = JSON.parse(document.getElementById("wheel-data")!.textContent!);
+  const { events, eras, kinds } = data;
+  const N = events.length;
+  const step = SPAN / Math.max(1, N - 1);
+  const kindIndex = new Map(kinds.map((k, i) => [k.id, i]));
+  const kindById = new Map(kinds.map((k) => [k.id, k]));
+  const eraById = new Map(eras.map((e) => [e.id, e]));
+  const eraRanges = eras.map((era) => {
+    const idx = events.flatMap((e, i) => (e.era === era.id ? [i] : []));
+    return { era, first: idx[0], last: idx[idx.length - 1] };
+  }).filter((r) => r.first !== undefined);
+  const haystack = events.map((e) => fold([
+    e.title, e.te ?? "", e.summary, e.when, e.actors.join(" "),
+    kindById.get(e.kind)?.label ?? "", eraById.get(e.era)?.title ?? "",
+  ].join(" ")));
+
+  const app = document.querySelector<HTMLElement>(".app")!;
+  const canvas = document.querySelector<HTMLCanvasElement>(".stage canvas")!;
+  const ctx = canvas.getContext("2d")!;
+  const tooltip = document.querySelector<HTMLElement>(".tooltip")!;
+  const list = document.querySelector<HTMLOListElement>(".list")!;
+  const listPane = document.querySelector<HTMLElement>(".list-pane")!;
+  const noResults = document.querySelector<HTMLElement>(".no-results")!;
+  const detail = document.querySelector<HTMLElement>(".detail")!;
+  const search = document.querySelector<HTMLInputElement>(".search input")!;
+  const kindBoxes = [...document.querySelectorAll<HTMLInputElement>(".legend input")];
+  const eraTabs = [...document.querySelectorAll<HTMLButtonElement>(".eras button")];
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const css = getComputedStyle(document.documentElement);
+  const color = (name: string) => css.getPropertyValue(name).trim();
+
+  let visible = events.map(() => true);
+  const fromHash = events.findIndex((e) => `#${e.id}` === location.hash);
+  let sel = fromHash >= 0 ? fromHash : 0;
+  let pos = sel;
+  let hover = -1;
+  let size = { w: 0, h: 0 };
+  let frame = 0;
+
+  // ---------- list ----------
+  const items = events.map((e, i) => {
+    const li = document.createElement("li");
+    const b = document.createElement("button");
+    b.type = "button";
+    b.style.setProperty("--c", kindById.get(e.kind)?.color ?? "#fff");
+    b.innerHTML = `<span class="when">${esc(e.when)}</span><span class="title">${esc(e.title)}</span>`;
+    b.addEventListener("click", () => select(i));
+    li.append(b);
+    list.append(li);
+    return li;
+  });
+
+  // ---------- geometry ----------
+  function geometry() {
+    const { w, h } = size;
+    const R = Math.max(80, Math.min(w, h) / 2 - 54);
+    return { cx: w / 2, cy: h / 2 + 8, R };
+  }
+  const ringRadius = (R: number, k: number) => R * (0.5 + (k * 0.4) / Math.max(1, kinds.length - 1));
+  const angleOf = (i: number, p = pos) => (i - p) * step;
+  function pointOf(i: number) {
+    const { cx, cy, R } = geometry();
+    const a = angleOf(i);
+    const r = ringRadius(R, kindIndex.get(events[i].kind) ?? 0);
+    return { x: cx + r * Math.cos(a), y: cy + r * Math.sin(a) };
+  }
+
+  // ---------- drawing ----------
+  function resize() {
+    const rect = canvas.parentElement!.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    size = { w: rect.width, h: rect.height };
+    canvas.width = Math.round(rect.width * dpr);
+    canvas.height = Math.round(rect.height * dpr);
+    canvas.style.width = `${rect.width}px`;
+    canvas.style.height = `${rect.height}px`;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    draw();
+  }
+
+  function draw() {
+    const { w, h } = size;
+    const { cx, cy, R } = geometry();
+    const accent = color("--w-accent");
+    const muted = color("--w-muted");
+    ctx.clearRect(0, 0, w, h);
+
+    // glow and the inner chakra
+    const glow = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 1.1);
+    glow.addColorStop(0, "rgba(232, 149, 74, 0.10)");
+    glow.addColorStop(1, "rgba(232, 149, 74, 0)");
+    ctx.fillStyle = glow;
+    ctx.beginPath(); ctx.arc(cx, cy, R * 1.1, 0, TAU); ctx.fill();
+    ctx.strokeStyle = "rgba(232, 149, 74, 0.14)";
+    ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.arc(cx, cy, R * 0.38, 0, TAU); ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, R * 0.12, 0, TAU); ctx.stroke();
+    for (let s = 0; s < 24; s++) {
+      const a = (s / 24) * TAU - pos * step * 0.25; // the hub turns slower than the rim
+      ctx.beginPath();
+      ctx.moveTo(cx + R * 0.12 * Math.cos(a), cy + R * 0.12 * Math.sin(a));
+      ctx.lineTo(cx + R * 0.38 * Math.cos(a), cy + R * 0.38 * Math.sin(a));
+      ctx.stroke();
+    }
+
+    // ring guides
+    ctx.strokeStyle = "rgba(255, 255, 255, 0.045)";
+    kinds.forEach((_, k) => { ctx.beginPath(); ctx.arc(cx, cy, ringRadius(R, k), 0, TAU); ctx.stroke(); });
+
+    // rim, era boundaries and era names
+    ctx.strokeStyle = accent;
+    ctx.globalAlpha = 0.6;
+    ctx.lineWidth = 1.25;
+    ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.stroke();
+    ctx.globalAlpha = 1;
+    const current = events[sel].era;
+    for (const { era, first, last } of eraRanges) {
+      const a = angleOf(first - 0.5);
+      ctx.strokeStyle = accent;
+      ctx.globalAlpha = 0.7;
+      ctx.beginPath();
+      ctx.moveTo(cx + R * Math.cos(a), cy + R * Math.sin(a));
+      ctx.lineTo(cx + (R + 9) * Math.cos(a), cy + (R + 9) * Math.sin(a));
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+      const arcLen = (last - first + 1) * step * (R + 20);
+      ctx.fillStyle = era.id === current ? accent : muted;
+      ctx.font = `${era.id === current ? 600 : 400} 11.5px "Source Serif 4", serif`;
+      arcText(fit(era.title, arcLen - 10), angleOf((first + last) / 2), R + 20, cx, cy);
+    }
+
+    // the seam where the last event meets the first
+    const seam = angleOf(N - 1) + (TAU - SPAN) / 2;
+    ctx.strokeStyle = muted;
+    ctx.setLineDash([2, 3]);
+    ctx.beginPath();
+    ctx.moveTo(cx + R * 0.45 * Math.cos(seam), cy + R * 0.45 * Math.sin(seam));
+    ctx.lineTo(cx + R * Math.cos(seam), cy + R * Math.sin(seam));
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    // events
+    for (let i = 0; i < N; i++) {
+      if (i === sel) continue;
+      const { x, y } = pointOf(i);
+      ctx.globalAlpha = visible[i] ? (i === hover ? 1 : 0.9) : 0.12;
+      ctx.fillStyle = kindById.get(events[i].kind)?.color ?? "#fff";
+      ctx.beginPath(); ctx.arc(x, y, i === hover ? 5 : 3.4, 0, TAU); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    // the selected event, with a pointer to the list
+    const p = pointOf(sel);
+    const kc = kindById.get(events[sel].kind)?.color ?? "#fff";
+    ctx.strokeStyle = accent;
+    ctx.globalAlpha = 0.65;
+    ctx.setLineDash([3, 4]);
+    ctx.beginPath(); ctx.moveTo(p.x + 9, p.y); ctx.lineTo(w, p.y); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.globalAlpha = 0.25;
+    ctx.fillStyle = kc;
+    ctx.beginPath(); ctx.arc(p.x, p.y, 12, 0, TAU); ctx.fill();
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = "#fff8ee";
+    ctx.beginPath(); ctx.arc(p.x, p.y, 6, 0, TAU); ctx.fill();
+    ctx.strokeStyle = kc;
+    ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.arc(p.x, p.y, 6, 0, TAU); ctx.stroke();
+    ctx.lineWidth = 1;
+
+    // the hub
+    const ev = events[sel];
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = accent;
+    ctx.font = `600 ${Math.round(Math.max(18, Math.min(32, R * 0.11)))}px "Source Serif 4", serif`;
+    ctx.fillText(fit(ev.when, R * 0.66), cx, cy - R * 0.05);
+    ctx.fillStyle = color("--w-ink-soft");
+    ctx.font = `13px "Source Serif 4", serif`;
+    ctx.fillText(fit(eraById.get(ev.era)?.title ?? "", R * 0.66), cx, cy + R * 0.07);
+    ctx.fillStyle = muted;
+    ctx.font = `12px "Source Serif 4", serif`;
+    ctx.fillText(`${sel + 1} of ${N}`, cx, cy + R * 0.15);
+  }
+
+  /** Text along a circle, kept upright in the lower half. */
+  function arcText(text: string, mid: number, r: number, cx: number, cy: number) {
+    if (!text) return;
+    const m = Math.atan2(Math.sin(mid), Math.cos(mid));
+    const bottom = m > 0 && m < Math.PI;
+    const widths = [...text].map((ch) => ctx.measureText(ch).width);
+    const total = widths.reduce((s, x) => s + x, 0);
+    let a = bottom ? m + total / (2 * r) : m - total / (2 * r);
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    [...text].forEach((ch, i) => {
+      const half = widths[i] / (2 * r);
+      const ac = bottom ? a - half : a + half;
+      ctx.save();
+      ctx.translate(cx + r * Math.cos(ac), cy + r * Math.sin(ac));
+      ctx.rotate(bottom ? ac - Math.PI / 2 : ac + Math.PI / 2);
+      ctx.fillText(ch, 0, 0);
+      ctx.restore();
+      a = bottom ? a - 2 * half : a + 2 * half;
+    });
+  }
+
+  /** Shorten text with an ellipsis to fit a width in the current font. */
+  function fit(text: string, max: number) {
+    if (ctx.measureText(text).width <= max) return text;
+    let t = text;
+    while (t.length > 1 && ctx.measureText(t + "…").width > max) t = t.slice(0, -1);
+    return t.length > 1 ? t.trimEnd() + "…" : "";
+  }
+
+  function animate() {
+    cancelAnimationFrame(frame);
+    const tick = () => {
+      const d = sel - pos;
+      if (reduceMotion || Math.abs(d) < 0.002) pos = sel;
+      else pos += d * 0.16;
+      draw();
+      if (pos !== sel) frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+  }
+
+  // ---------- selection ----------
+  function select(i: number, { scrollList = true } = {}) {
+    if (i < 0 || i >= N) return;
+    sel = i;
+    items.forEach((li, j) => li.firstElementChild!.toggleAttribute("aria-current", j === i));
+    if (scrollList) centerList(i, !reduceMotion);
+    renderDetail(events[i]);
+    const era = events[i].era;
+    eraTabs.forEach((t) => t.toggleAttribute("aria-current", t.dataset.era === era));
+    eraTabs.find((t) => t.dataset.era === era)?.scrollIntoView({ block: "nearest", inline: "nearest" });
+    history.replaceState(null, "", `#${events[i].id}`);
+    animate();
+  }
+
+  function centerList(i: number, smooth: boolean) {
+    const li = items[i];
+    listPane.scrollTo({ top: li.offsetTop - listPane.clientHeight / 2 + li.offsetHeight / 2, behavior: smooth ? "smooth" : "auto" });
+  }
+
+  /** The next visible event from `from` in `dir` (+1 or -1), or `from` if there is none. */
+  function nextVisible(from: number, dir: number) {
+    for (let i = from + dir; i >= 0 && i < N; i += dir) if (visible[i]) return i;
+    return from;
+  }
+  function nearestVisible(at: number) {
+    let best = -1;
+    for (let i = 0; i < N; i++) if (visible[i] && (best < 0 || Math.abs(i - at) < Math.abs(best - at))) best = i;
+    return best;
+  }
+  const move = (dir: number) => select(nextVisible(sel, dir));
+
+  // ---------- detail panel ----------
+  function renderDetail(e: WheelItem) {
+    const kind = kindById.get(e.kind);
+    const era = eraById.get(e.era)!;
+    const links = (ls: { label: string; href: string }[]) => ls.map((l) => `<a href="${attr(l.href)}">${esc(l.label)}</a>`).join("; ");
+    detail.style.setProperty("--c", kind?.color ?? "#fff");
+    detail.innerHTML = `
+      <p class="kind"><span class="dot"></span>${esc(kind?.label ?? e.kind)}</p>
+      <p class="d-when">${esc(e.when)}</p>
+      <h2>${esc(e.title)}</h2>
+      ${e.te ? `<p class="d-te" lang="te">${esc(e.te)}</p>` : ""}
+      <p class="d-summary">${esc(e.summary)}</p>
+      ${e.actors.length ? `<p class="d-people"><span class="label">People</span>${e.actors.map(esc).join(" · ")}</p>` : ""}
+      ${e.variants.length ? `<h3>Where the sources disagree</h3><ul class="d-variants">${e.variants.map((v) =>
+        `<li>${esc(v.claim)} <span class="cite">(${links(v.sources)})</span></li>`).join("")}</ul>` : ""}
+      <div class="d-chips">
+        ${e.tags.map((t) => `<span class="w-chip ${attr(t)}">${esc(t)}</span>`).join("")}
+        <span class="w-chip status-${attr(e.status)}" title="${e.status === "verified" ? "Checked against its sources" : "Not yet checked against the cited sources"}">${esc(e.status)}</span>
+      </div>
+      <p class="d-sources"><span class="label">Sources</span>${links(e.sources)}</p>
+      <p class="d-actions">
+        ${e.detail ? `<a href="${attr(e.detail)}">Read the full story →</a>` : ""}
+        <a href="${attr(e.timeline)}">In the timeline →</a>
+      </p>
+      <section class="d-era">
+        <p class="label">The era</p>
+        <p class="d-era-title"><a href="${attr(era.href)}">${esc(era.title)}</a> <span lang="te">${esc(era.te)}</span></p>
+        <p class="d-era-span">${esc(era.span)}</p>
+        <p>${esc(era.summary)}</p>
+      </section>`;
+    detail.parentElement!.scrollTop = 0;
+  }
+
+  // ---------- filtering ----------
+  function applyFilter() {
+    const q = fold(search.value.trim());
+    const on = new Set(kindBoxes.filter((b) => b.checked).map((b) => b.value));
+    visible = events.map((e, i) => on.has(e.kind) && (!q || haystack[i].includes(q)));
+    items.forEach((li, i) => (li.hidden = !visible[i]));
+    const any = visible.some(Boolean);
+    noResults.hidden = any;
+    if (any && !visible[sel]) select(nearestVisible(sel));
+    else { centerList(sel, false); draw(); }
+  }
+  search.addEventListener("input", applyFilter);
+  kindBoxes.forEach((b) => b.addEventListener("change", applyFilter));
+  document.querySelector(".no-results .clear")!.addEventListener("click", () => {
+    search.value = "";
+    kindBoxes.forEach((b) => (b.checked = true));
+    applyFilter();
+  });
+
+  // ---------- wheel interaction ----------
+  let wheelAcc = 0;
+  function onWheel(ev: WheelEvent) {
+    ev.preventDefault();
+    wheelAcc += Math.abs(ev.deltaY) > Math.abs(ev.deltaX) ? ev.deltaY : ev.deltaX;
+    while (Math.abs(wheelAcc) >= WHEEL_STEP) {
+      const dir = Math.sign(wheelAcc);
+      wheelAcc -= dir * WHEEL_STEP;
+      sel = nextVisible(sel, dir);
+    }
+    select(sel);
+  }
+  canvas.addEventListener("wheel", onWheel, { passive: false });
+  listPane.addEventListener("wheel", onWheel, { passive: false });
+
+  function hitTest(x: number, y: number) {
+    let best = -1, bestD = 12;
+    for (let i = 0; i < N; i++) {
+      if (!visible[i]) continue;
+      const p = pointOf(i);
+      const d = Math.hypot(p.x - x, p.y - y);
+      if (d < bestD) { best = i; bestD = d; }
+    }
+    return best;
+  }
+
+  let drag: { angle: number; pos: number; moved: boolean } | null = null;
+  const local = (e: PointerEvent) => {
+    const r = canvas.getBoundingClientRect();
+    return { x: e.clientX - r.left, y: e.clientY - r.top };
+  };
+  canvas.addEventListener("pointerdown", (e) => {
+    const { x, y } = local(e);
+    const { cx, cy } = geometry();
+    drag = { angle: Math.atan2(y - cy, x - cx), pos, moved: false };
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener("pointermove", (e) => {
+    const { x, y } = local(e);
+    if (drag) {
+      const { cx, cy } = geometry();
+      let d = Math.atan2(y - cy, x - cx) - drag.angle;
+      d = Math.atan2(Math.sin(d), Math.cos(d));
+      if (Math.abs(d) > 0.02) drag.moved = true;
+      if (drag.moved) {
+        cancelAnimationFrame(frame);
+        pos = Math.min(N - 1, Math.max(0, drag.pos - d / step));
+        draw();
+        return;
+      }
+    }
+    const h = hitTest(x, y);
+    if (h !== hover) {
+      hover = h;
+      canvas.style.cursor = h >= 0 ? "pointer" : drag ? "grabbing" : "grab";
+      if (h >= 0) {
+        const p = pointOf(h);
+        tooltip.textContent = `${events[h].when} · ${events[h].title}`;
+        tooltip.style.left = `${p.x}px`;
+        tooltip.style.top = `${p.y}px`;
+        tooltip.hidden = false;
+      } else tooltip.hidden = true;
+      draw();
+    }
+  });
+  canvas.addEventListener("pointerup", (e) => {
+    if (!drag) return;
+    const wasDrag = drag.moved;
+    drag = null;
+    if (wasDrag) {
+      const near = nearestVisible(Math.round(pos));
+      if (near >= 0) select(near);
+    } else {
+      const { x, y } = local(e);
+      const h = hitTest(x, y);
+      if (h >= 0) select(h);
+    }
+  });
+  canvas.addEventListener("pointerleave", () => {
+    hover = -1;
+    tooltip.hidden = true;
+    draw();
+  });
+
+  // ---------- buttons, eras, keys ----------
+  document.querySelectorAll<HTMLButtonElement>("[data-jump]").forEach((b) =>
+    b.addEventListener("click", () => {
+      const vis = events.flatMap((_, i) => (visible[i] ? [i] : []));
+      if (!vis.length) return;
+      if (b.dataset.jump === "first") select(vis[0]);
+      else if (b.dataset.jump === "last") select(vis[vis.length - 1]);
+      else {
+        const others = vis.filter((i) => i !== sel);
+        select(others.length ? others[Math.floor(Math.random() * others.length)] : sel);
+      }
+    }),
+  );
+  eraTabs.forEach((t) => t.addEventListener("click", () => {
+    const i = events.findIndex((e, j) => e.era === t.dataset.era && visible[j]);
+    if (i >= 0) select(i);
+  }));
+
+  function enter() {
+    if (app.dataset.state !== "intro") return;
+    app.dataset.state = "ready";
+    pos = Math.max(0, sel - 24); // a short spin into place
+    select(sel);
+  }
+  app.querySelector(".enter")!.addEventListener("click", enter);
+  app.querySelector(".intro")!.addEventListener("click", enter);
+  document.addEventListener("keydown", (e) => {
+    if (app.dataset.state === "intro") { e.preventDefault(); enter(); return; }
+    if (e.target === search) {
+      if (e.key === "Escape") { search.value = ""; applyFilter(); search.blur(); }
+      return;
+    }
+    if ((e.target as HTMLElement).closest?.("input, textarea")) return;
+    const keys: Record<string, () => void> = {
+      ArrowRight: () => move(1), ArrowDown: () => move(1), j: () => move(1),
+      ArrowLeft: () => move(-1), ArrowUp: () => move(-1), k: () => move(-1),
+      Home: () => select(nextVisible(-1, 1)), End: () => select(nextVisible(N, -1)),
+      "/": () => search.focus(),
+    };
+    const fn = keys[e.key];
+    if (fn && !e.metaKey && !e.ctrlKey && !e.altKey) { e.preventDefault(); fn(); }
+  });
+
+  window.addEventListener("hashchange", () => {
+    const i = events.findIndex((e) => `#${e.id}` === location.hash);
+    if (i >= 0 && i !== sel) {
+      app.dataset.state = "ready";
+      if (!visible[i]) { search.value = ""; kindBoxes.forEach((b) => (b.checked = true)); applyFilter(); }
+      select(i);
+    }
+  });
+
+  // ---------- start ----------
+  new ResizeObserver(resize).observe(canvas.parentElement!);
+  document.fonts.ready.then(draw);
+  if (fromHash >= 0) app.dataset.state = "ready";
+  select(sel, { scrollList: false });
+  requestAnimationFrame(() => select(sel));
+}
+
+/** Lowercase and drop Latin diacritics, so "gidugu" finds "Giḍugu". Telugu text is unchanged. */
+function fold(s: string) {
+  return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+
+function esc(s: string) {
+  return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+}
+const attr = esc;

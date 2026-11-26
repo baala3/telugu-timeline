@@ -1,0 +1,125 @@
+# Era: Print and the Colonial Encounter (1800 to 1900).
+
+- id: carey-grammar
+  kind: scholarship
+  year: 1814
+  title: William Carey's Telugu grammar is printed at Serampore
+  summary: >-
+    The Baptist missionary press at Serampore prints a grammar of "the Telinga language",
+    part of its programme of grammars and Bible translations for Indian languages.
+  actors: [William Carey]
+  tags: [scholarly]
+  sources: [carey1814]
+  detail: corpus/04-grammar-and-lexicography/01-grammatical-tradition.md
+  status: unverified
+
+- id: ellis-dravidian-proof
+  kind: scholarship
+  year: 1816
+  title: Ellis argues that Telugu is not derived from Sanskrit
+  summary: >-
+    In a note prefaced to A. D. Campbell's Telugu grammar, F. W. Ellis of the College of Fort St. George
+    shows that Telugu, Tamil, Kannada and related languages share a common, non-Sanskrit core.
+    Trautmann calls this "the Dravidian proof".
+  actors: [Francis Whyte Ellis, A. D. Campbell]
+  tags: [scholarly]
+  sources: [campbell1816, trautmann2006]
+  detail: corpus/00-foundations/01-language-family.md
+  status: unverified
+
+- id: brown-vemana
+  kind: scholarship
+  year: 1829
+  title: C. P. Brown publishes the Verses of Vemana
+  summary: >-
+    The East India Company official Charles Philip Brown prints Vēmana's verses with English translations.
+    It is the start of a lifetime spent collecting, editing and printing Telugu manuscripts.
+  actors: [C. P. Brown]
+  tags: [scholarly]
+  sources: [brown1829, schmitthenner2001]
+  detail: corpus/04-grammar-and-lexicography/01-grammatical-tradition.md
+  status: unverified
+
+- id: brown-dictionary
+  kind: scholarship
+  year: 1852
+  title: Brown's Telugu-English dictionary
+  summary: >-
+    Brown's Telugu-English dictionary, with a companion English-Telugu volume, becomes the standard bilingual reference
+    and is reprinted into the twenty-first century.
+  actors: [C. P. Brown]
+  tags: [scholarly]
+  sources: [brown1852, schmitthenner2001]
+  detail: corpus/04-grammar-and-lexicography/01-grammatical-tradition.md
+  status: unverified
+
+- id: chinnayasuri-balavyakaranamu
+  kind: scholarship
+  year: 1855
+  approx: true
+  title: Cinnayasūri's Bāla Vyākaraṇamu
+  te: బాల వ్యాకరణము
+  summary: >-
+    Paravastu Cinnayasūri's grammar codifies the language of the classical poets in Sanskrit-style sūtras written in Telugu.
+    It becomes the authority for the formal written register, grānthika.
+  actors: [Paravastu Cinnayasūri]
+  tags: [scholarly]
+  sources: [chinnayasuri-balavyakaranamu, krishnamurti-gwynn1985]
+  detail: corpus/04-grammar-and-lexicography/01-grammatical-tradition.md
+  status: unverified
+
+- id: caldwell-comparative-grammar
+  kind: scholarship
+  year: 1856
+  title: Caldwell's Comparative Grammar names the Dravidian family
+  summary: >-
+    Robert Caldwell sets out the comparative case for a Dravidian family of languages and popularizes the name "Dravidian".
+    Telugu is placed with Tamil, Kannada and Malayalam as a major member.
+  actors: [Robert Caldwell]
+  tags: [scholarly]
+  sources: [caldwell1856, trautmann2006]
+  detail: corpus/00-foundations/01-language-family.md
+  status: unverified
+
+- id: viveka-vardhini
+  kind: literature
+  year: 1874
+  title: Kandukūri Vīrēśaliṅgam starts Vivēka Vardhini
+  summary: >-
+    The social reformer's journal argues for widow remarriage and against corruption in a prose meant to be read widely.
+    Vīrēśaliṅgam is often called the father of modern Telugu prose.
+  actors: [Kandukūri Vīrēśaliṅgam]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  status: unverified
+
+- id: rajasekhara-charitramu
+  kind: literature
+  year: 1878
+  title: Rājaśēkhara Caritramu, the "first Telugu novel"
+  te: రాజశేఖర చరిత్రము
+  summary: >-
+    Vīrēśaliṅgam's novel, adapted from Oliver Goldsmith's The Vicar of Wakefield, is conventionally called the first Telugu novel.
+  actors: [Kandukūri Vīrēśaliṅgam]
+  tags: [disputed]
+  variants:
+    - claim: >-
+        Narahari Gōpālakr̥ṣṇamma Ceṭṭi's Śrī Raṅgarāja Caritra (1872) is earlier and has also been called the first Telugu novel.
+      sources: [arudra-samagra]
+  sources: [arudra-samagra]
+  status: unverified
+
+- id: kanyasulkam
+  kind: literature
+  year: 1892
+  title: Gurajāḍa's Kanyāśulkam is staged
+  te: కన్యాశుల్కం
+  summary: >-
+    Gurajāḍa Appārāvu's play, first staged at Vizianagaram, satirizes the sale of young brides.
+    Its dialogue is in the spoken Telugu of different castes and regions, which no serious literary work had done before.
+    A revised version appeared in 1909.
+  actors: [Gurajāḍa Appārāvu]
+  tags: [scholarly]
+  sources: [narayanarao2007]
+  detail: corpus/05-language-movements/01-spoken-language-movement.md
+  status: unverified

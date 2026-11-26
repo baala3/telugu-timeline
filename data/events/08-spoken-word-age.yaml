@@ -1,0 +1,106 @@
+# Era: The Spoken Word and the Nation (1900 to 1956).
+
+- id: vyavaharika-movement
+  kind: polity
+  year: 1910
+  approx: true
+  title: Giḍugu Rāmamūrti's campaign for spoken Telugu
+  te: వ్యావహారిక భాషోద్యమం
+  summary: >-
+    Giḍugu Veṅkaṭa Rāmamūrti argues that schools and modern prose should use vyāvahārika, the educated spoken language,
+    instead of the grānthika register codified by Cinnayasūri. Gurajāḍa supports him.
+    The fight runs for decades, and the spoken standard eventually wins.
+  actors: [Giḍugu Veṅkaṭa Rāmamūrti, Gurajāḍa Appārāvu]
+  tags: [scholarly]
+  sources: [krishnamurti-gwynn1985, mitchell2009]
+  detail: corpus/05-language-movements/01-spoken-language-movement.md
+  status: unverified
+
+- id: andhra-mahasabha-1913
+  kind: polity
+  year: 1913
+  title: The first Andhra Mahāsabha meets at Bapatla
+  summary: >-
+    Telugu speakers in Madras Presidency organize to demand a separate province for the Telugu-speaking districts.
+    It is the start of the Andhra movement.
+  tags: [scholarly]
+  sources: [mitchell2009]
+  detail: corpus/05-language-movements/02-linguistic-states.md
+  status: unverified
+
+- id: bhava-kavitvam
+  kind: literature
+  year: 1915
+  approx: true
+  title: Bhāva kavitvam, romantic poetry
+  te: భావ కవిత్వం
+  summary: >-
+    Rāyaprōlu Subbārāvu, Dēvulapalli Kr̥ṣṇaśāstri and others write personal lyric poetry in a modern idiom,
+    breaking with the prabandha tradition.
+  actors: [Rāyaprōlu Subbārāvu, Dēvulapalli Kr̥ṣṇaśāstri]
+  tags: [scholarly]
+  sources: [narayanarao2003]
+  status: unverified
+
+- id: tallapaka-plates-found
+  kind: song
+  year: 1922
+  title: The Tāḷḷapāka copper plates come to light
+  summary: >-
+    Copper plates inscribed with the songs of Annamayya and his descendants are found in a sealed room at the Tirumala temple.
+    Their publication restores Annamayya to Telugu literature and music.
+  tags: [scholarly]
+  sources: [narayanarao-shulman2005]
+  detail: corpus/03-literature/03-song-traditions.md
+  status: unverified
+
+- id: gidugu-dies
+  kind: polity
+  year: 1940
+  title: Giḍugu Rāmamūrti dies
+  summary: >-
+    His birthday, 29 August, is observed as Telugu Language Day (Telugu Bhāṣā Dinōtsavam).
+  actors: [Giḍugu Veṅkaṭa Rāmamūrti]
+  tags: [scholarly]
+  sources: [mitchell2009]
+  detail: corpus/05-language-movements/01-spoken-language-movement.md
+  status: unverified
+
+- id: mahaprasthanam
+  kind: literature
+  year: 1950
+  title: Śrī Śrī's Mahāprasthānam is published
+  te: మహాప్రస్థానం
+  summary: >-
+    Śrīrangam Śrīnivāsarāvu's collection of revolutionary poems, written mostly in the 1930s,
+    makes the working poor the subject of Telugu poetry.
+  actors: [Śrī Śrī]
+  tags: [scholarly]
+  sources: [narayanarao2003]
+  status: unverified
+
+- id: potti-sriramulu
+  kind: polity
+  year: 1952
+  title: Poṭṭi Śrīrāmulu dies fasting for an Andhra state
+  te: పొట్టి శ్రీరాములు
+  summary: >-
+    Poṭṭi Śrīrāmulu dies on 15 December after a fast of more than fifty days for a separate Telugu state.
+    The unrest that follows forces the central government to concede.
+  actors: [Poṭṭi Śrīrāmulu]
+  tags: [scholarly]
+  sources: [mitchell2009]
+  detail: corpus/05-language-movements/02-linguistic-states.md
+  status: unverified
+
+- id: andhra-state
+  kind: polity
+  year: 1953
+  title: Andhra State is formed, India's first linguistic state
+  summary: >-
+    On 1 October the Telugu-majority districts of Madras State become Andhra State, with Kurnool as capital.
+    It sets the precedent for redrawing India's states by language.
+  tags: [scholarly]
+  sources: [andhra-state-act1953, mitchell2009]
+  detail: corpus/05-language-movements/02-linguistic-states.md
+  status: unverified

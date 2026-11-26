@@ -1,0 +1,82 @@
+---
+import Base from "../../layouts/Base.astro";
+import { data, eraNumber, TAGS } from "../../lib/data";
+import { withBase } from "../../lib/routes.mjs";
+
+const { eras, events } = data();
+const base = import.meta.env.BASE_URL;
+---
+<Base title="Timeline" description="Every event in the history of the Telugu language, in ten eras.">
+  <div class="wrap">
+    <header class="page-head measure">
+      <p class="eyebrow">Timeline</p>
+      <h1>{events.length} events in ten eras</h1>
+      <p class="muted">
+        Each era has its own page. Dates marked "c." are conventional or estimated,
+        and events tagged <span class="chip disputed">disputed</span> list every competing account.
+      </p>
+    </header>
+
+    <ol class="spine">
+      {eras.map((era) => (
+        <li class="era">
+          <div class="marker" aria-hidden="true">{String(eraNumber(era)).padStart(2, "0")}</div>
+          <div class="content">
+            <p class="span">{era.span}</p>
+            <h2><a href={withBase(base, `/timeline/${era.id}/`)}>{era.title}</a> <span class="te" lang="te">{era.te}</span></h2>
+            <p class="summary">{era.summary}</p>
+            <ul class="titles">
+              {era.events.map((ev) => (
+                <li><a href={withBase(base, `/timeline/${era.id}/#${ev.id}`)}><span class="when">{ev.when}</span> {ev.title}</a></li>
+              ))}
+            </ul>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <section class="measure legend">
+      <h2>Reliability tags</h2>
+      <dl>
+        {Object.entries(TAGS).map(([tag, meaning]) => (
+          <div><dt><span class={`chip ${tag}`}>{tag}</span></dt><dd>{meaning}</dd></div>
+        ))}
+      </dl>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .page-head { padding: 3rem 0 1rem; }
+  .page-head h1 { margin-top: 0.4rem; }
+  .spine { list-style: none; margin: 2rem 0 0; padding: 0; position: relative; }
+  .spine::before { content: ""; position: absolute; left: 1.4rem; top: 0.5rem; bottom: 0.5rem; width: 2px; background: var(--rule); }
+  .era { display: grid; grid-template-columns: 2.8rem 1fr; gap: 1.5rem; padding-bottom: 2.75rem; }
+  .marker {
+    position: relative; z-index: 1;
+    width: 2.8rem; height: 2.8rem; border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--paper); border: 2px solid var(--accent); color: var(--accent);
+    font-weight: 600; font-size: 0.9rem; font-variant-numeric: tabular-nums;
+  }
+  .span { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  h2 { margin: 0.15rem 0 0.4rem; font-size: 1.5rem; }
+  h2 a { color: var(--ink); text-decoration: none; }
+  h2 a:hover { color: var(--accent); }
+  h2 .te { font-weight: 400; font-size: 1.05rem; color: var(--accent); margin-left: 0.35rem; }
+  .summary { margin: 0; max-width: var(--measure); color: var(--ink-soft); }
+  .titles { list-style: none; padding: 0; margin: 0.9rem 0 0; columns: 2 22rem; column-gap: 2.5rem; }
+  .titles li { break-inside: avoid; padding: 0.22rem 0; font-size: 0.9rem; line-height: 1.4; }
+  .titles a { display: grid; grid-template-columns: 6.2rem 1fr; gap: 0.5rem; color: var(--ink-soft); text-decoration: none; }
+  .titles a:hover { color: var(--accent); }
+  .titles .when { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 0.82rem; }
+  .legend dl { margin: 0; }
+  .legend dl div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--rule); }
+  .legend dd { margin: 0; color: var(--ink-soft); }
+  @media (max-width: 40rem) {
+    .era { grid-template-columns: 2.2rem 1fr; gap: 1rem; }
+    .marker { width: 2.2rem; height: 2.2rem; font-size: 0.8rem; }
+    .spine::before { left: 1.1rem; }
+    .titles a { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>

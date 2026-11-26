@@ -1,0 +1,129 @@
+/* The Telugu Timeline: palm-leaf paper and ink, one red accent. */
+
+:root {
+  --paper: #f5efe3;
+  --surface: #fbf7ef;
+  --ink: #221c16;
+  --ink-soft: #4a4037;
+  --muted: #74685b;
+  --rule: #e0d5c2;
+  --rule-strong: #c9b99f;
+  --accent: #9a2b1d;
+  --accent-soft: #f1e0d6;
+  --warn: #8a5a00;
+  --warn-soft: #f6ead0;
+  --ok: #2f6b45;
+  --ok-soft: #dcefe2;
+
+  --serif: "Source Serif 4", "Noto Serif Telugu", Georgia, serif;
+  --telugu: "Noto Serif Telugu", "Source Serif 4", serif;
+  --display-telugu: "Ramaraja", "Noto Serif Telugu", serif;
+
+  --measure: 42rem;
+  --wide: 72rem;
+  --radius: 6px;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #15120e;
+    --surface: #1d1914;
+    --ink: #ece3d4;
+    --ink-soft: #cfc3b1;
+    --muted: #a39686;
+    --rule: #342c24;
+    --rule-strong: #4b4035;
+    --accent: #e48a73;
+    --accent-soft: #3a221b;
+    --warn: #e3b45c;
+    --warn-soft: #3a2e17;
+    --ok: #7fc595;
+    --ok-soft: #1d3326;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.6;
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+
+h1, h2, h3 { line-height: 1.25; font-weight: 600; letter-spacing: -0.01em; text-wrap: balance; }
+h1 { font-size: 2.1rem; margin: 0 0 0.75rem; }
+h2 { font-size: 1.45rem; margin: 2.5rem 0 0.75rem; }
+h3 { font-size: 1.15rem; margin: 1.75rem 0 0.5rem; }
+p, li { text-wrap: pretty; }
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+
+code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.82em;
+  background: var(--accent-soft);
+  padding: 0.08em 0.35em;
+  border-radius: 4px;
+}
+
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
+
+[lang="te"], .te { font-family: var(--telugu); }
+
+.wrap { width: 100%; max-width: var(--wide); margin: 0 auto; padding: 0 1.5rem; }
+.measure { max-width: var(--measure); }
+.muted { color: var(--muted); }
+.eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* Tag and status chips */
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 0.3rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule-strong);
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+.chip.disputed { border-color: var(--accent); color: var(--accent); }
+.chip.status-unverified { border-style: dashed; border-color: var(--warn); color: var(--warn); background: var(--warn-soft); }
+.chip.status-verified { border-color: var(--ok); color: var(--ok); background: var(--ok-soft); }
+
+/* Rendered Markdown (corpus documents) */
+.prose { max-width: var(--measure); }
+.prose h1 { font-size: 2rem; }
+.prose > blockquote:first-of-type {
+  margin: 0 0 2rem;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.prose blockquote { margin: 1.25rem 0; padding: 0.25rem 1rem; border-left: 3px solid var(--rule-strong); color: var(--ink-soft); }
+.prose blockquote p { margin: 0.25rem 0; }
+.prose ul { padding-left: 1.2rem; }
+.prose li { margin: 0.45rem 0; }
+.prose li > ul { margin-top: 0.35rem; }
+.prose li li { color: var(--ink-soft); font-size: 0.95rem; }
+.prose table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 1.25rem 0; }
+.prose th, .prose td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.prose th { font-weight: 600; border-bottom-color: var(--rule-strong); }

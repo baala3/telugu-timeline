@@ -1,0 +1,23 @@
+{
+  "name": "telugu-timeline",
+  "private": true,
+  "type": "module",
+  "description": "A source-cited timeline of the Telugu language, from its Dravidian roots to the present.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "site"
+  ],
+  "scripts": {
+    "generate": "node tools/generate.mjs",
+    "check": "node tools/check.mjs",
+    "test": "node --test \"tools/test/*.test.mjs\"",
+    "dev": "npm run dev -w site",
+    "build": "npm run check && npm run build -w site",
+    "verify": "npm run check && npm test && npm run check -w site && npm run build -w site"
+  },
+  "dependencies": {
+    "yaml": "2.9.1"
+  }
+}

@@ -1,0 +1,146 @@
+---
+// కాలచక్రం: every event on one wheel. A full-screen page with its own dark theme.
+// The page is static; src/scripts/wheel.ts draws the wheel and drives the interaction from the JSON below.
+import "@fontsource/source-serif-4/400.css";
+import "@fontsource/source-serif-4/600.css";
+import "@fontsource/noto-serif-telugu/400.css";
+import "@fontsource/noto-serif-telugu/600.css";
+import "@fontsource/ramaraja/400.css";
+import { data, source, KINDS } from "../lib/data";
+import { repoPathToRoute, withBase } from "../lib/routes.mjs";
+import type { WheelData } from "../scripts/wheel-types";
+
+const { eras, events } = data();
+const base = import.meta.env.BASE_URL;
+const href = (r: string) => withBase(base, r);
+const cite = (c: { key: string; loc?: string }) => ({
+  label: source(c.key).short + (c.loc ? `, ${c.loc}` : ""),
+  href: href(`/sources/#${c.key}`),
+});
+
+// Colours for the rings, chosen to stay distinct from each other on the dark ground.
+const KIND_COLORS: Record<string, string> = {
+  language: "#e9c46a",
+  script: "#8ecae6",
+  scholarship: "#b9a7ee",
+  literature: "#f4a261",
+  song: "#ef7f9b",
+  polity: "#7fcfa3",
+};
+
+const payload: WheelData = {
+  kinds: Object.entries(KINDS).map(([id, label]) => ({ id, label, color: KIND_COLORS[id] })),
+  eras: eras.map((e) => ({ id: e.id, title: e.title, te: e.te, span: e.span, summary: e.summary.trim(), href: href(`/timeline/${e.id}/`) })),
+  events: events.map((e) => {
+    const detail = e.detail ? repoPathToRoute(e.detail) : null;
+    return {
+      id: e.id,
+      kind: e.kind,
+      era: e.era,
+      when: e.when,
+      title: e.title,
+      te: e.te ?? null,
+      summary: e.summary.trim(),
+      actors: e.actors ?? [],
+      tags: e.tags ?? [],
+      status: e.status,
+      variants: (e.variants ?? []).map((v) => ({ claim: v.claim.trim(), sources: v.sources.map(cite) })),
+      sources: e.sources.map(cite),
+      detail: detail ? href(detail) : null,
+      timeline: href(`/timeline/${e.era}/#${e.id}`),
+    };
+  }),
+};
+// Safe to embed in a <script> element: no "</script>" can appear in the output.
+const json = JSON.stringify(payload).replace(/</g, "\\u003c");
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>కాలచక్రం · The Telugu Timeline</title>
+    <meta name="description" content={`${events.length} moments in the history of the Telugu language on one wheel of time.`} />
+    <link rel="icon" href={href("/favicon.svg")} type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="app" data-state="intro">
+      <header class="top">
+        <a class="brand" href={href("/")}>
+          <span class="brand-te" lang="te">కాలచక్రం</span>
+          <span class="brand-en">{events.length} moments of Telugu on one wheel</span>
+        </a>
+        <label class="search">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5 14 14" /></svg>
+          <span class="visually-hidden">Search events</span>
+          <input type="search" placeholder="Search a name, work, place or kind" autocomplete="off" />
+          <kbd>/</kbd>
+        </label>
+        <nav class="jumps" aria-label="Jump">
+          <button type="button" data-jump="first">First</button>
+          <button type="button" data-jump="last">Latest</button>
+          <button type="button" data-jump="random">Surprise me</button>
+          <a href={href("/timeline/")}>Timeline view</a>
+        </nav>
+      </header>
+
+      <main class="panes">
+        <section class="wheel-pane" aria-label="Wheel of events">
+          <p class="hint">Scroll or drag to travel · click a point to jump · ← → to step</p>
+          <div class="stage">
+            <canvas aria-label="A wheel with one ring for each kind of event. Use the list or the arrow keys to move between events."></canvas>
+            <div class="tooltip" hidden></div>
+          </div>
+          <fieldset class="legend">
+            <legend class="visually-hidden">Show kinds</legend>
+            {payload.kinds.map((k) => (
+              <label style={`--c: ${k.color}`}>
+                <input type="checkbox" value={k.id} checked />
+                <span class="swatch" aria-hidden="true"></span>
+                {k.label}
+              </label>
+            ))}
+          </fieldset>
+        </section>
+
+        <section class="list-pane" aria-label="Events in order">
+          <ol class="list"></ol>
+          <p class="no-results" hidden>Nothing matches. <button type="button" class="clear">Clear the search</button></p>
+        </section>
+
+        <section class="detail-pane" aria-live="polite">
+          <article class="detail"></article>
+        </section>
+      </main>
+
+      <nav class="eras" aria-label="Eras">
+        {payload.eras.map((e) => (
+          <button type="button" data-era={e.id}><span class="era-span">{e.span}</span><span class="era-title">{e.title}</span></button>
+        ))}
+      </nav>
+
+      <div class="intro" role="dialog" aria-label="Introduction">
+        <div class="intro-inner">
+          <p class="intro-te" lang="te">కాలచక్రం</p>
+          <p class="intro-en">The wheel of Telugu time</p>
+          <p class="intro-lede">
+            {events.length} moments in the life of the Telugu language, from its Dravidian roots to the present,
+            each with its sources and its disagreements.
+          </p>
+          <button type="button" class="enter">Enter the wheel</button>
+          <p class="intro-hint">or press any key</p>
+        </div>
+      </div>
+    </div>
+
+    <script type="application/json" id="wheel-data" set:html={json} />
+    <script>
+      import { startWheel } from "../scripts/wheel";
+      startWheel();
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  @import "../styles/wheel.css";
+</style>

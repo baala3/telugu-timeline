@@ -1,0 +1,105 @@
+---
+import { source, type TimelineEvent } from "../lib/data";
+import { repoPathToRoute, withBase } from "../lib/routes.mjs";
+
+interface Props { ev: TimelineEvent }
+const { ev } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const sourceHref = (key: string) => withBase(base, `/sources/#${key}`);
+const detailRoute = ev.detail ? repoPathToRoute(ev.detail) : null;
+const tags = ev.tags ?? [];
+---
+<article class="event" id={ev.id} data-tags={tags.join(" ")}>
+  <div class="when">
+    <span>{ev.when}</span>
+  </div>
+  <div class="body">
+    <h3><a href={`#${ev.id}`}>{ev.title}</a></h3>
+    {ev.te && <p class="te" lang="te">{ev.te}</p>}
+    <p class="summary">{ev.summary}</p>
+    {ev.actors?.length ? <p class="actors"><span class="label">People</span> {ev.actors.join(" · ")}</p> : null}
+    {ev.variants?.length ? (
+      <ul class="variants" aria-label="Variants">
+        {ev.variants.map((v) => (
+          <li>
+            <span class="label">Variant</span>
+            {v.claim}{" "}
+            <span class="cite">({v.sources.map((c, i) => (
+              <>{i > 0 && "; "}<a href={sourceHref(c.key)}>{source(c.key).short}</a>{c.loc && `, ${c.loc}`}</>
+            ))})</span>
+          </li>
+        ))}
+      </ul>
+    ) : null}
+    <footer>
+      <div class="chips">
+        {tags.map((t) => <span class={`chip ${t}`}>{t}</span>)}
+        <span class={`chip status-${ev.status}`} title={ev.status === "verified" ? `Checked against sources on ${ev.verified_on}` : "Not yet checked against the cited sources"}>
+          {ev.status}
+        </span>
+      </div>
+      <p class="refs">
+        <span class="label">Sources</span>
+        {ev.sources.map((c, i) => (
+          <>{i > 0 && "; "}<a href={sourceHref(c.key)}>{source(c.key).short}</a>{c.loc && `, ${c.loc}`}</>
+        ))}
+        {detailRoute && <> · <a class="more" href={withBase(base, detailRoute)}>Read more</a></>}
+      </p>
+    </footer>
+  </div>
+</article>
+
+<style>
+  .event {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    gap: 0 2rem;
+    position: relative;
+    padding: 1.75rem 0;
+    scroll-margin-top: 5rem;
+  }
+  .event + .event { border-top: 1px solid var(--rule); }
+  .when {
+    text-align: right;
+    font-variant-numeric: tabular-nums oldstyle-nums;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding-top: 0.15rem;
+  }
+  .event:target { background: linear-gradient(90deg, transparent, var(--accent-soft) 12%, var(--accent-soft) 88%, transparent); }
+  .body { max-width: 44rem; }
+  h3 { margin: 0; font-size: 1.2rem; }
+  h3 a { color: var(--ink); text-decoration: none; }
+  h3 a:hover { color: var(--accent); }
+  .te { margin: 0.2rem 0 0; font-size: 1.05rem; color: var(--ink-soft); }
+  .summary { margin: 0.6rem 0 0; }
+  .label {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--muted);
+    margin-right: 0.4rem;
+  }
+  .actors { margin: 0.6rem 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+  .variants { list-style: none; margin: 0.9rem 0 0; padding: 0; }
+  .variants li {
+    margin: 0.4rem 0 0;
+    padding: 0.55rem 0.85rem;
+    border-left: 3px solid var(--accent);
+    background: var(--surface);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 0.93rem;
+    color: var(--ink-soft);
+  }
+  .variants .label { color: var(--accent); }
+  .cite { white-space: normal; }
+  footer { margin-top: 0.9rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+  .refs { margin: 0; font-size: 0.85rem; color: var(--muted); }
+  .more { font-weight: 600; }
+  @media (max-width: 40rem) {
+    .event { grid-template-columns: 1fr; }
+    .when { text-align: left; margin-bottom: 0.3rem; }
+  }
+</style>

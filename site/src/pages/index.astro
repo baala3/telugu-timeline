@@ -1,0 +1,106 @@
+---
+import Base from "../layouts/Base.astro";
+import EraBand from "../components/EraBand.astro";
+import { data } from "../lib/data";
+import { corpusTree } from "../lib/corpus-nav";
+import { withBase, corpusIdToRoute } from "../lib/routes.mjs";
+
+const { events, sources } = data();
+const { sections } = await corpusTree();
+const verified = events.filter((e) => e.status === "verified").length;
+const disputed = events.filter((e) => e.tags?.includes("disputed")).length;
+const base = import.meta.env.BASE_URL;
+const href = (r: string) => withBase(base, r);
+const pct = Math.round((verified / events.length) * 100);
+---
+<Base title="తెలుగు కాలరేఖ">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">A history of the Telugu language</p>
+      <h1><span class="te-display" lang="te">తెలుగు కాలరేఖ</span><span class="en">The Telugu Timeline</span></h1>
+      <p class="lede measure">
+        From a Dravidian ancestor no one wrote down, through the first inscriptions and a thousand years of poetry,
+        to a language of two states and some eighty million speakers.
+        Every event is cited, and where the sources disagree, every side is kept.
+      </p>
+      <p class="actions">
+        <a class="button primary" href={href("/wheel/")}>Turn the wheel <span lang="te">కాలచక్రం</span></a>
+        <a class="button" href={href("/timeline/")}>Read the timeline</a>
+        <a class="button" href={href("/read/")}>Browse by topic</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="section-head">
+      <h2>Ten eras</h2>
+      <p class="muted">The cut points follow the usual literary periods, adjusted for the history of the language. <a href={href("/read/00-foundations/03-periodization/")}>Why these eras?</a></p>
+    </div>
+    <EraBand />
+  </section>
+
+  <section class="wrap two-col">
+    <div>
+      <h2>Read by topic</h2>
+      <ul class="topics">
+        {sections.map((s) => (
+          <li>
+            <a href={href(corpusIdToRoute(s.readme.id))}>{s.title}</a>
+            <span class="muted">{s.docs.length ? `${s.docs.length} ${s.docs.length === 1 ? "file" : "files"}` : "planned"}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h2>The state of the corpus</h2>
+      <dl class="stats">
+        <div><dt>Events</dt><dd>{events.length}</dd></div>
+        <div><dt>Disputed</dt><dd>{disputed}</dd></div>
+        <div><dt>Sources</dt><dd>{sources.length}</dd></div>
+      </dl>
+      <div class="progress" role="img" aria-label={`${verified} of ${events.length} events verified`}>
+        <div class="bar"><span style={`width: ${pct}%`}></span></div>
+        <p><strong>{verified} of {events.length}</strong> events verified against their sources.</p>
+      </div>
+      <p class="muted small">
+        This is a seed corpus. Its events were drafted first and are being checked one by one;
+        an event is marked verified only once each claim has been confirmed in the cited source.{" "}
+        <a href={href("/about/")}>How it works</a>.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero { padding: 4.5rem 0 3.5rem; border-bottom: 1px solid var(--rule); margin-bottom: 3rem;
+    background: radial-gradient(ellipse at 85% 0%, var(--accent-soft), transparent 55%); }
+  h1 { display: flex; flex-direction: column; gap: 0.5rem; margin: 0.75rem 0 1.25rem; }
+  .te-display { font-family: var(--display-telugu); font-weight: 400; font-size: clamp(3rem, 9vw, 5.5rem); line-height: 1.1; color: var(--accent); }
+  .en { font-size: clamp(1.3rem, 3vw, 1.7rem); font-weight: 400; color: var(--ink-soft); }
+  .lede { font-size: 1.15rem; color: var(--ink-soft); margin: 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0 0; }
+  .button { display: inline-block; padding: 0.6rem 1.1rem; border: 1px solid var(--rule-strong); border-radius: var(--radius);
+    text-decoration: none; color: var(--ink); background: var(--surface); font-weight: 600; font-size: 0.95rem; }
+  .button:hover { border-color: var(--accent); color: var(--accent); }
+  .button.primary { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+  .button.primary:hover { filter: brightness(1.08); color: var(--paper); }
+  .section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 2rem; margin-bottom: 1rem; }
+  .section-head h2 { margin: 0; }
+  .section-head p { margin: 0; font-size: 0.92rem; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 1rem; }
+  .topics { list-style: none; padding: 0; margin: 0; }
+  .topics li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.65rem 0; border-bottom: 1px solid var(--rule); }
+  .topics a { text-decoration: none; font-weight: 600; }
+  .topics a:hover { text-decoration: underline; }
+  .topics .muted { font-size: 0.85rem; white-space: nowrap; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden; margin: 0; }
+  .stats div { background: var(--surface); padding: 0.85rem 1rem; }
+  .stats dt { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .stats dd { margin: 0.1rem 0 0; font-size: 1.8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .progress { margin: 1.25rem 0 0; }
+  .progress .bar { height: 8px; border-radius: 999px; background: var(--warn-soft); border: 1px dashed var(--warn); overflow: hidden; }
+  .progress .bar span { display: block; height: 100%; background: var(--ok); }
+  .progress p { margin: 0.5rem 0 0; font-size: 0.92rem; }
+  .small { font-size: 0.88rem; }
+  @media (max-width: 52rem) { .two-col { grid-template-columns: 1fr; gap: 1rem; } }
+</style>

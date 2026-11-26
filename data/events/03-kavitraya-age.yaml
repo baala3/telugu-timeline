@@ -1,0 +1,190 @@
+# Era: From Nannaya to Errana (1020 to 1400).
+
+- id: rajaraja-narendra
+  kind: polity
+  year: 1022
+  end: 1061
+  title: Rājarāja Narēndra rules from Rājamahēndravaram
+  summary: >-
+    The Eastern Cāḷukya king whose court at Rajahmundry commissions the Telugu Mahābhārata.
+    The reign dates are the conventional ones.
+  actors: [Rājarāja Narēndra]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/01-kavitrayam.md
+  status: unverified
+
+- id: nannaya-bharatamu
+  kind: literature
+  year: 1050
+  approx: true
+  title: Nannaya begins the Telugu Mahābhārata
+  te: నన్నయ ఆంధ్ర మహాభారతము
+  summary: >-
+    Nannaya Bhaṭṭāraka, court poet of Rājarāja Narēndra, renders the Ādi and Sabhā parvas and part of the Araṇya parva.
+    He fixes the mixed campū style of verse and prose, and tradition calls him ādikavi, the first poet.
+  actors: [Nannaya, Rājarāja Narēndra]
+  tags: [traditional, scholarly]
+  variants:
+    - claim: >-
+        The ādikavi title is traditional. Earlier inscriptional verse and possibly lost Jain works
+        show Telugu poetry before Nannaya, though his is the first surviving literary work.
+      sources: [narayanarao-shulman2002]
+  sources: [nannaya-bharatamu, narayanarao-shulman2002]
+  detail: corpus/03-literature/01-kavitrayam.md
+  status: unverified
+
+- id: andhra-shabdachintamani
+  kind: scholarship
+  year: 1050
+  approx: true
+  title: Āndhra Śabdacintāmaṇi, a grammar of Telugu in Sanskrit
+  te: ఆంధ్ర శబ్దచింతామణి
+  summary: >-
+    The first grammar of Telugu, written in Sanskrit verse, is traditionally attributed to Nannaya.
+    It treats Telugu through the categories of Sanskrit grammar.
+  tags: [traditional, disputed]
+  variants:
+    - claim: Tradition attributes it to Nannaya himself.
+      sources: [arudra-samagra]
+    - claim: Many scholars place it centuries later and reject the attribution.
+      sources: [krishnamurti2003]
+  sources: [arudra-samagra, krishnamurti2003]
+  detail: corpus/04-grammar-and-lexicography/01-grammatical-tradition.md
+  status: unverified
+
+- id: nannechoda-kumarasambhavamu
+  kind: literature
+  year: 1150
+  approx: true
+  title: Nannecōḍa's Kumārasambhavamu and "jānu tenugu"
+  summary: >-
+    A Telugu Kumārasambhavamu by the prince-poet Nannecōḍa praises jānu tenugu, a natural Telugu close to speech,
+    and uses native metres prominently.
+  actors: [Nannecōḍa]
+  tags: [disputed]
+  variants:
+    - claim: Some scholars have placed Nannecōḍa before Nannaya, which would unseat Nannaya as the first poet.
+      sources: [arudra-samagra]
+    - claim: Most date him to the twelfth century.
+      sources: [narayanarao-shulman2002]
+  sources: [narayanarao-shulman2002, arudra-samagra]
+  detail: corpus/03-literature/01-kavitrayam.md
+  status: unverified
+
+- id: kakatiya-rise
+  kind: polity
+  year: 1163
+  approx: true
+  title: The Kākatīyas become independent at Orugallu
+  summary: >-
+    The Kākatīya rulers of Orugallu (Warangal) emerge as an independent power.
+    Their state unites most of the Telugu-speaking country for the first time.
+  actors: [Rudradēva, Gaṇapatidēva, Rudramadēvi, Pratāparudra]
+  tags: [scholarly]
+  sources: [talbot2001]
+  status: unverified
+
+- id: palkuriki-somanatha
+  kind: literature
+  year: 1250
+  approx: true
+  title: Pālkuriki Sōmanātha's Basavapurāṇamu in dvipada
+  te: బసవపురాణము
+  summary: >-
+    The Vīraśaiva poet Pālkuriki Sōmanātha tells the lives of Śaiva saints in the native couplet metre dvipada
+    and in a deliberately local, accessible Telugu, against the Sanskritic campū style.
+  actors: [Pālkuriki Sōmanātha]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: His dates are uncertain, with estimates from the late twelfth to the thirteenth century.
+      sources: [narayanarao-shulman2002]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/01-kavitrayam.md
+  status: unverified
+
+- id: tikkana-bharatamu
+  kind: literature
+  year: 1260
+  approx: true
+  title: Tikkana renders fifteen parvas of the Mahābhārata
+  te: తిక్కన
+  summary: >-
+    Tikkana Sōmayāji of Nellore, associated with the court of Manumasiddhi, skips the unfinished Araṇya parva
+    and translates the Virāṭa through Svargārōhaṇa parvas. His dramatic, Telugu-heavy style becomes a model.
+  actors: [Tikkana, Manumasiddhi]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/01-kavitrayam.md
+  status: unverified
+
+- id: ranganatha-ramayanamu
+  kind: literature
+  year: 1300
+  approx: true
+  title: Raṅganātha Rāmāyaṇamu, the first Telugu Rāmāyaṇa
+  te: రంగనాథ రామాయణము
+  summary: >-
+    A Rāmāyaṇa in dvipada couplets associated with Gōna Buddhārāḍḍi.
+    It became the popular Telugu Rāmāyaṇa, sung and performed for centuries.
+  actors: [Gōna Buddhārāḍḍi]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: The name Raṅganātha in the title has been read as a separate author, so the attribution is contested.
+      sources: [arudra-samagra]
+  sources: [narayanarao-shulman2002, arudra-samagra]
+  detail: corpus/03-literature/01-kavitrayam.md
+  status: unverified
+
+- id: kakatiya-fall
+  kind: polity
+  year: 1323
+  title: The fall of Orugallu
+  summary: >-
+    The Delhi Sultanate army under Ulugh Khan, later Muhammad bin Tughluq, takes Warangal and captures Pratāparudra.
+    Political unity in the Telugu country breaks up into successor states.
+  actors: [Pratāparudra, Ulugh Khan]
+  tags: [scholarly]
+  sources: [talbot2001]
+  status: unverified
+
+- id: reddi-kingdom
+  kind: polity
+  year: 1325
+  approx: true
+  title: Prōlaya Vēma founds the Reḍḍi kingdom
+  summary: >-
+    A new state in coastal Andhra, centred at Addanki and later Kondaveedu.
+    Its rulers become major patrons of Telugu poetry for a century.
+  actors: [Prōlaya Vēma Reḍḍi]
+  tags: [scholarly]
+  sources: [talbot2001]
+  status: unverified
+
+- id: vijayanagara-founded
+  kind: polity
+  year: 1336
+  title: Vijayanagara is founded
+  summary: >-
+    Founded by the brothers Harihara and Bukka, the empire later becomes the greatest patron Telugu literature ever had.
+    The year 1336 is the traditional founding date.
+  actors: [Harihara I, Bukka Rāya I]
+  tags: [traditional]
+  sources: [narayanarao-shulman2002]
+  status: unverified
+
+- id: errana-completes-bharatamu
+  kind: literature
+  year: 1350
+  approx: true
+  title: Errana completes the Mahābhārata, and the Kavitrayam is whole
+  te: ఎర్రన
+  summary: >-
+    Errāpragaḍa, under Prōlaya Vēma, finishes the Araṇya parva that Nannaya left incomplete.
+    The first part of his addition is composed in Nannaya's manner, so that the join would not show.
+    Nannaya, Tikkana and Errana together are called the Kavitrayam, the poet-trinity.
+  actors: [Errana, Prōlaya Vēma Reḍḍi]
+  tags: [scholarly, traditional]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/01-kavitrayam.md
+  status: unverified

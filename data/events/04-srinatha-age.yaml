@@ -1,0 +1,77 @@
+# Era: The Age of Śrīnātha and Potana (1400 to 1500).
+
+- id: srinatha-court-poet
+  kind: literature
+  year: 1410
+  approx: true
+  title: Śrīnātha at the Reḍḍi court
+  te: శ్రీనాథుడు
+  summary: >-
+    Śrīnātha, celebrated as kavisārvabhauma, emperor of poets, writes Śr̥ṅgāra Naiṣadhamu and Kāśīkhaṇḍamu
+    under the Kondaveedu Reḍḍis, and the heroic Palnāṭi Vīracaritra.
+    He is remembered as the archetype of the worldly, travelling court poet.
+  actors: [Śrīnātha, Pedakōmaṭi Vēma]
+  tags: [scholarly, traditional]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: unverified
+
+- id: niccolo-conti-italian
+  kind: language
+  year: 1420
+  approx: true
+  title: '"The Italian of the East", a claim without a source'
+  summary: >-
+    Telugu is widely said to have been called "the Italian of the East" by the Venetian traveller Niccolò de' Conti,
+    who passed through South India in the fifteenth century. The comparison is probably prompted by Telugu words ending in vowels.
+  tags: [disputed]
+  variants:
+    - claim: >-
+        No passage in Conti's surviving account, as recorded by Poggio Bracciolini, has been produced that contains the comparison.
+        Treat the attribution as unproven.
+      sources: [mitchell2009]
+  sources: [mitchell2009]
+  status: unverified
+
+- id: annamayya-sankirtanas
+  kind: song
+  year: 1430
+  approx: true
+  title: Annamayya's sankīrtanas at Tirumala
+  te: అన్నమయ్య
+  summary: >-
+    Tāḷḷapāka Annamācārya (1408 to 1503) composes devotional and erotic songs to Veṅkaṭēśvara in an everyday Telugu register.
+    His family later inscribes the songs on copper plates kept at the Tirumala temple.
+  actors: [Annamācārya]
+  tags: [scholarly, traditional]
+  variants:
+    - claim: Tradition says he composed 32,000 songs.
+      sources: [narayanarao-shulman2005]
+    - claim: Several thousand survive on the copper plates. The traditional figure cannot be checked.
+      sources: [narayanarao-shulman2005]
+  sources: [narayanarao-shulman2005]
+  detail: corpus/03-literature/03-song-traditions.md
+  status: unverified
+
+- id: potana-bhagavatamu
+  kind: literature
+  year: 1450
+  approx: true
+  title: Bammera Pōtana's Āndhra Mahābhāgavatamu
+  te: పోతన భాగవతము
+  summary: >-
+    Pōtana's Telugu Bhāgavata Purāṇa becomes the most loved devotional text in Telugu, its verses memorized across classes.
+    Tradition says he refused to dedicate it to a king and offered it to Rāma.
+  actors: [Bammera Pōtana]
+  tags: [scholarly, traditional]
+  variants:
+    - claim: Pōtana is traditionally placed at Bammera near Warangal in Telangana.
+      sources: [arudra-samagra]
+    - claim: A rival tradition places him at Ontimitta in the Kadapa region.
+      sources: [arudra-samagra]
+    - claim: >-
+        A folk story makes Śrīnātha his brother-in-law and rival. It is a legend with no documentary support.
+      sources: [narayanarao-shulman2002]
+  sources: [narayanarao-shulman2002, arudra-samagra]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: unverified

@@ -1,0 +1,141 @@
+# Era: The Prabandha Age (1500 to 1600).
+
+- id: krishnadevaraya-reign
+  kind: polity
+  year: 1509
+  end: 1529
+  title: Kṛṣṇadēvarāya rules Vijayanagara
+  te: శ్రీకృష్ణదేవరాయలు
+  summary: >-
+    Under Kṛṣṇadēvarāya the empire is at its height, and Telugu becomes the first language of its literary court,
+    alongside Sanskrit, Kannada and Tamil.
+  actors: [Kṛṣṇadēvarāya]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002, reddy2010]
+  status: unverified
+
+- id: amuktamalyada
+  kind: literature
+  year: 1520
+  approx: true
+  title: Āmuktamālyada and "dēśa bhāṣalandu telugu lessa"
+  te: దేశ భాషలందు తెలుగు లెస్స
+  summary: >-
+    The emperor's own Telugu poem tells the story of Āṇḍāḷ.
+    In its opening, the god Āndhra Viṣṇu tells him to write in Telugu, because among the regional languages Telugu is the finest.
+    The line is still the most quoted praise of the language.
+  actors: [Kṛṣṇadēvarāya]
+  tags: [scholarly]
+  sources: [amuktamalyada, reddy2010]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: unverified
+
+- id: manucharitramu
+  kind: literature
+  year: 1520
+  approx: true
+  title: Allasāni Peddana's Manucaritramu, the model prabandha
+  te: మనుచరిత్రము
+  summary: >-
+    Peddana expands a short Purāṇic episode into an ornate, self-contained narrative poem.
+    Manucaritramu sets the pattern for the prabandha, and Peddana is honoured as āndhra kavitā pitāmaha, grandfather of Telugu poetry.
+  actors: [Allasāni Peddana, Kṛṣṇadēvarāya]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: unverified
+
+- id: ashtadiggajas
+  kind: literature
+  year: 1520
+  approx: true
+  title: The Aṣṭadiggajas, the eight elephants of the court
+  te: అష్టదిగ్గజాలు
+  summary: >-
+    Tradition seats eight great poets at Kṛṣṇadēvarāya's court, usually Peddana, Nandi Timmana, Dhūrjaṭi,
+    Mādayagāri Mallana, Ayyalarāju Rāmabhadruḍu, Piṅgaḷi Sūranna, Rāmarājabhūṣaṇuḍu and Tenāli Rāmakr̥ṣṇa.
+  tags: [traditional, folk]
+  variants:
+    - claim: >-
+        The list is a later tradition. Several of the eight wrote after Kṛṣṇadēvarāya's death,
+        and the membership differs between sources.
+      sources: [narayanarao-shulman2002]
+    - claim: >-
+        Tenāli Rāmakr̥ṣṇa's fame as the court jester comes from folk tales that are separate from the poet's own work.
+      sources: [narayanarao-shulman2002]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: unverified
+
+- id: molla-ramayanamu
+  kind: literature
+  year: 1550
+  approx: true
+  title: Molla's Rāmāyaṇamu
+  te: మొల్ల రామాయణము
+  summary: >-
+    A short, lucid Telugu Rāmāyaṇa by Ātukūri Molla, a woman poet from a potter family.
+    It is one of the most widely read Rāmāyaṇas in Telugu.
+  actors: [Ātukūri Molla]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: Her dates are uncertain. Most place her in the sixteenth century, but earlier dates have been proposed.
+      sources: [arudra-samagra]
+  sources: [arudra-samagra]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: unverified
+
+- id: ibrahim-qutb-shah
+  kind: polity
+  year: 1550
+  end: 1580
+  title: Ibrāhīm Quṭb Shāh patronizes Telugu poets at Golconda
+  summary: >-
+    The Golconda sultan, remembered by Telugu poets as Malki Bharāmu, supports Telugu poetry at his court.
+    Addaṅki Gaṅgādhara dedicates his Tapatī Saṁvaraṇamu to him.
+  actors: [Ibrāhīm Quṭb Shāh, Addaṅki Gaṅgādhara]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: unverified
+
+- id: kalapurnodayamu
+  kind: literature
+  year: 1560
+  approx: true
+  title: Piṅgaḷi Sūranna's Kaḷāpūrṇōdayamu, an original plot
+  te: కళాపూర్ణోదయము
+  summary: >-
+    Unlike most Telugu kāvyas, which retell Sanskrit stories, Kaḷāpūrṇōdayamu invents an intricate plot
+    of mistaken identity and rebirth. Scholars have compared it to a novel.
+  actors: [Piṅgaḷi Sūranna]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: unverified
+
+- id: yayati-charitramu
+  kind: literature
+  year: 1560
+  approx: true
+  title: Yayāti Caritramu, a kāvya in pure Telugu
+  te: యయాతి చరిత్రము
+  summary: >-
+    Ponnagaṇṭi Telaganārya writes a full kāvya in accha telugu, avoiding Sanskrit loanwords,
+    and dedicates it to Amīn Khān, an officer of the Golconda sultanate.
+  actors: [Ponnagaṇṭi Telaganārya, Amīn Khān]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: unverified
+
+- id: talikota
+  kind: polity
+  year: 1565
+  title: The battle of Talikota
+  summary: >-
+    A coalition of Deccan sultanates defeats Vijayanagara and its capital is sacked.
+    Telugu patronage moves south to the Nāyaka courts and continues at Golconda.
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  status: unverified

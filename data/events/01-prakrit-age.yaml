@@ -1,0 +1,125 @@
+# Era: Telugu in the Prakrit Age (c. 300 BCE to 575 CE).
+
+- id: megasthenes-andarae
+  kind: language
+  year: -300
+  approx: true
+  title: Megasthenes reports the Andarae
+  summary: >-
+    The Greek envoy Megasthenes, as preserved by Pliny, describes a powerful people called the Andarae
+    with many walled towns and a large army. They are usually identified with the Andhras.
+  tags: [scholarly]
+  sources: [pliny-nh]
+  detail: corpus/00-foundations/02-names-of-the-language.md
+  status: unverified
+
+- id: ashoka-andhras
+  kind: language
+  year: -256
+  approx: true
+  title: Aśoka's Rock Edict XIII lists the Andhras
+  summary: >-
+    The emperor's thirteenth rock edict names the Andhras among the peoples who follow his teaching of dhamma.
+    The edicts themselves are in Prakrit. No Telugu text survives from this period.
+  actors: [Aśoka]
+  tags: [scholarly]
+  sources: [ashoka-re13]
+  detail: corpus/00-foundations/02-names-of-the-language.md
+  status: unverified
+
+- id: bhattiprolu-script
+  kind: script
+  year: -200
+  approx: true
+  title: The Bhaṭṭiprolu relic-casket inscriptions
+  summary: >-
+    Short Prakrit inscriptions on reliquaries from the Bhaṭṭiprolu stūpa in the Krishna delta
+    use a distinct southern variety of Brāhmī with its own way of writing vowels.
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        Popular histories often call the Bhaṭṭiprolu script the ancestor of the Telugu script.
+        Epigraphers treat it as a regional Brāhmī variant, and the line of descent to Telugu-Kannada writing is not direct.
+      sources: [salomon1998]
+  sources: [salomon1998]
+  detail: corpus/01-script/01-script-evolution.md
+  status: unverified
+
+- id: nagabu-claim
+  kind: script
+  year: -200
+  approx: true
+  title: The "nāgabu" claim, the earliest Telugu word?
+  summary: >-
+    A word read as nāgabu in an early Prakrit inscription from the Amaravati region is often called the oldest attested Telugu word.
+    The reading, the date and the Telugu identification are all debated.
+  tags: [disputed]
+  variants:
+    - claim: >-
+        Read as a Prakrit form and not a Telugu one, the word proves nothing about written Telugu.
+      sources: [krishnamurti2003]
+  sources: [krishnamurti2003]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: satavahana-names
+  kind: language
+  year: -100
+  approx: true
+  title: Telugu names inside Sātavāhana-era Prakrit records
+  summary: >-
+    Under the Sātavāhanas and their successors, inscriptions in the Telugu country are in Prakrit,
+    but personal and place names in them show Dravidian and specifically Telugu forms.
+    This is the main evidence that Telugu was spoken in the region long before it was written.
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        The start of Sātavāhana rule is itself disputed, with proposals from the third century BCE to the first century BCE.
+      sources: [salomon1998]
+  sources: [krishnamurti2003, salomon1998]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: gatha-saptashati
+  kind: language
+  year: 200
+  approx: true
+  title: Telugu words in the Gāhā Sattasaī
+  summary: >-
+    The Prakrit anthology of love poems attributed to the Sātavāhana king Hāla contains a handful of words
+    that many scholars identify as borrowed from Telugu.
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        The anthology grew over centuries and dates proposed for its final form run from the first to the seventh century.
+      sources: [narayanarao-shulman2002]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: ikshvaku-nagarjunakonda
+  kind: script
+  year: 250
+  approx: true
+  title: Ikṣvāku inscriptions at Nāgārjunakoṇḍa
+  summary: >-
+    The Ikṣvāku kings of the Krishna valley leave Prakrit and early Sanskrit inscriptions at their Buddhist complex.
+    Their names and place names add to the record of Telugu in the region.
+  actors: [Ikṣvāku dynasty]
+  tags: [scholarly]
+  sources: [salomon1998]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: shift-to-sanskrit
+  kind: script
+  year: 400
+  approx: true
+  title: Royal records move from Prakrit to Sanskrit
+  summary: >-
+    Under the Śālaṅkāyanas and Viṣṇukuṇḍins, as across India, royal grants switch from Prakrit to Sanskrit.
+    Telugu remains a spoken language, visible only in names and boundary descriptions.
+  tags: [scholarly]
+  sources: [salomon1998]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified

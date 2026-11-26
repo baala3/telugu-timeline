@@ -1,0 +1,97 @@
+# The ten eras of the timeline, in order.
+# Each era owns one events file: data/events/<id>.yaml.
+# `start` is inclusive, `end` is exclusive. Years are integers; negative means BCE.
+# An open start or end is left out.
+# The boundaries follow the conventional literary periodization of Telugu,
+# adjusted so that inscriptional and linguistic milestones sit in their own eras.
+# See corpus/00-foundations/periodization.md for why these cut points were chosen.
+
+- id: 00-dravidian-roots
+  title: Dravidian Roots
+  te: ద్రావిడ మూలాలు
+  end: -300
+  summary: >-
+    Before any written record.
+    Telugu descends from Proto-Dravidian through the South-Central branch,
+    and outsiders begin to name the Andhra people.
+
+- id: 01-prakrit-age
+  title: Telugu in the Prakrit Age
+  te: ప్రాకృత యుగం
+  start: -300
+  end: 575
+  summary: >-
+    Kings in the Telugu country write in Prakrit and later Sanskrit.
+    Telugu appears only as names and stray words inside those records.
+
+- id: 02-inscriptional-age
+  title: The Inscriptional Age
+  te: శాసన యుగం
+  start: 575
+  end: 1020
+  summary: >-
+    The first full Telugu inscriptions, then the first Telugu verse carved in stone.
+    Telugu becomes a language of record before it becomes a language of literature.
+
+- id: 03-kavitraya-age
+  title: From Nannaya to Errana
+  te: కవిత్రయ యుగం
+  start: 1020
+  end: 1400
+  summary: >-
+    Nannaya begins the Telugu Mahābhārata and the literary language is born.
+    Śaiva poets push toward native forms, Tikkana and Errana complete the epic,
+    and the Kākatīya state rises and falls.
+
+- id: 04-srinatha-age
+  title: The Age of Śrīnātha and Potana
+  te: శ్రీనాథ యుగం
+  start: 1400
+  end: 1500
+  summary: >-
+    Court poetry under the Reddi kings, Potana's Bhāgavatamu,
+    and Annamayya's songs at Tirumala.
+
+- id: 05-prabandha-age
+  title: The Prabandha Age
+  te: ప్రబంధ యుగం
+  start: 1500
+  end: 1600
+  summary: >-
+    Vijayanagara under Kṛṣṇadevarāya makes Telugu its prestige literary language.
+    The prabandha becomes the defining classical form.
+
+- id: 06-southern-courts
+  title: The Southern and Deccan Courts
+  te: దక్షిణాంధ్ర యుగం
+  start: 1600
+  end: 1800
+  summary: >-
+    After Vijayanagara, Telugu literature flourishes in the Nāyaka courts of the Tamil country
+    and at Golconda: dance-drama, padams and the songs of the composers.
+
+- id: 07-print-age
+  title: Print and the Colonial Encounter
+  te: ముద్రణ యుగం
+  start: 1800
+  end: 1900
+  summary: >-
+    Grammars, dictionaries and printing presses.
+    Colonial Madras proves the Dravidian family, and the first Telugu novels and plays appear.
+
+- id: 08-spoken-word-age
+  title: The Spoken Word and the Nation
+  te: వ్యావహారిక భాషా యుగం
+  start: 1900
+  end: 1956
+  summary: >-
+    The fight to write as people speak, new poetry,
+    and the movement that made Andhra India's first linguistic state.
+
+- id: 09-modern-age
+  title: Modern Telugu
+  te: ఆధునిక తెలుగు
+  start: 1956
+  summary: >-
+    Two Telugu states, an official and classical language,
+    some eighty million speakers, and a script that now lives on screens.

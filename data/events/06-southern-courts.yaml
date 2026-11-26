@@ -1,0 +1,103 @@
+# Era: The Southern and Deccan Courts (1600 to 1800).
+
+- id: thanjavur-nayakas
+  kind: song
+  year: 1600
+  approx: true
+  title: Telugu at the Tanjavur Nāyaka court
+  summary: >-
+    In the Tamil country, the Telugu Nāyaka kings of Tanjavur, above all Raghunātha and Vijayarāghava,
+    make their court the centre of Telugu letters: yakṣagāna dance-drama, prose and music.
+    Literary historians call this the southern school.
+  actors: [Raghunātha Nāyaka, Vijayarāghava Nāyaka]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  status: unverified
+
+- id: kshetrayya-padams
+  kind: song
+  year: 1650
+  approx: true
+  title: Kṣētrayya's padams
+  te: క్షేత్రయ్య
+  summary: >-
+    Kṣētrayya composes padams in which a courtesan speaks to the god Muvva Gōpāla as her lover.
+    The songs pass into the repertoire of Bharatanatyam and Carnatic music.
+  actors: [Kṣētrayya]
+  tags: [scholarly]
+  sources: [ramanujan-et-al1994]
+  detail: corpus/03-literature/03-song-traditions.md
+  status: unverified
+
+- id: vemana
+  kind: literature
+  year: 1650
+  approx: true
+  title: Vēmana's verses
+  te: వేమన
+  summary: >-
+    The āṭaveladi verses ending "Viśvadābhirāma vinura Vēma" mock caste, ritual and hypocrisy in blunt colloquial Telugu.
+    They circulated orally and in manuscripts with no fixed text.
+  actors: [Vēmana]
+  tags: [disputed, folk]
+  variants:
+    - claim: Dates proposed for Vēmana range from the fourteenth to the eighteenth century, and some doubt a single author.
+      sources: [schmitthenner2001]
+  sources: [schmitthenner2001, brown1829]
+  detail: corpus/03-literature/03-song-traditions.md
+  status: unverified
+
+- id: bhadrachala-ramadasu
+  kind: song
+  year: 1680
+  approx: true
+  title: Bhadrācala Rāmadāsu
+  te: భద్రాచల రామదాసు
+  summary: >-
+    Kañcerla Gōpanna, a revenue officer under the last Golconda sultan Abul Hasan Tānā Shāh,
+    composes kīrtanas to Rāma of Bhadrachalam and the Dāśarathi Śatakamu.
+    Tradition says he was jailed for spending state revenue on the temple.
+  actors: [Kañcerla Gōpanna, Abul Hasan Tānā Shāh]
+  tags: [scholarly, traditional]
+  sources: [arudra-samagra]
+  detail: corpus/03-literature/03-song-traditions.md
+  status: unverified
+
+- id: golconda-falls
+  kind: polity
+  year: 1687
+  title: Golconda falls to Aurangzeb
+  summary: >-
+    The Mughal conquest ends the Quṭb Shāhī state and its Telugu patronage.
+    The Telugu country is split among Mughal successors and, later, the Nizams.
+  tags: [scholarly]
+  sources: [talbot2001]
+  status: unverified
+
+- id: schultze-bible
+  kind: scholarship
+  year: 1727
+  approx: true
+  title: Benjamin Schultze translates the Bible into Telugu
+  summary: >-
+    A German missionary of the Danish-Halle mission completes a Telugu translation of the Bible, one of the first long prose texts
+    written in Telugu by a European. It was not printed in his lifetime.
+  actors: [Benjamin Schultze]
+  tags: [scholarly]
+  sources: [schmitthenner2001]
+  status: unverified
+
+- id: tyagaraja
+  kind: song
+  year: 1767
+  title: Tyāgarāja is born
+  te: త్యాగరాజు
+  summary: >-
+    Tyāgarāja (1767 to 1847), from a Telugu family settled in Tiruvaiyaru in the Tamil country,
+    composes the kr̥tis that become the core of Carnatic music. Almost all are in Telugu.
+    Telugu becomes the main language of South Indian classical song.
+  actors: [Tyāgarāja]
+  tags: [scholarly]
+  sources: [jackson1991]
+  detail: corpus/03-literature/03-song-traditions.md
+  status: unverified

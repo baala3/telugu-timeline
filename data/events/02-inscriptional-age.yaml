@@ -1,0 +1,129 @@
+# Era: The Inscriptional Age (575 to 1020).
+
+- id: kalamalla-inscription
+  kind: script
+  year: 575
+  approx: true
+  title: The Kalamalla inscription, the earliest dated record in Telugu
+  te: కలమళ్ళ శాసనం
+  summary: >-
+    A stone inscription of the Reṇāṭi Cōḷa king Erikal Mutturāju Dhanañjaya at Kalamalla in the Kadapa region
+    is written in Telugu prose. It is generally taken as the start of written Telugu.
+  actors: [Erikal Mutturāju Dhanañjaya]
+  tags: [scholarly]
+  variants:
+    - claim: >-
+        Another inscription of the same king, from Erragudipadu, is sometimes ranked as equally early,
+        so "the first Telugu inscription" is better read as a small group of Dhanañjaya-period records.
+      sources: [krishnamurti2003]
+  sources: [krishnamurti2003]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: renati-chola-records
+  kind: script
+  year: 600
+  approx: true
+  title: Reṇāṭi Cōḷa records establish Telugu prose
+  summary: >-
+    Through the late sixth and seventh centuries the Reṇāṭi Cōḷas of the Rayalaseema region issue a series of Telugu inscriptions.
+    The language is plain prose, recording gifts and grants.
+  actors: [Reṇāṭi Cōḷas]
+  tags: [scholarly]
+  sources: [krishnamurti2003]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: eastern-chalukyas-vengi
+  kind: polity
+  year: 624
+  approx: true
+  title: The Eastern Cāḷukyas establish themselves at Vēṅgi
+  summary: >-
+    Kubja Viṣṇuvardhana founds the Vēṅgi branch of the Cāḷukyas in the Godavari and Krishna deltas.
+    Over four centuries their court becomes the cradle of Telugu literature. Their grants are mostly Sanskrit with Telugu portions.
+  actors: [Kubja Viṣṇuvardhana]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002, talbot2001]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: telugu-kannada-script
+  kind: script
+  year: 700
+  approx: true
+  title: The shared Telugu-Kannada script
+  summary: >-
+    From southern Brāhmī descends a script used for both Telugu and Kannada.
+    The two languages are written with essentially one script for centuries before their forms diverge.
+  tags: [scholarly]
+  sources: [salomon1998]
+  detail: corpus/01-script/01-script-evolution.md
+  status: unverified
+
+- id: addanki-inscription
+  kind: script
+  year: 848
+  approx: true
+  title: The Addanki inscription, the earliest Telugu verse
+  te: అద్దంకి శాసనం
+  summary: >-
+    An inscription of Paṇḍaraṅga, general of the Eastern Cāḷukya king Guṇaga Vijayāditya III, at Addanki
+    contains a poem in the native taruvōja metre. It is usually counted as the first datable Telugu verse.
+  actors: [Paṇḍaraṅga, Guṇaga Vijayāditya III]
+  tags: [scholarly]
+  sources: [krishnamurti2003, narayanarao-shulman2002]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: yuddhamalla-bezawada
+  kind: script
+  year: 930
+  approx: true
+  title: Yuddhamalla's Bezawada inscription in madhyākkara verse
+  summary: >-
+    An Eastern Cāḷukya inscription at Bezawada (Vijayawada) is composed in the native madhyākkara metre,
+    evidence that a tradition of Telugu court verse existed before Nannaya.
+  actors: [Yuddhamalla]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        Its date depends on which Yuddhamalla issued it. Proposals fall between the late ninth and early tenth century.
+      sources: [narayanarao-shulman2002]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: kurkyala-inscription
+  kind: script
+  year: 945
+  approx: true
+  title: The Kurkyāla inscription's Telugu kanda verses
+  summary: >-
+    On the Bommalagutta hill near Vemulawada, an inscription of Jinavallabha, brother of the Kannada poet Pampa,
+    mixes Sanskrit, Kannada and Telugu. Its Telugu verses in the kanda metre are among the oldest Telugu poems.
+  actors: [Jinavallabha]
+  tags: [scholarly]
+  sources: [narayanarao-shulman2002]
+  detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
+  status: unverified
+
+- id: kavijanasrayam
+  kind: scholarship
+  year: 950
+  approx: true
+  title: Kavijanāśrayamu, a manual of Telugu prosody
+  te: కవిజనాశ్రయము
+  summary: >-
+    A Jain-influenced treatise on Telugu metre attributed to Malliya Rēcana.
+    If its early date holds, it shows a developed theory of Telugu verse before Nannaya.
+  actors: [Malliya Rēcana]
+  tags: [disputed]
+  variants:
+    - claim: Traditionally placed in the tenth century, before Nannaya.
+      sources: [arudra-samagra]
+    - claim: Several scholars date it after Nannaya, on the basis of its language and the works it seems to know.
+      sources: [narayanarao-shulman2002]
+  sources: [arudra-samagra, narayanarao-shulman2002]
+  detail: corpus/03-literature/01-kavitrayam.md
+  status: unverified

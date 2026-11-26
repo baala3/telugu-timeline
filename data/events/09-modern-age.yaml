@@ -1,0 +1,170 @@
+# Era: Modern Telugu (1956 to the present).
+
+- id: andhra-pradesh-formed
+  kind: polity
+  year: 1956
+  title: Andhra Pradesh unites the Telugu-speaking regions
+  summary: >-
+    On 1 November, under the States Reorganisation Act, Andhra State merges with the Telugu-speaking Telangana districts
+    of Hyderabad State. Hyderabad becomes the capital.
+  tags: [scholarly]
+  sources: [states-reorganisation-act1956]
+  detail: corpus/05-language-movements/02-linguistic-states.md
+  status: unverified
+
+- id: official-language-act
+  kind: polity
+  year: 1966
+  title: Telugu becomes the official language of Andhra Pradesh
+  summary: >-
+    The Andhra Pradesh Official Language Act makes Telugu the language of state administration.
+    This creates a need for standard administrative vocabulary.
+  tags: [scholarly]
+  sources: [ap-official-language-act1966]
+  detail: corpus/05-language-movements/02-linguistic-states.md
+  status: unverified
+
+- id: telugu-akademi
+  kind: scholarship
+  year: 1968
+  title: The Telugu Akademi is founded
+  summary: >-
+    A state body for textbooks, terminology and reference works in Telugu, set up as Telugu replaces English in higher education.
+  tags: [scholarly]
+  sources: [mitchell2009]
+  status: unverified
+
+- id: viswanatha-jnanpith
+  kind: literature
+  year: 1970
+  title: Viśvanātha Satyanārāyaṇa wins the first Jnanpith for Telugu
+  summary: >-
+    Awarded for Rāmāyaṇa Kalpavr̥kṣamu, his monumental Telugu Rāmāyaṇa.
+  actors: [Viśvanātha Satyanārāyaṇa]
+  tags: [scholarly]
+  sources: [jnanpith-laureates]
+  status: unverified
+
+- id: world-telugu-conference
+  kind: polity
+  year: 1975
+  title: The first World Telugu Conference in Hyderabad
+  summary: >-
+    A state-organized gathering of Telugu speakers from India and abroad, an early sign of a self-conscious global Telugu community.
+  tags: [scholarly]
+  sources: [mitchell2009]
+  status: unverified
+
+- id: krishnamurti-gwynn-grammar
+  kind: scholarship
+  year: 1985
+  title: A Grammar of Modern Telugu
+  summary: >-
+    Krishnamurti and Gwynn publish a descriptive grammar of the standard spoken-based language,
+    the register that the spoken-language movement had argued for.
+  actors: [Bhadriraju Krishnamurti, J. P. L. Gwynn]
+  tags: [scholarly]
+  sources: [krishnamurti-gwynn1985]
+  detail: corpus/04-grammar-and-lexicography/01-grammatical-tradition.md
+  status: unverified
+
+- id: telugu-university
+  kind: polity
+  year: 1985
+  title: Telugu University is founded
+  summary: >-
+    A state university dedicated to Telugu language, literature and arts is established in Hyderabad.
+    It is later named after Poṭṭi Śrīrāmulu.
+  tags: [scholarly]
+  sources: [mitchell2009]
+  status: unverified
+
+- id: cnr-jnanpith
+  kind: literature
+  year: 1988
+  title: C. Nārāyaṇa Reḍḍi wins the Jnanpith
+  summary: Awarded for Viśvambhara, a long poem on the human story.
+  actors: [C. Nārāyaṇa Reḍḍi]
+  tags: [scholarly]
+  sources: [jnanpith-laureates]
+  status: unverified
+
+- id: unicode-telugu
+  kind: script
+  year: 1991
+  title: Telugu is encoded in Unicode
+  summary: >-
+    The Telugu block, U+0C00 to U+0C7F, is part of the Unicode Standard from its first version.
+    Rendering conjuncts correctly on screens takes another decade of font and shaping-engine work.
+  tags: [scholarly]
+  sources: [unicode-telugu]
+  detail: corpus/01-script/01-script-evolution.md
+  status: unverified
+
+- id: krishnamurti-dravidian-languages
+  kind: scholarship
+  year: 2003
+  title: Krishnamurti's The Dravidian Languages
+  summary: >-
+    The Telugu linguist Bhadriraju Krishnamurti publishes the standard survey of the Dravidian family,
+    replacing Caldwell's after nearly 150 years.
+  actors: [Bhadriraju Krishnamurti]
+  tags: [scholarly]
+  sources: [krishnamurti2003]
+  detail: corpus/00-foundations/01-language-family.md
+  status: unverified
+
+- id: telugu-wikipedia
+  kind: scholarship
+  year: 2003
+  title: Telugu Wikipedia is launched
+  summary: >-
+    One of the earliest Indian-language Wikipedias, it becomes a major body of encyclopedic text in modern Telugu.
+  tags: [scholarly]
+  sources: [wikimedia-te]
+  status: unverified
+
+- id: classical-language
+  kind: polity
+  year: 2008
+  title: Telugu is declared a classical language
+  summary: >-
+    The Government of India adds Telugu, together with Kannada, to its list of classical languages,
+    on the grounds of antiquity and an independent literary tradition.
+  tags: [scholarly]
+  sources: [moc-classical2008]
+  detail: corpus/05-language-movements/02-linguistic-states.md
+  status: unverified
+
+- id: census-2011
+  kind: language
+  year: 2011
+  title: About 81 million first-language speakers
+  summary: >-
+    The 2011 census counts about 81 million people with Telugu as their mother tongue, the fourth-largest in India
+    after Hindi, Bengali and Marathi.
+  tags: [scholarly]
+  sources: [census2011-language]
+  status: unverified
+
+- id: ravuri-jnanpith
+  kind: literature
+  year: 2012
+  title: Rāvūri Bharadvāja wins the Jnanpith
+  summary: Awarded for his fiction, including the novel Pākuḍu Rāḷḷu, set in the Telugu film world.
+  actors: [Rāvūri Bharadvāja]
+  tags: [scholarly]
+  sources: [jnanpith-laureates]
+  status: unverified
+
+- id: telangana-formed
+  kind: polity
+  year: 2014
+  title: Telangana becomes a separate state
+  summary: >-
+    On 2 June the Telangana region separates from Andhra Pradesh, so there are now two Telugu-majority states.
+    The movement drew on claims of a distinct Telangana history and dialect, as well as economic grievance.
+  tags: [scholarly]
+  sources: [ap-reorganisation-act2014]
+  detail: corpus/05-language-movements/02-linguistic-states.md
+  status: unverified

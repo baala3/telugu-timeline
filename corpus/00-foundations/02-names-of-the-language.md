@@ -1,0 +1,41 @@
+# Telugu, Tenugu, Andhra: The Names of the Language
+
+> Three names with different histories that are often treated as one.
+> Up to [Foundations](README.md).
+
+## The three names
+
+- **Telugu (తెలుగు)** is the usual modern name of the language and the one used in this corpus.
+- **Tenugu (తెనుగు)** is an older and alternative form, found in classical poetry alongside *telugu*. Nannecōḍa's phrase *jānu tenugu*, "natural Telugu", uses it. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu)
+- **Āndhra (ఆంధ్ర)** is originally the name of a people, recorded in Sanskrit and Greek sources centuries before any Telugu text. It later became a name for the language and the region, as in *Āndhra Mahābhāratamu* and Andhra Pradesh.
+
+## Andhra before Telugu
+
+The early references below name a people.
+None of them says what language that people spoke.
+Reading them as early evidence of Telugu is a later identification, and the corpus records it as such.
+
+- **Aitareya Brāhmaṇa.** A late Vedic text names the Andhras among peoples beyond the Vedic heartland. ([Aitareya Brāhmaṇa](../../SOURCES.md#aitareya-brahmana)) `disputed` → [event](../../timeline/00-dravidian-roots.md#aitareya-andhras)
+- **Megasthenes, via Pliny.** The Andarae are described as a powerful people with many walled towns. ([Pliny, Natural History 6](../../SOURCES.md#pliny-nh)) → [event](../../timeline/01-prakrit-age.md#megasthenes-andarae)
+- **Aśoka.** Rock Edict XIII lists the Andhras among the peoples of the empire. ([Aśoka, Rock Edict XIII](../../SOURCES.md#ashoka-re13)) → [event](../../timeline/01-prakrit-age.md#ashoka-andhras)
+
+## Where "Telugu" comes from
+
+- **Several etymologies have been proposed, and none is established.** `disputed`
+  - *Variant (traditional):* From *trilinga*, "three liṅgas", the Śaiva shrines said to mark the borders of the Telugu land. Linguists generally treat this as a learned folk etymology made after the name already existed. ([Mitchell 2009](../../SOURCES.md#mitchell2009))
+  - *Variant (scholarly):* A native Dravidian origin for *tenugu/telugu* has been argued, but the proposals differ from each other. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003))
+
+## Why this matters
+
+When Telugu speakers organized politically in the twentieth century, the ancient "Andhra" references became evidence for the antiquity of the language and its people.
+Mitchell traces how the language, the region and the people were bound together into one identity during the Andhra movement. ([Mitchell 2009](../../SOURCES.md#mitchell2009))
+See [Linguistic states](../05-language-movements/02-linguistic-states.md).
+
+## Sources
+
+- [Aitareya Brāhmaṇa](../../SOURCES.md#aitareya-brahmana)
+- [Pliny, Natural History 6](../../SOURCES.md#pliny-nh)
+- [Aśoka, Rock Edict XIII](../../SOURCES.md#ashoka-re13)
+- [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)
+- [Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)
+- [Mitchell 2009](../../SOURCES.md#mitchell2009)

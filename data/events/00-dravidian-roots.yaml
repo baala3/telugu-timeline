@@ -1,0 +1,57 @@
+# Era: Dravidian Roots (before c. 300 BCE). Schema: see AGENTS.md, "Event schema".
+
+- id: proto-dravidian
+  kind: language
+  title: Proto-Dravidian, the reconstructed ancestor
+  summary: >-
+    Telugu descends from Proto-Dravidian, a language no one wrote down,
+    reconstructed by comparing Telugu, Tamil, Kannada, Malayalam, Gondi, Brahui and the other Dravidian languages.
+    It is unrelated to Sanskrit and the Indo-Aryan languages, despite centuries of heavy borrowing from them.
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        Dates proposed for the break-up of Proto-Dravidian vary widely, from the fourth to the second millennium BCE.
+        No date is settled, and the corpus does not pick one.
+      sources: [krishnamurti2003]
+  sources: [krishnamurti2003, caldwell1856]
+  detail: corpus/00-foundations/01-language-family.md
+  status: unverified
+
+- id: south-central-dravidian
+  kind: language
+  title: Telugu separates within South-Central Dravidian
+  summary: >-
+    Telugu belongs to the South-Central (South Dravidian II) subgroup with Gondi, Konda, Kui, Kuvi, Pengo and Manda.
+    It is the only literary language of that subgroup, and its closest relatives are tribal languages of central India.
+  tags: [scholarly]
+  sources: [krishnamurti2003]
+  detail: corpus/00-foundations/01-language-family.md
+  status: unverified
+
+- id: apical-displacement
+  kind: language
+  title: Apical displacement, a sound change Telugu shares with its subgroup
+  summary: >-
+    An apical consonant moved to the front of the word and the vowel after it was lost,
+    so Proto-Dravidian *iraṇṭu "two" corresponds to Telugu reṇḍu (రెండు).
+    Krishnamurti used this shared innovation to define the South-Central subgroup.
+  tags: [scholarly]
+  sources: [krishnamurti2003]
+  detail: corpus/00-foundations/01-language-family.md
+  status: unverified
+
+- id: aitareya-andhras
+  kind: language
+  title: The Aitareya Brāhmaṇa names the Andhras
+  summary: >-
+    A late Vedic text lists the Andhras among peoples living beyond the Aryan pale, the earliest known use of the name.
+    It names a people, not a language. Nothing shows what the Andhras of this passage spoke.
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        Traditional histories read the passage as the first mention of Telugu speakers.
+        The identification rests on the later use of "Andhra" for the language, not on anything in the text.
+      sources: [mitchell2009]
+  sources: [aitareya-brahmana]
+  detail: corpus/00-foundations/02-names-of-the-language.md
+  status: unverified
