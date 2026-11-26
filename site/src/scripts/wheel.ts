@@ -285,7 +285,14 @@ export function startWheel() {
     const link = (s: WheelSource) =>
       s.url ? ` <a class="s-url" href="${attr(s.url)}" target="_blank" rel="noopener">${esc(new URL(s.url).host.replace(/^www\./, ""))} ↗</a>` : "";
     // Every source the event relies on, its own and its variants', given in full in place.
-    const cited = [...new Map([...e.sources, ...e.variants.flatMap((v) => v.sources)].map((c) => [c.key + "|" + (c.loc ?? ""), c])).values()];
+    // One entry per source; when it is cited at several places, list them all.
+    const locs = new Map<string, string[]>();
+    for (const c of [...e.sources, ...e.variants.flatMap((v) => v.sources)]) {
+      const list = locs.get(c.key) ?? [];
+      for (const part of (c.loc ?? "").split(/;\s*/)) if (part && !list.includes(part)) list.push(part);
+      locs.set(c.key, list);
+    }
+    const cited: WheelCitation[] = [...locs].map(([key, l]) => ({ key, loc: l.length ? l.join("; ") : null }));
     const groups = SOURCE_GROUPS.map(([k, heading]) => {
       const list = cited.filter((c) => data.sources[c.key].kind === k);
       return list.length ? `<p class="s-group">${heading}</p><ul class="d-sources">${list.map((c) => {
