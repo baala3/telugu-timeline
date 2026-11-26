@@ -89,6 +89,7 @@ Every term must be used by some event.
 ## 6. Verifying an event
 
 Verification is the main open work on this corpus.
+It is split into batches of five events in [issues/](issues/README.md), with a [playbook](issues/verification-playbook.md) of the method and tools.
 
 1. Open each cited source and confirm the claim, the date and the names, including diacritics.
 2. Add a `loc` (page, section, entry or verse) to each citation you checked. The checker refuses a verified event with any citation lacking a `loc`, variants included.
