@@ -112,7 +112,6 @@
     The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru.
     The Śālaṅkāyanas and later the Eastern Cāḷukyas ruled from it.
 
-
 - key: jati-metre
   term: Jāti metres
   te: జాతులు
@@ -135,3 +134,40 @@
   note: >-
     A four-line verse form counted in feet of four morae, with short and long lines alternating.
     It came into Telugu and Kannada from Prakrit and Sanskrit, and became one of the commonest metres of Telugu poetry.
+
+- key: campu
+  term: Campū
+  te: చంపువు
+  note: >-
+    A long poem that mixes verse with passages of ornate prose.
+    Sanskrit had the form first; Nannaya's Mahābhārata made it the standard shape of Telugu kāvya.
+
+- key: adikavi
+  term: Ādikavi
+  te: ఆదికవి
+  note: >-
+    "The first poet".
+    Telugu tradition gives it to Nannaya, meaning the first poet whose literary work survives, not the first to write Telugu verse.
+
+- key: marga-desi
+  term: Mārga and dēśi
+  te: మార్గము, దేశి
+  note: >-
+    A pair of words for two kinds of art.
+    Mārga, "the high road", is the classical, Sanskrit-based manner; dēśi, "of the region", is the local one, with native metres and words.
+    Telugu poets of the twelfth century used the pair to set their own poetry apart from the Sanskritic style.
+
+- key: janu-tenugu
+  term: Jānu tenugu
+  te: జానుఁ దెనుఁగు
+  note: >-
+    A phrase used by Nannecōḍa and Pālkuriki Sōmanātha for the Telugu they meant to write.
+    It is usually explained as Telugu that is plain and clear to everyone.
+    Scholars disagree on whether it also means Telugu free of Sanskrit words.
+
+- key: mahamandalesvara
+  term: Mahāmaṇḍalēśvara
+  te: మహామండలేశ్వరుడు
+  note: >-
+    "Great lord of a province", the title of a powerful subordinate ruler under an overlord such as the Cāḷukyas of Kalyāṇa.
+    Such lords kept armies and made grants, and several, like the Kākatīyas, later became kings in their own right.

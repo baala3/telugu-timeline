@@ -13,6 +13,9 @@
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="amuktamalyada"></a>**Āmuktamālyada**: Kṛṣṇadevarāya, *Āmuktamālyada* (ఆముక్తమాల్యద).
   Cited by: [amuktamalyada](timeline/05-prabandha-age.md#amuktamalyada).
+- <a id="vavilla1928-aranya"></a>**Āraṇyaparvamu, ed. Vavilla 1928**: Nannaya and Errāpragaḍa, *Śrīmadāndhra Mahābhāratamu, Āraṇyaparvamu* (ఆరణ్యపర్వము). Vavilla Ramaswamy Sastrulu & Sons, Madras, 1928. <https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%82-%E0%B0%86%E0%B0%B0%E0%B0%A3%E0%B1%8D%E0%B0%AF%E0%B0%82>
+  Marks the verse at which Nannaya's text ends and Errāpragaḍa's begins.
+  Cited by: [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu).
 - <a id="ashoka-re13"></a>**Aśoka, Rock Edict XIII**: Aśoka, *Rock Edict XIII*.
   Lists the Andhras among peoples within the emperor's dominions.
   Cited by: [ashoka-andhras](timeline/01-prakrit-age.md#ashoka-andhras).
@@ -48,13 +51,17 @@
   Cited by: [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam).
 - <a id="keith1920"></a>**Keith 1920**: Arthur Berriedale Keith (translator), *Rigveda Brahmanas: The Aitareya and Kauṣītaki Brāhmaṇas of the Rigveda*. Harvard Oriental Series 25, Harvard University Press, 1920. <https://archive.org/details/rigvedabrahmana00keitgoog>
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
+- <a id="mrutyunjayarao1994"></a>**Kumārasambhavamu, ed. Mrutyunjaya Rao 1994**: Nannecōḍa; commentary by Jonnalagadda Mrutyunjaya Rao, *Kumārasambhavamu, part 1* (కుమారసంభవము). Telugu Viswavidyalayamu (Telugu University), Hyderabad, 1994. <https://archive.org/details/in.ernet.dli.2015.395051>
+  The text with a word-by-word commentary; the preface (pp. i–iv) reviews the dates proposed for Nannecōḍa.
+  Cited by: [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu).
 - <a id="lakshmanarao1920"></a>**Lakshmana Rao 1920**: K. V. Lakshmana Rao, *A Note on the Bezwada Pillar Inscription of Yuddhamalla*. Epigraphia Indica 15, pp. 366–367, 1920. <https://archive.org/details/mpl.411.754.epi.15.2928>
   Cited by: [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada).
 - <a id="lakshmanarao1928"></a>**Lakshmana Rao 1928**: K. V. Lakshmana Rao, *The Addanki Stone Inscription of Pandaranga*. Epigraphia Indica 19, pp. 271–275, 1928. <https://archive.org/details/mpl.411.754.epi.19.1049>
   The archive.org scan lacks pp. 272–273; the text, translation and pp. 271, 274–275 are present.
   Cited by: [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription).
-- <a id="nannaya-bharatamu"></a>**Nannaya, Bhāratamu**: Nannaya, *Āndhra Mahābhāratamu (Ādi, Sabhā and part of Araṇya parvas)* (ఆంధ్ర మహాభారతము).
-  Cited by: [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu).
+- <a id="nannaya-bharatamu"></a>**Nannaya, Bhāratamu**: Nannaya; edited by the Telugu Department, Osmania University, *Śrīmadāndhra Mahābhāratamu: Ādi and Sabhā parvas (critical edition)* (శ్రీమదాంధ్ర మహాభారతము). Telugu Department, Osmania University, Hyderabad, 1968. <https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%82-%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%B5%E0%B0%AF%E0%B0%82>
+  The critical edition, read on Telugu Wikisource. Verses are cited as parva.canto.verse. Its English preface and Telugu introduction discuss Nannaya, his patron and the later tradition.
+  Cited by: [rajaraja-narendra](timeline/03-kavitraya-age.md#rajaraja-narendra), [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu).
 - <a id="nilakanta-venkataramayya1947"></a>**Nilakanta Sastri & Venkataramayya 1947**: K. A. Nilakanta Sastri and M. Venkataramayya, *Telugu Chola Records from Anantapur and Cuddapah*. Epigraphia Indica 27, pp. 220–252, 1947. <https://archive.org/details/in.ernet.dli.2015.56527>
   Edits twelve Telugu inscriptions of the Cōḷas of Rēnāḍu, the Kalamalla and Erragudipadu records among them, and discusses their dates.
   Cited by: [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [renati-chola-records](timeline/02-inscriptional-age.md#renati-chola-records).
@@ -78,8 +85,8 @@
 
 - <a id="arudra-samagra"></a>**Arudra, Samagra Āndhra Sāhityam**: Arudra, *Samagra Āndhra Sāhityam* (సమగ్ర ఆంధ్ర సాహిత్యం).
   Multi-volume history of Telugu literature, the fullest survey in Telugu.
-  Cited by: [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu), [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu), [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [molla-ramayanamu](timeline/05-prabandha-age.md#molla-ramayanamu), [bhadrachala-ramadasu](timeline/06-southern-courts.md#bhadrachala-ramadasu), [rajasekhara-charitramu](timeline/07-print-age.md#rajasekhara-charitramu).
-  Further reading for: [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam).
+  Cited by: [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu), [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [molla-ramayanamu](timeline/05-prabandha-age.md#molla-ramayanamu), [bhadrachala-ramadasu](timeline/06-southern-courts.md#bhadrachala-ramadasu), [rajasekhara-charitramu](timeline/07-print-age.md#rajasekhara-charitramu).
+  Further reading for: [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam), [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu).
 - <a id="burnell1878"></a>**Burnell 1878**: A. C. Burnell, *Elements of South-Indian Palaeography, from the Fourth to the Seventeenth Century A.D.*. Trübner, London, 2nd edition, 1878. <https://archive.org/details/cu31924022927507>
   A survey of the scripts of South India from the fourth century; its first section treats the Telugu-Canarese alphabets.
   Cited by: [telugu-kannada-script](timeline/02-inscriptional-age.md#telugu-kannada-script).
@@ -93,8 +100,8 @@
   Cited by: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [krishnamurti-gwynn-grammar](timeline/09-modern-age.md#krishnamurti-gwynn-grammar).
 - <a id="krishnamurti2003"></a>**Krishnamurti 2003**: Bhadriraju Krishnamurti, *The Dravidian Languages*. Cambridge University Press, 2003.
   The standard comparative reference. Covers subgrouping, Proto-Dravidian reconstruction and the early attestation of Telugu.
-  Cited by: [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani), [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
-  Further reading for: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [renati-chola-records](timeline/02-inscriptional-age.md#renati-chola-records), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription).
+  Cited by: [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
+  Further reading for: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [renati-chola-records](timeline/02-inscriptional-age.md#renati-chola-records), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani).
 - <a id="mccrindle1877"></a>**McCrindle 1877**: J. W. McCrindle, *Ancient India as Described by Megasthenês and Arrian*. Trübner, London, 1877. <https://archive.org/details/ancientindiaasd02mccrgoog>
   Translates the fragments of Megasthenes collected by Schwanbeck, with notes.
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
@@ -103,8 +110,8 @@
   Further reading for: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="narayanarao-shulman2002"></a>**Narayana Rao & Shulman 2002**: Velcheru Narayana Rao and David Shulman, *Classical Telugu Poetry: An Anthology*. University of California Press, 2002.
   Translations with a long historical introduction covering Nannaya to the nineteenth century.
-  Cited by: [rajaraja-narendra](timeline/03-kavitraya-age.md#rajaraja-narendra), [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu), [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha), [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu), [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu), [vijayanagara-founded](timeline/03-kavitraya-age.md#vijayanagara-founded), [errana-completes-bharatamu](timeline/03-kavitraya-age.md#errana-completes-bharatamu), [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet), [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign), [manucharitramu](timeline/05-prabandha-age.md#manucharitramu), [ashtadiggajas](timeline/05-prabandha-age.md#ashtadiggajas), [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [kalapurnodayamu](timeline/05-prabandha-age.md#kalapurnodayamu), [yayati-charitramu](timeline/05-prabandha-age.md#yayati-charitramu), [talikota](timeline/05-prabandha-age.md#talikota), [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [viveka-vardhini](timeline/07-print-age.md#viveka-vardhini).
-  Further reading for: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati), [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada), [kurkyala-inscription](timeline/02-inscriptional-age.md#kurkyala-inscription), [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam).
+  Cited by: [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha), [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu), [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu), [vijayanagara-founded](timeline/03-kavitraya-age.md#vijayanagara-founded), [errana-completes-bharatamu](timeline/03-kavitraya-age.md#errana-completes-bharatamu), [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet), [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign), [manucharitramu](timeline/05-prabandha-age.md#manucharitramu), [ashtadiggajas](timeline/05-prabandha-age.md#ashtadiggajas), [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [kalapurnodayamu](timeline/05-prabandha-age.md#kalapurnodayamu), [yayati-charitramu](timeline/05-prabandha-age.md#yayati-charitramu), [talikota](timeline/05-prabandha-age.md#talikota), [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [viveka-vardhini](timeline/07-print-age.md#viveka-vardhini).
+  Further reading for: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati), [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada), [kurkyala-inscription](timeline/02-inscriptional-age.md#kurkyala-inscription), [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam), [rajaraja-narendra](timeline/03-kavitraya-age.md#rajaraja-narendra), [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu).
 - <a id="narayanarao-shulman2005"></a>**Narayana Rao & Shulman 2005**: Velcheru Narayana Rao and David Shulman, *God on the Hill: Temple Poems from Tirupati*. Oxford University Press, 2005.
   Annamayya's songs in translation, with an account of the Tallapaka copper plates.
   Cited by: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas), [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
@@ -112,6 +119,9 @@
   Cited by: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam), [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
 - <a id="narayanarao2007"></a>**Narayana Rao 2007**: Velcheru Narayana Rao (translator), *Girls for Sale: Kanyasulkam, a Play from Colonial India*. Indiana University Press, 2007.
   Cited by: [kanyasulkam](timeline/07-print-age.md#kanyasulkam).
+- <a id="parabrahmasastry1975"></a>**Parabrahma Sastry 1975**: P. V. Parabrahma Sastry, *The Kakatiyas and their Times*. PhD thesis, Karnatak University, 1975. <https://archive.org/details/the-kakatiyas-and-their-times>
+  A political history of the Kākatīyas built on their inscriptions, including the Anumakoṇḍa inscription of 1163.
+  Cited by: [kakatiya-rise](timeline/03-kavitraya-age.md#kakatiya-rise).
 - <a id="ramanujan-et-al1994"></a>**Ramanujan et al. 1994**: A. K. Ramanujan, Velcheru Narayana Rao and David Shulman, *When God Is a Customer: Telugu Courtesan Songs by Kṣetrayya and Others*. University of California Press, 1994.
   Cited by: [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams).
 - <a id="reddy2010"></a>**Reddy 2010**: Srinivas Reddy (translator), *Giver of the Worn Garland: Krishnadevaraya's Amuktamalyada*. Penguin, 2010.
@@ -121,12 +131,15 @@
 - <a id="schmitthenner2001"></a>**Schmitthenner 2001**: Peter L. Schmitthenner, *Telugu Resurgence: C. P. Brown and Cultural Consolidation in Nineteenth-Century South India*. Manohar, 2001.
   Cited by: [vemana](timeline/06-southern-courts.md#vemana), [schultze-bible](timeline/06-southern-courts.md#schultze-bible), [brown-vemana](timeline/07-print-age.md#brown-vemana), [brown-dictionary](timeline/07-print-age.md#brown-dictionary).
 - <a id="talbot2001"></a>**Talbot 2001**: Cynthia Talbot, *Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra*. Oxford University Press, 2001.
-  Cited by: [kakatiya-rise](timeline/03-kavitraya-age.md#kakatiya-rise), [kakatiya-fall](timeline/03-kavitraya-age.md#kakatiya-fall), [reddi-kingdom](timeline/03-kavitraya-age.md#reddi-kingdom), [golconda-falls](timeline/06-southern-courts.md#golconda-falls).
-  Further reading for: [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi).
+  Cited by: [kakatiya-fall](timeline/03-kavitraya-age.md#kakatiya-fall), [reddi-kingdom](timeline/03-kavitraya-age.md#reddi-kingdom), [golconda-falls](timeline/06-southern-courts.md#golconda-falls).
+  Further reading for: [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [kakatiya-rise](timeline/03-kavitraya-age.md#kakatiya-rise).
 - <a id="trautmann2006"></a>**Trautmann 2006**: Thomas R. Trautmann, *Languages and Nations: The Dravidian Proof in Colonial Madras*. University of California Press, 2006.
   Cited by: [ellis-dravidian-proof](timeline/07-print-age.md#ellis-dravidian-proof), [caldwell-comparative-grammar](timeline/07-print-age.md#caldwell-comparative-grammar).
+- <a id="veeresalingam-akc"></a>**Veeresalingam, Āndhra Kavula Caritramu**: Kandukuri Veeresalingam, *Āndhra Kavula Caritramu, part 1 (Pūrvāndhra kavulu)* (ఆంధ్ర కవుల చరిత్రము). Hitakarini Samajam, Rajahmundry (reprint; Wikisource dates it 1949). <https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%B5%E0%B1%81%E0%B0%B2_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/%E0%B0%A8%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AF%E0%B0%AD%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%81>
+  The first history of Telugu poets. Its chapter on Nannaya argues at length that the Āndhra Śabdacintāmaṇi is not his.
+  Cited by: [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani).
 - <a id="venkataramanayya1950"></a>**Venkataramanayya 1950**: N. Venkataramanayya, *The Eastern Calukyas of Vengi*. Vedam Venkataraya Sastry & Bros., Madras, 1950. <https://archive.org/details/venkataramanayya-n.-the-eastern-calukyas-of-vengi>
-  Cited by: [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada).
+  Cited by: [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada), [rajaraja-narendra](timeline/03-kavitraya-age.md#rajaraja-narendra), [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu).
 
 ## Official records and registries
 
@@ -173,6 +186,8 @@
   Cited by: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati).
 - <a id="wp-indica"></a>**Wikipedia: Indica (Megasthenes)**: *Indica (Megasthenes)*. Wikipedia, revision of 23 November 2026. <https://en.wikipedia.org/w/index.php?title=Indica_(Megasthenes)&oldid=1387341363>
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
+- <a id="wp-kakatiya-dynasty"></a>**Wikipedia: Kakatiya dynasty**: *Kakatiya dynasty*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Kakatiya_dynasty&oldid=1387700955>
+  Cited by: [kakatiya-rise](timeline/03-kavitraya-age.md#kakatiya-rise).
 - <a id="wp-telugu-chodas"></a>**Wikipedia: List of Telugu chodas**: *List of Telugu chodas*. Wikipedia, revision of 23 November 2026. <https://en.wikipedia.org/w/index.php?title=List_of_Telugu_chodas&oldid=1387261972>
   Cited by: [renati-chola-records](timeline/02-inscriptional-age.md#renati-chola-records).
 - <a id="wp-major-rock-edicts"></a>**Wikipedia: Major Rock Edicts**: *Major Rock Edicts*. Wikipedia, revision of 8 November 2026. <https://en.wikipedia.org/w/index.php?title=Major_Rock_Edicts&oldid=1384540493>
@@ -183,6 +198,10 @@
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
 - <a id="wp-nagarjunakonda"></a>**Wikipedia: Nagarjunakonda**: *Nagarjunakonda*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Nagarjunakonda&oldid=1387727265>
   Cited by: [shift-to-sanskrit](timeline/01-prakrit-age.md#shift-to-sanskrit).
+- <a id="wp-nannayya"></a>**Wikipedia: Nannayya**: *Nannayya*. Wikipedia, revision of 13 September 2026. <https://en.wikipedia.org/w/index.php?title=Nannayya&oldid=1374616702>
+  Cited by: [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani).
+- <a id="wp-nanne-choda"></a>**Wikipedia: Nanne Choda**: *Nanne Choda*. Wikipedia, revision of 13 October 2026. <https://en.wikipedia.org/w/index.php?title=Nanne_Choda&oldid=1380039277>
+  Cited by: [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu).
 - <a id="wp-old-telugu"></a>**Wikipedia: Old Telugu**: *Old Telugu*. Wikipedia, revision of 2 September 2026. <https://en.wikipedia.org/w/index.php?title=Old_Telugu&oldid=1372869916>
   Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription).
 - <a id="wp-salankayana"></a>**Wikipedia: Salankayana dynasty**: *Salankayana dynasty*. Wikipedia, revision of 6 May 2026. <https://en.wikipedia.org/w/index.php?title=Salankayana_dynasty&oldid=1352899757>

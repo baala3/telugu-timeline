@@ -6,7 +6,7 @@
 > Each era has its own file in [`timeline/`](timeline/), and each event links to the file that treats it in depth.
 > Back to the [README](README.md) · see [AGENTS.md](AGENTS.md) for how to read the tags · machine-readable in [`data/events.jsonl`](data/events.jsonl).
 
-**84 events** across 10 eras · 20 verified against their sources, 64 not yet verified.
+**84 events** across 10 eras · 25 verified against their sources, 59 not yet verified.
 
 ## Eras
 

@@ -4,15 +4,39 @@
   kind: polity
   year: 1022
   end: 1061
-  title: Rājarāja Narēndra rules from Rājamahēndravaram
+  title: Rājarāja Narēndra rules Vēṅgi from Rājamahēndravaram
+  te: రాజరాజ నరేంద్రుడు
   summary: >-
-    The Eastern Cāḷukya king whose court at Rajahmundry commissions the Telugu Mahābhārata.
-    The reign dates are the conventional ones.
-  actors: [Rājarāja Narēndra]
+    Rājarāja, the eldest son of the Eastern Cāḷukya king Vimalāditya, came to the throne of Vēṅgi about 1019.
+    The succession was disputed, and only after his maternal uncle, the Cōḷa emperor Rājēndra, had sent armies north was he crowned, on 16 August 1022.
+    Rājēndra gave him his daughter Ammaṅgai in marriage.
+
+    His reign of some forty years was, in N. Venkataramanayya's words, "continuously beset with troubles", mostly from his half-brother Vijayāditya.
+    He lost the kingdom more than once, and Vēṅgi became a battlefield between the Cōḷas and the Cāḷukyas of Kalyāṇa.
+    It ended with his death in 1061–62, after which Vijayāditya seized the throne.
+
+    Nannaya's Mahābhārata pictures him holding court at Rājamahēndrapuram, "the jewel" of the Vēṅgi country, among grammarians, Purāṇa scholars, poets and logicians.
+    A tradition recorded in the fourteenth century credits him with founding the city.
+    It was there that he asked Nannaya to tell the Mahābhārata in Telugu, which Venkataramanayya counts as the "greatest service which Rājarāja rendered to his people".
+  actors: [Rājarāja Narēndra, Rājēndra Cōḷa I, Vijayāditya VII, Nannaya]
   tags: [scholarly]
-  sources: [narayanarao-shulman2002]
+  variants:
+    - claim: The editors of the 1968 critical edition of Nannaya give his reign as 1022 to 1063.
+      sources: [{ key: nannaya-bharatamu, loc: "English preface, p. 2" }]
+  sources:
+    - { key: venkataramanayya1950, loc: "pp. 163, 218–219, 226, 238–240" }
+    - { key: nannaya-bharatamu, loc: "Ādi 1.1.2–9" }
+  reading: [narayanarao-shulman2002]
+  region: Vēṅgi, the Godavari-Krishna delta; his court at Rājamahēndravaram (Rajahmundry)
+  terms: [vengi]
+  image:
+    file: Rajaraja Narendrudu statue.jpg
+    caption: A modern relief of Rājarāja Narēndra at Rajahmundry railway station.
+    credit: Pavan santhosh.s
+    license: CC BY-SA 3.0
   detail: corpus/03-literature/01-kavitrayam.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: nannaya-bharatamu
   kind: literature
@@ -21,18 +45,43 @@
   title: Nannaya begins the Telugu Mahābhārata
   te: నన్నయ ఆంధ్ర మహాభారతము
   summary: >-
-    Nannaya Bhaṭṭāraka, court poet of Rājarāja Narēndra, renders the Ādi and Sabhā parvas and part of the Araṇya parva.
-    He fixes the mixed campū style of verse and prose, and tradition calls him ādikavi, the first poet.
-  actors: [Nannaya, Rājarāja Narēndra]
-  tags: [traditional, scholarly]
+    Nannaya's Mahābhārata opens with its own commission.
+    Rājarāja Narēndra tells his family brahmin, a scholar of grammar "skilled in poetry in both languages", that of all he has heard his heart is set on the Mahābhārata,
+    since his own line descends from the Moon through Puru, Bharata, Kuru and Pāṇḍu.
+    He asks Nannaya to compose it "in Telugu", so that the meaning Vyāsa set down becomes clear.
+
+    Nannaya names a helper, his classmate Nārāyaṇabhaṭṭu.
+    N. Venkataramanayya identifies him as a minister of Sōmēśvara I of Kalyāṇa who represented his master at Rājarāja's court, and notes that Rājarāja granted him the village of Nandamapūṇḍi in 1051–52 as a reward for his labours.
+    That grant is why the work is placed about 1050.
+
+    Nannaya rendered the Ādi and Sabhā parvas and stopped partway through the Araṇya parva.
+    His last verse, a description of autumn nights, is the 142nd of its fourth canto; Errāpragaḍa took up the text from the next verse three centuries later.
+    His mixture of verse and prose, the campū, "set the norm for epic poetry in Telugu".
+
+    The editors of the 1968 critical edition call him "the first poet of Telugu", and tradition gives him the title ādikavi.
+    He is the first poet whose literary work survives, not the first to write Telugu verse.
+  actors: [Nannaya, Rājarāja Narēndra, Nārāyaṇabhaṭṭu]
+  tags: [scholarly, traditional]
   variants:
     - claim: >-
-        The ādikavi title is traditional. Earlier inscriptional verse and possibly lost Jain works
-        show Telugu poetry before Nannaya, though his is the first surviving literary work.
-      sources: [narayanarao-shulman2002]
-  sources: [nannaya-bharatamu, narayanarao-shulman2002]
+        Telugu verse already appears in inscriptions of the ninth century, though no literary work of value survives from the two centuries before Nannaya.
+      sources: [{ key: venkataramanayya1950, loc: "pp. 292–293" }]
+    - claim: >-
+        His language is so developed that Telugu literature beyond royal records must have existed before him and been lost.
+      sources: [{ key: wp-nannayya, loc: "lead" }]
+    - claim: V. S. Sukthankar dated Nannaya's Mahābhārata to about 1025.
+      sources: [{ key: nannaya-bharatamu, loc: "English preface, p. 55" }, { key: wp-nannayya, loc: "lead" }]
+  sources:
+    - { key: nannaya-bharatamu, loc: "Ādi 1.1.9–26; English preface, pp. 2–3, 42" }
+    - { key: vavilla1928-aranya, loc: "Araṇya 4.142–143" }
+    - { key: venkataramanayya1950, loc: "pp. 237, 239–240, 294; pp. 292–293" }
+    - { key: wp-nannayya, loc: "lead; Andhra Mahabharatam" }
+  reading: [narayanarao-shulman2002]
+  region: Rājamahēndravaram, in the Vēṅgi country
+  terms: [campu, adikavi]
   detail: corpus/03-literature/01-kavitrayam.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: andhra-shabdachintamani
   kind: scholarship
@@ -41,49 +90,127 @@
   title: Āndhra Śabdacintāmaṇi, a grammar of Telugu in Sanskrit
   te: ఆంధ్ర శబ్దచింతామణి
   summary: >-
-    The first grammar of Telugu, written in Sanskrit verse, is traditionally attributed to Nannaya.
-    It treats Telugu through the categories of Sanskrit grammar.
+    The Āndhra Śabdacintāmaṇi is a grammar of Telugu written in Sanskrit, in eighty-two verses in the āryā metre, and is often simply called the Nannayabhaṭṭīyamu.
+    Tradition makes it Nannaya's work, and it carried that authority for centuries:
+    Bālasarasvati wrote a Telugu gloss on it, Appakavi made it the frame of his Appakavīyamu in 1656, and Ahōbala commented on it in Sanskrit at the end of the seventeenth century.
+    One of its verses says that the wise, who love "their country, their language and their mode of dress", delight in poems in the local tongue.
+
+    The book's own history is a legend.
+    Appakavi tells that the poet Bhīmana, out of jealousy, threw it into the Godavari, and that Rājarāja's son Sāraṅgadhara, who had learnt it by heart as a boy, handed it to Bālasarasvati centuries later near Mataṅga hill.
+
+    Kandukuri Veeresalingam took the legend apart.
+    No one mentions the grammar for centuries after Nannaya; Kētana, in the thirteenth century, says that no one had yet given Telugu a grammar;
+    some of its rules contradict Nannaya's own usage; one rule names Atharvaṇa, a later grammarian; and no inscription knows a son of Rājarāja called Sāraṅgadhara.
+    He concluded that Bālasarasvati wrote it himself, around 1605, and put Nannaya's name on it to give it weight.
+    The year 1050 here is the traditional date, not a finding.
+  actors: [Nannaya, Bālasarasvati, Appakavi]
   tags: [traditional, disputed]
   variants:
-    - claim: Tradition attributes it to Nannaya himself.
-      sources: [arudra-samagra]
-    - claim: Many scholars place it centuries later and reject the attribution.
-      sources: [krishnamurti2003]
-  sources: [arudra-samagra, krishnamurti2003]
+    - claim: >-
+        It is Nannaya's grammar. The editors of the 1968 critical edition still cite it as "ascribed to Nannaya".
+      sources:
+        - { key: nannaya-bharatamu, loc: "English preface, pp. 5, 42–43" }
+    - claim: >-
+        Bālasarasvati composed it around 1605 and attributed it to Nannaya.
+      sources:
+        - { key: veeresalingam-akc, loc: "Nannayabhaṭṭu, pp. 45–51" }
+        - { key: wp-nannayya, loc: "Grammar" }
+  sources:
+    - { key: veeresalingam-akc, loc: "Nannayabhaṭṭu, pp. 45–51" }
+    - { key: nannaya-bharatamu, loc: "English preface, pp. 5, 42–43" }
+    - { key: wp-nannayya, loc: "Grammar" }
+  reading: [arudra-samagra, krishnamurti2003]
+  region: Tradition places it at Nannaya's Rājamahēndravaram
   detail: corpus/04-grammar-and-lexicography/01-grammatical-tradition.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: nannechoda-kumarasambhavamu
   kind: literature
-  year: 1150
+  year: 1125
   approx: true
   title: Nannecōḍa's Kumārasambhavamu and "jānu tenugu"
+  te: కుమారసంభవము
   summary: >-
-    A Telugu Kumārasambhavamu by the prince-poet Nannecōḍa praises jānu tenugu, a natural Telugu close to speech,
-    and uses native metres prominently.
-  actors: [Nannecōḍa]
+    Nannecōḍa's Kumārasambhavamu is a long Śaiva poem on the birth of Kumāra, dedicated to his guru, Jaṅgama Mallikārjuna.
+    The poet calls himself a prince of the line of Karikāla Cōḷa, son of Cōḍaballi, lord of Pākanāḍu, and takes the title Ṭeṅkaṇāditya.
+
+    Early in the poem he says how he will write: with feelings set out "simply, in jānu tenugu" (సరళముగాఁగ భావములు జానుఁ దెనుంగున).
+    The phrase has no settled meaning.
+    His modern commentator reads it as Telugu that everyone understands clearly, and says it is not pure Telugu (acca tenugu);
+    the editors of the 1968 Mahābhārata note that critics have taken it to mean exactly that, Telugu without Sanskrit words.
+
+    Another verse looks back: once mārga poetry shone in the world, then "the Cāḷukya king and many others" created dēśi poetry and set it in Telugu in the Andhra country.
+    The commentator takes the king to be Rājarāja Narēndra; N. Venkataramanayya argues for an earlier Cāḷukya, since Telugu verse is already found in ninth-century inscriptions.
+
+    His date is the most argued point about him.
+    Manavalli Ramakrishna Kavi, who first published the poem, put him about 940, before Nannaya, which would make him the first poet.
+    Later scholars placed him anywhere from the eleventh century to the early fourteenth.
+    The 1994 edition connects his father and guru with inscriptions of 1115 and about 1250 and dates him about 1125–30, which is the year used here.
+  actors: [Nannecōḍa, Jaṅgama Mallikārjuna]
   tags: [disputed]
   variants:
-    - claim: Some scholars have placed Nannecōḍa before Nannaya, which would unseat Nannaya as the first poet.
-      sources: [arudra-samagra]
-    - claim: Most date him to the twelfth century.
-      sources: [narayanarao-shulman2002]
-  sources: [narayanarao-shulman2002, arudra-samagra]
+    - claim: About 940, before Nannaya, so that Nannecōḍa and not Nannaya is the first Telugu poet (Manavalli Ramakrishna Kavi).
+      sources: [{ key: mrutyunjayarao1994, loc: "Preface, p. i" }]
+    - claim: Between 925 and 940 (Chilukuri Veerabhadra Rao).
+      sources: [{ key: wp-nanne-choda, loc: "Dating" }]
+    - claim: 1028–1078 (Chaganti Seshayya).
+      sources: [{ key: mrutyunjayarao1994, loc: "Preface, p. i" }]
+    - claim: About 1120 (Veturi Prabhakara Sastry), or 1150–78 (Kandukuri Veeresalingam).
+      sources: [{ key: mrutyunjayarao1994, loc: "Preface, p. i" }]
+    - claim: The last quarter of the thirteenth century or the first of the fourteenth (Sripada Lakshmipati Sastri).
+      sources: [{ key: mrutyunjayarao1994, loc: "Preface, p. i" }]
+  sources:
+    - { key: mrutyunjayarao1994, loc: "Preface, p. i; pp. ii–iv; 1.23, pp. 26–27; 1.35, p. 36" }
+    - { key: nannaya-bharatamu, loc: "English preface, p. 8" }
+    - { key: venkataramanayya1950, loc: "p. 292" }
+    - { key: wp-nanne-choda, loc: "Dating; Works" }
+  reading: [narayanarao-shulman2002, arudra-samagra]
+  region: Pākanāḍu, the country his father ruled
+  terms: [marga-desi, janu-tenugu]
   detail: corpus/03-literature/01-kavitrayam.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: kakatiya-rise
   kind: polity
   year: 1163
-  approx: true
-  title: The Kākatīyas become independent at Orugallu
+  title: Rudradēva proclaims Kākatīya rule at Anumakoṇḍa
+  te: కాకతీయులు
   summary: >-
-    The Kākatīya rulers of Orugallu (Warangal) emerge as an independent power.
-    Their state unites most of the Telugu-speaking country for the first time.
-  actors: [Rudradēva, Gaṇapatidēva, Rudramadēvi, Pratāparudra]
+    The Kākatīyas began as military chiefs of the Rāṣṭrakūṭas, first mentioned in a grant of about 956, and then served the Cāḷukyas of Kalyāṇa.
+    Their last known record as subordinates is Prōla II's inscription at Sanigaram, of 1149.
+
+    The inscription that marks their independence stands in the Thousand Pillar temple at Anumakoṇḍa (Hanamkonda).
+    It records that Kākati Rudradēva installed the gods Rudrēśvara, Vāsudēva and Sūryadēva on a date that P. V. Parabrahma Sastry works out as Saturday, 19 January 1163.
+    Rudra still calls himself mahāmaṇḍalēśvara, a subordinate's title, but the record, in Sanskrit verse, lists his and his father's victories to justify what Parabrahma Sastry calls "the commencement of Rudra's sovereign rule".
+    J. F. Fleet's edition of it in the Indian Antiquary began the modern study of the dynasty.
+
+    In 1163 their seat was Anumakoṇḍa.
+    Rudradēva laid the foundations of a new capital at Orugallu (Warangal) late in his reign, and his nephew Gaṇapatidēva moved the court there.
+    From Orugallu the Kākatīyas ruled the Telugu country until 1323, and under Gaṇapati restored its political unity "in a large measure".
+  actors: [Rudradēva, Prōla II, Gaṇapatidēva]
   tags: [scholarly]
-  sources: [talbot2001]
-  status: unverified
+  variants:
+    - claim: >-
+        Rudra was already acting as an independent ruler before 1163; his earliest record dates from 1158,
+        and Parabrahma Sastry dates his reign from about 1158, against D. C. Sircar's 1163.
+      sources:
+        - { key: parabrahmasastry1975, loc: "pp. 4, 53–54" }
+        - { key: wp-kakatiya-dynasty, loc: "Prataparudra I" }
+  sources:
+    - { key: parabrahmasastry1975, loc: "pp. 4, 53–54; pp. 2–3, 108–109, 160" }
+    - { key: wp-kakatiya-dynasty, loc: "lead; Prataparudra I" }
+  reading: [talbot2001]
+  region: Anumakoṇḍa (Hanamkonda), in today's Telangana
+  terms: [mahamandalesvara]
+  image:
+    file: 12th century Thousand Pillar temple, Hanumkonda, Telangana, India - 3.jpg
+    caption: The Thousand Pillar temple at Hanamkonda, where Rudradēva's inscription of 1163 records the installation of its three gods.
+    credit: Ms Sarah Welch
+    license: CC0
+  status: verified
+  verified_on: 2026-11-26
 
 - id: palkuriki-somanatha
   kind: literature

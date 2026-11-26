@@ -1,7 +1,8 @@
 ---
 id: 003
 title: "Verify events 21-25: Rājarāja Narēndra to the Kākatīyas"
-status: open
+status: done
+done_in: "Events 21-25 verified against Venkataramanayya 1950, the 1968 Osmania critical edition of Nannaya and the 1928 Araṇya parva, Veeresalingam's Āndhra Kavula Caritramu, the 1994 Kumārasambhavamu and Parabrahma Sastry 1975; the Kākatīya event moved from Orugallu to Anumakoṇḍa"
 depends_on: []
 ---
 
@@ -40,11 +41,11 @@ Confirm each one in the source before relying on it.
 
 ## Done when
 
-- [ ] Each of the 5 events is `status: verified` with `verified_on`, and every citation, variants included, has a `loc` from a source you actually opened.
-- [ ] Claims that could not be confirmed are removed or moved into variants with the source that makes them, and the commit body says which.
-- [ ] Each event has a summary of a few short paragraphs, a `region`, the `terms` a newcomer needs (new ones added to `data/glossary.yaml`), and an `image` where Commons has a fitting file with a clear licence.
-- [ ] The corpus bullets that make the same claims agree with the events.
-- [ ] New sources in `data/sources.yaml` have an open `url`, and Wikipedia sources are pinned to an `oldid`.
-- [ ] `npm run verify` passes.
-- [ ] Each event panel has been looked at in the browser at desktop and phone widths, and looks right.
-- [ ] One commit, subject `Verify events 21-25: Rājarāja Narēndra to the Kākatīyas`, with this file set to `status: done` in it, pushed to `origin main`.
+- [x] Each of the 5 events is `status: verified` with `verified_on`, and every citation, variants included, has a `loc` from a source you actually opened.
+- [x] Claims that could not be confirmed are removed or moved into variants with the source that makes them, and the commit body says which.
+- [x] Each event has a summary of a few short paragraphs, a `region`, the `terms` a newcomer needs (new ones added to `data/glossary.yaml`), and an `image` where Commons has a fitting file with a clear licence.
+- [x] The corpus bullets that make the same claims agree with the events.
+- [x] New sources in `data/sources.yaml` have an open `url`, and Wikipedia sources are pinned to an `oldid`.
+- [x] `npm run verify` passes.
+- [x] Each event panel has been looked at in the browser at desktop and phone widths, and looks right.
+- [x] One commit, subject `Verify events 21-25: Rājarāja Narēndra to the Kākatīyas`, with this file set to `status: done` in it, pushed to `origin main`.

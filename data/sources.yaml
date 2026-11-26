@@ -255,9 +255,37 @@
 - key: nannaya-bharatamu
   short: "Nannaya, Bhāratamu"
   kind: primary
-  author: Nannaya
-  title: Āndhra Mahābhāratamu (Ādi, Sabhā and part of Araṇya parvas)
-  te: ఆంధ్ర మహాభారతము
+  author: Nannaya; edited by the Telugu Department, Osmania University
+  title: "Śrīmadāndhra Mahābhāratamu: Ādi and Sabhā parvas (critical edition)"
+  te: శ్రీమదాంధ్ర మహాభారతము
+  publisher: Telugu Department, Osmania University, Hyderabad
+  year: 1968
+  url: https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%82-%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%B5%E0%B0%AF%E0%B0%82
+  note: >-
+    The critical edition, read on Telugu Wikisource. Verses are cited as parva.canto.verse.
+    Its English preface and Telugu introduction discuss Nannaya, his patron and the later tradition.
+
+- key: vavilla1928-aranya
+  short: "Āraṇyaparvamu, ed. Vavilla 1928"
+  kind: primary
+  author: Nannaya and Errāpragaḍa
+  title: Śrīmadāndhra Mahābhāratamu, Āraṇyaparvamu
+  te: ఆరణ్యపర్వము
+  publisher: Vavilla Ramaswamy Sastrulu & Sons, Madras
+  year: 1928
+  url: https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%82-%E0%B0%86%E0%B0%B0%E0%B0%A3%E0%B1%8D%E0%B0%AF%E0%B0%82
+  note: Marks the verse at which Nannaya's text ends and Errāpragaḍa's begins.
+
+- key: mrutyunjayarao1994
+  short: "Kumārasambhavamu, ed. Mrutyunjaya Rao 1994"
+  kind: primary
+  author: Nannecōḍa; commentary by Jonnalagadda Mrutyunjaya Rao
+  title: Kumārasambhavamu, part 1
+  te: కుమారసంభవము
+  publisher: Telugu Viswavidyalayamu (Telugu University), Hyderabad
+  year: 1994
+  url: https://archive.org/details/in.ernet.dli.2015.395051
+  note: The text with a word-by-word commentary; the preface (pp. i–iv) reviews the dates proposed for Nannecōḍa.
 
 - key: ramayya1917
   short: "Kavijanāśrayamu, ed. Ramayya 1917"
@@ -365,6 +393,26 @@
   note: Multi-volume history of Telugu literature, the fullest survey in Telugu.
 
 # --- History and society ---
+
+- key: veeresalingam-akc
+  short: "Veeresalingam, Āndhra Kavula Caritramu"
+  kind: secondary
+  author: Kandukuri Veeresalingam
+  title: Āndhra Kavula Caritramu, part 1 (Pūrvāndhra kavulu)
+  te: ఆంధ్ర కవుల చరిత్రము
+  publisher: Hitakarini Samajam, Rajahmundry (reprint; Wikisource dates it 1949)
+  url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%B5%E0%B1%81%E0%B0%B2_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/%E0%B0%A8%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AF%E0%B0%AD%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%81
+  note: The first history of Telugu poets. Its chapter on Nannaya argues at length that the Āndhra Śabdacintāmaṇi is not his.
+
+- key: parabrahmasastry1975
+  short: "Parabrahma Sastry 1975"
+  kind: secondary
+  author: P. V. Parabrahma Sastry
+  title: The Kakatiyas and their Times
+  publisher: PhD thesis, Karnatak University
+  year: 1975
+  url: https://archive.org/details/the-kakatiyas-and-their-times
+  note: A political history of the Kākatīyas built on their inscriptions, including the Anumakoṇḍa inscription of 1163.
 
 - key: venkataramanayya1950
   short: "Venkataramanayya 1950"
@@ -664,3 +712,24 @@
   te: గాథా సప్తశతి
   publisher: Telugu Wikipedia, revision of 18 April 2026
   url: https://te.wikipedia.org/w/index.php?oldid=4804936
+
+- key: wp-nannayya
+  short: "Wikipedia: Nannayya"
+  kind: reference
+  title: Nannayya
+  publisher: Wikipedia, revision of 13 September 2026
+  url: https://en.wikipedia.org/w/index.php?title=Nannayya&oldid=1374616702
+
+- key: wp-nanne-choda
+  short: "Wikipedia: Nanne Choda"
+  kind: reference
+  title: Nanne Choda
+  publisher: Wikipedia, revision of 13 October 2026
+  url: https://en.wikipedia.org/w/index.php?title=Nanne_Choda&oldid=1380039277
+
+- key: wp-kakatiya-dynasty
+  short: "Wikipedia: Kakatiya dynasty"
+  kind: reference
+  title: Kakatiya dynasty
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Kakatiya_dynasty&oldid=1387700955

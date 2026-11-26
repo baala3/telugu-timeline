@@ -5,9 +5,9 @@
 
 ## Grammar in the Sanskrit mould
 
-- **Āndhra Śabdacintāmaṇi.** The first grammar of Telugu is written in Sanskrit and analyses Telugu through Sanskrit categories. `disputed` → [event](../../timeline/03-kavitraya-age.md#andhra-shabdachintamani)
-  - *Variant (traditional):* By Nannaya, eleventh century. ([Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra))
-  - *Variant (scholarly):* Much later, with the attribution to Nannaya made to give it authority. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003))
+- **Āndhra Śabdacintāmaṇi.** A grammar of Telugu in eighty-two Sanskrit āryā verses, analysing Telugu through Sanskrit categories and traditionally ascribed to Nannaya. Bālasarasvati, Appakavi (1656) and Ahōbala commented on it. ([Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), pp. 45–46; [Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu), English preface, pp. 5, 42–43) `disputed` → [event](../../timeline/03-kavitraya-age.md#andhra-shabdachintamani)
+  - *Variant (traditional):* By Nannaya, eleventh century; the 1968 critical edition of his Mahābhārata still cites it as "ascribed to Nannaya". ([Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu), English preface, pp. 42–43)
+  - *Variant:* Composed by Bālasarasvati around 1605 and attributed to Nannaya to give it authority: nobody mentions it for centuries, Kētana in the thirteenth century knows of no earlier Telugu grammar, and some of its rules contradict Nannaya's usage. ([Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), pp. 47–51; [Wikipedia: Nannayya](../../SOURCES.md#wp-nannayya), Grammar)
 - **The word classes.** The native tradition sorts Telugu vocabulary by origin: words taken unchanged from Sanskrit, words adapted from Sanskrit or Prakrit, native words, and borrowings from other languages.
   - *Note:* The scheme treats Sanskrit as the reference point, which is why later linguists had to argue that Telugu was Dravidian. See [Telugu in the Dravidian family](../00-foundations/01-language-family.md).
 
@@ -30,8 +30,9 @@
 
 ## Sources
 
-- [Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)
-- [Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)
+- [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc)
+- [Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu)
+- [Wikipedia: Nannayya](../../SOURCES.md#wp-nannayya)
 - [Carey 1814](../../SOURCES.md#carey1814)
 - [Campbell 1816](../../SOURCES.md#campbell1816)
 - [Brown 1852](../../SOURCES.md#brown1852)

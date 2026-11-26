@@ -13,16 +13,19 @@
 
 ## Nannaya (eleventh century)
 
-- **Court poet of Rājarāja Narēndra** at Rājamahēndravaram (Rajahmundry). ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/03-kavitraya-age.md#rajaraja-narendra)
-- **The Āndhra Mahābhāratamu.** Nannaya renders the Ādi and Sabhā parvas and part of the Araṇya parva. His Mahābhārata is a free retelling, not a line-by-line translation. ([Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu)) → [event](../../timeline/03-kavitraya-age.md#nannaya-bharatamu)
-- **What he fixed.** Nannaya's mix of verse and prose (*campū*), his Sanskrit-rich diction and his metres set the norm for Telugu kāvya for centuries.
-- **Ādikavi.** Tradition calls him the first poet. `traditional`
-  - *Variant:* The title ignores earlier inscriptional verse and possibly lost Jain works. Nannaya's is the first *surviving* literary work. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002))
-- **Āndhra Śabdacintāmaṇi.** A Sanskrit grammar of Telugu traditionally attributed to Nannaya. `disputed` See [the grammatical tradition](../04-grammar-and-lexicography/01-grammatical-tradition.md).
+- **Court poet of Rājarāja Narēndra.** The Eastern Cāḷukya king, crowned in 1022, ruled Vēṅgi until 1061–62 from Rājamahēndravaram (Rajahmundry). Nannaya's opening verses show him there and record his request to tell the Mahābhārata "in Telugu". ([Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950), pp. 226, 238–240; [Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu), Ādi 1.1.2–16) → [event](../../timeline/03-kavitraya-age.md#rajaraja-narendra)
+- **The Āndhra Mahābhāratamu.** Nannaya renders the Ādi and Sabhā parvas and the Araṇya parva as far as its fourth canto, verse 142; Errāpragaḍa continues from verse 143. His helper Nārāyaṇabhaṭṭu received the village of Nandamapūṇḍi in 1051–52, which dates the work to about 1050. ([Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu), Ādi 1.1.25; [Āraṇyaparvamu, ed. Vavilla 1928](../../SOURCES.md#vavilla1928-aranya), 4.142–143; [Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950), p. 237) → [event](../../timeline/03-kavitraya-age.md#nannaya-bharatamu)
+  - *Variant:* V. S. Sukthankar dated it to about 1025. ([Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu), English preface, p. 55)
+- **What he fixed.** Nannaya's campū, a mix of verse and prose, "set the norm for epic poetry in Telugu". ([Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950), p. 294; [Wikipedia: Nannayya](../../SOURCES.md#wp-nannayya), lead)
+- **Ādikavi.** Tradition and the 1968 editors call him the first poet of Telugu. ([Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu), English preface, p. 42) `traditional`
+  - *Variant:* Telugu verse already appears in ninth-century inscriptions; Nannaya's is the first surviving literary work. ([Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950), pp. 292–293)
+- **Āndhra Śabdacintāmaṇi.** A Sanskrit grammar of Telugu traditionally attributed to Nannaya, which Veeresalingam argued was written by Bālasarasvati around 1605. `disputed` See [the grammatical tradition](../04-grammar-and-lexicography/01-grammatical-tradition.md).
 
 ## The Śaiva poets and the turn to native forms
 
-- **Nannecōḍa.** His Kumārasambhavamu praises *jānu tenugu*, a natural Telugu close to speech. `disputed` date. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu)
+- **Nannecōḍa.** His Kumārasambhavamu promises to set out its feelings "simply, in jānu tenugu", and credits "the Cāḷukya king and many others" with first making dēśi poetry in Telugu. ([Kumārasambhavamu, ed. Mrutyunjaya Rao 1994](../../SOURCES.md#mrutyunjayarao1994), 1.23, 1.35) `disputed` date → [event](../../timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu)
+  - *Variant:* About 940, before Nannaya (Manavalli Ramakrishna Kavi); about 1125–30 (the 1994 editor); other estimates run to the early fourteenth century. ([Kumārasambhavamu, ed. Mrutyunjaya Rao 1994](../../SOURCES.md#mrutyunjayarao1994), Preface, pp. i–iv)
+  - *Note:* Jānu tenugu is read either as Telugu clear to everyone or as Telugu free of Sanskrit words. ([Kumārasambhavamu, ed. Mrutyunjaya Rao 1994](../../SOURCES.md#mrutyunjayarao1994), p. 36; [Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu), English preface, p. 8)
 - **Pālkuriki Sōmanātha.** The Vīraśaiva poet writes the Basavapurāṇamu in *dvipada* couplets, a native metre, in a deliberately accessible Telugu. It is a conscious alternative to the Sanskritic campū of the Mahābhārata poets. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/03-kavitraya-age.md#palkuriki-somanatha)
 - **Raṅganātha Rāmāyaṇamu.** The first Telugu Rāmāyaṇa, also in dvipada, associated with Gōna Buddhārāḍḍi. ([Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)) → [event](../../timeline/03-kavitraya-age.md#ranganatha-ramayanamu)
 
@@ -46,3 +49,7 @@
 - [Kavijanāśrayamu, ed. Vavilla 1950](../../SOURCES.md#venkatarao1950)
 - [Ramayya 1920](../../SOURCES.md#ramayya1920)
 - [Wikipedia: Malliya Rechana](../../SOURCES.md#wp-malliya-rechana)
+- [Āraṇyaparvamu, ed. Vavilla 1928](../../SOURCES.md#vavilla1928-aranya)
+- [Kumārasambhavamu, ed. Mrutyunjaya Rao 1994](../../SOURCES.md#mrutyunjayarao1994)
+- [Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950)
+- [Wikipedia: Nannayya](../../SOURCES.md#wp-nannayya)
