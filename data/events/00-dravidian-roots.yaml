@@ -4,54 +4,142 @@
   kind: language
   title: Proto-Dravidian, the reconstructed ancestor
   summary: >-
-    Telugu descends from Proto-Dravidian, a language no one wrote down,
-    reconstructed by comparing Telugu, Tamil, Kannada, Malayalam, Gondi, Brahui and the other Dravidian languages.
-    It is unrelated to Sanskrit and the Indo-Aryan languages, despite centuries of heavy borrowing from them.
+    Telugu descends from Proto-Dravidian, the common ancestor of the Dravidian languages.
+    No text of it survives.
+    It is known only by reconstruction, from the words and grammar that its descendants still share.
+
+    Francis Whyte Ellis argued in 1816 that Tamil, Telugu, Kannada, Malayalam, Tulu and Kodava came from one ancestor that was not Indo-European.
+    In 1856 Robert Caldwell's comparative grammar set out the case at length and gave the family its name, "Dravidian".
+    The South Indian languages, he wrote, "are neither derived from the Sanscrit, nor are capable of being affiliated with it".
+
+    Telugu has nonetheless borrowed a great many words from Sanskrit and the later Indo-Aryan languages, as Kannada and Malayalam have.
+    The family it belongs to is spoken by over 200 million people today.
   tags: [scholarly, disputed]
   variants:
     - claim: >-
-        Dates proposed for the break-up of Proto-Dravidian vary widely, from the fourth to the second millennium BCE.
-        No date is settled, and the corpus does not pick one.
-      sources: [krishnamurti2003]
-  sources: [krishnamurti2003, caldwell1856]
+        A Bayesian study of the basic vocabulary of 20 Dravidian languages puts the family at about 4,500 years old,
+        but its 95% interval runs from about 3,000 to 6,500 years ago.
+      sources: [{ key: kolipakam2018, loc: "§3.4, §4.3" }]
+    - claim: >-
+        Krishnamurti places Proto-Dravidian around the early third millennium BCE and associates it with the Indus civilization.
+      sources: [{ key: kolipakam2018, loc: "§1 and §4.3, citing Krishnamurti 2003, p. 501" }]
+    - claim: >-
+        A study by Pagel and colleagues proposed a much older Proto-Dravidian, around 13,000 years ago.
+      sources: [{ key: kolipakam2018, loc: "§4.3" }]
+  sources:
+    - { key: caldwell1856, loc: "p. 36" }
+    - { key: wp-dravidian-languages, loc: "Dravidian studies; Name; Prehistory; Vocabulary" }
+    - { key: kolipakam2018, loc: "§1" }
+  reading: [krishnamurti2003]
+  region: South and central India, with outliers in Pakistan and eastern India
+  terms: [proto-language, dravidian-family]
+  image:
+    file: LSI map of Dravidian languages.jpg
+    caption: The Dravidian languages as mapped in the Linguistic Survey of India (1906).
+    credit: George A. Grierson
+    license: Public domain
   detail: corpus/00-foundations/01-language-family.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: south-central-dravidian
   kind: language
-  title: Telugu separates within South-Central Dravidian
+  title: Telugu's branch, South-Central Dravidian
   summary: >-
-    Telugu belongs to the South-Central (South Dravidian II) subgroup with Gondi, Konda, Kui, Kuvi, Pengo and Manda.
-    It is the only literary language of that subgroup, and its closest relatives are tribal languages of central India.
-  tags: [scholarly]
-  sources: [krishnamurti2003]
+    Linguists divide the Dravidian family into four branches: North, Central, South (also called South Dravidian I) and South-Central (South Dravidian II).
+    Telugu belongs to South-Central Dravidian, together with Gondi, Koya, Konda, Kui, Kuvi, Pengo and Manda.
+    Its closest relatives are therefore not Tamil or Kannada but languages of central and eastern India, such as Gondi.
+
+    Telugu dominates the branch.
+    South-Central Dravidian has about 78 million native speakers, and the great majority of them speak Telugu.
+    It is also the only language of the branch with a long literary tradition.
+
+    Krishnamurti goes on to join South-Central and South Dravidian in one larger branch, on the strength of changes the two share,
+    such as the loss of an initial *c through *s and *h.
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        Earlier classifications put Central and South-Central Dravidian together in a single branch.
+      sources: [{ key: wp-dravidian-languages, loc: "Classification" }]
+    - claim: >-
+        A study of basic vocabulary recovers the four branches but cannot settle how they relate to each other.
+        It also places the Central language Kolami, and Koya, often counted a dialect of Gondi, next to Telugu,
+        which its authors put down partly to long Telugu influence on both.
+      sources: [{ key: kolipakam2018, loc: "§3.3, §4.1, §4.2" }]
+  sources:
+    - { key: kolipakam2018, loc: "§1, table 2" }
+    - { key: glottolog, loc: "South Dravidian II" }
+    - { key: wp-dravidian-languages, loc: "Classification; Distribution; Literature" }
+  reading: [krishnamurti2003]
+  region: Andhra Pradesh, Telangana and central and eastern India
+  terms: [south-dravidian-ii, shared-innovation]
+  image:
+    file: Dravidian subgroups.png
+    caption: The four branches of Dravidian; South-Central, Telugu's branch, is in orange. After Krishnamurti 2003, map 1.1.
+    credit: BishkekRocks, recoloured by Kanguole
+    license: CC BY-SA 3.0
   detail: corpus/00-foundations/01-language-family.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: apical-displacement
   kind: language
-  title: Apical displacement, a sound change Telugu shares with its subgroup
+  title: Apical displacement, the change behind reṇḍu "two"
+  te: రెండు
   summary: >-
-    An apical consonant moved to the front of the word and the vowel after it was lost,
-    so Proto-Dravidian *iraṇṭu "two" corresponds to Telugu reṇḍu (రెండు).
-    Krishnamurti used this shared innovation to define the South-Central subgroup.
+    Where Tamil says iraṇṭu for "two" and Kannada eraḍu, Telugu says reṇḍu and Gondi ranḍ.
+    In the Telugu and Gondi words the apical consonant r stands at the head of the word, and the first vowel is gone.
+    This rearrangement is called apical displacement.
+
+    It had begun in only a few words at the common South-Central Dravidian stage.
+    In the Telugu branch it later spread, independently, to many more.
+    The change went on into historical times and is recorded in Old Telugu:
+    *awanḏu "that man, he" became wānḏu, and puḻōl "city" became pḻōlu and then prōlu.
   tags: [scholarly]
-  sources: [krishnamurti2003]
+  sources:
+    - { key: burrow-emeneau1984, loc: "entry 474" }
+    - { key: wp-telugu-language, loc: "History: Linguistics of Pre-historic Telugu" }
+    - { key: wp-old-telugu, loc: "Phonology" }
+  reading: [krishnamurti2003]
+  region: Telugu country and central India
+  terms: [apical-consonant, south-dravidian-ii]
   detail: corpus/00-foundations/01-language-family.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26
 
 - id: aitareya-andhras
   kind: language
   title: The Aitareya Brāhmaṇa names the Andhras
   summary: >-
-    A late Vedic text lists the Andhras among peoples living beyond the Aryan pale, the earliest known use of the name.
-    It names a people, not a language. Nothing shows what the Andhras of this passage spoke.
+    The Aitareya Brāhmaṇa is a Vedic prose text of the Rigveda, composed most likely in the first half of the first millennium BCE.
+    In the story of Śunaḥśepa, the sage Viśvāmitra adopts the boy and asks his hundred and one sons to accept him as their elder.
+    The fifty eldest refuse, and Viśvāmitra curses their offspring to "inherit the ends" of the earth.
+
+    The text then names those descendants: "the Andhras, Puṇḍras, Śabaras, Pulindas and Mūtibas, who live in large numbers beyond the borders".
+    It adds that most of the Dasyus descend from Viśvāmitra.
+    The translator A. B. Keith calls this the first reference to the Andhras, who appear here "as outside the Aryan sphere of action".
+
+    The passage names a people, not a language.
+    Nothing in it shows what the Andhras spoke.
   tags: [scholarly, disputed]
   variants:
     - claim: >-
-        Traditional histories read the passage as the first mention of Telugu speakers.
-        The identification rests on the later use of "Andhra" for the language, not on anything in the text.
-      sources: [mitchell2009]
-  sources: [aitareya-brahmana]
+        Many accounts read the passage as the first mention of the Telugu people.
+        Wikipedia's article on the Telugu people, for example, calls Andhra "an ethnonym used for Telugu people since antiquity" and cites this text as its earliest mention.
+        The link rests on the later use of the name, not on anything in the passage.
+      sources: [{ key: wp-telugu-people, loc: "lead" }]
+  sources:
+    - { key: aitareya-brahmana, loc: "7.18" }
+    - { key: keith1920, loc: "p. 307 (translation of 7.18); p. 45" }
+    - { key: wp-aitareya-brahmana, loc: "Date of composition" }
+  reading: [mitchell2009]
+  region: Vedic north India; the Andhras are placed beyond its borders
+  terms: [brahmana, andhra-name]
+  image:
+    file: Aitareya brāhmaṇa, en deux volumes, complet. Aitareya brāhmaṇa (vol. 1), complet. - btv1b100830507 (008 of 197).jpg
+    caption: A page of an 18th-century manuscript of the Aitareya Brāhmaṇa.
+    credit: Bibliothèque nationale de France, Sanscrit 234
+    license: Public domain
   detail: corpus/00-foundations/02-names-of-the-language.md
-  status: unverified
+  status: verified
+  verified_on: 2026-11-26

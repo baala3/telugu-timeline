@@ -9,7 +9,7 @@
 ## Primary texts and inscriptions
 
 - <a id="aitareya-brahmana"></a>**Aitareya Brāhmaṇa**: *Aitareya Brāhmaṇa*.
-  Late Vedic prose text. The Andhras are named in 7.18.
+  Late Vedic prose text. The Andhras are named in 7.18. Read in Keith's translation.
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="amuktamalyada"></a>**Āmuktamālyada**: Kṛṣṇadevarāya, *Āmuktamālyada* (ఆముక్తమాల్యద).
   Cited by: [amuktamalyada](timeline/05-prabandha-age.md#amuktamalyada).
@@ -20,7 +20,7 @@
   Cited by: [vemana](timeline/06-southern-courts.md#vemana), [brown-vemana](timeline/07-print-age.md#brown-vemana).
 - <a id="brown1852"></a>**Brown 1852**: C. P. Brown, *A Dictionary, Telugu and English*. 1852.
   Cited by: [brown-dictionary](timeline/07-print-age.md#brown-dictionary).
-- <a id="caldwell1856"></a>**Caldwell 1856**: Robert Caldwell, *A Comparative Grammar of the Dravidian or South-Indian Family of Languages*. Harrison, London, 1856.
+- <a id="caldwell1856"></a>**Caldwell 1856**: Robert Caldwell, *A Comparative Grammar of the Dravidian or South-Indian Family of Languages*. Harrison, London, 1856. <https://archive.org/details/cu31924023009966>
   Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [caldwell-comparative-grammar](timeline/07-print-age.md#caldwell-comparative-grammar).
 - <a id="campbell1816"></a>**Campbell 1816**: A. D. Campbell, *A Grammar of the Teloogoo Language*. College Press, Madras, 1816.
   Includes F. W. Ellis's prefatory note arguing for a family of South Indian languages.
@@ -29,9 +29,11 @@
   Cited by: [carey-grammar](timeline/07-print-age.md#carey-grammar).
 - <a id="chinnayasuri-balavyakaranamu"></a>**Cinnayasūri, Bāla Vyākaraṇamu**: Paravastu Cinnayasūri, *Bāla Vyākaraṇamu* (బాల వ్యాకరణము).
   Cited by: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu).
+- <a id="keith1920"></a>**Keith 1920**: Arthur Berriedale Keith (translator), *Rigveda Brahmanas: The Aitareya and Kauṣītaki Brāhmaṇas of the Rigveda*. Harvard Oriental Series 25, Harvard University Press, 1920. <https://archive.org/details/rigvedabrahmana00keitgoog>
+  Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="nannaya-bharatamu"></a>**Nannaya, Bhāratamu**: Nannaya, *Āndhra Mahābhāratamu (Ādi, Sabhā and part of Araṇya parvas)* (ఆంధ్ర మహాభారతము).
   Cited by: [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu).
-- <a id="pliny-nh"></a>**Pliny, Natural History 6**: Pliny the Elder, *Natural History, book 6*.
+- <a id="pliny-nh"></a>**Pliny, Natural History 6**: Pliny the Elder, *Natural History, book 6*. Translated by John Bostock and H. T. Riley, Henry G. Bohn, London, 1855. <https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=6:chapter=22>
   Preserves material traced to Megasthenes' lost Indica, including the Andarae.
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
 
@@ -43,13 +45,21 @@
 - <a id="chenchiah-bhujangarao1928"></a>**Chenchiah & Bhujanga Rao 1928**: P. Chenchiah and Raja M. Bhujanga Rao, *A History of Telugu Literature*. Oxford University Press (Heritage of India series), 1928.
 - <a id="jackson1991"></a>**Jackson 1991**: William J. Jackson, *Tyāgarāja: Life and Lyrics*. Oxford University Press, 1991.
   Cited by: [tyagaraja](timeline/06-southern-courts.md#tyagaraja).
+- <a id="kolipakam2018"></a>**Kolipakam et al. 2018**: Vishnupriya Kolipakam, Fiona M. Jordan, Michael Dunn, Simon J. Greenhill, Remco Bouckaert, Russell D. Gray and Annemarie Verkerk, *A Bayesian phylogenetic study of the Dravidian language family*. Royal Society Open Science 5 (3), 171504, 2018. <https://doi.org/10.1098/rsos.171504>
+  Open access. Dates the family and tests its subgrouping on lexical data, and summarizes earlier views, Krishnamurti's among them.
+  Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian).
 - <a id="krishnamurti-gwynn1985"></a>**Krishnamurti & Gwynn 1985**: Bhadriraju Krishnamurti and J. P. L. Gwynn, *A Grammar of Modern Telugu*. Oxford University Press, 1985.
   Cited by: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [krishnamurti-gwynn-grammar](timeline/09-modern-age.md#krishnamurti-gwynn-grammar).
 - <a id="krishnamurti2003"></a>**Krishnamurti 2003**: Bhadriraju Krishnamurti, *The Dravidian Languages*. Cambridge University Press, 2003.
   The standard comparative reference. Covers subgrouping, Proto-Dravidian reconstruction and the early attestation of Telugu.
-  Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [renati-chola-records](timeline/02-inscriptional-age.md#renati-chola-records), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani), [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
+  Cited by: [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [renati-chola-records](timeline/02-inscriptional-age.md#renati-chola-records), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani), [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
+  Further reading for: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement).
+- <a id="mccrindle1877"></a>**McCrindle 1877**: J. W. McCrindle, *Ancient India as Described by Megasthenês and Arrian*. Trübner, London, 1877. <https://archive.org/details/ancientindiaasd02mccrgoog>
+  Translates the fragments of Megasthenes collected by Schwanbeck, with notes.
+  Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
 - <a id="mitchell2009"></a>**Mitchell 2009**: Lisa Mitchell, *Language, Emotion, and Politics in South India: The Making of a Mother Tongue*. Indiana University Press, 2009.
-  Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras), [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913), [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies), [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu), [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [telugu-akademi](timeline/09-modern-age.md#telugu-akademi), [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference), [telugu-university](timeline/09-modern-age.md#telugu-university).
+  Cited by: [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913), [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies), [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu), [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [telugu-akademi](timeline/09-modern-age.md#telugu-akademi), [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference), [telugu-university](timeline/09-modern-age.md#telugu-university).
+  Further reading for: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="narayanarao-shulman2002"></a>**Narayana Rao & Shulman 2002**: Velcheru Narayana Rao and David Shulman, *Classical Telugu Poetry: An Anthology*. University of California Press, 2002.
   Translations with a long historical introduction covering Nannaya to the nineteenth century.
   Cited by: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati), [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada), [kurkyala-inscription](timeline/02-inscriptional-age.md#kurkyala-inscription), [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam), [rajaraja-narendra](timeline/03-kavitraya-age.md#rajaraja-narendra), [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu), [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha), [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu), [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu), [vijayanagara-founded](timeline/03-kavitraya-age.md#vijayanagara-founded), [errana-completes-bharatamu](timeline/03-kavitraya-age.md#errana-completes-bharatamu), [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet), [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign), [manucharitramu](timeline/05-prabandha-age.md#manucharitramu), [ashtadiggajas](timeline/05-prabandha-age.md#ashtadiggajas), [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [kalapurnodayamu](timeline/05-prabandha-age.md#kalapurnodayamu), [yayati-charitramu](timeline/05-prabandha-age.md#yayati-charitramu), [talikota](timeline/05-prabandha-age.md#talikota), [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [viveka-vardhini](timeline/07-print-age.md#viveka-vardhini).
@@ -83,6 +93,11 @@
   Cited by: [telangana-formed](timeline/09-modern-age.md#telangana-formed).
 - <a id="census2011-language"></a>**Census of India 2011**: *Census of India 2011: Language (Paper 1 of 2018)*. Office of the Registrar General, India, 2018. <https://censusindia.gov.in/>
   Cited by: [census-2011](timeline/09-modern-age.md#census-2011).
+- <a id="burrow-emeneau1984"></a>**DEDR**: T. Burrow and M. B. Emeneau, *A Dravidian Etymological Dictionary, second edition*. Clarendon Press, Oxford, 1984. <https://dsal.uchicago.edu/dictionaries/burrow/>
+  Cited by entry number. Searchable online through the Digital Dictionaries of South Asia.
+  Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement).
+- <a id="glottolog"></a>**Glottolog 5.4**: Harald Hammarström, Robert Forkel, Martin Haspelmath and Sebastian Bank, *Glottolog 5.4: South Dravidian II*. Max Planck Institute for Evolutionary Anthropology, Leipzig. <https://glottolog.org/resource/languoid/id/sout3139>
+  Cited by: [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian).
 - <a id="jnanpith-laureates"></a>**Jnanpith laureates**: *Jnanpith Award, list of laureates*. Bharatiya Jnanpith. <https://jnanpith.net/>
   Cited by: [viswanatha-jnanpith](timeline/09-modern-age.md#viswanatha-jnanpith), [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith), [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="moc-classical2008"></a>**Ministry of Culture 2008**: *Declaration of Telugu and Kannada as classical languages*. Ministry of Culture, Government of India, 2008.
@@ -93,3 +108,17 @@
   Cited by: [telugu-wikipedia](timeline/09-modern-age.md#telugu-wikipedia).
 - <a id="unicode-telugu"></a>**Unicode, Telugu block**: *The Unicode Standard: Telugu block, U+0C00–U+0C7F*. Unicode Consortium. <https://www.unicode.org/charts/PDF/U0C00.pdf>
   Cited by: [unicode-telugu](timeline/09-modern-age.md#unicode-telugu).
+- <a id="wp-aitareya-brahmana"></a>**Wikipedia: Aitareya Brahmana**: *Aitareya Brahmana*. Wikipedia, revision of 15 September 2026. <https://en.wikipedia.org/w/index.php?title=Aitareya_Brahmana&oldid=1375035182>
+  Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
+- <a id="wp-dravidian-languages"></a>**Wikipedia: Dravidian languages**: *Dravidian languages*. Wikipedia, revision of 24 November 2026. <https://en.wikipedia.org/w/index.php?title=Dravidian_languages&oldid=1387573640>
+  Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian).
+- <a id="wp-indica"></a>**Wikipedia: Indica (Megasthenes)**: *Indica (Megasthenes)*. Wikipedia, revision of 23 November 2026. <https://en.wikipedia.org/w/index.php?title=Indica_(Megasthenes)&oldid=1387341363>
+  Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
+- <a id="wp-megasthenes"></a>**Wikipedia: Megasthenes**: *Megasthenes*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Megasthenes&oldid=1387722330>
+  Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
+- <a id="wp-old-telugu"></a>**Wikipedia: Old Telugu**: *Old Telugu*. Wikipedia, revision of 2 September 2026. <https://en.wikipedia.org/w/index.php?title=Old_Telugu&oldid=1372869916>
+  Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement).
+- <a id="wp-telugu-language"></a>**Wikipedia: Telugu language**: *Telugu language*. Wikipedia, revision of 24 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_language&oldid=1387571769>
+  Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement).
+- <a id="wp-telugu-people"></a>**Wikipedia: Telugu people**: *Telugu people*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_people&oldid=1387761275>
+  Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).

@@ -1,8 +1,9 @@
 # Bibliography. Every citation in data/events/*.yaml and in the corpus refers to a key here.
 # short: the label used in citations, e.g. "Krishnamurti 2003".
-# kind: primary   - the text, inscription or document itself
+# kind: primary   - the text, inscription or document itself (an edition or translation counts)
 #       secondary - scholarship about it
-#       reference - official records, standards and registries
+#       reference - official records, registries, dictionaries and encyclopedias
+# url: prefer an openly readable copy; for Wikipedia, link the exact revision that was checked.
 # SOURCES.md is generated from this file. Do not edit SOURCES.md by hand.
 
 # --- Linguistics and the Dravidian family ---
@@ -31,6 +32,7 @@
   title: A Comparative Grammar of the Dravidian or South-Indian Family of Languages
   publisher: Harrison, London
   year: 1856
+  url: https://archive.org/details/cu31924023009966
 
 - key: trautmann2006
   short: "Trautmann 2006"
@@ -39,6 +41,34 @@
   title: "Languages and Nations: The Dravidian Proof in Colonial Madras"
   publisher: University of California Press
   year: 2006
+
+- key: kolipakam2018
+  short: "Kolipakam et al. 2018"
+  kind: secondary
+  author: Vishnupriya Kolipakam, Fiona M. Jordan, Michael Dunn, Simon J. Greenhill, Remco Bouckaert, Russell D. Gray and Annemarie Verkerk
+  title: A Bayesian phylogenetic study of the Dravidian language family
+  publisher: Royal Society Open Science 5 (3), 171504
+  year: 2018
+  url: https://doi.org/10.1098/rsos.171504
+  note: Open access. Dates the family and tests its subgrouping on lexical data, and summarizes earlier views, Krishnamurti's among them.
+
+- key: burrow-emeneau1984
+  short: "DEDR"
+  kind: reference
+  author: T. Burrow and M. B. Emeneau
+  title: A Dravidian Etymological Dictionary, second edition
+  publisher: Clarendon Press, Oxford
+  year: 1984
+  url: https://dsal.uchicago.edu/dictionaries/burrow/
+  note: Cited by entry number. Searchable online through the Digital Dictionaries of South Asia.
+
+- key: glottolog
+  short: "Glottolog 5.4"
+  kind: reference
+  author: Harald Hammarström, Robert Forkel, Martin Haspelmath and Sebastian Bank
+  title: "Glottolog 5.4: South Dravidian II"
+  publisher: Max Planck Institute for Evolutionary Anthropology, Leipzig
+  url: https://glottolog.org/resource/languoid/id/sout3139
 
 - key: salomon1998
   short: "Salomon 1998"
@@ -54,7 +84,16 @@
   short: "Aitareya Brāhmaṇa"
   kind: primary
   title: Aitareya Brāhmaṇa
-  note: Late Vedic prose text. The Andhras are named in 7.18.
+  note: Late Vedic prose text. The Andhras are named in 7.18. Read in Keith's translation.
+
+- key: keith1920
+  short: "Keith 1920"
+  kind: primary
+  author: Arthur Berriedale Keith (translator)
+  title: "Rigveda Brahmanas: The Aitareya and Kauṣītaki Brāhmaṇas of the Rigveda"
+  publisher: Harvard Oriental Series 25, Harvard University Press
+  year: 1920
+  url: https://archive.org/details/rigvedabrahmana00keitgoog
 
 - key: ashoka-re13
   short: "Aśoka, Rock Edict XIII"
@@ -68,7 +107,20 @@
   kind: primary
   author: Pliny the Elder
   title: Natural History, book 6
+  publisher: Translated by John Bostock and H. T. Riley, Henry G. Bohn, London
+  year: 1855
+  url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=6:chapter=22
   note: Preserves material traced to Megasthenes' lost Indica, including the Andarae.
+
+- key: mccrindle1877
+  short: "McCrindle 1877"
+  kind: secondary
+  author: J. W. McCrindle
+  title: Ancient India as Described by Megasthenês and Arrian
+  publisher: Trübner, London
+  year: 1877
+  url: https://archive.org/details/ancientindiaasd02mccrgoog
+  note: Translates the fragments of Megasthenes collected by Schwanbeck, with notes.
 
 # --- Literature: primary texts ---
 
@@ -289,3 +341,54 @@
   title: Telugu Wikipedia, project history
   publisher: Wikimedia Foundation
   url: https://te.wikipedia.org/
+
+# --- Encyclopedias (each link is the revision that was checked) ---
+
+- key: wp-dravidian-languages
+  short: "Wikipedia: Dravidian languages"
+  kind: reference
+  title: Dravidian languages
+  publisher: Wikipedia, revision of 24 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Dravidian_languages&oldid=1387573640
+
+- key: wp-telugu-language
+  short: "Wikipedia: Telugu language"
+  kind: reference
+  title: Telugu language
+  publisher: Wikipedia, revision of 24 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Telugu_language&oldid=1387571769
+
+- key: wp-old-telugu
+  short: "Wikipedia: Old Telugu"
+  kind: reference
+  title: Old Telugu
+  publisher: Wikipedia, revision of 2 September 2026
+  url: https://en.wikipedia.org/w/index.php?title=Old_Telugu&oldid=1372869916
+
+- key: wp-telugu-people
+  short: "Wikipedia: Telugu people"
+  kind: reference
+  title: Telugu people
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Telugu_people&oldid=1387761275
+
+- key: wp-aitareya-brahmana
+  short: "Wikipedia: Aitareya Brahmana"
+  kind: reference
+  title: Aitareya Brahmana
+  publisher: Wikipedia, revision of 15 September 2026
+  url: https://en.wikipedia.org/w/index.php?title=Aitareya_Brahmana&oldid=1375035182
+
+- key: wp-megasthenes
+  short: "Wikipedia: Megasthenes"
+  kind: reference
+  title: Megasthenes
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Megasthenes&oldid=1387722330
+
+- key: wp-indica
+  short: "Wikipedia: Indica (Megasthenes)"
+  kind: reference
+  title: Indica (Megasthenes)
+  publisher: Wikipedia, revision of 23 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Indica_(Megasthenes)&oldid=1387341363

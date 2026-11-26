@@ -15,8 +15,8 @@ The early references below name a people.
 None of them says what language that people spoke.
 Reading them as early evidence of Telugu is a later identification, and the corpus records it as such.
 
-- **Aitareya Brāhmaṇa.** A late Vedic text names the Andhras among peoples beyond the Vedic heartland. ([Aitareya Brāhmaṇa](../../SOURCES.md#aitareya-brahmana)) `disputed` → [event](../../timeline/00-dravidian-roots.md#aitareya-andhras)
-- **Megasthenes, via Pliny.** The Andarae are described as a powerful people with many walled towns. ([Pliny, Natural History 6](../../SOURCES.md#pliny-nh)) → [event](../../timeline/01-prakrit-age.md#megasthenes-andarae)
+- **Aitareya Brāhmaṇa.** A Vedic text names the Andhras, with the Puṇḍras, Śabaras, Pulindas and Mūtibas, among the descendants of Viśvāmitra's cursed sons who "live in large numbers beyond the borders". ([Aitareya Brāhmaṇa](../../SOURCES.md#aitareya-brahmana), 7.18; [Keith 1920](../../SOURCES.md#keith1920), p. 307) `disputed` → [event](../../timeline/00-dravidian-roots.md#aitareya-andhras)
+- **Megasthenes, via Pliny.** The Andarae are described as a powerful people with thirty walled towns and a large army; the passage is attributed to Megasthenes by modern editors, not by Pliny himself. ([Pliny, Natural History 6](../../SOURCES.md#pliny-nh), 6.22; [McCrindle 1877](../../SOURCES.md#mccrindle1877), pp. 129, 138) → [event](../../timeline/01-prakrit-age.md#megasthenes-andarae)
 - **Aśoka.** Rock Edict XIII lists the Andhras among the peoples of the empire. ([Aśoka, Rock Edict XIII](../../SOURCES.md#ashoka-re13)) → [event](../../timeline/01-prakrit-age.md#ashoka-andhras)
 
 ## Where "Telugu" comes from
@@ -34,7 +34,9 @@ See [Linguistic states](../05-language-movements/02-linguistic-states.md).
 ## Sources
 
 - [Aitareya Brāhmaṇa](../../SOURCES.md#aitareya-brahmana)
+- [Keith 1920](../../SOURCES.md#keith1920)
 - [Pliny, Natural History 6](../../SOURCES.md#pliny-nh)
+- [McCrindle 1877](../../SOURCES.md#mccrindle1877)
 - [Aśoka, Rock Edict XIII](../../SOURCES.md#ashoka-re13)
 - [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)
 - [Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)

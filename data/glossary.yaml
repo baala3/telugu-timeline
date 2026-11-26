@@ -1,0 +1,54 @@
+# Background notes shown beside events (the "Background" section of the website).
+# An event lists the keys it needs in `terms`. Every term here must be used by at least one event.
+# Keep each note to two or three plain sentences that a newcomer can follow.
+
+- key: proto-language
+  term: Proto-language
+  note: >-
+    The reconstructed ancestor of a family of languages.
+    No text of it survives: linguists recover its sounds, words and grammar by comparing what its descendants share.
+    Forms marked with an asterisk, such as Old Telugu *awanḏu "he", are reconstructions, not attested words.
+
+- key: dravidian-family
+  term: The Dravidian family
+  note: >-
+    The language family of Telugu, Tamil, Kannada, Malayalam and many smaller languages, spoken mostly in southern and central India, with outliers such as Brahui in Pakistan.
+    It is a separate family from Indo-European, to which Sanskrit and Hindi belong.
+
+- key: south-dravidian-ii
+  term: South-Central Dravidian (South Dravidian II)
+  note: >-
+    The branch of the Dravidian family that Telugu belongs to.
+    Its other members, among them Gondi, Koya, Konda, Kui, Kuvi, Pengo and Manda, are spoken in central and eastern India, mostly without a long written tradition.
+
+- key: shared-innovation
+  term: Shared innovation
+  note: >-
+    A change that several languages went through together, inherited from a common intermediate ancestor.
+    Linguists group languages into branches by shared innovations, not by shared old features, which any member might keep.
+
+- key: apical-consonant
+  term: Apical consonant
+  note: >-
+    A consonant made with the tip of the tongue: in Dravidian, the r and l sounds and the retroflexes such as ṭ, ḍ, ṇ and ḷ.
+    The r, ṇ and ḍ of Telugu reṇḍu "two" are all apicals.
+
+- key: brahmana
+  term: Brāhmaṇa
+  note: >-
+    A class of Vedic prose texts that explain the ritual and the hymns it uses, often with stories.
+    Each belongs to one Veda; the Aitareya Brāhmaṇa belongs to the Rigveda.
+
+- key: andhra-name
+  term: Andhra
+  te: ఆంధ్ర
+  note: >-
+    In the oldest sources, the name of a people.
+    Later it names the Telugu land and its language, as in Nannaya's Āndhra Mahābhāratamu and in Andhra Pradesh.
+    Whether the early Andhras spoke an early form of Telugu is not known.
+
+- key: megasthenes-indica
+  term: Megasthenes' Indica
+  note: >-
+    An account of India by Megasthenes, the Seleucid envoy to the court of Chandragupta Maurya around 300 BCE.
+    The book is lost; what survives are quotations and paraphrases in later Greek and Latin writers such as Strabo, Arrian and Pliny.

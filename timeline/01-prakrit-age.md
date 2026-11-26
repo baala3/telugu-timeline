@@ -9,14 +9,30 @@ Telugu appears only as names and stray words inside those records.
 
 ---
 
-## c. 300 BCE: Megasthenes reports the Andarae
+## c. 300 BCE: The Andarae, a report traced to Megasthenes
 
 <a id="megasthenes-andarae"></a>
 
-The Greek envoy Megasthenes, as preserved by Pliny, describes a powerful people called the Andarae with many walled towns and a large army.
-They are usually identified with the Andhras.
+Pliny the Elder's Natural History, written in the first century CE, lists the peoples of India.
+After the Thalutae it comes to "a still more powerful nation, the Andaræ, who dwell in numerous villages, as well as thirty cities fortified with walls and towers".
+They furnish their king with 100,000 foot soldiers, 2,000 horse and 1,000 elephants.
+Pliny does not name his source at this point.
+E.
+A.
+Schwanbeck and, after him, J.
+W.
+McCrindle printed the whole list as a fragment of Megasthenes' lost Indica, judging that "this list Pliny has borrowed for the most part from Megasthenês".
+Megasthenes was the envoy of Seleucus I to the court of Chandragupta Maurya, so the report is dated to around 300 BCE.
+McCrindle identifies the Andarae with the Andhra of Sanskrit, a powerful nation settled between the Godavari and the Krishna.
 
-Kind: Language · Tags: `scholarly` · Status: `unverified` · Sources: [Pliny, Natural History 6](../SOURCES.md#pliny-nh) · More: [Telugu, Tenugu, Andhra: The Names of the Language](../corpus/00-foundations/02-names-of-the-language.md)
+Image: [Megasthenes at the court of Chandragupta Maurya, as imagined by Asit Kumar Haldar (c. 1940).](https://commons.wikimedia.org/wiki/File:Megasthenes_in_Chandragupta's_Court.jpg) (Asit Kumar Haldar, Public domain).
+
+- *Variant:* The Indica survives only in later writers, and reconstructions of it are not universally accepted: passages are sometimes credited to Megasthenes that their quoting authors did not attribute to him. Both the attribution of the Andarae passage and its date of around 300 BCE depend on such a reconstruction. ([Wikipedia: Indica (Megasthenes)](../SOURCES.md#wp-indica), Reconstruction)
+
+- *Megasthenes' Indica:* An account of India by Megasthenes, the Seleucid envoy to the court of Chandragupta Maurya around 300 BCE. The book is lost; what survives are quotations and paraphrases in later Greek and Latin writers such as Strabo, Arrian and Pliny.
+- *Andhra (ఆంధ్ర):* In the oldest sources, the name of a people. Later it names the Telugu land and its language, as in Nannaya's Āndhra Mahābhāratamu and in Andhra Pradesh. Whether the early Andhras spoke an early form of Telugu is not known.
+
+Kind: Language · Region: The Deccan, between the Godavari and the Krishna (by McCrindle's identification) · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Pliny, Natural History 6](../SOURCES.md#pliny-nh), 6.22; [McCrindle 1877](../SOURCES.md#mccrindle1877), Fragm. LVI, pp. 129 and 138, with notes; [Wikipedia: Megasthenes](../SOURCES.md#wp-megasthenes), lead; Biography · More: [Telugu, Tenugu, Andhra: The Names of the Language](../corpus/00-foundations/02-names-of-the-language.md)
 
 ---
 
