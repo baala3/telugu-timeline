@@ -6,6 +6,7 @@
 // towards the list. `pos` is the animated position; `sel` is where it is heading.
 
 import type { WheelCitation, WheelData, WheelItem, WheelSource } from "./wheel-types";
+import { createSound } from "./sound";
 import markUrl from "../assets/a-mark.svg?url";
 
 const SPAN = Math.PI * 2 * 0.93; // the arc the events occupy; the rest is the seam between last and first
@@ -51,12 +52,26 @@ export function startWheel() {
   let sel = fromHash >= 0 ? fromHash : 0;
   let pos = sel;
   let hover = -1;
+  let passed = sel; // the last event the pointer passed
+  let landed = sel; // the last event that rang
   let size = { w: 0, h: 0 };
   let frame = 0;
   const mark = new Image();
   mark.decoding = "async";
   mark.addEventListener("load", () => draw());
   mark.src = markUrl;
+
+  // ---------- sound ----------
+  const sound = createSound();
+  const ringOf = (i: number) => kindIndex.get(events[i].kind) ?? 0;
+
+  /** Call after `pos` changes: ticks past events on the way and rings on the selected one. */
+  function soundMotion() {
+    const at = Math.round(pos);
+    if (at === sel && landed !== sel) { landed = sel; sound.land(ringOf(sel)); }
+    else if (at !== passed && visible[at]) sound.tick();
+    passed = at;
+  }
 
   // ---------- list ----------
   const items = events.map((e, i) => {
@@ -299,6 +314,7 @@ export function startWheel() {
       const d = sel - pos;
       if (reduceMotion || Math.abs(d) < 0.002) pos = sel;
       else pos += d * 0.16;
+      soundMotion();
       draw();
       if (pos !== sel) frame = requestAnimationFrame(tick);
     };
@@ -502,6 +518,7 @@ export function startWheel() {
       if (drag.moved) {
         cancelAnimationFrame(frame);
         pos = Math.min(N - 1, Math.max(0, drag.pos - d / step));
+        soundMotion();
         draw();
         return;
       }
@@ -561,10 +578,20 @@ export function startWheel() {
     if (app.dataset.state !== "intro") return;
     app.dataset.state = "ready";
     pos = Math.max(0, sel - 24); // a short spin into place
+    landed = -1; // and ring on arrival, even at the event it started from
     select(sel);
   }
   app.querySelector(".enter")!.addEventListener("click", enter);
   app.querySelector(".intro")!.addEventListener("click", enter);
+  const soundToggle = app.querySelector<HTMLButtonElement>(".sound-toggle")!;
+  const showSound = () => soundToggle.setAttribute("aria-pressed", String(sound.isOn()));
+  function toggleSound() {
+    sound.setOn(!sound.isOn());
+    showSound();
+    sound.land(ringOf(sel)); // silent when just turned off
+  }
+  soundToggle.addEventListener("click", toggleSound);
+  showSound();
   const method = app.querySelector<HTMLDialogElement>(".method")!;
   app.querySelector(".method-open")!.addEventListener("click", () => method.showModal());
   method.addEventListener("click", (e) => { if (e.target === method) method.close(); }); // click on the backdrop
@@ -582,6 +609,7 @@ export function startWheel() {
       ArrowLeft: () => move(-1), ArrowUp: () => move(-1), k: () => move(-1),
       Home: () => select(nextVisible(-1, 1)), End: () => select(nextVisible(N, -1)),
       "/": () => search.focus(),
+      m: toggleSound,
     };
     const fn = keys[e.key];
     if (fn && !e.metaKey && !e.ctrlKey && !e.altKey) { e.preventDefault(); fn(); }
