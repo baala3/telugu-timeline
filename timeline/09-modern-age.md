@@ -42,10 +42,25 @@ Kind: States & movements · Region: Andhra and Telangana · Tags: `scholarly` ·
 
 <a id="official-language-act"></a>
 
-The Andhra Pradesh Official Language Act makes Telugu the language of state administration.
-This creates a need for standard administrative vocabulary.
+**అధికార భాషా చట్టం**
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [AP Official Language Act 1966](../SOURCES.md#ap-official-language-act1966) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
+Andhra Pradesh had been formed for Telugu speakers, but its government still worked in English.
+The Official Language Act of 14 May 1966 set out to change that.
+Its second section is one line long: "The official language of the State of Andhra Pradesh shall be Telugu."
+The rest of the Act was more careful.
+English would go on being used for every purpose it already served, until the government ordered otherwise, one purpose at a time.
+Urdu or any other language could be added in areas where people spoke it.
+After five years a commission was to report on how far Telugu had come.
+The change was slow.
+The commission was set up only in 1974.
+In 1985 two authors who had worked on Telugu for the state wrote that the results "can hardly be called significant".
+Some people were reluctant to accept Telugu, saying that it was not ready for the work.
+The authors answered that no language grows new uses "until it is put to use in new areas of communication".
+In 1996 an amendment made Urdu the second official language in some districts.
+
+Image: [The Legislative Assembly building in Hyderabad, lit up at night, home of the legislature that passed the Act.](https://commons.wikimedia.org/wiki/File:Hyderabad_Legislative.JPG) (Nikhil K at en.wikipedia, CC BY-SA 3.0).
+
+Kind: States & movements · Region: Andhra Pradesh · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [AP Official Language Act 1966, as passed](../SOURCES.md#ap-official-language-act1966-text), ss. 2–5, 7; [AP Official Language Act 1966](../SOURCES.md#ap-official-language-act1966), enacting date; s. 2 as substituted by Act 20 of 1996; [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985), introduction, p. xxi; [తెలుగు వికీపీడియా: ఆంధ్రప్రదేశ్ అధికార భాషా సంఘం](../SOURCES.md#tewp-official-language-commission), lead · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
 
 ---
 
@@ -53,9 +68,31 @@ Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources
 
 <a id="telugu-akademi"></a>
 
-A state body for textbooks, terminology and reference works in Telugu, set up as Telugu replaces English in higher education.
+**తెలుగు అకాడమి** · People: J. P. L. Gwynn, P. V. Narasimha Rao
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Mitchell 2009](../SOURCES.md#mitchell2009)
+If Telugu was to be used in offices and colleges, somebody had to supply the words and the books.
+In December 1966 the government asked a committee how to do it.
+Its chairman was J.
+P.
+L.
+Gwynn, a British civil servant who had stayed on after independence and had studied Telugu for years.
+He proposed an institute to teach Telugu to outsiders, modernise the language and make it fit for university teaching.
+The Telugu Akademi opened in Hyderabad on 6 August 1968.
+The education minister, P.
+V.
+Narasimha Rao, later prime minister of India, was its first chairman.
+Its first large task was textbooks for the two years before university, and then for degree courses.
+The textbooks reopened an old quarrel.
+Should they be in grānthika, the bookish Telugu of the grammarians, or in the Telugu that educated people speak?
+The Gwynn committee had asked for the modern language, and after much argument the Akademi used it, with some changes.
+Giḍugu Rāmamūrti had lost this fight for the schools half a century earlier.
+
+Image: [The plaque of the Telugu Akademi's opening on 6 August 1968, naming P. V. Narasimha Rao as chairman.](https://commons.wikimedia.org/wiki/File:Petroglyph_of_Telugu_Academy_Inauguration.jpg) (Pranayraj1985, CC BY-SA 4.0).
+
+- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+
+Kind: Grammar & scholarship · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Krishnamurti 1979](../SOURCES.md#telugu-bhasha-charitra), ch. 9, §9.19, pp. 284–285; [Telugu Akademi, About Us](../SOURCES.md#telugu-akademi-about), Establishment of Telugu Akademi; [Telugu Akademi plaque, 1968](../SOURCES.md#telugu-akademi-plaque), whole text; [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985), preface, p. vii; introduction, pp. xx–xxi; [Wikipedia: Peter Gwynn](../SOURCES.md#wp-gwynn), Indian Civil Service career; [Wikipedia: P. V. Narasimha Rao](../SOURCES.md#wp-narasimha-rao), lead · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
 
 ---
 
@@ -63,11 +100,25 @@ Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sour
 
 <a id="viswanatha-jnanpith"></a>
 
-People: Viśvanātha Satyanārāyaṇa
+**విశ్వనాథ సత్యనారాయణకు జ్ఞానపీఠం** · People: Viśvanātha Satyanārāyaṇa
 
-Awarded for Rāmāyaṇa Kalpavr̥kṣamu, his monumental Telugu Rāmāyaṇa.
+Viśvanātha Satyanārāyaṇa had been in the final four for the very first Jnanpith Award, for 1965.
+He won the award for 1970, the first writer in Telugu to do so.
+It was presented to him in Delhi in November 1971, and some accounts give that year instead.
+The prize was for the Rāmāyaṇa Kalpavr̥kṣamu, "the Rāmāyaṇa, the wish-granting tree", an epic in verse that he had begun in 1933.
+People asked why anyone should tell the Rāmāyaṇa in Telugu yet again.
+We ate rice yesterday, he replied, and we do not stop eating it today.
+He wrote nearly sixty novels as well, most of them by dictation, sometimes three or four at a sitting.
+The best known is Vēyipaḍagalu, "the thousand hoods", about an old order of life giving way to a modern one.
+He was a traditionalist, and it divided readers.
+Some said his work was "devoid of modern social awareness", the scholar B.
+Rama Raju wrote in 1977, but friends and foes alike agreed on his genius.
 
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Jnanpith laureates](../SOURCES.md#jnanpith-laureates)
+Image: [Viśvanātha Satyanārāyaṇa, known as Kavi Samrāṭ, "emperor of poets".](https://commons.wikimedia.org/wiki/File:Kavisamrat_Viswanadha_Satyanarayana.jpg) (Viswanadhamsp, CC BY-SA 3.0).
+
+- *Jnanpith Award (జ్ఞానపీఠ పురస్కారం):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and writers in any of the main Indian languages could win it.
+
+Kind: Literature · Region: Vijayawada and Delhi · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Jnanpith citation for Viśvanātha](../SOURCES.md#jnanpith-citation1971), English text, first paragraph; [Jnanpith nameplate for Viśvanātha](../SOURCES.md#jnanpith-nameplate1971), whole text; [Jnanpith laureates, 2005](../SOURCES.md#jnanpith-laureates2005), 1970; [Rama Raju 1977](../SOURCES.md#ramaraju1977), whole article; [Wikipedia: Jnanpith Award](../SOURCES.md#wp-jnanpith), Background; [Wikipedia: Viswanatha Satyanarayana](../SOURCES.md#wp-viswanatha), lead; Awards; [తెలుగు వికీపీడియా: రామాయణ కల్పవృక్షం](../SOURCES.md#tewp-kalpavrikshamu), పరిచయం
 
 ---
 
@@ -75,9 +126,29 @@ Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Jnanp
 
 <a id="world-telugu-conference"></a>
 
-A state-organized gathering of Telugu speakers from India and abroad, an early sign of a self-conscious global Telugu community.
+**మొదటి ప్రపంచ తెలుగు మహాసభలు** · People: Jalagam Vengala Rao, Mandali Venkata Krishna Rao
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Mitchell 2009](../SOURCES.md#mitchell2009)
+From 1969 two movements had tried to split Andhra Pradesh, first on the Telangana side and then on the Andhra side.
+The government of Jalagam Vengala Rao wanted to show that Telugu speakers were still one people.
+"It has also been proved that language alone cannot keep people united", wrote Mandali Venkata Krishna Rao, the education minister who ran the event.
+So they "should be brought together emotionally and culturally".
+The conference opened on Ugādi, the Telugu new year, 12 April 1975, and ran for a week at a stadium in Hyderabad.
+By the organizers' count 92 delegates and observers came from 16 countries, 921 from other Indian states and 4,489 from the districts.
+Scholars read about 100 papers by day, and music, dance and drama went on until four or five in the morning.
+About 80 short books on Telugu language, history and culture were printed for it.
+The delegates asked for a permanent body to link Telugu speakers across the world.
+J.
+P.
+L.
+Gwynn, who had come from England, proposed it, and the International Telugu Institute opened that September.
+The second conference met at Kuala Lumpur in 1981.
+
+Image: [The stadium at Fateh Maidan in Hyderabad, where the conference was held, seen about 2007.](https://commons.wikimedia.org/wiki/File:Lal_Bahadur_Shastri_Stadium.jpg) (Cephas 405 at English Wikipedia, Public domain).
+
+- *Telangana (తెలంగాణ):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
+- *Ugādi (ఉగాది):* The Telugu new year, which falls in March or April. Families mark it with ugādi paccaḍi, a relish that mixes sweet, sour and bitter tastes.
+
+Kind: States & movements · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Mandali Venkata Krishna Rao, Review](../SOURCES.md#mandali-wtc-review), whole article; [Buddha Prasad 2000](../SOURCES.md#buddhaprasad2000), scan pp. 12–13; [Rama Rao 1975](../SOURCES.md#ramarao1975), foreword by J. Vengala Rao, pp. iii–iv; [Wikipedia: World Telugu Conference](../SOURCES.md#wp-wtc), History · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
 
 ---
 
@@ -87,9 +158,27 @@ Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources
 
 People: Bhadriraju Krishnamurti, J. P. L. Gwynn
 
-Krishnamurti and Gwynn publish a descriptive grammar of the standard spoken-based language, the register that the spoken-language movement had argued for.
+When the reformers of the 1910s asked for spoken Telugu in schools, one of the things that held them back was that nobody had written its grammar.
+This book, from Oxford University Press, is a full one.
+Its authors were the linguist Bhadriraju Krishnamurti and J.
+P.
+L.
+Gwynn, the civil servant whose committee had led to the Telugu Akademi.
+Krishnamurti drafted the core in the summer of 1961.
+Gwynn reworked it "from the standpoint of a non-Telugu learner".
+They finished the last chapter in Hyderabad in April 1980, after what they call "a long and a somewhat chequered history".
+The Telugu they describe is the standard of the mass media and of modern writing.
+It did not grow from the speech of a capital city, as standard English and French did.
+It grew from the educated speech of the Godavari, Krishna and Guntur districts, where the largest number of writers came from.
+They count four regional dialects, and find that educated speakers differ from region to region much less than others do.
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
+Image: [Bhadriraju Krishnamurti in 2010, with his later book The Dravidian Languages on the shelf behind him.](https://commons.wikimedia.org/wiki/File:Bhadriraju_krishnamurti.jpg) (Varttik (talk), Public domain).
+
+- *Variant:* The title page says 1985, but a journal that reviewed the book notes that it came out in 1986. ([BSOAS review of Krishnamurti & Gwynn](../SOURCES.md#bsoas-gwynn-review), heading of the review)
+
+- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+
+Kind: Grammar & scholarship · Region: Hyderabad, Stanford and London · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985), copyright page; preface, p. vii; introduction, pp. xvii–xxi; [Krishnamurti 1979](../SOURCES.md#telugu-bhasha-charitra), ch. 9, §9.19, pp. 284–285 · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
 
 ---
 

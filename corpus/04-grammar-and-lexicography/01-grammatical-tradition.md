@@ -26,7 +26,7 @@
 ## Cinnayasūri and the grānthika standard
 
 - **Bāla Vyākaraṇamu, 1858.** Paravastu Cinnayasūri of the Presidency College, Madras, describes the language of the poets and scholars in 465 Telugu sūtras, in ten chapters. He drew them in part from a grammar he had already written in Sanskrit. ([Venkata Rao 1954](../../SOURCES.md#venkatarao1954), ch. 8, pp. 61–67; [Cinnayasūri, Bāla Vyākaraṇamu](../../SOURCES.md#chinnayasuri-balavyakaranamu), preface) `disputed` → [event](../../timeline/07-print-age.md#chinnayasuri-balavyakaranamu)
-  - *Variant:* Telugu Wikipedia's list of his works dates it 1855. ([తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి](../../SOURCES.md#tewp-chinnayasuri), రచనలు)
+  - *Variant:* Telugu Wikipedia's list of his works dates it 1855, and so do Krishnamurti and Gwynn. ([తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి](../../SOURCES.md#tewp-chinnayasuri), రచనలు; [Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985), p. xx)
   - *Variant:* Some held that it only translates the Sanskrit *Harikārikalu* of Śiṣṭu Kr̥ṣṇamūrti Śāstri. Vīrēśaliṅgam and others answered that the borrowing went the other way. ([Venkata Rao 1954](../../SOURCES.md#venkatarao1954), ch. 8, p. 64; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3), p. 699)
 - **Its effect.** It pushed the older grammars aside and became the authority for *grānthika*, the formal written register: a word he allowed was correct, and a form he left out was not. ([Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3), p. 699)
   - *Note:* He had claimed less himself. His opening verses say that the book only points the way. ([Cinnayasūri, Bāla Vyākaraṇamu](../../SOURCES.md#chinnayasuri-balavyakaranamu), opening verses)
@@ -34,7 +34,8 @@
 
 ## Modern linguistics
 
-- **A Grammar of Modern Telugu (1985).** Krishnamurti and Gwynn describe the standard language based on educated speech, not the grammar of the poets. ([Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985)) → [event](../../timeline/09-modern-age.md#krishnamurti-gwynn-grammar)
+- **A Grammar of Modern Telugu (1985).** Bhadriraju Krishnamurti and J. P. L. Gwynn describe the modern standard, a variety "based on colloquial speech", in a reference grammar begun in 1961 and finished in 1980. ([Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985), preface, p. vii; introduction, p. xix) → [event](../../timeline/09-modern-age.md#krishnamurti-gwynn-grammar)
+  - *Dialects:* They count four: northern, southern, eastern and central. The standard grew from the educated speech of the central one. ([Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985), pp. xvii-xix)
 
 ## Sources
 

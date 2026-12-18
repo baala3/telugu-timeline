@@ -23,7 +23,10 @@
 - **The commission's advice, 1955.** It finds the case for a united state impressive, but advises keeping Telangana separate until about 1961 and uniting only with the consent of two-thirds of its legislature. ([States Reorganisation Commission 1955](../../SOURCES.md#src1955), paras. 375–388, pp. 105–108)
 - **The Gentlemen's Agreement.** Leaders of the two sides agree on 20 February 1956 to unite, with promises to safeguard Telangana's interests. ([Wikipedia: States Reorganisation Commission](../../SOURCES.md#wp-src), Andhra-Telangana)
 - **1 November 1956.** The States Reorganisation Act merges Andhra State with the Telugu-speaking Telangana districts of Hyderabad State, and Hyderabad becomes the capital. ([States Reorganisation Act 1956](../../SOURCES.md#states-reorganisation-act1956), ss. 2–3; [Wikipedia: Andhra Pradesh](../../SOURCES.md#wp-andhra-pradesh), Post-Independence) → [event](../../timeline/09-modern-age.md#andhra-pradesh-formed)
-- **Official language, 1966.** Telugu becomes the language of state administration. ([AP Official Language Act 1966](../../SOURCES.md#ap-official-language-act1966)) → [event](../../timeline/09-modern-age.md#official-language-act)
+- **Official language, 1966.** The Official Language Act of 14 May 1966 makes Telugu the official language of the state. English stays in use until the government orders otherwise, purpose by purpose, and Urdu may be added where it is spoken. ([AP Official Language Act 1966, as passed](../../SOURCES.md#ap-official-language-act1966-text), ss. 2-4, 7; [AP Official Language Act 1966](../../SOURCES.md#ap-official-language-act1966), enacting date) → [event](../../timeline/09-modern-age.md#official-language-act)
+  - *Progress:* The commission that the Act asked for after five years is set up in 1974. In 1985 Krishnamurti and Gwynn find that the results "can hardly be called significant". ([తెలుగు వికీపీడియా: ఆంధ్రప్రదేశ్ అధికార భాషా సంఘం](../../SOURCES.md#tewp-official-language-commission), lead; [Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985), p. xxi)
+  - *Urdu:* An amendment of 1996 makes it the second official language in some districts. ([AP Official Language Act 1966](../../SOURCES.md#ap-official-language-act1966), s. 2 and Act 20 of 1996)
+- **The first World Telugu Conference, 1975.** After the movements to divide the state, its government brings Telugu speakers together at Hyderabad from 12 to 18 April 1975, to unite them "emotionally and culturally". The International Telugu Institute comes out of it. ([Mandali Venkata Krishna Rao, Review](../../SOURCES.md#mandali-wtc-review); [Buddha Prasad 2000](../../SOURCES.md#buddhaprasad2000), scan pp. 12-13) → [event](../../timeline/09-modern-age.md#world-telugu-conference)
 - **Classical language, 2008.** The Government of India declares Telugu a classical language. ([Ministry of Culture 2008](../../SOURCES.md#moc-classical2008)) → [event](../../timeline/09-modern-age.md#classical-language)
 
 ## Telangana
@@ -50,5 +53,10 @@
 - [Wikipedia: Andhra Pradesh](../../SOURCES.md#wp-andhra-pradesh)
 - [States Reorganisation Act 1956](../../SOURCES.md#states-reorganisation-act1956)
 - [AP Official Language Act 1966](../../SOURCES.md#ap-official-language-act1966)
+- [AP Official Language Act 1966, as passed](../../SOURCES.md#ap-official-language-act1966-text)
+- [తెలుగు వికీపీడియా: ఆంధ్రప్రదేశ్ అధికార భాషా సంఘం](../../SOURCES.md#tewp-official-language-commission)
+- [Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985)
+- [Mandali Venkata Krishna Rao, Review](../../SOURCES.md#mandali-wtc-review)
+- [Buddha Prasad 2000](../../SOURCES.md#buddhaprasad2000)
 - [Ministry of Culture 2008](../../SOURCES.md#moc-classical2008)
 - [AP Reorganisation Act 2014](../../SOURCES.md#ap-reorganisation-act2014)

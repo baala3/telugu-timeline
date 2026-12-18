@@ -24,6 +24,8 @@
   title: A Grammar of Modern Telugu
   publisher: Oxford University Press
   year: 1985
+  url: https://archive.org/details/grammarofmodernt0000bhkr
+  note: The linked copy can be borrowed online.
 
 - key: caldwell1856
   short: "Caldwell 1856"
@@ -784,9 +786,12 @@
 
 - key: ap-official-language-act1966
   short: "AP Official Language Act 1966"
-  kind: reference
-  title: The Andhra Pradesh Official Language Act, 1966
+  kind: primary
+  title: The Andhra Pradesh Official Language Act, 1966 (Act 9 of 1966)
   publisher: Government of Andhra Pradesh
+  year: 1966
+  url: https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1966/1966AP9.pdf
+  note: The text as later amended, with the amending Acts.
 
 - key: moc-classical2008
   short: "Ministry of Culture 2008"
@@ -1683,3 +1688,158 @@
   title: Andhra Pradesh
   publisher: Wikipedia, revision of 16 December 2026
   url: https://en.wikipedia.org/w/index.php?title=Andhra_Pradesh&oldid=1391823469
+
+- key: ap-official-language-act1966-text
+  short: "AP Official Language Act 1966, as passed"
+  kind: primary
+  title: The Andhra Pradesh Official Language Act, 1966, text before the amendments
+  publisher: Université Laval, L'aménagement linguistique dans le monde
+  year: 1966
+  url: https://axl.cefan.ulaval.ca/EtatsNsouverains/inde-andhra_pradesh-loi1966.htm
+
+- key: tewp-official-language-commission
+  short: "తెలుగు వికీపీడియా: ఆంధ్రప్రదేశ్ అధికార భాషా సంఘం"
+  kind: reference
+  title: ఆంధ్రప్రదేశ్ అధికార భాషా సంఘం
+  publisher: Telugu Wikipedia, revision of 2 June 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=4852119
+
+- key: telugu-bhasha-charitra
+  short: "Krishnamurti 1979"
+  kind: secondary
+  author: Bhadriraju Krishnamurti (editor)
+  title: Telugu Bhāṣā Caritra
+  te: తెలుగు భాషాచరిత్ర
+  publisher: Andhra Pradesh Sahitya Akademi
+  year: 1979
+  url: https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%AD%E0%B0%BE%E0%B0%B7%E0%B0%BE%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0
+  note: A history of the Telugu language by several authors, first printed in 1974.
+
+- key: telugu-akademi-about
+  short: "Telugu Akademi, About Us"
+  kind: primary
+  title: Establishment of Telugu Akademi
+  publisher: Telugu Akademi, Hyderabad
+  url: https://teluguakademi.telangana.gov.in/aboutus.html
+
+- key: telugu-akademi-plaque
+  short: "Telugu Akademi plaque, 1968"
+  kind: primary
+  title: Plaque of the opening of the Telugu Akademi on 6 August
+  year: 1968
+  url: https://commons.wikimedia.org/wiki/File:Petroglyph_of_Telugu_Academy_Inauguration.jpg
+  note: A photograph of the plaque in Hyderabad.
+
+- key: wp-gwynn
+  short: "Wikipedia: Peter Gwynn"
+  kind: reference
+  title: Peter Gwynn
+  publisher: Wikipedia, revision of 3 December 2026
+  url: https://en.wikipedia.org/w/index.php?title=Peter_Gwynn&oldid=1389341906
+
+- key: wp-narasimha-rao
+  short: "Wikipedia: P. V. Narasimha Rao"
+  kind: reference
+  title: P. V. Narasimha Rao
+  publisher: Wikipedia, revision of 13 December 2026
+  url: https://en.wikipedia.org/w/index.php?title=P._V._Narasimha_Rao&oldid=1391239713
+
+- key: jnanpith-citation1971
+  short: "Jnanpith citation for Viśvanātha"
+  kind: primary
+  title: Citation of the Jnanpith Award for 1970 to Viśvanātha Satyanārāyaṇa
+  publisher: Bharatiya Jnanpith
+  year: 1971
+  url: https://commons.wikimedia.org/wiki/File:Jnan_Pith_certificate_that_was_awarded_to_Viswanatha_Satyanarayana_displayed_at_his_home.JPG
+  note: A photograph taken at his home. It is blurred, and only part of the text can be read.
+
+- key: jnanpith-nameplate1971
+  short: "Jnanpith nameplate for Viśvanātha"
+  kind: primary
+  title: Hindi plate from the Jnanpith Award given to Viśvanātha Satyanārāyaṇa, Delhi, November 1971
+  publisher: Bharatiya Jnanpith
+  year: 1971
+  url: https://commons.wikimedia.org/wiki/File:Kavi_Samrat_Viswanatha_Satyanarayana%27s_jnan_peeth_award_nameplate.JPG
+
+- key: jnanpith-laureates2005
+  short: "Jnanpith laureates, 2005"
+  kind: reference
+  title: Jnanpith Laureates, as listed in February 2005
+  publisher: Bharatiya Jnanpith
+  year: 2005
+  url: https://web.archive.org/web/20050204223023/http://jnanpith.net/laureates/index.html
+
+- key: ramaraju1977
+  short: "Rama Raju 1977"
+  kind: secondary
+  author: B. Rama Raju
+  title: "'Kavisamraat' Viswanatha Satyanarayana"
+  publisher: Triveni, April-June
+  year: 1977
+  url: https://www.wisdomlib.org/history/compilation/triveni-journal/d/doc70476.html
+
+- key: wp-jnanpith
+  short: "Wikipedia: Jnanpith Award"
+  kind: reference
+  title: Jnanpith Award
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Jnanpith_Award&oldid=1387699304
+
+- key: wp-viswanatha
+  short: "Wikipedia: Viswanatha Satyanarayana"
+  kind: reference
+  title: Viswanatha Satyanarayana
+  publisher: Wikipedia, revision of 26 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Viswanatha_Satyanarayana&oldid=1388087460
+
+- key: tewp-kalpavrikshamu
+  short: "తెలుగు వికీపీడియా: రామాయణ కల్పవృక్షం"
+  kind: reference
+  title: రామాయణ కల్పవృక్షం
+  publisher: Telugu Wikipedia, revision of 20 September 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=4963299
+
+- key: mandali-wtc-review
+  short: "Mandali Venkata Krishna Rao, Review"
+  kind: primary
+  author: Mandali Venkata Krishna Rao
+  title: The First World Telugu Conference, A Review
+  publisher: World Telugu Conference
+  url: https://worldteluguconference.com/en/firstWTC-review.html
+  note: By the education minister who organized the conference.
+
+- key: buddhaprasad2000
+  short: "Buddha Prasad 2000"
+  kind: secondary
+  author: Mandali Buddha Prasad
+  title: Māriṣaslō Telugu Tējaṁ
+  te: మారిషస్‌లో తెలుగు తేజం
+  year: 2000
+  url: https://te.wikisource.org/wiki/%E0%B0%AE%E0%B0%BE%E0%B0%B0%E0%B0%BF%E0%B0%B7%E0%B0%B8%E0%B1%8D%E2%80%8C%E0%B0%B2%E0%B1%8B_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%A4%E0%B1%87%E0%B0%9C%E0%B0%82/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%AA%E0%B0%82%E0%B0%9A_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%AE%E0%B0%B9%E0%B0%BE%E0%B0%B8%E0%B0%AD%E0%B0%B2%E0%B1%81
+  note: By the son of the conference's organizer, who helped at it.
+
+- key: ramarao1975
+  short: "Rama Rao 1975"
+  kind: primary
+  author: Cēkūri Rāmārāvu
+  title: Telugu Vākyaṁ
+  te: తెలుగు వాక్యం
+  publisher: Andhra Pradesh Sahitya Akademi
+  year: 1975
+  url: https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%B5%E0%B0%BE%E0%B0%95%E0%B1%8D%E0%B0%AF%E0%B0%82
+  note: One of the books printed for the conference, with the chief minister's foreword on its aims.
+
+- key: wp-wtc
+  short: "Wikipedia: World Telugu Conference"
+  kind: reference
+  title: World Telugu Conference
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=World_Telugu_Conference&oldid=1387769777
+
+- key: bsoas-gwynn-review
+  short: "BSOAS review of Krishnamurti & Gwynn"
+  kind: secondary
+  title: "Review of Bh. Krishnamurti and J. P. L. Gwynn, A Grammar of Modern Telugu"
+  publisher: Bulletin of the School of Oriental and African Studies
+  url: https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/bh-krishnamurti-and-j-p-l-gwynn-a-grammar-of-modern-telugu-xxii-459-pp-delhi-oxford-university-press-1985-pub-1986-25/4FDCDB995D72D763DC290136C679E5A0
+  note: Only the heading is open to read.

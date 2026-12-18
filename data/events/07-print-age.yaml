@@ -217,8 +217,9 @@
   variants:
     - claim: >-
         The grammar is dated 1855 in the list of his works on Telugu Wikipedia.
+        Krishnamurti and Gwynn give the same year.
         The two accounts of his life cited here both say that it was first printed in 1858.
-      sources: [{ key: tewp-chinnayasuri, loc: "రచనలు" }]
+      sources: [{ key: tewp-chinnayasuri, loc: "రచనలు" }, { key: krishnamurti-gwynn1985, loc: "introduction, p. xx" }]
     - claim: >-
         Some scholars held that he had only translated the Harikārikalu, Sanskrit verses on Telugu grammar by Śiṣṭu Kr̥ṣṇamūrti Śāstri.
         Vīrēśaliṅgam and others answered that the Sanskrit verses were made from Cinnayasūri's rules.
@@ -227,7 +228,6 @@
     - { key: chinnayasuri-balavyakaranamu, loc: "title page; preface and opening verses" }
     - { key: venkatarao1954, loc: "ch. 8, pp. 61–67" }
     - { key: sangraha-vijnana3, loc: "Cinnayasūri, pp. 696–699" }
-  reading: [krishnamurti-gwynn1985]
   region: Madras
   terms: [sutra, granthika]
   image:
