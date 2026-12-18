@@ -177,13 +177,13 @@ So a schoolbook became the authority for grānthika, the formal written Telugu t
 
 Image: [Paravastu Cinnayasūri, as drawn for a Telugu encyclopaedia of 1962.](https://commons.wikimedia.org/wiki/File:Paravastu_Chinnayasuri_from_Sangraha_Andhra_Vijnana_Kosham_Volume_Three_(page_757_crop).jpg) (Sangraha Andhra Vijnana Kosham, vol. 3, Public domain).
 
-- *Variant:* The grammar is dated 1855 in the list of his works on Telugu Wikipedia. The two accounts of his life cited here both say that it was first printed in 1858. ([తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి](../SOURCES.md#tewp-chinnayasuri), రచనలు)
+- *Variant:* The grammar is dated 1855 in the list of his works on Telugu Wikipedia. Krishnamurti and Gwynn give the same year. The two accounts of his life cited here both say that it was first printed in 1858. ([తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి](../SOURCES.md#tewp-chinnayasuri), రచనలు; [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985), introduction, p. xx)
 - *Variant:* Some scholars held that he had only translated the Harikārikalu, Sanskrit verses on Telugu grammar by Śiṣṭu Kr̥ṣṇamūrti Śāstri. Vīrēśaliṅgam and others answered that the Sanskrit verses were made from Cinnayasūri's rules. ([Venkata Rao 1954](../SOURCES.md#venkatarao1954), ch. 8, p. 64; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Cinnayasūri, p. 699)
 
 - *Sūtra (సూత్రము):* A rule put in as few words as possible, so that it can be learned by heart. Sanskrit grammar was written in sūtras, with a teacher or a commentary to explain them.
 - *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
 
-Kind: Grammar & scholarship · Region: Madras · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Cinnayasūri, Bāla Vyākaraṇamu](../SOURCES.md#chinnayasuri-balavyakaranamu), title page; preface and opening verses; [Venkata Rao 1954](../SOURCES.md#venkatarao1954), ch. 8, pp. 61–67; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Cinnayasūri, pp. 696–699 · Further reading (not checked for this event): [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
+Kind: Grammar & scholarship · Region: Madras · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Cinnayasūri, Bāla Vyākaraṇamu](../SOURCES.md#chinnayasuri-balavyakaranamu), title page; preface and opening verses; [Venkata Rao 1954](../SOURCES.md#venkatarao1954), ch. 8, pp. 61–67; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Cinnayasūri, pp. 696–699 · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
 
 ---
 

@@ -24,14 +24,21 @@
   - *Variant:* 22 January, the date usually given. ([Madhunapantula 1940, Giḍugu](../../SOURCES.md#andhra-racayitalu-gidugu), p. 176; [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../../SOURCES.md#tewp-gidugu), lead)
 - **Telugu Language Day.** Andhra Pradesh observes his birthday, 29 August, as Telugu Bhāṣā Dinōtsavam. ([తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../../SOURCES.md#tewp-gidugu), వచనభాష సంస్కరణోద్యమం) → [event](../../timeline/08-spoken-word-age.md#gidugu-dies)
 
+## The textbooks change
+
+- **The compromise of the 1960s.** A conference at Tirupati agrees that Telugu readers for native speakers stay in a simplified grānthika, while books on other subjects, and books for second-language learners, use the modern language. ([Krishnamurti 1979](../../SOURCES.md#telugu-bhasha-charitra), ch. 9, p. 284)
+- **The Telugu Akademi, 1968.** A committee under J. P. L. Gwynn proposes an institute to make Telugu fit for offices and universities, and asks that its books be in the modern standard. It opens on 6 August 1968. After a dispute, its textbooks for the two years before university use educated spoken Telugu, with some changes. ([Krishnamurti 1979](../../SOURCES.md#telugu-bhasha-charitra), ch. 9, pp. 284-285; [Telugu Akademi, About Us](../../SOURCES.md#telugu-akademi-about); [Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985), p. xxi) → [event](../../timeline/09-modern-age.md#telugu-akademi)
+
 ## Which spoken Telugu?
 
-- **The standard is regional.** The modern standard rests mainly on the educated speech of the coastal Krishna and Godavari districts, and speakers from Telangana and Rayalaseema have criticized this. ([Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985))
+- **The standard is regional.** The modern standard rests on the educated speech of the central coastal districts (East and West Godavari, Krishna and Guntur), which supplied most of the writers, and not on that of a capital city. ([Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985), pp. xviii-xix)
 - **Political weight.** Claims of a distinct Telangana language and culture were part of the movement that created Telangana state in 2014. See [Linguistic states](02-linguistic-states.md).
 
 ## Sources
 
 - [Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985)
+- [Krishnamurti 1979](../../SOURCES.md#telugu-bhasha-charitra)
+- [Telugu Akademi, About Us](../../SOURCES.md#telugu-akademi-about)
 - [Sitapati 1968](../../SOURCES.md#sitapati1968)
 - [Gurajāḍa, Kanyāśulkam](../../SOURCES.md#kanyasulkam1909)
 - [Eswara Rao 1986](../../SOURCES.md#eswararao1986)
