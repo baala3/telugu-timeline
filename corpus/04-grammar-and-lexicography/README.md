@@ -11,6 +11,6 @@
 
 ## Planned
 
-- Native lexicons (*nighaṇṭu*) before the colonial dictionaries
+- Native lexicons (*నిఘంటు*) before the colonial dictionaries
 - The Telugu Akademi and modern technical vocabulary
 - Corpus linguistics and digital dictionaries

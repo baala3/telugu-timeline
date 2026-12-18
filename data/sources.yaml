@@ -11,7 +11,7 @@
 - key: krishnamurti2003
   short: "Krishnamurti 2003"
   kind: secondary
-  author: Bhadriraju Krishnamurti
+  author: భద్రిరాజు కృష్ణమూర్తి (Bhadriraju Krishnamurti)
   title: The Dravidian Languages
   publisher: Cambridge University Press
   year: 2003
@@ -21,7 +21,7 @@
 - key: krishnamurti-gwynn1985
   short: "Krishnamurti & Gwynn 1985"
   kind: secondary
-  author: Bhadriraju Krishnamurti and J. P. L. Gwynn
+  author: భద్రిరాజు కృష్ణమూర్తి (Bhadriraju Krishnamurti) and J. P. L. Gwynn
   title: A Grammar of Modern Telugu
   publisher: Oxford University Press
   year: 1985
@@ -84,24 +84,24 @@
 # --- Ancient witnesses ---
 
 - key: aitareya-brahmana
-  short: "Aitareya Brāhmaṇa"
+  short: "ఐతరేయ బ్రాహ్మణం"
   kind: primary
-  title: Aitareya Brāhmaṇa
+  title: Aitareya Brahmana
   note: Late Vedic prose text. The Andhras are named in 7.18. Read in Keith's translation.
 
 - key: keith1920
   short: "Keith 1920"
   kind: primary
   author: Arthur Berriedale Keith (translator)
-  title: "Rigveda Brahmanas: The Aitareya and Kauṣītaki Brāhmaṇas of the Rigveda"
+  title: "Rigveda Brahmanas: The Aitareya and Kaushitaki Brahmanas of the Rigveda"
   publisher: Harvard Oriental Series 25, Harvard University Press
   year: 1920
   url: https://archive.org/details/rigvedabrahmana00keitgoog
 
 - key: ashoka-re13
-  short: "Aśoka, Rock Edict XIII"
+  short: "అశోకుడు, Rock Edict XIII"
   kind: primary
-  author: Aśoka
+  author: అశోకుడు (Ashoka)
   title: Rock Edict XIII
   note: Lists the Andhras among peoples within the emperor's dominions.
 
@@ -150,7 +150,7 @@
   publisher: Epigraphia Indica 27, pp. 220–252
   year: 1947
   url: https://archive.org/details/in.ernet.dli.2015.56527
-  note: Edits twelve Telugu inscriptions of the Cōḷas of Rēnāḍu, the Kalamalla and Erragudipadu records among them, and discusses their dates.
+  note: Edits twelve Telugu inscriptions of the చోళులు (Cholas) of రేనాడు (Renadu), the కలమళ్ళ (Kalamalla) and Erragudipadu records among them, and discusses their dates.
 
 - key: budaraju1971
   short: "Budaraju 1971"
@@ -178,7 +178,7 @@
 - key: ramayya1920
   short: "Ramayya 1920"
   kind: primary
-  author: J. Ramayya Pantulu
+  author: J. రామయ్య పంతులు (Ramayya Pantulu)
   title: The Bezwada Pillar Inscription of Yuddhamalla
   publisher: Epigraphia Indica 15, pp. 150–159
   year: 1920
@@ -207,7 +207,7 @@
 - key: ramayya1928
   short: "Ramayya 1928"
   kind: primary
-  author: J. Ramayya Pantulu
+  author: J. రామయ్య పంతులు (Ramayya Pantulu)
   title: A Note on the Addanki Inscription of Pandaranga
   publisher: Epigraphia Indica 19, pp. 275–277
   year: 1928
@@ -221,13 +221,13 @@
   publisher: Government of Andhra Pradesh, Hyderabad
   year: 1974
   url: https://archive.org/details/InscriptionsOfAPKarimnagarDistrict
-  note: Prints the Kurkyāla inscription as No. 3, with a historical introduction on the Cāḷukyas of Vēmulavāḍa.
+  note: Prints the కుర్క్యాల (Kurkyala) inscription as No. 3, with a historical introduction on the చాళుక్యులు (Chalukyas) of వేములవాడ (Vemulavada).
 
 - key: hala-weber1881
-  short: "Hāla, Sattasaī"
+  short: "హాలుడు, సత్తసఈ"
   kind: primary
-  author: Hāla (attributed)
-  title: "Gāhā Sattasaī, ed. Albrecht Weber, Das Saptaçatakam des Hâla"
+  author: హాలుడు (Hala, attributed)
+  title: "Gaha Sattasai, ed. Albrecht Weber, Das Saptaçatakam des Hâla"
   publisher: Brockhaus, Leipzig; digital text by Andrew Ollett for GRETIL
   year: 1881
   url: https://web.archive.org/web/20101110111335/http://www.sub.uni-goettingen.de/ebene_1/fiindolo/gretil/2_prakrt/halsatsu.htm
@@ -256,45 +256,45 @@
 # --- Literature: primary texts ---
 
 - key: nannaya-bharatamu
-  short: "Nannaya, Bhāratamu"
+  short: "నన్నయ, భారతము"
   kind: primary
-  author: Nannaya; edited by the Telugu Department, Osmania University
-  title: "Śrīmadāndhra Mahābhāratamu: Ādi and Sabhā parvas (critical edition)"
+  author: నన్నయ (Nannaya); edited by the Telugu Department, Osmania University
+  title: "Srimadandhra Mahabharatamu: Adi and Sabha parvas (critical edition)"
   te: శ్రీమదాంధ్ర మహాభారతము
   publisher: Telugu Department, Osmania University, Hyderabad
   year: 1968
   url: https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%82-%E0%B0%86%E0%B0%A6%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%B5%E0%B0%AF%E0%B0%82
   note: >-
     The critical edition, read on Telugu Wikisource. Verses are cited as parva.canto.verse.
-    Its English preface and Telugu introduction discuss Nannaya, his patron and the later tradition.
+    Its English preface and Telugu introduction discuss నన్నయ (Nannaya), his patron and the later tradition.
 
 - key: vavilla1928-aranya
-  short: "Āraṇyaparvamu, ed. Vavilla 1928"
+  short: "ఆరణ్యపర్వము, ed. Vavilla 1928"
   kind: primary
-  author: Nannaya and Errāpragaḍa
-  title: Śrīmadāndhra Mahābhāratamu, Āraṇyaparvamu
+  author: నన్నయ (Nannaya) and ఎర్రాప్రగడ (Errapragada)
+  title: Srimadandhra Mahabharatamu, Aranyaparvamu
   te: ఆరణ్యపర్వము
   publisher: Vavilla Ramaswamy Sastrulu & Sons, Madras
   year: 1928
   url: https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%82-%E0%B0%86%E0%B0%B0%E0%B0%A3%E0%B1%8D%E0%B0%AF%E0%B0%82
-  note: Marks the verse at which Nannaya's text ends and Errāpragaḍa's begins.
+  note: Marks the verse at which నన్నయ (Nannaya)'s text ends and ఎర్రాప్రగడ (Errapragada)'s begins.
 
 - key: mrutyunjayarao1994
-  short: "Kumārasambhavamu, ed. Mrutyunjaya Rao 1994"
+  short: "కుమారసంభవము, ed. Mrutyunjaya Rao 1994"
   kind: primary
-  author: Nannecōḍa; commentary by Jonnalagadda Mrutyunjaya Rao
-  title: Kumārasambhavamu, part 1
+  author: నన్నెచోడ (Nannechoda); commentary by Jonnalagadda Mrutyunjaya Rao
+  title: Kumarasambhavamu, part 1
   te: కుమారసంభవము
   publisher: Telugu Viswavidyalayamu (Telugu University), Hyderabad
   year: 1994
   url: https://archive.org/details/in.ernet.dli.2015.395051
-  note: The text with a word-by-word commentary; the preface (pp. i–iv) reviews the dates proposed for Nannecōḍa.
+  note: The text with a word-by-word commentary; the preface (pp. i–iv) reviews the dates proposed for నన్నెచోడ (Nannechoda).
 
 - key: palkuriki-basavapuranamu
-  short: "Sōmanātha, Basavapurāṇamu"
+  short: "సోమనాథుడు, బసవపురాణము"
   kind: primary
-  author: Pālkuriki Sōmanātha; edited by Veturi Prabhakara Sastri
-  title: Basavapurāṇamu
+  author: పాల్కురికి సోమనాథుడు (Palkuriki Somanatha); edited by వేటూరి ప్రభాకరశాస్త్రి (Veturi Prabhakara Sastri)
+  title: Basavapuranamu
   te: బసవపురాణము
   publisher: Tirumala Tirupati Devasthanams, Tirupati
   year: 2013
@@ -302,21 +302,21 @@
   note: Read on Telugu Wikisource. The editor's long preface argues for a date of about 1190.
 
 - key: ranganatha-ramayanamu
-  short: "Raṅganātha Rāmāyaṇamu, 1949"
+  short: "రంగనాథ రామాయణము, 1949"
   kind: primary
-  author: Gōna Buddhārāḍḍi or Raṅganātha; introduction by Janamanchi Venkata Subrahmanya Sarma
-  title: Raṅganātha Rāmāyaṇamu
+  author: గోన బుద్ధారెడ్డి (Gona Buddha Reddi) or రంగనాథుడు (Ranganatha); introduction by Janamanchi Venkata Subrahmanya Sarma
+  title: Ranganatha Ramayanamu
   te: రంగనాథరామాయణము
   publisher: Rayalu & Co., Kadapa
   year: 1949
   url: https://te.wikisource.org/wiki/%E0%B0%B0%E0%B0%82%E0%B0%97%E0%B0%A8%E0%B0%BE%E0%B0%A5%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81
-  note: Read on Telugu Wikisource. The introduction (Samālōcanamu) has no page numbers.
+  note: Read on Telugu Wikisource. The introduction (సమాలోచనము [Samalochanamu]) has no page numbers.
 
 - key: tikkana-virata
-  short: "Tikkana, Virāṭaparvamu"
+  short: "తిక్కన, విరాటపర్వము"
   kind: primary
-  author: Tikkana
-  title: "Śrīmadāndhra Bhāratamu: Virāṭa and Udyōga parvas"
+  author: తిక్కన (Tikkana)
+  title: "Srimadandhra Bharatamu: Virata and Udyoga parvas"
   te: శ్రీమదాంధ్రభారతము, విరాటోద్యోగపర్వములు
   publisher: Vavilla Ramaswami Sastrulu & Sons, Madras
   year: 1915
@@ -324,50 +324,50 @@
   note: Read on Telugu Wikisource. Verses are cited as parva canto.verse.
 
 - key: tikkana-nirvachanottara
-  short: "Tikkana, Nirvacanōttara Rāmāyaṇamu"
+  short: "తిక్కన, నిర్వచనోత్తర రామాయణము"
   kind: primary
-  author: Tikkana
-  title: Nirvacanōttara Rāmāyaṇamu
+  author: తిక్కన (Tikkana)
+  title: Nirvachanottara Ramayanamu
   te: నిర్వచనోత్తరరామాయణము
   url: https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B1%8D%E0%B0%B5%E0%B0%9A%E0%B0%A8%E0%B1%8B%E0%B0%A4%E0%B1%8D%E0%B0%A4%E0%B0%B0%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81
   note: Read on Telugu Wikisource.
 
 - key: srinatha-naishadhamu
-  short: "Śrīnātha, Śr̥ṅgāra Naiṣadhamu"
+  short: "శ్రీనాథుడు, శృంగార నైషధము"
   kind: primary
-  author: Śrīnātha
-  title: Śr̥ṅgāra Naiṣadhamu
+  author: శ్రీనాథుడు (Srinatha)
+  title: Sringara Naishadhamu
   te: శృంగారనైషధము
   publisher: Edition of 1951, on Telugu Wikisource
   year: 1951
   url: https://te.wikisource.org/wiki/%E0%B0%B6%E0%B1%83%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B0%E0%B0%A8%E0%B1%88%E0%B0%B7%E0%B0%A7%E0%B0%AE%E0%B1%81
 
 - key: palnati-viracaritra
-  short: "Palnāṭi Vīracaritra"
+  short: "పల్నాటి వీరచరిత్ర"
   kind: primary
-  author: Attributed to Śrīnātha
-  title: Palanāṭi Vīracaritra
+  author: Attributed to శ్రీనాథుడు (Srinatha)
+  title: Palanati Viracharitra
   te: పలనాటి వీరచరిత్ర
   publisher: Telugu Wikisource
   url: https://te.wikisource.org/w/index.php?oldid=277062
   note: The Wikisource text does not name the printed edition it follows.
 
 - key: annamacharya-charitramu
-  short: "Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu"
+  short: "చిన తిరువేంగళనాథుడు, అన్నమాచార్య చరిత్రము"
   kind: primary
-  author: Tāḷḷapāka Cina Tiruvēṅgaḷanātha
-  title: Tāḷḷapāka Annamācāryula Jīvitacaritramu
+  author: తాళ్ళపాక చిన తిరువేంగళనాథుడు (Tallapaka China Tiruvengalanatha)
+  title: Tallapaka Annamacharyula Jivitacharitramu
   te: తాళ్లపాక అన్నమాచార్యుల జీవితచరిత్రము
   publisher: Edition of 2000, on Telugu Wikisource
   year: 2000
   url: https://te.wikisource.org/wiki/%E0%B0%A4%E0%B0%BE%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B0%AA%E0%B0%BE%E0%B0%95_%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%B2_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81
-  note: A sixteenth-century life in dvipada verse by Annamayya's grandson.
+  note: A sixteenth-century life in dvipada verse by అన్నమయ్య (Annamayya)'s grandson.
 
 - key: ramayya1917
-  short: "Kavijanāśrayamu, ed. Ramayya 1917"
+  short: "కవిజనాశ్రయము, ed. Ramayya 1917"
   kind: primary
-  author: Jayanti Ramayya Pantulu (ed.)
-  title: Kavijanāśrayamu
+  author: జయంతి రామయ్య పంతులు (Jayanti Ramayya Pantulu, ed.)
+  title: Kavijanasrayamu
   te: కవిజనాశ్రయము
   publisher: Andhra Sahitya Parishat, Madras
   year: 1917
@@ -375,42 +375,42 @@
   note: The first complete edition, collated from ten manuscripts, with an English preface on the author and date.
 
 - key: venkatarao1950
-  short: "Kavijanāśrayamu, ed. Vavilla 1950"
+  short: "కవిజనాశ్రయము, ed. Vavilla 1950"
   kind: primary
-  author: Malliya Rēcana; introduction by Nidadavolu Venkata Rao
-  title: Kavijanāśrayamu
+  author: మల్లియ రేచన (Malliya Rechana); introduction by Nidadavolu Venkata Rao
+  title: Kavijanasrayamu
   te: కవిజనాశ్రయము
   publisher: Vavilla Ramaswamy Sastrulu & Sons, Madras
   year: 1950
   url: https://archive.org/details/in.ernet.dli.2015.333847
-  note: Its Telugu introduction surveys the Telugu prosody manuals and argues for Malliya Rēcana's authorship and an early date.
+  note: Its Telugu introduction surveys the Telugu prosody manuals and argues for మల్లియ రేచన (Malliya Rechana)'s authorship and an early date.
 
 - key: amuktamalyada
-  short: "Āmuktamālyada"
+  short: "ఆముక్తమాల్యద"
   kind: primary
-  author: Kr̥ṣṇadēvarāya
-  title: Āmuktamālyada
+  author: కృష్ణదేవరాయలు (Krishnadevaraya)
+  title: Amuktamalyada
   te: ఆముక్తమాల్యద
   publisher: Edition of 1966, on Telugu Wikisource
   year: 1966
   url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%AE%E0%B1%81%E0%B0%95%E0%B1%8D%E0%B0%A4%E0%B0%AE%E0%B0%BE%E0%B0%B2%E0%B1%8D%E0%B0%AF%E0%B0%A6/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81
-  note: The link is to the first canto, which has the dream of Āndhra Viṣṇu.
+  note: The link is to the first canto, which has the dream of ఆంధ్ర విష్ణువు (Andhra Vishnu).
 
 - key: potana-bhagavatamu-text
-  short: "Pōtana, Bhāgavatamu"
+  short: "పోతన, భాగవతము"
   kind: primary
-  author: Bammera Pōtana
-  title: Āndhra Mahābhāgavatamu
+  author: బమ్మెర పోతన (Bammera Potana)
+  title: Andhra Mahabhagavatamu
   te: పోతన తెలుగు భాగవతము
   publisher: Telugu Wikisource, with a modern paraphrase
   url: https://te.wikisource.org/wiki/%E0%B0%AA%E0%B1%8B%E0%B0%A4%E0%B0%A8_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%B5%E0%B0%A4%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B0%82%E0%B0%A7%E0%B0%AE%E0%B1%81/%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF%E0%B0%AA%E0%B0%A4%E0%B0%BF_%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B1%8D%E0%B0%A3%E0%B0%AF%E0%B0%AE%E0%B1%81
-  note: The link is to the part of the preface where Pōtana tells how and for whom he wrote the poem.
+  note: The link is to the part of the preface where పోతన (Potana) tells how and for whom he wrote the poem.
 
 - key: manucharitramu-text
-  short: "Peddana, Manucaritramu"
+  short: "పెద్దన, మనుచరిత్రము"
   kind: primary
-  author: Allasāni Peddana
-  title: Manucaritramu
+  author: అల్లసాని పెద్దన (Allasani Peddana)
+  title: Manucharitramu
   te: మనుచరిత్రము
   publisher: Edition of 1951, on Telugu Wikisource
   year: 1951
@@ -418,10 +418,10 @@
   note: With a Telugu commentary. The link is to the first canto.
 
 - key: kridabhiramamu
-  short: "Vallabharāya, Krīḍābhirāmamu"
+  short: "వల్లభరాయుడు, క్రీడాభిరామము"
   kind: primary
-  author: Vinukoṇḍa Vallabharāya
-  title: Krīḍābhirāmamu
+  author: వినుకొండ వల్లభరాయుడు (Vinukonda Vallabharaya)
+  title: Kridabhiramamu
   te: క్రీడాభిరామము
   publisher: Emesco edition of 1972, on Telugu Wikisource
   year: 1972
@@ -429,20 +429,20 @@
   note: A street play set in Warangal.
 
 - key: molla-ramayanamu-text
-  short: "Molla, Rāmāyaṇamu"
+  short: "మొల్ల, రామాయణము"
   kind: primary
-  author: Ātukūri Molla
-  title: Molla Rāmāyaṇamu
+  author: ఆతుకూరి మొల్ల (Atukuri Molla)
+  title: Molla Ramayanamu
   te: మొల్ల రామాయణము
   publisher: Telugu Wikisource
   url: https://te.wikisource.org/wiki/%E0%B0%AE%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2_%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81/%E0%B0%85%E0%B0%B5%E0%B0%A4%E0%B0%BE%E0%B0%B0%E0%B0%BF%E0%B0%95/%E0%B0%AE%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2_%E0%B0%95%E0%B0%B5%E0%B0%BF%E0%B0%A4%E0%B0%BE_%E0%B0%B5%E0%B0%BF%E0%B0%B2%E0%B0%B8%E0%B0%A8%E0%B0%AE%E0%B1%81
-  note: The link is to the part of the preface where Molla speaks of her own learning and of how to write in Telugu.
+  note: The link is to the part of the preface where మొల్ల (Molla) speaks of her own learning and of how to write in Telugu.
 
 - key: kalapurnodayamu-text
-  short: "Sūranna, Kaḷāpūrṇōdayamu"
+  short: "సూరన్న, కళాపూర్ణోదయము"
   kind: primary
-  author: Piṅgaḷi Sūranna
-  title: Kaḷāpūrṇōdayamu
+  author: పింగళి సూరన్న (Pingali Suranna)
+  title: Kalapurnodayamu
   te: కళాపూర్ణోదయము
   publisher: Edition of 1943, on Telugu Wikisource
   year: 1943
@@ -450,15 +450,15 @@
   note: The link is to the first canto.
 
 - key: yayati-text
-  short: "Telaganna, Yayāti Caritramu"
+  short: "తెలగన్న, యయాతి చరిత్రము"
   kind: primary
-  author: Ponnikaṇṭi Telaganna
-  title: Yayāti Caritramu
+  author: పొన్నికంటి తెలగన్న (Ponnikanti Telaganna)
+  title: Yayati Charitramu
   te: యయాతిచరిత్రము
   publisher: Edition of 1930, on Telugu Wikisource
   year: 1930
   url: https://te.wikisource.org/wiki/%E0%B0%AF%E0%B0%AF%E0%B0%BE%E0%B0%A4%E0%B0%BF%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81
-  note: The link is to the first canto, which describes Golconda and the family of Amīn Khān.
+  note: The link is to the first canto, which describes Golconda and the family of అమీన్ ఖాన్ (Amin Khan).
 
 - key: reddy2010
   short: "Reddy 2010"
@@ -476,7 +476,7 @@
   publisher: Doctoral dissertation, University of California, Berkeley
   year: 2011
   url: https://archive.org/details/amuktamalyada_202412
-  note: Translates and annotates selected verses, the dream of Āndhra Viṣṇu among them.
+  note: Translates and annotates selected verses, the dream of ఆంధ్ర విష్ణువు (Andhra Vishnu) among them.
 
 # --- Literature: scholarship and anthologies ---
 
@@ -488,7 +488,7 @@
   publisher: University of California Press
   year: 2002
   url: https://publishing.cdlib.org/ucpressebooks/public/book/classical-telugu-poetry-an-anthology.html
-  note: Translations with a long historical introduction covering Nannaya to the nineteenth century.
+  note: Translations with a long historical introduction covering నన్నయ (Nannaya) to the nineteenth century.
 
 - key: narayanarao-shulman2005
   short: "Narayana Rao & Shulman 2005"
@@ -497,13 +497,13 @@
   title: "God on the Hill: Temple Poems from Tirupati"
   publisher: Oxford University Press
   year: 2005
-  note: Annamayya's songs in translation, with an account of the Tallapaka copper plates.
+  note: అన్నమయ్య (Annamayya)'s songs in translation, with an account of the Tallapaka copper plates.
 
 - key: ramanujan-et-al1994
   short: "Ramanujan et al. 1994"
   kind: secondary
   author: A. K. Ramanujan, Velcheru Narayana Rao and David Shulman
-  title: "When God Is a Customer: Telugu Courtesan Songs by Kṣetrayya and Others"
+  title: "When God Is a Customer: Telugu Courtesan Songs by Kshetrayya and Others"
   publisher: University of California Press
   year: 1994
   url: https://publishing.cdlib.org/ucpressebooks/public/book/when-god-is-a-customer-telugu-courtesan-songs-by-ksetrayya-and-others.html
@@ -528,15 +528,15 @@
   short: "Jackson 1991"
   kind: secondary
   author: William J. Jackson
-  title: "Tyāgarāja: Life and Lyrics"
+  title: "Tyagaraja: Life and Lyrics"
   publisher: Oxford University Press
   year: 1991
 
 - key: arudra-samagra
-  short: "Arudra, Samagra Āndhra Sāhityam"
+  short: "ఆరుద్ర, సమగ్ర ఆంధ్ర సాహిత్యం"
   kind: secondary
-  author: Arudra
-  title: Samagra Āndhra Sāhityam
+  author: ఆరుద్ర (Arudra)
+  title: Samagra Andhra Sahityam
   te: సమగ్ర ఆంధ్ర సాహిత్యం
   url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%AE%E0%B0%97%E0%B1%8D%E0%B0%B0_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%BE%E0%B0%B9%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82_(5)
   note: Multi-volume history of Telugu literature, the fullest survey in Telugu. The link is to volume 5 (1989); volumes 6 and 11 are on Telugu Wikisource too.
@@ -544,24 +544,24 @@
 # --- History and society ---
 
 - key: veeresalingam-akc
-  short: "Veeresalingam, Āndhra Kavula Caritramu"
+  short: "వీరేశలింగం, ఆంధ్ర కవుల చరిత్రము"
   kind: secondary
-  author: Kandukuri Veeresalingam
-  title: Āndhra Kavula Caritramu, part 1 (Pūrvāndhra kavulu)
+  author: కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam)
+  title: Andhra Kavula Charitramu, part 1 (Purvandhra kavulu)
   te: ఆంధ్ర కవుల చరిత్రము
   publisher: Hitakarini Samajam, Rajahmundry (reprint; Wikisource dates it 1949)
   url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%B5%E0%B1%81%E0%B0%B2_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/%E0%B0%A8%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AF%E0%B0%AD%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%81
-  note: The first history of Telugu poets. Its chapter on Nannaya argues at length that the Āndhra Śabdacintāmaṇi is not his.
+  note: The first history of Telugu poets. Its chapter on నన్నయ (Nannaya) argues at length that the ఆంధ్ర శబ్దచింతామణి (Andhra Sabdachintamani) is not his.
 
 - key: veeresalingam-akc2
-  short: "Veeresalingam, Āndhra Kavula Caritramu 2"
+  short: "వీరేశలింగం, ఆంధ్ర కవుల చరిత్రము 2"
   kind: secondary
-  author: Kandukuri Veeresalingam
-  title: Āndhra Kavula Caritramu, part 2 (Madhya kavulu)
+  author: కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam)
+  title: Andhra Kavula Charitramu, part 2 (Madhya kavulu)
   te: ఆంధ్ర కవుల చరిత్రము, రెండవ భాగము
   publisher: Telugu Wikisource, which dates the edition 1949
   url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%B5%E0%B1%81%E0%B0%B2_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81_-_%E0%B0%B0%E0%B1%86%E0%B0%82%E0%B0%A1%E0%B0%B5_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/%E0%B0%95%E0%B1%83%E0%B0%B7%E0%B1%8D%E0%B0%A3%E0%B0%A6%E0%B1%87%E0%B0%B5%E0%B0%B0%E0%B0%BE%E0%B0%AF%E0%B0%B2%E0%B1%81
-  note: The poets from Kr̥ṣṇadēvarāya's time on. The link is to the chapter on the king.
+  note: The poets from కృష్ణదేవరాయలు (Krishnadevaraya)'s time on. The link is to the chapter on the king.
 
 - key: chenchiah1928
   short: "Chenchiah & Bhujanga Rao 1928"
@@ -575,7 +575,7 @@
 - key: briggs-ferishta3
   short: "Ferishta, trans. Briggs, vol. 3"
   kind: primary
-  author: Muḥammad Qāsim Ferishta, translated by John Briggs
+  author: Muhammad Qasim Ferishta, translated by John Briggs
   title: History of the Rise of the Mahomedan Power in India, till the Year A.D. 1612, vol. 3
   publisher: R. Cambray, Calcutta (reprint of 1910; first published 1829)
   year: 1910
@@ -610,7 +610,7 @@
   publisher: PhD thesis, Karnatak University
   year: 1975
   url: https://archive.org/details/the-kakatiyas-and-their-times
-  note: A political history of the Kākatīyas built on their inscriptions, including the Anumakoṇḍa inscription of 1163.
+  note: A political history of the కాకతీయులు (Kakatiyas) built on their inscriptions, including the అనుమకొండ (Anumakonda) inscription of 1163.
 
 - key: venkataramanayya1950
   short: "Venkataramanayya 1950"
@@ -642,12 +642,12 @@
 - key: subrahmanyasastry1930
   short: "Subrahmanya Sastry 1930"
   kind: secondary
-  author: Sadhu Subrahmanya Sastry
+  author: సాధు సుబ్రహ్మణ్య శాస్త్రి (Sadhu Subrahmanya Sastry)
   title: Report on the Inscriptions of the Devasthanam Collection
   publisher: Tirupati Sri Mahant's Press, Madras
   year: 1930
   url: https://archive.org/details/mpl.411.7548.sub.1734
-  note: The temple archaeologist's report, with an account of the copper plates of the Tāḷḷapāka poets.
+  note: The temple archaeologist's report, with an account of the copper plates of the తాళ్ళపాక (Tallapaka) poets.
 
 - key: major1857
   short: "Major 1857"
@@ -676,7 +676,7 @@
   publisher: Trübner, London (read in the Kitab Mahal reprint, Allahabad)
   year: 1871
   url: https://archive.org/details/xfgf_the-history-of-india-as-told-by-its-own-historians-the-muhammadan-period-vo
-  note: Translated extracts from the Persian chronicles, including Barani's Tārīkh-i Fīrūz Shāhī.
+  note: Translated extracts from the Persian chronicles, including Barani's Tarikh-i Firuz Shahi.
 
 - key: talbot2001
   short: "Talbot 2001"
@@ -752,10 +752,10 @@
   url: https://archive.org/details/brown-a-grammar-of-the-telugu-language
 
 - key: chinnayasuri-balavyakaranamu
-  short: "Cinnayasūri, Bāla Vyākaraṇamu"
+  short: "చిన్నయసూరి, బాల వ్యాకరణము"
   kind: primary
-  author: Paravastu Cinnayasūri
-  title: Bāla Vyākaraṇamu
+  author: పరవస్తు చిన్నయసూరి (Paravastu Chinnayasuri)
+  title: Bala Vyakaranamu
   te: బాల వ్యాకరణము
   publisher: Kalaratnakaram Press, Madras (fourth edition; first printed in 1858)
   year: 1871
@@ -963,7 +963,7 @@
 - key: wp-malliya-rechana
   short: "Wikipedia: Malliya Rechana"
   kind: reference
-  title: Malliya Rechana
+  title: Malliya ReChHHana
   publisher: Wikipedia, revision of 4 May 2026
   url: https://en.wikipedia.org/w/index.php?title=Malliya_Rechana&oldid=1352515286
 
@@ -984,7 +984,7 @@
 - key: tewp-gatha-saptashati
   short: "తెలుగు వికీపీడియా: గాథా సప్తశతి"
   kind: reference
-  title: Gāthā Saptaśati (Telugu Wikipedia)
+  title: Gatha Saptasati (Telugu Wikipedia)
   te: గాథా సప్తశతి
   publisher: Telugu Wikipedia, revision of 18 April 2026
   url: https://te.wikipedia.org/w/index.php?oldid=4804936
@@ -1069,20 +1069,20 @@
 # --- The southern courts and the fall of Golconda ---
 
 - key: kshetrayya-vedukato
-  short: "Kṣētrayya, Vēḍukatō"
+  short: "క్షేత్రయ్య, వేడుకతో"
   kind: primary
-  author: Kṣētrayya
-  title: Vēḍukatō naḍacukonna viṭarāyaḍē (padam)
+  author: క్షేత్రయ్య (Kshetrayya)
+  title: Vedukato nadachukonna vitarayade (padam)
   te: వేడుకతో నడచుకొన్న విటరాయడే
   publisher: Telugu Wikisource
   url: https://te.wikisource.org/wiki/%E0%B0%B5%E0%B1%87%E0%B0%A1%E0%B1%81%E0%B0%95%E0%B0%A4%E0%B1%8B_%E0%B0%A8%E0%B0%A1%E0%B1%81%E0%B0%9A%E0%B1%81%E0%B0%95%E0%B1%8A%E0%B0%A8%E0%B1%8D%E0%B0%A8_-_%E0%B0%B5%E0%B0%BF%E0%B0%9F%E0%B0%B0%E0%B0%BE%E0%B0%AF%E0%B0%A1%E0%B1%87
   note: The song in which he counts his padams and names the three courts he sang them for.
 
 - key: dasarathi-satakamu
-  short: "Rāmadāsu, Dāśarathi Śatakamu"
+  short: "రామదాసు, దాశరథి శతకము"
   kind: primary
-  author: Kañcerla Gōpanna (Rāmadāsu)
-  title: Dāśarathi Śatakamu, in Bhaktirasa Śataka Sampuṭamu, vol. 1
+  author: కంచెర్ల గోపన్న (Kancherla Gopanna), called రామదాసు (Ramadasu)
+  title: Dasarathi Satakamu, in Bhaktirasa Sataka Samputamu, vol. 1
   te: దాశరథి శతకము
   publisher: Telugu Wikisource
   year: 1926
@@ -1090,30 +1090,30 @@
   note: The editor's introduction gives the traditions about the poet.
 
 - key: raghunathanayakabhyudayamu1951
-  short: "Raghunāthanāyakābhyudayamu 1951"
+  short: "రఘునాథనాయకాభ్యుదయము 1951"
   kind: secondary
-  title: Raghunāthanāyakābhyudayamu of Vijayarāghava Nāyaka, editor's introduction
+  title: Raghunathanayakabhyudayamu of Vijayaraghava Nayaka, editor's introduction
   te: రఘునాథనాయకాభ్యుదయము, పీఠిక
   publisher: Tanjore Saraswathi Mahal Series 32 (Madras Government Oriental Series 49)
   year: 1951
   url: https://te.wikisource.org/wiki/%E0%B0%B0%E0%B0%98%E0%B1%81%E0%B0%A8%E0%B0%BE%E0%B0%A5%E0%B0%A8%E0%B0%BE%E0%B0%AF%E0%B0%95%E0%B0%BE%E0%B0%AD%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%A6%E0%B0%AF%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95
-  note: Works out the dates of Raghunātha and Vijayarāghava, and describes the poets of their courts. Pages are cited as printed, one less than Wikisource's numbering.
+  note: Works out the dates of రఘునాథుడు (Raghunatha) and విజయరాఘవుడు (Vijayaraghava), and describes the poets of their courts. Pages are cited as printed, one less than Wikisource's numbering.
 
 - key: yakshaganamulu1971
-  short: "Yakṣagānamulu 1971"
+  short: "యక్షగానములు 1971"
   kind: secondary
-  title: Yakṣagānamulu (Tanjavur), introduction to the plays of Vijayarāghava's court
+  title: Yakshaganamulu (Tanjavur), introduction to the plays of Vijayaraghava's court
   te: యక్షగానములు (తంజావూరు), ఉపోద్ఘాతము
   publisher: Telugu Wikisource
   year: 1971
   url: https://te.wikisource.org/wiki/%E0%B0%AF%E0%B0%95%E0%B1%8D%E0%B0%B7%E0%B0%97%E0%B0%BE%E0%B0%A8%E0%B0%AE%E0%B1%81_-_%E0%B0%89%E0%B0%AA%E0%B1%8B%E0%B0%A6%E0%B1%8D%E0%B0%98%E0%B0%BE%E0%B0%A4%E0%B0%AE%E0%B1%81
-  note: The second introduction on the page, with roman page numbers. It lists Vijayarāghava's works and says which survive.
+  note: The second introduction on the page, with roman page numbers. It lists విజయరాఘవుడు (Vijayaraghava)'s works and says which survive.
 
 - key: veturi1914
-  short: "Veturi 1914"
+  short: "వేటూరి 1914"
   kind: secondary
-  author: Veturi Prabhakara Sastri
-  title: Introduction to the history of Tanjavur, in Vēṭūrivāri Pīṭhikalu, part 1
+  author: వేటూరి ప్రభాకరశాస్త్రి (Veturi Prabhakara Sastri)
+  title: Introduction to the history of Tanjavur, in Veturivari Pithikalu, part 1
   te: తంజావూరి చరిత్ర పీఠిక
   year: 1914
   url: https://te.wikisource.org/wiki/%E0%B0%B5%E0%B1%87%E0%B0%9F%E0%B1%82%E0%B0%B0%E0%B0%BF%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95%E0%B0%B2%E0%B1%81/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/1._%E0%B0%A4%E0%B1%8A%E0%B0%A1%E0%B0%BF%E0%B0%AE_-_%E0%B0%A4%E0%B0%82%E0%B0%9C%E0%B0%BE%E0%B0%B5%E0%B1%82%E0%B0%B0%E0%B0%BF_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0_%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95_(_1914)
@@ -1131,7 +1131,7 @@
   short: "Rallapalli 1929"
   kind: secondary
   author: Rallapalli Anantakrishna Sarma
-  title: Vēmana
+  title: Vemana
   te: వేమన
   publisher: Andhra University, Waltair
   year: 1929
@@ -1146,26 +1146,26 @@
   publisher: M. C. Sarkar & Sons, Calcutta (second edition)
   year: 1930
   url: https://archive.org/details/in.ernet.dli.2015.62679
-  note: Built on the Persian court histories, above all Khāfī Khān and the Maʾās̱ir-i ʿĀlamgīrī, and on European records.
+  note: Built on the Persian court histories, above all Khafi Khan and the Maasir-i Alamgiri, and on European records.
 
 - key: sangraha-vijnana1
-  short: "Saṅgraha Āndhra Vijñāna Kōśamu 1"
+  short: "సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము 1"
   kind: reference
-  title: Saṅgraha Āndhra Vijñāna Kōśamu, vol. 1
+  title: Sangraha Andhra Vijnana Kosamu, vol. 1
   te: సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము, మొదటి సంపుటము
   publisher: Telugu Wikisource
   year: 1958
   url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%8D%E0%B0%B0%E0%B0%B9_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B5%E0%B0%BF%E0%B0%9C%E0%B1%8D%E0%B0%9E%E0%B0%BE%E0%B0%A8_%E0%B0%95%E0%B1%8B%E0%B0%B6%E0%B0%AE%E0%B1%81/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF_%E0%B0%B8%E0%B0%82%E0%B0%AA%E0%B1%81%E0%B0%9F%E0%B0%AE%E0%B1%81/%E0%B0%85%E0%B0%95%E0%B1%8D%E0%B0%95%E0%B0%A8%E0%B1%8D%E0%B0%A8_%E0%B0%AE%E0%B0%BE%E0%B0%A6%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%B2%E0%B1%81
-  note: A Telugu encyclopedia. The link is to the article on Akkanna and Mādanna.
+  note: A Telugu encyclopedia. The link is to the article on అక్కన్న (Akkanna) and మాదన్న (Madanna).
 
 - key: sangraha-vijnana3
-  short: "Saṅgraha Āndhra Vijñāna Kōśamu 3"
+  short: "సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము 3"
   kind: reference
-  title: Saṅgraha Āndhra Vijñāna Kōśamu, vol. 3
+  title: Sangraha Andhra Vijnana Kosamu, vol. 3
   te: సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము, మూడవ సంపుటము
   publisher: Telugu Wikisource
   url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%8D%E0%B0%B0%E0%B0%B9_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B5%E0%B0%BF%E0%B0%9C%E0%B1%8D%E0%B0%9E%E0%B0%BE%E0%B0%A8_%E0%B0%95%E0%B1%8B%E0%B0%B6%E0%B0%AE%E0%B1%81/%E0%B0%AE%E0%B1%82%E0%B0%A1%E0%B0%B5_%E0%B0%B8%E0%B0%82%E0%B0%AA%E0%B1%81%E0%B0%9F%E0%B0%AE%E0%B1%81/%E0%B0%95%E0%B1%8D%E0%B0%B7%E0%B1%87%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AF%E0%B1%8D%E0%B0%AF-I
-  note: The link is to the first article on Kṣētrayya, by Vissa Appa Rao. The article on the Golconda sultans is in the same volume.
+  note: The link is to the first article on క్షేత్రయ్య (Kshetrayya), by Vissa Appa Rao. The article on the Golconda sultans is in the same volume.
 
 - key: wp-ramadasu
   short: "Wikipedia: Bhadrachala Ramadasu"
@@ -1229,7 +1229,7 @@
   short: "Linguistic Survey of India 4"
   kind: reference
   author: Edited by G. A. Grierson
-  title: "Linguistic Survey of India, vol. 4: Muṇḍā and Dravidian Languages"
+  title: "Linguistic Survey of India, vol. 4: Munda and Dravidian Languages"
   publisher: Superintendent of Government Printing, Calcutta
   year: 1906
   url: https://archive.org/details/india.history.resource.89129
@@ -1261,16 +1261,16 @@
   title: "Thiagaraja: A Great Musician Saint"
   publisher: Everymans Press, Madras
   url: https://archive.org/details/thyagarajaagreatmusiciansaintramswamiaiyarm.s.
-  note: Undated; the preface follows lectures given in 1926. The author had talked with a man who met Tyāgarāja in 1843.
+  note: Undated; the preface follows lectures given in 1926. The author had talked with a man who met త్యాగరాజు (Tyagaraja) in 1843.
 
 - key: narayanarao1937
-  short: "C. Narayana Rao, Songs of Tyāgarāja"
+  short: "C. Narayana Rao, Songs of త్యాగరాజు"
   kind: secondary
   author: C. Narayana Rao
-  title: The Songs of Tyāgarāja, English Translation with Originals
+  title: The Songs of Tyagaraja, English Translation with Originals
   publisher: Sarada Press, Madras
   url: https://archive.org/details/songsoftyagarajanarayanaraoc.
-  note: Undated; the preface was written ninety years after Tyāgarāja's death, so about 1937.
+  note: Undated; the preface was written ninety years after త్యాగరాజు (Tyagaraja)'s death, so about 1937.
 
 - key: wp-tyagaraja
   short: "Wikipedia: Tyagaraja"
@@ -1329,27 +1329,27 @@
   short: "Venkata Rao 1954"
   kind: secondary
   author: Nidudavolu Venkata Rao
-  title: Cinnayasūri Jīvitamu
+  title: Chinnayasuri Jivitamu
   te: చిన్నయసూరి జీవితము
   publisher: The author, Madras
   year: 1954
   url: https://te.wikisource.org/wiki/%E0%B0%9A%E0%B0%BF%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AF%E0%B0%B8%E0%B1%82%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4%E0%B0%AE%E0%B1%81
-  note: A life of Cinnayasūri, with a chapter on the Bāla Vyākaraṇamu and the grammars in use before it.
+  note: A life of చిన్నయసూరి (Chinnayasuri), with a chapter on the బాల వ్యాకరణము (Bala Vyakaranamu) and the grammars in use before it.
 
 - key: veeresalingam-svc1
-  short: "Veeresalingam, Svīya Caritramu 1"
+  short: "వీరేశలింగం, స్వీయ చరిత్రము 1"
   kind: primary
-  author: Kandukuri Veeresalingam
-  title: Svīya Caritramu, part 1
+  author: కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam)
+  title: Sviya Charitramu, part 1
   te: స్వీయ చరిత్రము
   year: 1911
   url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B1%8D%E0%B0%B5%E0%B1%80%E0%B0%AF_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81
-  note: His autobiography. Chapter 3 tells how and why he started Vivēka Vardhini.
+  note: His autobiography. Chapter 3 tells how and why he started వివేకవర్ధని (Viveka Vardhini).
 
 - key: vivekavardhini1878
-  short: "Vivēka Vardhini, February 1878"
+  short: "వివేకవర్ధని, February 1878"
   kind: primary
-  author: Kandukuri Veeresalingam (editor)
+  author: కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam, editor)
   title: Sri Vivekavarthani, vol. 3, no. 2
   te: వివేకవర్ధని
   publisher: Vivekavarthani Press, Rajahmundry
@@ -1358,10 +1358,10 @@
   note: Only the cover was seen. It carries the contents of the issue.
 
 - key: rajasekhara-text
-  short: "Veeresalingam, Rājaśēkhara Caritramu"
+  short: "వీరేశలింగం, రాజశేఖర చరిత్రము"
   kind: primary
-  author: Kandukuri Veeresalingam
-  title: Rājaśēkhara Caritramu
+  author: కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam)
+  title: Rajasekhara Charitramu
   te: రాజశేఖర చరిత్రము
   publisher: M. Seshachalam & Co. (reprint of 1987; first published as a book in 1880)
   url: https://archive.org/details/RajasekharaCharitramuKandukuriVeeresalingam
@@ -1387,10 +1387,10 @@
   url: https://archive.org/details/kandukuriveeresa00anja
 
 - key: kanyasulkam1909
-  short: "Gurajāḍa, Kanyāśulkam"
+  short: "గురజాడ, కన్యాశుల్కం"
   kind: primary
-  author: Gurajāḍa Appārāvu
-  title: Kanyāśulkam, revised edition
+  author: గురజాడ అప్పారావు (Gurajada Apparao)
+  title: Kanyasulkam, revised edition
   te: కన్యాశుల్కము
   publisher: V. Ramaswami Sastrulu & Sons, Madras
   year: 1909
@@ -1401,7 +1401,7 @@
   short: "Eswara Rao 1986"
   kind: secondary
   author: Setti Eswara Rao (editor)
-  title: "Gurajāḍa Racanalu: Kanyāśulkam, the 1897 and 1909 editions"
+  title: "Gurajada Racanalu: Kanyasulkam, the 1897 and 1909 editions"
   te: గురజాడ రచనలు - కన్యాశుల్కం
   publisher: Visalaandhra Publishing House, Hyderabad
   year: 1986
@@ -1432,23 +1432,23 @@
   publisher: Sahitya Akademi, New Delhi
   year: 1968
   url: https://archive.org/details/dli.bengal.10689.12227
-  note: The author was Giḍugu Rāmamūrti's son and assistant, and tells the story of the spoken-Telugu campaign as a witness and partisan.
+  note: The author was గిడుగు రామమూర్తి (Gidugu Ramamurti)'s son and assistant, and tells the story of the spoken-Telugu campaign as a witness and partisan.
 
 - key: konda1952
   short: "Konda Venkatappayya 1952"
   kind: primary
-  author: Koṇḍa Vēṅkaṭappayya
-  title: Dēśabhakta Koṇḍa Vēṅkaṭappayya Pantulu Svīyacaritra
+  author: కొండ వేంకటప్పయ్య (Konda Venkatappayya)
+  title: Desabhakta Konda Venkatappayya Pantulu Sviyacharitra
   te: దేశభక్త కొండ వేంకటప్పయ్య పంతులు స్వీయచరిత్ర
   year: 1952
   url: https://te.wikisource.org/wiki/%E0%B0%A6%E0%B1%87%E0%B0%B6%E0%B0%AD%E0%B0%95%E0%B1%8D%E0%B0%A4_%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1_%E0%B0%B5%E0%B1%87%E0%B0%82%E0%B0%95%E0%B0%9F%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B0%AF%E0%B1%8D%E0%B0%AF_%E0%B0%AA%E0%B0%82%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B1%81_%E0%B0%B8%E0%B1%8D%E0%B0%B5%E0%B1%80%E0%B0%AF%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%AD
-  note: Autobiography of the chairman of the reception committee at Bapatla. The link is to the chapter on the first Andhra Mahāsabha.
+  note: Autobiography of the chairman of the reception committee at Bapatla. The link is to the chapter on the first ఆంధ్ర మహాసభ (Andhra Mahasabha).
 
 - key: kaleswararao1959
   short: "Kaleswara Rao 1959"
   kind: primary
-  author: Ayyadēvara Kāḷēśvararāvu
-  title: Nā Jīvita Katha - Navyāndhramu
+  author: అయ్యదేవర కాళేశ్వరరావు (Ayyadevara Kaleswara Rao)
+  title: Na Jivita Katha - Navyandhramu
   te: నా జీవిత కథ - నవ్యాంధ్రము
   year: 1959
   url: https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BE_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4_%E0%B0%95%E0%B0%A5_-_%E0%B0%A8%E0%B0%B5%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81/%E0%B0%86%E0%B0%B0%E0%B0%B5_%E0%B0%85%E0%B0%A7%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%AF%E0%B0%AE%E0%B1%81
@@ -1473,10 +1473,10 @@
   url: https://thehansindia.com/andhra-pradesh/bapatla-played-crucial-role-in-freeing-andhra-from-madras-presidency-577390
 
 - key: trinakankanamu
-  short: "Rāyaprōlu, Tr̥ṇakaṅkaṇamu"
+  short: "రాయప్రోలు, తృణకంకణము"
   kind: primary
-  author: Rāyaprōlu Subbārāvu
-  title: Tr̥ṇakaṅkaṇamu
+  author: రాయప్రోలు సుబ్బారావు (Rayaprolu Subbarao)
+  title: Trinakankanamu
   te: తృణకంకణము
   publisher: Navya Sahitya Parishad, Guntur (silver jubilee edition)
   year: 1938
@@ -1494,22 +1494,22 @@
 - key: andhra-racayitalu
   short: "Madhunapantula 1940"
   kind: secondary
-  author: Madhunāpantula Satyanārāyaṇa Śāstri
-  title: Āndhra Racayitalu
+  author: మధునాపంతుల సత్యనారాయణ శాస్త్రి (Madhunapantula Satyanarayana Sastri)
+  title: Andhra Rachayitalu
   te: ఆంధ్ర రచయితలు
   year: 1940
   url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B0%E0%B0%9A%E0%B0%AF%E0%B0%BF%E0%B0%A4%E0%B0%B2%E0%B1%81/%E0%B0%B0%E0%B0%BE%E0%B0%AF%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B1%8B%E0%B0%B2%E0%B1%81_%E0%B0%B8%E0%B1%81%E0%B0%AC%E0%B1%8D%E0%B0%AC%E0%B0%BE%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81
-  note: Short lives of modern Telugu writers. The link is to the one on Rāyaprōlu Subbārāvu.
+  note: Short lives of modern Telugu writers. The link is to the one on రాయప్రోలు సుబ్బారావు (Rayaprolu Subbarao).
 
 - key: sarvasvamu1916
-  short: "Granthālaya Sarvasvamu 1916"
+  short: "గ్రంథాలయ సర్వస్వము 1916"
   kind: primary
   author: Andhra Desa Library Association
-  title: Granthālaya Sarvasvamu, vol. 1, no. 1
+  title: Granthalaya Sarvaswamu, vol. 1, no. 1
   te: గ్రంథాలయ సర్వస్వము
   year: 1916
   url: https://te.wikisource.org/wiki/%E0%B0%AA%E0%B1%81%E0%B0%9F%3AGrandaalaya_Sarvasvamu_V.1,_No.1_(1916).pdf/116
-  note: The journal of the Andhra library movement. The link is to the publisher's advertisement for Rāyaprōlu Subbārāvu's books.
+  note: The journal of the Andhra library movement. The link is to the publisher's advertisement for రాయప్రోలు సుబ్బారావు (Rayaprolu Subbarao)'s books.
 
 - key: sriram2019
   short: "Sriram V. 2019"
@@ -1530,10 +1530,10 @@
   url: https://www.wisdomlib.org/history/compilation/triveni-journal/d/doc70633.html
 
 - key: veturi1945
-  short: "Veturi 1945"
+  short: "వేటూరి 1945"
   kind: secondary
-  author: Veturi Prabhakara Sastri (editor)
-  title: Śrīvēṅkaṭēśvara Vacanamulu of Tāḷḷapāka Peda Tirumalācārya
+  author: వేటూరి ప్రభాకరశాస్త్రి (Veturi Prabhakara Sastri, editor)
+  title: Srivenkateswara Vachanamulu of Tallapaka Peda Tirumalacharya
   te: శ్రీవేంకటేశ్వరవచనములు
   publisher: Sri Venkateswara Oriental Research Institute, Tirupati
   year: 1945
@@ -1541,20 +1541,20 @@
   note: The editor's preface tells how the prose songs reached print, first from manuscripts and then from the copper plates.
 
 - key: veturi-pithika
-  short: "Veturi, Annamācārya Caritra Pīṭhika"
+  short: "వేటూరి, అన్నమాచార్య చరిత్ర పీఠిక"
   kind: secondary
-  author: Veturi Prabhakara Sastri
-  title: Annamācārya Caritra Pīṭhika
+  author: వేటూరి ప్రభాకరశాస్త్రి (Veturi Prabhakara Sastri)
+  title: Annamacharya Charitra Pithika
   te: అన్నమాచార్య చరిత్ర పీఠిక
   publisher: Telugu Wikisource
   url: https://te.wikisource.org/wiki/%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0_%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%9A%E0%B1%81%E0%B0%B0%E0%B0%A3_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%B0%E0%B0%BE%E0%B0%B2%E0%B1%81
-  note: His long introduction to the life of Annamayya by the poet's grandson.
+  note: His long introduction to the life of అన్నమయ్య (Annamayya) by the poet's grandson.
 
 - key: andhra-racayitalu-gidugu
-  short: "Madhunapantula 1940, Giḍugu"
+  short: "Madhunapantula 1940, గిడుగు"
   kind: secondary
-  author: Madhunāpantula Satyanārāyaṇa Śāstri
-  title: Āndhra Racayitalu, the life of Giḍugu Vēṅkaṭa Rāmamūrti
+  author: మధునాపంతుల సత్యనారాయణ శాస్త్రి (Madhunapantula Satyanarayana Sastri)
+  title: Andhra Rachayitalu, the life of Gidugu Venkata Ramamurti
   te: ఆంధ్ర రచయితలు
   year: 1940
   url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B0%E0%B0%9A%E0%B0%AF%E0%B0%BF%E0%B0%A4%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%A1%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%B5%E0%B1%87%E0%B0%82%E0%B0%95%E0%B0%9F_%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%A4%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B1%81
@@ -1580,17 +1580,17 @@
   title: శ్రీశ్రీ
   publisher: Telugu Wikipedia, revision of 22 November 2026
   url: https://te.wikipedia.org/w/index.php?oldid=5025101
-  note: Quotes Śrī Śrī's own preface to the London edition of 1981.
+  note: Quotes శ్రీశ్రీ (Sri Sri)'s own preface to the London edition of 1981.
 
 - key: ammanudi2015
-  short: "Ammanuḍi, August 2015"
+  short: "అమ్మనుడి, August 2015"
   kind: secondary
   author: Divikumar
-  title: Article on the poet C. V. in Ammanuḍi, August 2015
+  title: Article on the poet C. V. in Ammanudi, August 2015
   te: అమ్మనుడి
   year: 2015
   url: https://te.wikisource.org/wiki/%E0%B0%AA%E0%B1%81%E0%B0%9F:Ammanudi_August_2015_-_Samala_Raameshbabu.pdf/39
-  note: Gives 1950 as the first printing of Mahāprasthānam.
+  note: Gives 1950 as the first printing of మహాప్రస్థానం (Mahaprasthanam).
 
 - key: lok-sabha-1952-12-16
   short: "Parliamentary Debates, 16 December 1952"
@@ -1600,7 +1600,7 @@
   publisher: Parliament of India
   year: 1952
   url: https://archive.org/details/eparlib.nic.in.55472
-  note: Nehru's statement on the death of Poṭṭi Śrīrāmulu.
+  note: Nehru's statement on the death of పొట్టి శ్రీరాములు (Potti Sriramulu).
 
 - key: lok-sabha-1952-12-19
   short: "Parliamentary Debates, 19 December 1952"
@@ -1613,20 +1613,20 @@
   note: Nehru announces the decision to form an Andhra State.
 
 - key: turlapati
-  short: "Turlapati, Nā Kalaṁ - Nā Gaḷaṁ"
+  short: "Turlapati, నా కలం - నా గళం"
   kind: primary
-  author: Turlapāṭi Kuṭumbarāvu
-  title: Nā Kalaṁ - Nā Gaḷaṁ
+  author: తుర్లపాటి కుటుంబరావు (Turlapati Kutumba Rao)
+  title: Na Kalam - Na Galam
   te: నా కలం - నా గళం
   publisher: Telugu Wikisource
   url: https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BE_%E0%B0%95%E0%B0%B2%E0%B0%82_-_%E0%B0%A8%E0%B0%BE_%E0%B0%97%E0%B0%B3%E0%B0%82/%E0%B0%86%E0%B0%A4%E0%B1%8D%E0%B0%AE%E0%B0%95%E0%B0%A5_%E0%B0%B5%E0%B0%BF%E0%B0%B7%E0%B0%AF%E0%B0%AA%E0%B1%87%E0%B0%9C%E0%B1%80%E0%B0%B2%E0%B1%81
-  note: Memoirs of a newspaper editor who went with the party leaders to Poṭṭi Śrīrāmulu's bedside.
+  note: Memoirs of a newspaper editor who went with the party leaders to పొట్టి శ్రీరాములు (Potti Sriramulu)'s bedside.
 
 - key: janamaddi1994
   short: "Janamaddi 1994"
   kind: secondary
-  author: Jānamaddi Hanumacchāstri
-  title: Suprasiddhula Jīvita Viśēṣālu
+  author: జానమద్ది హనుమచ్ఛాస్త్రి (Janamaddi Hanumacchastri)
+  title: Suprasiddhula Jivita Viseshalu
   te: సుప్రసిద్ధుల జీవిత విశేషాలు
   year: 1994
   url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B1%81%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%A7%E0%B1%81%E0%B0%B2_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4_%E0%B0%B5%E0%B0%BF%E0%B0%B6%E0%B1%87%E0%B0%B7%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B1%8A%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B0%BF_%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B1%81%E0%B0%B2%E0%B1%81
@@ -1642,7 +1642,7 @@
 - key: wp-sriramulu
   short: "Wikipedia: Potti Sreeramulu"
   kind: reference
-  title: Potti Sreeramulu
+  title: Potti Sriramulu
   publisher: Wikipedia, revision of 22 November 2026
   url: https://en.wikipedia.org/w/index.php?title=Potti_Sreeramulu&oldid=1387149212
 
@@ -1703,8 +1703,8 @@
 - key: telugu-bhasha-charitra
   short: "Krishnamurti 1979"
   kind: secondary
-  author: Bhadriraju Krishnamurti (editor)
-  title: Telugu Bhāṣā Caritra
+  author: భద్రిరాజు కృష్ణమూర్తి (Bhadriraju Krishnamurti, editor)
+  title: Telugu Bhasha Charitra
   te: తెలుగు భాషాచరిత్ర
   publisher: Andhra Pradesh Sahitya Akademi
   year: 1979
@@ -1741,18 +1741,18 @@
   url: https://en.wikipedia.org/w/index.php?title=P._V._Narasimha_Rao&oldid=1391239713
 
 - key: jnanpith-citation1971
-  short: "Jnanpith citation for Viśvanātha"
+  short: "Jnanpith citation for విశ్వనాథ"
   kind: primary
-  title: Citation of the Jnanpith Award for 1970 to Viśvanātha Satyanārāyaṇa
+  title: Citation of the Jnanpith Award for 1970 to Viswanatha Satyanarayana
   publisher: Bharatiya Jnanpith
   year: 1971
   url: https://commons.wikimedia.org/wiki/File:Jnan_Pith_certificate_that_was_awarded_to_Viswanatha_Satyanarayana_displayed_at_his_home.JPG
   note: A photograph taken at his home. It is blurred, and only part of the text can be read.
 
 - key: jnanpith-nameplate1971
-  short: "Jnanpith nameplate for Viśvanātha"
+  short: "Jnanpith nameplate for విశ్వనాథ"
   kind: primary
-  title: Hindi plate from the Jnanpith Award given to Viśvanātha Satyanārāyaṇa, Delhi, November 1971
+  title: Hindi plate from the Jnanpith Award given to Viswanatha Satyanarayana, Delhi, November 1971
   publisher: Bharatiya Jnanpith
   year: 1971
   url: https://commons.wikimedia.org/wiki/File:Kavi_Samrat_Viswanatha_Satyanarayana%27s_jnan_peeth_award_nameplate.JPG
@@ -1796,9 +1796,9 @@
   url: https://te.wikipedia.org/w/index.php?oldid=4963299
 
 - key: mandali-wtc-review
-  short: "Mandali Venkata Krishna Rao, Review"
+  short: "మండలి వెంకట కృష్ణారావు, Review"
   kind: primary
-  author: Mandali Venkata Krishna Rao
+  author: మండలి వెంకట కృష్ణారావు (Mandali Venkata Krishna Rao)
   title: The First World Telugu Conference, A Review
   publisher: World Telugu Conference
   url: https://worldteluguconference.com/en/firstWTC-review.html
@@ -1808,7 +1808,7 @@
   short: "Buddha Prasad 2000"
   kind: secondary
   author: Mandali Buddha Prasad
-  title: Māriṣaslō Telugu Tējaṁ
+  title: Marishaslo Telugu Tejam
   te: మారిషస్‌లో తెలుగు తేజం
   year: 2000
   url: https://te.wikisource.org/wiki/%E0%B0%AE%E0%B0%BE%E0%B0%B0%E0%B0%BF%E0%B0%B7%E0%B0%B8%E0%B1%8D%E2%80%8C%E0%B0%B2%E0%B1%8B_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%A4%E0%B1%87%E0%B0%9C%E0%B0%82/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%AA%E0%B0%82%E0%B0%9A_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%AE%E0%B0%B9%E0%B0%BE%E0%B0%B8%E0%B0%AD%E0%B0%B2%E0%B1%81
@@ -1817,8 +1817,8 @@
 - key: ramarao1975
   short: "Rama Rao 1975"
   kind: primary
-  author: Cēkūri Rāmārāvu
-  title: Telugu Vākyaṁ
+  author: చేకూరి రామారావు (Chekuri Rama Rao)
+  title: Telugu Vakyam
   te: తెలుగు వాక్యం
   publisher: Andhra Pradesh Sahitya Akademi
   year: 1975
@@ -1852,7 +1852,7 @@
   short: "Telugu University, About Us"
   kind: primary
   title: University Profile
-  publisher: Potti Sreeramulu Telugu University, Hyderabad
+  publisher: Potti Sriramulu Telugu University, Hyderabad
   year: 2016
   url: https://web.archive.org/web/20161202172541/http://teluguuniversity.ac.in/about-us/
 
@@ -1887,7 +1887,7 @@
   url: https://www.thenewsminute.com/telangana/telangana-renames-telugu-university-after-suravaram-pratap-reddy
 
 - key: chandramouli-viswambhara
-  short: "Chandra Mouli on Viśvambhara"
+  short: "Chandra Mouli on విశ్వంభర"
   kind: secondary
   author: T. S. Chandra Mouli
   title: "Dialectics of Man's Evolution: Viswambhara, A Modern Epic"
@@ -2047,9 +2047,9 @@
   url: https://www.thehansindia.com/posts/index/Top-Stories/2013-07-26/Ravuri-gets-Jnanpith/26992
 
 - key: hansindia-ravuri-interview2013
-  short: "Bharadvāja, interview 2013"
+  short: "భరద్వాజ, interview 2013"
   kind: primary
-  author: Rāvūri Bharadvāja, interviewed by Rajeshwari Kalyanam
+  author: రావూరి భరద్వాజ (Ravuri Bharadvaja), interviewed by Rajeshwari Kalyanam
   title: "'I have never dreamt of Jnanpith'"
   publisher: The Hans India
   year: 2013

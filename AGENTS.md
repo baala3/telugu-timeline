@@ -33,12 +33,12 @@ Events live in `data/events/<era-id>.yaml`, one list per era, kept in year order
   year: 848                        # integer; negative is BCE; omit when undated
                                    # end: 1061 would make it a span; must be after year
   approx: true                     # optional; shown as "c."
-  title: The Addanki inscription, the earliest Telugu verse
+  title: The అద్దంకి (Addanki) inscription, the earliest Telugu verse
   te: అద్దంకి శాసనం                 # optional; must be Telugu script
   summary: >-
     One sentence per line.
     Plain, specific prose.
-  actors: [Paṇḍaraṅga]             # optional
+  actors: [పండరంగడు (Pandaranga)]  # optional
   tags: [scholarly]                # any of: scholarly, traditional, disputed, folk
   variants:                        # required when tagged disputed
     - claim: What the other position says.
@@ -57,6 +57,14 @@ Events live in `data/events/<era-id>.yaml`, one list per era, kept in year order
 ```
 
 A summary may run to several short paragraphs: separate them with a blank line inside the `>-` block.
+
+**Names** of Telugu and other Indian people, works, dynasties, historic places and terms are written in Telugu script, with plain English in brackets at first mention: `శ్రీనాథుడు (Srinatha)`.
+
+- Later mentions in the same text are in Telugu alone; each title, region, caption and list of people gives the English again.
+- The English is plain, without diacritics: `Krishnadevaraya`, not `Kr̥ṣṇadēvarāya`. The checker enforces this in titles, people, regions, captions and terms.
+- A possessive goes outside the brackets, `వేమన (Vemana)'s verses`, but adjoining names share one pair: `మొల్ల's రామాయణము (Molla's Ramayanamu)`.
+- These stay in English: places on a modern map (Hyderabad, the Krishna), non-Indian names, and scholars cited by the name on their English books (Krishnamurti 2003).
+- Scholarly romanization is kept only where the sounds are the point, as in Tamil *iraṇṭu* beside Telugu రెండు.
 
 Sources live in `data/sources.yaml`: `key`, `short` (the citation label), `kind` (`primary`, `secondary` or `reference`), `title`, and optionally `author`, `te`, `publisher`, `year`, `url`, `note`.
 Prefer a `url` to an openly readable copy; for Wikipedia, link the exact revision (`oldid`) that was checked.

@@ -31,20 +31,21 @@
   term: Apical consonant
   note: >-
     A consonant made with the tip of the tongue: in Dravidian, the r and l sounds and the retroflexes such as ṭ, ḍ, ṇ and ḷ.
-    The r, ṇ and ḍ of Telugu reṇḍu "two" are all apicals.
+    The r, ṇ and ḍ of Telugu రెండు (rendu) "two" are all apicals.
 
 - key: brahmana
-  term: Brāhmaṇa
+  term: Brahmana
+  te: బ్రాహ్మణం
   note: >-
     A class of Vedic prose texts that explain the ritual and the hymns it uses, often with stories.
-    Each belongs to one Veda; the Aitareya Brāhmaṇa belongs to the Rigveda.
+    Each belongs to one Veda; the ఐతరేయ బ్రాహ్మణం (Aitareya Brahmana) belongs to the Rigveda.
 
 - key: andhra-name
   term: Andhra
   te: ఆంధ్ర
   note: >-
     In the oldest sources, the name of a people.
-    Later it names the Telugu land and its language, as in Nannaya's Āndhra Mahābhāratamu and in Andhra Pradesh.
+    Later it names the Telugu land and its language, as in నన్నయ's ఆంధ్ర మహాభారతము (Nannaya's Andhra Mahabharatamu) and in Andhra Pradesh.
     Whether the early Andhras spoke an early form of Telugu is not known.
 
 - key: megasthenes-indica
@@ -54,31 +55,34 @@
     The book is lost; what survives are quotations and paraphrases in later Greek and Latin writers such as Strabo, Arrian and Pliny.
 
 - key: brahmi
-  term: Brāhmī
+  term: Brahmi
+  te: బ్రాహ్మి
   note: >-
-    The script of Aśoka's edicts and the ancestor of almost every later Indian script, Telugu's included.
+    The script of అశోకుడు (Ashoka)'s edicts and the ancestor of almost every later Indian script, Telugu's included.
     Each consonant sign carries a vowel a unless another vowel sign is attached to it.
 
 - key: prakrit
   term: Prakrit
   note: >-
     The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas.
-    Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+    అశోకుడు (Ashoka)'s edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
 
 - key: stupa
-  term: Stūpa
+  term: Stupa
+  te: స్తూపం
   note: >-
     A Buddhist mound built over relics.
-    The Krishna valley was full of them, at Amarāvatī, Bhaṭṭiprolu and Nāgārjunakoṇḍa among other places, and their inscriptions are some of the oldest writing in the region.
+    The Krishna valley was full of them, at అమరావతి (Amaravati), భట్టిప్రోలు (Bhattiprolu) and నాగార్జునకొండ (Nagarjunakonda) among other places, and their inscriptions are some of the oldest writing in the region.
 
 - key: satavahanas
-  term: The Sātavāhanas
+  term: The Satavahanas
+  te: సాతవాహనులు
   note: >-
     The dynasty that ruled much of the Deccan from about the first century BCE into the early third century CE.
-    The Purāṇas call them Andhras, but their inscriptions and coins are in Prakrit.
+    The పురాణాలు (Puranas) call them Andhras, but their inscriptions and coins are in Prakrit.
 
 - key: desya
-  term: Dēśya words
+  term: Desya words
   te: దేశ్యము
   note: >-
     Words that come neither from Sanskrit nor by regular sound change from it.
@@ -99,34 +103,34 @@
     Most of what is known about the early dynasties of the Telugu country comes from them.
 
 - key: renadu
-  term: Rēnāḍu
+  term: Renadu
   te: రేనాడు
   note: >-
-    The country between the Chitravati and the Cheyyēru, two tributaries of the Penna: most of today's Kadapa district, with parts of Kolar and Chittoor.
-    From the sixth to the eighth century it was ruled by the Cōḷas of Rēnāḍu, who claimed descent from the Tamil king Karikāla.
+    The country between the Chitravati and the చెయ్యేరు (Cheyyeru), two tributaries of the Penna: most of today's Kadapa district, with parts of Kolar and Chittoor.
+    From the sixth to the eighth century it was ruled by the చోళులు (Cholas) of రేనాడు (Renadu), who claimed descent from the Tamil king కరికాలుడు (Karikala).
 
 - key: vengi
-  term: Vēṅgi
+  term: Vengi
   te: వేంగి
   note: >-
     The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru.
-    The Śālaṅkāyanas and later the Eastern Cāḷukyas ruled from it.
+    The శాలంకాయనులు (Salankayanas) and later the Eastern చాళుక్యులు (Chalukyas) ruled from it.
 
 - key: jati-metre
-  term: Jāti metres
+  term: Jati metres
   te: జాతులు
   note: >-
     Telugu prosody sorts its metres into two kinds.
-    Vṛttas, taken from Sanskrit, fix the order of long and short syllables; jātis count morae (mātrās), so one foot can stand in for another of the same length.
-    Jāti metres seem to have begun as popular forms, and several, such as the sīsa and the akkaras, have no Sanskrit model.
+    వృత్తాలు (Vrittas), taken from Sanskrit, fix the order of long and short syllables; జాతులు (jatis) count morae (మాత్రలు), so one foot can stand in for another of the same length.
+    జాతి metres seem to have begun as popular forms, and several, such as the సీసం (sisa) and the akkaras, have no Sanskrit model.
 
 - key: akkara
   term: Akkara
   te: అక్కర
   note: >-
     A family of five native metres shared by Telugu and Kannada, built from mora feet.
-    The great akkara (mahākkara) has seven feet to the line, and each smaller one has a foot fewer, down to the little akkara (alpākkara) with three.
-    The madhyākkara, the "middle" one, is the metre of the Bezawada pillar inscription.
+    The great akkara (మహాక్కర) has seven feet to the line, and each smaller one has a foot fewer, down to the little akkara (అల్పాక్కర) with three.
+    The మధ్యాక్కర (madhyakkara), the "middle" one, is the metre of the Bezawada pillar inscription.
 
 - key: kanda
   term: Kanda
@@ -136,41 +140,41 @@
     It came into Telugu and Kannada from Prakrit and Sanskrit, and became one of the commonest metres of Telugu poetry.
 
 - key: campu
-  term: Campū
+  term: Champu
   te: చంపువు
   note: >-
     A long poem that mixes verse with passages of ornate prose.
-    Sanskrit had the form first; Nannaya's Mahābhārata made it the standard shape of Telugu kāvya.
+    Sanskrit had the form first; నన్నయ's మహాభారతం (Nannaya's Mahabharata) made it the standard shape of Telugu కావ్యం (kavya).
 
 - key: adikavi
-  term: Ādikavi
+  term: Adikavi
   te: ఆదికవి
   note: >-
     "The first poet".
-    Telugu tradition gives it to Nannaya, meaning the first poet whose literary work survives, not the first to write Telugu verse.
+    Telugu tradition gives it to నన్నయ (Nannaya), meaning the first poet whose literary work survives, not the first to write Telugu verse.
 
 - key: marga-desi
-  term: Mārga and dēśi
+  term: Marga and desi
   te: మార్గము, దేశి
   note: >-
     A pair of words for two kinds of art.
-    Mārga, "the high road", is the classical, Sanskrit-based manner; dēśi, "of the region", is the local one, with native metres and words.
+    మార్గ (Marga), "the high road", is the classical, Sanskrit-based manner; దేశి (desi), "of the region", is the local one, with native metres and words.
     Telugu poets of the twelfth century used the pair to set their own poetry apart from the Sanskritic style.
 
 - key: janu-tenugu
-  term: Jānu tenugu
+  term: Janu tenugu
   te: జానుఁ దెనుఁగు
   note: >-
-    A phrase used by Nannecōḍa and Pālkuriki Sōmanātha for the Telugu they meant to write.
+    A phrase used by నన్నెచోడ (Nannechoda) and పాల్కురికి సోమనాథుడు (Palkuriki Somanatha) for the Telugu they meant to write.
     It is usually explained as Telugu that is plain and clear to everyone.
     Scholars disagree on whether it also means Telugu free of Sanskrit words.
 
 - key: mahamandalesvara
-  term: Mahāmaṇḍalēśvara
+  term: Mahamandaleswara
   te: మహామండలేశ్వరుడు
   note: >-
-    "Great lord of a province", the title of a powerful subordinate ruler under an overlord such as the Cāḷukyas of Kalyāṇa.
-    Such lords kept armies and made grants, and several, like the Kākatīyas, later became kings in their own right.
+    "Great lord of a province", the title of a powerful subordinate ruler under an overlord such as the చాళుక్యులు (Chalukyas) of కళ్యాణి (Kalyana).
+    Such lords kept armies and made grants, and several, like the కాకతీయులు (Kakatiyas), later became kings in their own right.
 
 - key: dvipada
   term: Dvipada
@@ -180,46 +184,46 @@
     It is simple, close to folk song and easy to sing, so poets chose it when they wanted to be heard by everyone.
 
 - key: virashaiva
-  term: Vīraśaiva
+  term: Virashaiva
   te: వీరశైవము
   note: >-
-    A movement of devotees of Śiva that spread from the Kannada country in the twelfth century, with Basava as its great teacher.
-    Its followers wear a small liṅga on the body, and its early teachers rejected caste rank and the authority of the brahmins.
+    A movement of devotees of శివుడు (Shiva) that spread from the Kannada country in the twelfth century, with బసవడు (Basava) as its great teacher.
+    Its followers wear a small లింగం (linga) on the body, and its early teachers rejected caste rank and the authority of the brahmins.
 
 - key: parva
   term: Parva
   te: పర్వము
   note: >-
-    One of the eighteen books of the Mahābhārata.
-    In Telugu, Nannaya rendered the first two and part of the third (the Araṇya), Errana finished the third, and Tikkana rendered the fourth (the Virāṭa) to the eighteenth.
+    One of the eighteen books of the మహాభారతం (Mahabharata).
+    In Telugu, నన్నయ (Nannaya) rendered the first two and part of the third (the అరణ్య [Aranya]), ఎర్రన (Errana) finished the third, and తిక్కన (Tikkana) rendered the fourth (the విరాట [Virata]) to the eighteenth.
 
 - key: prabandha
   term: Prabandha
   te: ప్రబంధము
   note: >-
     A literary composition; in Telugu, above all a long, ornate poem that develops a single story.
-    The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
+    The form had its great age at the court of కృష్ణదేవరాయలు (Krishnadevaraya), in the sixteenth century.
 
 - key: kavya
-  term: Kāvya
+  term: Kavya
   te: కావ్యము
   note: >-
     Poetry as a learned art, in the Sanskrit tradition: verse, or verse and prose, with elaborate figures of speech and set descriptions.
     Telugu court poets took over its subjects and standards, often by remaking a Sanskrit poem in Telugu.
 
 - key: sankirtana
-  term: Saṅkīrtana
+  term: Sankirtana
   te: సంకీర్తన
   note: >-
     A song in praise of a god, made to be sung.
-    The Tāḷḷapāka poets also called it a padam, and sorted theirs into songs of love (śr̥ṅgāra) and songs of the spirit (adhyātma).
+    The తాళ్ళపాక (Tallapaka) poets also called it a padam, and sorted theirs into songs of love (శృంగార) and songs of the spirit (అధ్యాత్మ).
 
 - key: bhagavata-purana
-  term: Bhāgavata Purāṇa
+  term: Bhagavata Purana
   te: భాగవత పురాణము
   note: >-
-    A Sanskrit scripture in twelve books about Viṣṇu and his devotees.
-    Its long tenth book, the life of Kr̥ṣṇa, is the best loved.
+    A Sanskrit scripture in twelve books about విష్ణువు (Vishnu) and his devotees.
+    Its long tenth book, the life of కృష్ణుడు (Krishna), is the best loved.
 
 - key: vijayanagara
   term: Vijayanagara
@@ -229,11 +233,11 @@
     It was founded about 1336, and its capital was sacked in 1565, after the battle of Talikota.
 
 - key: alvars
-  term: The Āḻvārs
+  term: The Alvars
   te: ఆళ్వారులు
   note: >-
-    Twelve poet-saints of the Tamil country, devoted to Viṣṇu, who lived in the second half of the first millennium.
-    Āṇḍāḷ, also called Gōdādēvi, is the only woman among them.
+    Twelve poet-saints of the Tamil country, devoted to విష్ణువు (Vishnu), who lived in the second half of the first millennium.
+    ఆండాళ్ (Andal), also called గోదాదేవి (Godadevi), is the only woman among them.
 
 - key: diggaja
   term: Diggaja
@@ -250,7 +254,7 @@
     It is a literary feat, because the ordinary language of Telugu poetry is full of such words.
 
 - key: qutb-shahis
-  term: The Quṭb Shāhīs
+  term: The Qutb Shahis
   te: కుతుబ్ షాహీలు
   note: >-
     The sultans of Golconda, who ruled much of the Telugu country from the early sixteenth century.
@@ -260,29 +264,29 @@
   term: The Deccan sultanates
   note: >-
     Five states that grew out of the Bahmani kingdom around 1500: Ahmadnagar, Bijapur, Bidar, Berar and Golconda.
-    They fought one another as often as they fought Vijayanagara.
+    They fought one another as often as they fought విజయనగరం (Vijayanagara).
 
 - key: sudra
-  term: Śūdra
+  term: Sudra
   te: శూద్రుడు
   note: >-
     The lowest of the four classes into which Brahmanical texts divide society, below Brahmins, warriors and merchants.
-    Potters were counted in it, and orthodox scholars could hold that a Śūdra had no business writing sacred poetry.
+    Potters were counted in it, and orthodox scholars could hold that a శూద్రుడు (Sudra) had no business writing sacred poetry.
 
 - key: nayakas
-  term: The Nāyakas
+  term: The Nayakas
   te: నాయక రాజులు
   note: >-
-    Governors whom Vijayanagara placed over its southern lands, and who became kings in their own right as the empire weakened.
-    The chief Nāyaka courts were at Tanjavur, Madurai and Senji, in the Tamil country.
+    Governors whom విజయనగరం (Vijayanagara) placed over its southern lands, and who became kings in their own right as the empire weakened.
+    The chief నాయక (Nayaka) courts were at Tanjavur, Madurai and Senji, in the Tamil country.
     Their families were Telugu, and so was much of their literature.
 
 - key: yakshagana
-  term: Yakṣagāna
+  term: Yakshagana
   te: యక్షగానము
   note: >-
     A play told in song and dance, with verse and prose between the songs.
-    It began as popular entertainment, and the Nāyaka court at Tanjavur made it a courtly form.
+    It began as popular entertainment, and the నాయక (Nayaka) court at Tanjavur made it a courtly form.
 
 - key: padam
   term: Padam
@@ -292,11 +296,11 @@
     It opens with a line, the pallavi, that returns as a refrain after each verse.
 
 - key: satakam
-  term: Śatakam
+  term: Satakam
   te: శతకము
   note: >-
     A set of about a hundred verses, often addressed to a god, each complete in itself.
-    Every verse usually ends with the same words, the makuṭam or "crown".
+    Every verse usually ends with the same words, the మకుటం (makutam) or "crown".
 
 - key: danish-halle-mission
   term: The Danish-Halle mission
@@ -312,7 +316,7 @@
     Early missionaries also wrote Warugian, from the Tamil name for the language, Vaṭuku.
 
 - key: kriti
-  term: Kr̥ti
+  term: Kriti
   te: కృతి
   note: >-
     The main kind of song in a Carnatic concert.
@@ -338,14 +342,14 @@
     Indian scholars taught there, and its press printed grammars and texts in Tamil, Telugu and other languages.
 
 - key: sutra
-  term: Sūtra
+  term: Sutra
   te: సూత్రము
   note: >-
     A rule put in as few words as possible, so that it can be learned by heart.
-    Sanskrit grammar was written in sūtras, with a teacher or a commentary to explain them.
+    Sanskrit grammar was written in సూత్రాలు (sutras), with a teacher or a commentary to explain them.
 
 - key: granthika
-  term: Grānthika
+  term: Granthika
   te: గ్రాంథికము
   note: >-
     "Of books": formal written Telugu, which follows the grammar of the classical poets.
@@ -358,18 +362,18 @@
     An Act of 1856 made it legal for Hindu widows to marry again, but custom was still against it, and reformers took up the cause.
 
 - key: bride-price
-  term: Kanyāśulkam, the bride price
+  term: Kanyasulkam, the bride price
   te: కన్యాశుల్కం
   note: >-
     Money paid to a girl's father by the man who marries her.
     Among some Brahmin families of the Telugu country it meant that small girls were married to old men who could pay, and were often left widows as children.
 
 - key: vyavaharika
-  term: Vyāvahārika
+  term: Vyavaharika
   te: వ్యావహారికము
   note: >-
-    "Of use": the Telugu that educated people speak, as against the grānthika of books.
-    Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+    "Of use": the Telugu that educated people speak, as against the గ్రాంథిక (granthika) of books.
+    Its defenders wanted it for prose and for schools; its enemies called it గ్రామ్య (gramya), "vulgar".
 
 - key: madras-presidency
   term: Madras Presidency
@@ -383,14 +387,14 @@
   te: రసము
   note: >-
     The lasting mood, such as love, pity or courage, that a poem or play should leave its audience with.
-    Sanskrit critics counted eight or nine, each built up from passing feelings called bhāvas.
+    Sanskrit critics counted eight or nine, each built up from passing feelings called భావాలు (bhavas).
 
 - key: abhyudaya-kavitvam
   term: Abhyudaya kavitvam, progressive poetry
   te: అభ్యుదయ కవిత్వం
   note: >-
     Poetry on the side of workers and the poor, written from the 1930s on in plain language and free rhythms.
-    It turned away from the private feelings of bhāva kavitvam, the romantic poetry of the generation before.
+    It turned away from the private feelings of భావ కవిత్వం (bhava kavitvam), the romantic poetry of the generation before.
 
 - key: jvp-committee
   term: The JVP Committee
@@ -421,11 +425,11 @@
     Writers in any of the main Indian languages could win it.
 
 - key: ugadi
-  term: Ugādi
+  term: Ugadi
   te: ఉగాది
   note: >-
     The Telugu new year, which falls in March or April.
-    Families mark it with ugādi paccaḍi, a relish that mixes sweet, sour and bitter tastes.
+    Families mark it with ఉగాది పచ్చడి (ugadi pachchadi), a relish that mixes sweet, sour and bitter tastes.
 
 - key: unicode
   term: Unicode

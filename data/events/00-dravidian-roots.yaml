@@ -99,15 +99,15 @@
   kind: language
   year: -700
   approx: true
-  title: The Aitareya Brāhmaṇa names the Andhras
+  title: The ఐతరేయ బ్రాహ్మణం (Aitareya Brahmana) names the Andhras
   summary: >-
-    The Aitareya Brāhmaṇa is a Vedic prose text of the Rigveda, composed most likely in the first half of the first millennium BCE.
+    The ఐతరేయ బ్రాహ్మణం (Aitareya Brahmana) is a Vedic prose text of the Rigveda, composed most likely in the first half of the first millennium BCE.
     Published estimates run from about 800 to about 500 BCE, and the date here, about 700, is a middle value.
-    In the story of Śunaḥśepa, the sage Viśvāmitra adopts the boy and asks his hundred and one sons to accept him as their elder.
-    The fifty eldest refuse, and Viśvāmitra curses their offspring to "inherit the ends" of the earth.
+    In the story of శునశ్శేపుడు (Shunahshepa), the sage విశ్వామిత్రుడు (Viswamitra) adopts the boy and asks his hundred and one sons to accept him as their elder.
+    The fifty eldest refuse, and విశ్వామిత్రుడు curses their offspring to "inherit the ends" of the earth.
 
-    The text then names those descendants: "the Andhras, Puṇḍras, Śabaras, Pulindas and Mūtibas, who live in large numbers beyond the borders".
-    It adds that most of the Dasyus descend from Viśvāmitra.
+    The text then names those descendants: "the Andhras, పుండ్రులు (Pundras), శబరులు (Sabaras), పుళిందులు (Pulindas) and మూతిబులు (Mutibas), who live in large numbers beyond the borders".
+    It adds that most of the Dasyus descend from విశ్వామిత్రుడు.
     The translator A. B. Keith calls this the first reference to the Andhras, who appear here "as outside the Aryan sphere of action".
 
     The passage names a people, not a language.
@@ -132,7 +132,7 @@
   terms: [brahmana, andhra-name]
   image:
     file: Aitareya brāhmaṇa, en deux volumes, complet. Aitareya brāhmaṇa (vol. 1), complet. - btv1b100830507 (008 of 197).jpg
-    caption: A page of an 18th-century manuscript of the Aitareya Brāhmaṇa.
+    caption: A page of an 18th-century manuscript of the ఐతరేయ బ్రాహ్మణం (Aitareya Brahmana).
     credit: Bibliothèque nationale de France, Sanscrit 234
     license: Public domain
   detail: corpus/00-foundations/02-names-of-the-language.md
@@ -143,10 +143,10 @@
   kind: language
   year: -600
   approx: true
-  title: Apical displacement, the change behind reṇḍu "two"
+  title: Apical displacement, the change behind రెండు (rendu) "two"
   te: రెండు
   summary: >-
-    Where Tamil says iraṇṭu for "two" and Kannada eraḍu, Telugu says reṇḍu and Gondi ranḍ.
+    Where Tamil says iraṇṭu for "two" and Kannada eraḍu, Telugu says రెండు (rendu) and Gondi ranḍ.
     In the Telugu and Gondi words the apical consonant r stands at the head of the word, and the first vowel is gone.
     This rearrangement is called apical displacement.
 

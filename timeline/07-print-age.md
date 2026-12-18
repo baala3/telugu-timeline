@@ -13,7 +13,7 @@ Colonial Madras proves the Dravidian family, and the first Telugu novels and pla
 
 <a id="carey-grammar"></a>
 
-People: William Carey, Subba Śāstri
+People: William Carey, సుబ్బ శాస్త్రి (Subba Sastri)
 
 William Carey, a Baptist missionary in Bengal, taught Sanskrit, Bengali and Marathi to the East India Company's young officials.
 In 1814 his mission's press at Serampore, far from the Telugu country, printed his Grammar of the Telinga Language.
@@ -22,14 +22,14 @@ It was also "a very difficult language", because its words run together.
 A vowel drops or changes, and a beginner no longer recognizes the word.
 He put rules for this at the end of the book.
 He did not work alone.
-Subba Śāstri, a Telugu pandit attached to the high court in Calcutta, helped "in every part".
+సుబ్బ శాస్త్రి (Subba Sastri), a Telugu pandit attached to the high court in Calcutta, helped "in every part".
 It is owing to him, says Carey, that many points "are freed from the darkness with which they were enveloped".
 It was not the first Telugu grammar for English readers, since one had been printed at Madras in 1807.
 One sentence in the preface turned out to be wrong.
 Carey says there that the languages of the south "have the same origin" as those of the north, which he traced to Sanskrit.
 Two years later, in Madras, that sentence was quoted in order to be refuted.
 
-Image: [William Carey at work with the Bengal pandit Mr̥tyuñjaya Vidyālaṅkāra, painted by Robert Home in 1811.](https://commons.wikimedia.org/wiki/File:Robert_Home_(1752-1834)_-_William_Carey_(1761%E2%80%931834)_and_His_Indian_Pundit_Mrityunjaya_Vidyalankar_(c.1762%E2%80%931819)_-_HH1_-_Regent's_Park_College.jpg) (Robert Home, Public domain).
+Image: [William Carey at work with the Bengal pandit మృత్యుంజయ విద్యాలంకార (Mrityunjaya Vidyalankara), painted by Robert Home in 1811.](https://commons.wikimedia.org/wiki/File:Robert_Home_(1752-1834)_-_William_Carey_(1761%E2%80%931834)_and_His_Indian_Pundit_Mrityunjaya_Vidyalankar_(c.1762%E2%80%931819)_-_HH1_-_Regent's_Park_College.jpg) (Robert Home, Public domain).
 
 - *The Serampore mission:* A Baptist mission founded in 1800 at Serampore, a Danish town near Calcutta, by William Carey and his colleagues. Its press cut type for many Asian scripts, and printed Bibles, grammars and dictionaries in dozens of languages.
 - *Gentoo and Telinga:* Old European names for Telugu. Gentoo comes from a Portuguese word for "heathen", and Telinga from the name of the country, Telingana. Early missionaries also wrote Warugian, from the Tamil name for the language, Vaṭuku.
@@ -42,7 +42,7 @@ Kind: Grammar & scholarship · Region: Serampore, Bengal · Tags: `scholarly` ·
 
 <a id="ellis-dravidian-proof"></a>
 
-People: Francis Whyte Ellis, A. D. Campbell, Paṭṭābhirāma Śāstri
+People: Francis Whyte Ellis, A. D. Campbell, పట్టాభిరామ శాస్త్రి (Pattabhirama Sastri)
 
 The leading European scholars of the day held that Telugu came from Sanskrit.
 Francis Whyte Ellis, a Company official who headed the board of the College of Fort St.
@@ -54,7 +54,7 @@ He put Telugu roots beside Tamil and Kannada, and they were "not similar merely,
 Then he did it again with everyday words, and with whole sentences.
 Apart from some terms of religion and learning, he concluded, Telugu could do without Sanskrit altogether.
 Telugu scholars had prepared the ground.
-The roots came from a list by Paṭṭābhirāma Śāstri, the college's head Telugu master, and the words from a book by another Telugu scholar, Māmiḍi Veṅkayya.
+The roots came from a list by పట్టాభిరామ శాస్త్రి (Pattabhirama Sastri), the college's head Telugu master, and the words from a book by another Telugu scholar, మామిడి వెంకయ్య (Mamidi Venkayya).
 Telugu grammarians had long sorted their words into Sanskrit ones and the "language of the land".
 Ellis had no name for the family beyond "the dialects of Southern India".
 His essay came out as a note in A.
@@ -64,20 +64,20 @@ Forty years on Robert Caldwell, who made the family famous as "Dravidian", named
 
 - *The College of Fort St. George:* A college opened at Madras in 1812 to teach South Indian languages to the East India Company's new officials. Indian scholars taught there, and its press printed grammars and texts in Tamil, Telugu and other languages.
 - *The Dravidian family:* The language family of Telugu, Tamil, Kannada, Malayalam and many smaller languages, spoken mostly in southern and central India, with outliers such as Brahui in Pakistan. It is a separate family from Indo-European, to which Sanskrit and Hindi belong.
-- *Dēśya words (దేశ్యము):* Words that come neither from Sanskrit nor by regular sound change from it. Prakrit grammarians listed them separately as "local", and some of them are Dravidian.
+- *దేశ్యము (Desya words):* Words that come neither from Sanskrit nor by regular sound change from it. Prakrit grammarians listed them separately as "local", and some of them are Dravidian.
 
 Kind: Grammar & scholarship · Region: Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Campbell 1816](../SOURCES.md#campbell1816), introduction, pp. xviii–xxv; note to the introduction, pp. 1–4, 12, 19, 23; [Wikipedia: Francis Whyte Ellis](../SOURCES.md#wp-ellis), Biography; Dravidian language hypothesis · Further reading (not checked for this event): [Trautmann 2006](../SOURCES.md#trautmann2006) · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
 
 ---
 
-## 1829: C. P. Brown publishes the Verses of Vemana
+## 1829: C. P. Brown publishes the Verses of వేమన (Vemana)
 
 <a id="brown-vemana"></a>
 
-**వేమన పద్యములు** · People: C. P. Brown, Vēmana
+**వేమన పద్యములు** · People: C. P. Brown, వేమన (Vemana)
 
 In 1824 Charles Philip Brown, a young East India Company official at Masulipatam, wanted something popular and easy to learn Telugu from.
-People gave him manuscripts of Vēmana.
+People gave him manuscripts of వేమన (Vemana).
 They were "full of errors of every kind", and no two had the verses in the same order.
 So he sent for more, from Vizagapatam, Nellore, Guntur, Cuddapah and Madras.
 He indexed nine manuscripts against each other and counted some two thousand different verses.
@@ -86,14 +86,14 @@ In 1829 the College Press at Madras printed about a third of them, with his Engl
 "Is not one verse, if worth reading, sufficient?" asks one of the first.
 The choice was his own.
 He left out the mystic and miscellaneous verses, more than half the work, as "devoid of interest and utility".
-Vēmana, he wrote, was useful to a beginner, "though neither poetical nor classical".
+వేమన, he wrote, was useful to a beginner, "though neither poetical nor classical".
 Brown went on to collect, copy and print Telugu manuscripts for another twenty-five years, often with his own money.
 "In 1825, I found Telugu literature dead", he claimed later.
 "In 30 years I raised it to life".
 
 Image: [A bust of C. P. Brown in Kadapa, where he once served. The inscription calls him "the Telugu sun".](https://commons.wikimedia.org/wiki/File:C_P_Brown_bust_in_Kadapa_JEG_IMG_20260825_161119987.jpg) (PJeganathan, CC BY-SA 4.0).
 
-- *Śatakam (శతకము):* A set of about a hundred verses, often addressed to a god, each complete in itself. Every verse usually ends with the same words, the makuṭam or "crown".
+- *శతకము (Satakam):* A set of about a hundred verses, often addressed to a god, each complete in itself. Every verse usually ends with the same words, the మకుటం (makutam) or "crown".
 - *The College of Fort St. George:* A college opened at Madras in 1812 to teach South Indian languages to the East India Company's new officials. Indian scholars taught there, and its press printed grammars and texts in Tamil, Telugu and other languages.
 
 Kind: Grammar & scholarship · Region: Masulipatam and Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Brown 1829](../SOURCES.md#brown1829), preface, pp. i–iii; verse 1.4; [Barnett 1912](../SOURCES.md#barnett1912), cols. 269–270; [Brown 1852](../SOURCES.md#brown1852), p. xiv; [Wikipedia: Charles Philip Brown](../SOURCES.md#wp-brown), Background; Biography; Legacy · Further reading (not checked for this event): [Schmitthenner 2001](../SOURCES.md#schmitthenner2001) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
@@ -139,7 +139,7 @@ In 1856, after seventeen years of studying Tamil, he published in London the fir
 When he began he had not heard of Ellis, who had made the same case from words forty years before.
 The family needed a name.
 Other writers said "Tamulian", but Tamil was only one language of many, and Caldwell wanted a wider word.
-He chose "Dravidian", from Drāviḍa, which Sanskrit geographers had used for the languages of the south.
+He chose "Dravidian", from ద్రావిడ (Dravida), which Sanskrit geographers had used for the languages of the south.
 He counted nine languages, with Telugu second after Tamil for the age of its culture and the wealth of its words.
 "In point of euphonic sweetness", he added, "it claims to occupy the first place".
 That Telugu came from Sanskrit was an idea "entirely destitute of foundation".
@@ -157,43 +157,43 @@ Kind: Grammar & scholarship · Region: Tirunelveli and London · Tags: `scholarl
 
 ---
 
-## 1858: Cinnayasūri's Bāla Vyākaraṇamu
+## 1858: చిన్నయసూరి's బాల వ్యాకరణము (Chinnayasuri's Bala Vyakaranamu)
 
 <a id="chinnayasuri-balavyakaranamu"></a>
 
-**బాల వ్యాకరణము** · People: Paravastu Cinnayasūri
+People: పరవస్తు చిన్నయసూరి (Paravastu Chinnayasuri)
 
-Paravastu Cinnayasūri, a Telugu pandit at the Presidency College in Madras, first wrote a grammar of Telugu in Sanskrit.
+పరవస్తు చిన్నయసూరి (Paravastu Chinnayasuri), a Telugu pandit at the Presidency College in Madras, first wrote a grammar of Telugu in Sanskrit.
 It was too hard for the young, he says in his preface, so he put some of its rules into Telugu.
-He called the result the Bāla Vyākaraṇamu, "grammar for children".
-It has 465 short rules, or sūtras, in ten chapters, made to be learned by heart.
+He called the result the బాల వ్యాకరణము (Bala Vyakaranamu), "grammar for children".
+It has 465 short rules, or సూత్రాలు (sutras), in ten chapters, made to be learned by heart.
 They describe the language of the poets and scholars, not of speech.
 In spite of the name, says his biographer, even advanced scholars do not find it easy.
-Cinnayasūri did not claim to have settled everything.
+చిన్నయసూరి did not claim to have settled everything.
 A verse at the front says that he is only pointing the way, and that the clever will learn the rest from the poets.
 Readers took him more strictly than that.
 From then on a word he allowed was held to be correct, and a form he left out was held to be wrong.
-So a schoolbook became the authority for grānthika, the formal written Telugu that reformers would attack fifty years later.
+So a schoolbook became the authority for గ్రాంథిక (granthika), the formal written Telugu that reformers would attack fifty years later.
 
-Image: [Paravastu Cinnayasūri, as drawn for a Telugu encyclopaedia of 1962.](https://commons.wikimedia.org/wiki/File:Paravastu_Chinnayasuri_from_Sangraha_Andhra_Vijnana_Kosham_Volume_Three_(page_757_crop).jpg) (Sangraha Andhra Vijnana Kosham, vol. 3, Public domain).
+Image: [పరవస్తు చిన్నయసూరి (Paravastu Chinnayasuri), as drawn for a Telugu encyclopaedia of 1962.](https://commons.wikimedia.org/wiki/File:Paravastu_Chinnayasuri_from_Sangraha_Andhra_Vijnana_Kosham_Volume_Three_(page_757_crop).jpg) (Sangraha Andhra Vijnana Kosham, vol. 3, Public domain).
 
 - *Variant:* The grammar is dated 1855 in the list of his works on Telugu Wikipedia. Krishnamurti and Gwynn give the same year. The two accounts of his life cited here both say that it was first printed in 1858. ([తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి](../SOURCES.md#tewp-chinnayasuri), రచనలు; [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985), introduction, p. xx)
-- *Variant:* Some scholars held that he had only translated the Harikārikalu, Sanskrit verses on Telugu grammar by Śiṣṭu Kr̥ṣṇamūrti Śāstri. Vīrēśaliṅgam and others answered that the Sanskrit verses were made from Cinnayasūri's rules. ([Venkata Rao 1954](../SOURCES.md#venkatarao1954), ch. 8, p. 64; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Cinnayasūri, p. 699)
+- *Variant:* Some scholars held that he had only translated the హరికారికలు (Harikarikalu), Sanskrit verses on Telugu grammar by శిష్టు కృష్ణమూర్తి శాస్త్రి (Sishtu Krishnamurti Sastri). వీరేశలింగం (Veeresalingam) and others answered that the Sanskrit verses were made from చిన్నయసూరి's rules. ([Venkata Rao 1954](../SOURCES.md#venkatarao1954), ch. 8, p. 64; [సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము 3](../SOURCES.md#sangraha-vijnana3), చిన్నయసూరి, p. 699)
 
-- *Sūtra (సూత్రము):* A rule put in as few words as possible, so that it can be learned by heart. Sanskrit grammar was written in sūtras, with a teacher or a commentary to explain them.
-- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *సూత్రము (Sutra):* A rule put in as few words as possible, so that it can be learned by heart. Sanskrit grammar was written in సూత్రాలు (sutras), with a teacher or a commentary to explain them.
+- *గ్రాంథికము (Granthika):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
 
-Kind: Grammar & scholarship · Region: Madras · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Cinnayasūri, Bāla Vyākaraṇamu](../SOURCES.md#chinnayasuri-balavyakaranamu), title page; preface and opening verses; [Venkata Rao 1954](../SOURCES.md#venkatarao1954), ch. 8, pp. 61–67; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Cinnayasūri, pp. 696–699 · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
+Kind: Grammar & scholarship · Region: Madras · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [చిన్నయసూరి, బాల వ్యాకరణము](../SOURCES.md#chinnayasuri-balavyakaranamu), title page; preface and opening verses; [Venkata Rao 1954](../SOURCES.md#venkatarao1954), ch. 8, pp. 61–67; [సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము 3](../SOURCES.md#sangraha-vijnana3), చిన్నయసూరి, pp. 696–699 · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
 
 ---
 
-## 1874: Kandukūri Vīrēśaliṅgam starts Vivēka Vardhini
+## 1874: కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam) starts వివేకవర్ధని (Viveka Vardhini)
 
 <a id="viveka-vardhini"></a>
 
-**వివేకవర్ధని** · People: Kandukūri Vīrēśaliṅgam
+People: కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam)
 
-In October 1874 Kandukūri Vīrēśaliṅgam, a young headmaster at Dhavaḷēśvaram, started a four-page monthly paper called Vivēka Vardhini, "that which increases good sense".
+In October 1874 కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam), a young headmaster at ధవళేశ్వరం (Dhavaleswaram), started a four-page monthly paper called వివేకవర్ధని (Viveka Vardhini), "that which increases good sense".
 The district had no printing press but the government's.
 He had the paper printed in Madras, until he and some friends set up a press of their own at Rajahmundry.
 He had two aims, he says: to improve the language and to improve the country.
@@ -202,70 +202,70 @@ For the country, he went after what was close at hand.
 It was more use, he thought, to expose the faults of nearby officials than to abuse distant rulers.
 So the paper attacked bribery, the keeping of dancing girls and the sale of lawyers' licences at the Rajahmundry court.
 He argued for the education of women, and from 1879 for the remarriage of widows.
-When a rival editor said that newspapers too should be written in grānthika, he answered that such papers were useless to anyone but a pandit.
-Vivēka Vardhini ran until 1890.
+When a rival editor said that newspapers too should be written in గ్రాంథిక (granthika), he answered that such papers were useless to anyone but a pandit.
+వివేకవర్ధని ran until 1890.
 
-Image: [Kandukūri Vīrēśaliṅgam (1848–1919), teacher, editor and reformer.](https://commons.wikimedia.org/wiki/File:Kandukuri_Veeresalingam.jpg) (Unknown author, Public domain).
+Image: [కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam, 1848–1919), teacher, editor and reformer.](https://commons.wikimedia.org/wiki/File:Kandukuri_Veeresalingam.jpg) (Unknown author, Public domain).
 
-- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *గ్రాంథికము (Granthika):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
 - *Widow remarriage:* Girls of the higher castes were often married as children, and a girl whose husband died was expected to stay a widow for life. An Act of 1856 made it legal for Hindu widows to marry again, but custom was still against it, and reformers took up the cause.
 
-Kind: Literature · Region: Dhavaḷēśvaram and Rajahmundry · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Veeresalingam, Svīya Caritramu 1](../SOURCES.md#veeresalingam-svc1), ch. 3, pp. 68, 71–74; [Anjaneyulu 1976](../SOURCES.md#anjaneyulu1976), pp. 15–21, 26–27, 132; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 11, pp. 75–76 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002)
+Kind: Literature · Region: ధవళేశ్వరం (Dhavaleswaram) and Rajahmundry · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [వీరేశలింగం, స్వీయ చరిత్రము 1](../SOURCES.md#veeresalingam-svc1), ch. 3, pp. 68, 71–74; [Anjaneyulu 1976](../SOURCES.md#anjaneyulu1976), pp. 15–21, 26–27, 132; [ఆరుద్ర, సమగ్ర ఆంధ్ర సాహిత్యం](../SOURCES.md#arudra-samagra), vol. 11, pp. 75–76 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002)
 
 ---
 
-## 1878: Rājaśēkhara Caritramu, the "first Telugu novel"
+## 1878: రాజశేఖర చరిత్రము (Rajasekhara Charitramu), the "first Telugu novel"
 
 <a id="rajasekhara-charitramu"></a>
 
-**రాజశేఖర చరిత్రము** · People: Kandukūri Vīrēśaliṅgam
+People: కందుకూరి వీరేశలింగం (Kandukuri Veeresalingam)
 
-Rājaśēkhara is a well-off householder who cannot resist flattery or display.
+రాజశేఖర (Rajasekhara) is a well-off householder who cannot resist flattery or display.
 He spends too much on his daughter's wedding, then loses his silver and gold to a holy man who promises to teach him alchemy.
 Only after poverty, a pilgrimage and prison does he get his family and his fortune back.
-Vīrēśaliṅgam printed the story in parts in his own paper, Vivēka Vardhini, in 1878, and as a book in 1880.
+వీరేశలింగం (Veeresalingam) printed the story in parts in his own paper, వివేకవర్ధని (Viveka Vardhini), in 1878, and as a book in 1880.
 He had started to translate Oliver Goldsmith's The Vicar of Wakefield, but gave it up because its foreign world did not suit his readers.
 His preface admits some help from Goldsmith, and says that everything in the book is new all the same.
 The hero was no prince of legend but a man like the reader.
 The house in the book, the author said later, was more or less his own.
 An English translation, Fortune's Wheel, came out in London in 1887, and The Times praised its pictures of Hindu home life.
-Telugu had no word for a novel yet, so Vīrēśaliṅgam called it a prabandha in prose, and the first attempt at one.
+Telugu had no word for a novel yet, so వీరేశలింగం called it a prabandha in prose, and the first attempt at one.
 That is how it is usually remembered, though another was in print before it.
 
-Image: [The cover of Vivēka Vardhini for February 1878. Rājaśēkhara Caritramu is listed at the top of the right-hand column.](https://commons.wikimedia.org/wiki/File:Vivekavardhani.png) (Kandukuri Veeresalingam, Public domain).
+Image: [The cover of వివేకవర్ధని (Viveka Vardhini) for February 1878. రాజశేఖర చరిత్రము (Rajasekhara Charitramu) is listed at the top of the right-hand column.](https://commons.wikimedia.org/wiki/File:Vivekavardhani.png) (Kandukuri Veeresalingam, Public domain).
 
-- *Variant:* Narahari Gōpālakr̥ṣṇamma Ceṭṭi, a deputy collector at Kurnool, had published Śrī Raṅgarāja Caritra in 1872. The Madras gazette called it the first Telugu novel, and Vīrēśaliṅgam had read it. ([Akkiraju 1975](../SOURCES.md#akkiraju1975), pp. 1–2; [Anjaneyulu 1976](../SOURCES.md#anjaneyulu1976), p. 88)
-- *Variant:* Kokkoṇḍa Vēṅkaṭaratnam's Mahāśvēta, older still, has also been put forward. On inspection it proved to be a close translation of an episode from the Sanskrit Kādambarī. ([Akkiraju 1975](../SOURCES.md#akkiraju1975), p. 1)
-- *Variant:* Chenchiah and Bhujanga Rao's history of 1928 calls Rājaśēkhara Caritramu "the earliest novel", and an adaptation of The Vicar of Wakefield. ([Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), p. 116)
+- *Variant:* నరహరి గోపాలకృష్ణమ్మ చెట్టి (Narahari Gopalakrishnamma Chetti), a deputy collector at Kurnool, had published శ్రీ రంగరాజ చరిత్ర (Sri Rangaraja Charitra) in 1872. The Madras gazette called it the first Telugu novel, and వీరేశలింగం had read it. ([Akkiraju 1975](../SOURCES.md#akkiraju1975), pp. 1–2; [Anjaneyulu 1976](../SOURCES.md#anjaneyulu1976), p. 88)
+- *Variant:* కొక్కొండ వేంకటరత్నం's మహాశ్వేత (Kokkonda Venkataratnam's Mahasweta), older still, has also been put forward. On inspection it proved to be a close translation of an episode from the Sanskrit కాదంబరి (Kadambari). ([Akkiraju 1975](../SOURCES.md#akkiraju1975), p. 1)
+- *Variant:* Chenchiah and Bhujanga Rao's history of 1928 calls రాజశేఖర చరిత్రము (Rajasekhara Charitramu) "the earliest novel", and an adaptation of The Vicar of Wakefield. ([Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), p. 116)
 
-- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
+- *ప్రబంధము (Prabandha):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of కృష్ణదేవరాయలు (Krishnadevaraya), in the sixteenth century.
 
-Kind: Literature · Region: Rajahmundry · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Veeresalingam, Rājaśēkhara Caritramu](../SOURCES.md#rajasekhara-text), preface to the first edition, dated 20 July 1880; [Vivēka Vardhini, February 1878](../SOURCES.md#vivekavardhini1878), cover, table of contents; [Akkiraju 1975](../SOURCES.md#akkiraju1975), pp. 1–3; [Anjaneyulu 1976](../SOURCES.md#anjaneyulu1976), pp. 88–90; [Barnett 1912](../SOURCES.md#barnett1912), col. 314 · Further reading (not checked for this event): [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra)
+Kind: Literature · Region: Rajahmundry · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [వీరేశలింగం, రాజశేఖర చరిత్రము](../SOURCES.md#rajasekhara-text), preface to the first edition, dated 20 July 1880; [వివేకవర్ధని, February 1878](../SOURCES.md#vivekavardhini1878), cover, table of contents; [Akkiraju 1975](../SOURCES.md#akkiraju1975), pp. 1–3; [Anjaneyulu 1976](../SOURCES.md#anjaneyulu1976), pp. 88–90; [Barnett 1912](../SOURCES.md#barnett1912), col. 314 · Further reading (not checked for this event): [ఆరుద్ర, సమగ్ర ఆంధ్ర సాహిత్యం](../SOURCES.md#arudra-samagra)
 
 ---
 
-## 1892: Gurajāḍa's Kanyāśulkam is staged
+## 1892: గురజాడ's కన్యాశుల్కం (Gurajada's Kanyasulkam) is staged
 
 <a id="kanyasulkam"></a>
 
-**కన్యాశుల్కం** · People: Gurajāḍa Appārāvu, Ānanda Gajapati Rāju
+People: గురజాడ అప్పారావు (Gurajada Apparao), ఆనంద (Ananda) Gajapati రాజు (Raju)
 
 The Maharaja of Vizianagaram had a list made of Brahmin marriages in which the bride's father was paid.
 For the ordinary tracts of one district, over three years, it ran to 1,034.
 Ninety-nine of the girls were five years old, and three were one.
-Gurajāḍa Appārāvu, who worked for the Maharaja's family, answered with a comedy.
+గురజాడ అప్పారావు (Gurajada Apparao), who worked for the Maharaja's family, answered with a comedy.
 A father means to sell his small daughter to a miserly old man, and the schemes to stop him end with the old man married to a boy in disguise.
 It was first staged at Vizianagaram on 13 August 1892, and the author says it drew crowded houses.
 He wrote it in the Telugu people spoke, because they would understand it better and because he thought it the proper language for comedy.
 Poets had loaded the literary language with Sanskrit and obsolete words, he wrote, and made it "doubly dead".
 The play was printed in 1897, and in 1909 he recast it so fully that he called it "almost a new work".
 That longer version is the one people know now.
-He believed it to be "the first ambitious work in the Spoken Dialect", though he gave Vēdam Vēṅkaṭarāya Śāstri the credit for bringing everyday speech into Telugu drama.
+He believed it to be "the first ambitious work in the Spoken Dialect", though he gave వేదం వేంకటరాయ శాస్త్రి (Vedam Venkataraya Sastri) the credit for bringing everyday speech into Telugu drama.
 
-Image: [A portrait of Gurajāḍa Appārāvu in his house at Vizianagaram, now a memorial library.](https://commons.wikimedia.org/wiki/File:Gurazada_Apparao_portrait_01.jpg) (Adityamadhav83, CC BY-SA 3.0).
+Image: [A portrait of గురజాడ అప్పారావు (Gurajada Apparao) in his house at Vizianagaram, now a memorial library.](https://commons.wikimedia.org/wiki/File:Gurazada_Apparao_portrait_01.jpg) (Adityamadhav83, CC BY-SA 3.0).
 
-- *Kanyāśulkam, the bride price (కన్యాశుల్కం):* Money paid to a girl's father by the man who marries her. Among some Brahmin families of the Telugu country it meant that small girls were married to old men who could pay, and were often left widows as children.
-- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
-- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+- *కన్యాశుల్కం (Kanyasulkam, the bride price):* Money paid to a girl's father by the man who marries her. Among some Brahmin families of the Telugu country it meant that small girls were married to old men who could pay, and were often left widows as children.
+- *గ్రాంథికము (Granthika):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *వ్యావహారికము (Vyavaharika):* "Of use": the Telugu that educated people speak, as against the గ్రాంథిక (granthika) of books. Its defenders wanted it for prose and for schools; its enemies called it గ్రామ్య (gramya), "vulgar".
 
-Kind: Literature · Region: Vizianagaram · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Gurajāḍa, Kanyāśulkam](../SOURCES.md#kanyasulkam1909), dedication; prefaces of 1 January 1897 and 1 May 1909; [Eswara Rao 1986](../SOURCES.md#eswararao1986), chronology of Gurajāḍa's life; p. 229; [తెలుగు వికీపీడియా: కన్యాశుల్కం (నాటకం)](../SOURCES.md#tewp-kanyasulkam), lead; [Wikipedia: Kanyasulkam](../SOURCES.md#wp-kanyasulkam), Characters · Further reading (not checked for this event): [Narayana Rao 2007](../SOURCES.md#narayanarao2007) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
+Kind: Literature · Region: Vizianagaram · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [గురజాడ, కన్యాశుల్కం](../SOURCES.md#kanyasulkam1909), dedication; prefaces of 1 January 1897 and 1 May 1909; [Eswara Rao 1986](../SOURCES.md#eswararao1986), chronology of గురజాడ's life; p. 229; [తెలుగు వికీపీడియా: కన్యాశుల్కం (నాటకం)](../SOURCES.md#tewp-kanyasulkam), lead; [Wikipedia: Kanyasulkam](../SOURCES.md#wp-kanyasulkam), Characters · Further reading (not checked for this event): [Narayana Rao 2007](../SOURCES.md#narayanarao2007) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)

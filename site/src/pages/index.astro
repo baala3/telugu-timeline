@@ -79,7 +79,7 @@ const payload: WheelData = {
     short: s.short,
     kind: s.kind,
     full: [
-      [s.author, s.title + (s.te ? ` (${s.te})` : "")].filter(Boolean).join(", "),
+      [s.author, s.te ? `${s.te} [${s.title}]` : s.title].filter(Boolean).join(", "),
       [s.publisher, s.year].filter((x) => x !== undefined).join(", "),
     ].filter(Boolean).join(". ") + ".",
     url: s.url ?? null,

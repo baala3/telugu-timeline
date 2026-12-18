@@ -4,7 +4,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import YAML from "yaml";
-import { loadData, formatWhen, formatEraSpan } from "../lib/corpus.mjs";
+import { loadData, formatWhen, formatEraSpan, isRomanized } from "../lib/corpus.mjs";
 
 const ERAS = [
   { id: "00-early", title: "Early", te: "ప్రాచీన", end: 0, summary: "Before." },
@@ -101,7 +101,7 @@ test("further reading must name known sources and counts as use", () => {
 });
 
 test("terms must exist in the glossary, and every glossary term must be used", () => {
-  const glossary = [{ key: "brahmana", term: "Brāhmaṇa", note: "A Vedic prose text." }];
+  const glossary = [{ key: "brahmana", term: "Brahmana", note: "A Vedic prose text." }];
   expectError({ glossary, events: { "01-late": [event({ terms: ["nope"] })] } }, /unknown term "nope"/);
   expectError({ glossary, events: { "01-late": [event()] } }, /brahmana\): no event uses this term/);
   assert.deepEqual(errorsFor({ glossary, events: { "01-late": [event({ terms: ["brahmana"] })] } }), []);
@@ -150,4 +150,14 @@ test("date formatting", () => {
   assert.equal(formatWhen({}), "Undated");
   assert.equal(formatEraSpan({ end: -300 }), "before 300 BCE");
   assert.equal(formatEraSpan({ start: 1956 }), "1956 to the present");
+});
+
+test("isRomanized finds scholarly romanization, composed or not", () => {
+  for (const s of ["Śrīnātha", "Kr\u0325ṣṇa", "S\u0301ri\u0304"]) assert.ok(isRomanized(s), s);
+  for (const s of ["శ్రీనాథుడు (Srinatha)", "Krishna", "Niccolò de' Conti", "Bühler"]) assert.ok(!isRomanized(s), s);
+});
+
+test("a romanized name in an event is refused", () => {
+  const root = fixture({ events: { "01-late": [event({ actors: ["Śrīnātha"] })] } });
+  assert.ok(loadData({ root }).errors.some((e) => e.includes("write names in Telugu script")));
 });

@@ -31,8 +31,8 @@ In 2014 it became a state of its own.
 
 Image: [Andhra Pradesh as it was from 1956 to 2014, with Telangana in the north-west.](https://commons.wikimedia.org/wiki/File:India_Andhra_Pradesh_locator_map_(1956-2014).svg) (PlaneMad, CC BY-SA 3.0).
 
-- *Telangana (తెలంగాణ):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
-- *Rayalaseema (రాయలసీమ):* The dry inland south of the Telugu country, around Kurnool, Anantapur, Kadapa and Chittoor. It suffered repeated famines, and its people wanted guarantees that the richer coast would not run the new state for itself.
+- *తెలంగాణ (Telangana):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
+- *రాయలసీమ (Rayalaseema):* The dry inland south of the Telugu country, around Kurnool, Anantapur, Kadapa and Chittoor. It suffered repeated famines, and its people wanted guarantees that the richer coast would not run the new state for itself.
 
 Kind: States & movements · Region: Andhra and Telangana · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [States Reorganisation Act 1956](../SOURCES.md#states-reorganisation-act1956), ss. 2(a), 3; [States Reorganisation Commission 1955](../SOURCES.md#src1955), paras. 369–389, pp. 103–108; [Wikipedia: States Reorganisation Commission](../SOURCES.md#wp-src), Andhra-Telangana; [Wikipedia: Andhra Pradesh](../SOURCES.md#wp-andhra-pradesh), Post-Independence (1947–present) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
 
@@ -68,7 +68,7 @@ Kind: States & movements · Region: Andhra Pradesh · Tags: `scholarly` · Statu
 
 <a id="telugu-akademi"></a>
 
-**తెలుగు అకాడమి** · People: J. P. L. Gwynn, P. V. Narasimha Rao
+**తెలుగు అకాడమి** · People: J. P. L. Gwynn, పి.వి. నరసింహారావు (P. V. Narasimha Rao)
 
 If Telugu was to be used in offices and colleges, somebody had to supply the words and the books.
 In December 1966 the government asked a committee how to do it.
@@ -78,47 +78,48 @@ L.
 Gwynn, a British civil servant who had stayed on after independence and had studied Telugu for years.
 He proposed an institute to teach Telugu to outsiders, modernise the language and make it fit for university teaching.
 The Telugu Akademi opened in Hyderabad on 6 August 1968.
-The education minister, P.
+The education minister, పి.వి.
+నరసింహారావు (P.
 V.
-Narasimha Rao, later prime minister of India, was its first chairman.
+Narasimha Rao), later prime minister of India, was its first chairman.
 Its first large task was textbooks for the two years before university, and then for degree courses.
 The textbooks reopened an old quarrel.
-Should they be in grānthika, the bookish Telugu of the grammarians, or in the Telugu that educated people speak?
+Should they be in గ్రాంథిక (granthika), the bookish Telugu of the grammarians, or in the Telugu that educated people speak?
 The Gwynn committee had asked for the modern language, and after much argument the Akademi used it, with some changes.
-Giḍugu Rāmamūrti had lost this fight for the schools half a century earlier.
+గిడుగు రామమూర్తి (Gidugu Ramamurti) had lost this fight for the schools half a century earlier.
 
-Image: [The plaque of the Telugu Akademi's opening on 6 August 1968, naming P. V. Narasimha Rao as chairman.](https://commons.wikimedia.org/wiki/File:Petroglyph_of_Telugu_Academy_Inauguration.jpg) (Pranayraj1985, CC BY-SA 4.0).
+Image: [The plaque of the Telugu Akademi's opening on 6 August 1968, naming పి.వి. నరసింహారావు (P. V. Narasimha Rao) as chairman.](https://commons.wikimedia.org/wiki/File:Petroglyph_of_Telugu_Academy_Inauguration.jpg) (Pranayraj1985, CC BY-SA 4.0).
 
-- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
-- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+- *గ్రాంథికము (Granthika):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *వ్యావహారికము (Vyavaharika):* "Of use": the Telugu that educated people speak, as against the గ్రాంథిక (granthika) of books. Its defenders wanted it for prose and for schools; its enemies called it గ్రామ్య (gramya), "vulgar".
 
 Kind: Grammar & scholarship · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Krishnamurti 1979](../SOURCES.md#telugu-bhasha-charitra), ch. 9, §9.19, pp. 284–285; [Telugu Akademi, About Us](../SOURCES.md#telugu-akademi-about), Establishment of Telugu Akademi; [Telugu Akademi plaque, 1968](../SOURCES.md#telugu-akademi-plaque), whole text; [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985), preface, p. vii; introduction, pp. xx–xxi; [Wikipedia: Peter Gwynn](../SOURCES.md#wp-gwynn), Indian Civil Service career; [Wikipedia: P. V. Narasimha Rao](../SOURCES.md#wp-narasimha-rao), lead · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
 
 ---
 
-## 1970: Viśvanātha Satyanārāyaṇa wins the first Jnanpith for Telugu
+## 1970: విశ్వనాథ సత్యనారాయణ (Viswanatha Satyanarayana) wins the first Jnanpith for Telugu
 
 <a id="viswanatha-jnanpith"></a>
 
-**విశ్వనాథ సత్యనారాయణకు జ్ఞానపీఠం** · People: Viśvanātha Satyanārāyaṇa
+**విశ్వనాథ సత్యనారాయణకు జ్ఞానపీఠం** · People: విశ్వనాథ సత్యనారాయణ (Viswanatha Satyanarayana)
 
-Viśvanātha Satyanārāyaṇa had been in the final four for the very first Jnanpith Award, for 1965.
+విశ్వనాథ సత్యనారాయణ (Viswanatha Satyanarayana) had been in the final four for the very first Jnanpith Award, for 1965.
 He won the award for 1970, the first writer in Telugu to do so.
 It was presented to him in Delhi in November 1971, and some accounts give that year instead.
-The prize was for the Rāmāyaṇa Kalpavr̥kṣamu, "the Rāmāyaṇa, the wish-granting tree", an epic in verse that he had begun in 1933.
-People asked why anyone should tell the Rāmāyaṇa in Telugu yet again.
+The prize was for the రామాయణ కల్పవృక్షము (Ramayana Kalpavrikshamu), "the రామాయణం, the wish-granting tree", an epic in verse that he had begun in 1933.
+People asked why anyone should tell the రామాయణం in Telugu yet again.
 We ate rice yesterday, he replied, and we do not stop eating it today.
 He wrote nearly sixty novels as well, most of them by dictation, sometimes three or four at a sitting.
-The best known is Vēyipaḍagalu, "the thousand hoods", about an old order of life giving way to a modern one.
+The best known is వేయిపడగలు (Veyipadagalu), "the thousand hoods", about an old order of life giving way to a modern one.
 He was a traditionalist, and it divided readers.
 Some said his work was "devoid of modern social awareness", the scholar B.
 Rama Raju wrote in 1977, but friends and foes alike agreed on his genius.
 
-Image: [Viśvanātha Satyanārāyaṇa, known as Kavi Samrāṭ, "emperor of poets".](https://commons.wikimedia.org/wiki/File:Kavisamrat_Viswanadha_Satyanarayana.jpg) (Viswanadhamsp, CC BY-SA 3.0).
+Image: [విశ్వనాథ సత్యనారాయణ (Viswanatha Satyanarayana), known as కవి సామ్రాట్ (Kavi Samrat), "emperor of poets".](https://commons.wikimedia.org/wiki/File:Kavisamrat_Viswanadha_Satyanarayana.jpg) (Viswanadhamsp, CC BY-SA 3.0).
 
-- *Jnanpith Award (జ్ఞానపీఠ పురస్కారం):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and later to a writer's work as a whole. Writers in any of the main Indian languages could win it.
+- *జ్ఞానపీఠ పురస్కారం (Jnanpith Award):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and later to a writer's work as a whole. Writers in any of the main Indian languages could win it.
 
-Kind: Literature · Region: Vijayawada and Delhi · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Jnanpith citation for Viśvanātha](../SOURCES.md#jnanpith-citation1971), English text, first paragraph; [Jnanpith nameplate for Viśvanātha](../SOURCES.md#jnanpith-nameplate1971), whole text; [Jnanpith laureates, 2005](../SOURCES.md#jnanpith-laureates2005), 1970; [Rama Raju 1977](../SOURCES.md#ramaraju1977), whole article; [Wikipedia: Jnanpith Award](../SOURCES.md#wp-jnanpith), Background; [Wikipedia: Viswanatha Satyanarayana](../SOURCES.md#wp-viswanatha), lead; Awards; [తెలుగు వికీపీడియా: రామాయణ కల్పవృక్షం](../SOURCES.md#tewp-kalpavrikshamu), పరిచయం
+Kind: Literature · Region: Vijayawada and Delhi · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Jnanpith citation for విశ్వనాథ](../SOURCES.md#jnanpith-citation1971), English text, first paragraph; [Jnanpith nameplate for విశ్వనాథ](../SOURCES.md#jnanpith-nameplate1971), whole text; [Jnanpith laureates, 2005](../SOURCES.md#jnanpith-laureates2005), 1970; [Rama Raju 1977](../SOURCES.md#ramaraju1977), whole article; [Wikipedia: Jnanpith Award](../SOURCES.md#wp-jnanpith), Background; [Wikipedia: Viswanatha Satyanarayana](../SOURCES.md#wp-viswanatha), lead; Awards; [తెలుగు వికీపీడియా: రామాయణ కల్పవృక్షం](../SOURCES.md#tewp-kalpavrikshamu), పరిచయం
 
 ---
 
@@ -126,13 +127,13 @@ Kind: Literature · Region: Vijayawada and Delhi · Tags: `scholarly` · Status:
 
 <a id="world-telugu-conference"></a>
 
-**మొదటి ప్రపంచ తెలుగు మహాసభలు** · People: Jalagam Vengala Rao, Mandali Venkata Krishna Rao
+**మొదటి ప్రపంచ తెలుగు మహాసభలు** · People: జలగం వెంగళరావు (Jalagam Vengala Rao), మండలి వెంకట కృష్ణారావు (Mandali Venkata Krishna Rao)
 
 From 1969 two movements had tried to split Andhra Pradesh, first on the Telangana side and then on the Andhra side.
-The government of Jalagam Vengala Rao wanted to show that Telugu speakers were still one people.
-"It has also been proved that language alone cannot keep people united", wrote Mandali Venkata Krishna Rao, the education minister who ran the event.
+The government of జలగం వెంగళరావు (Jalagam Vengala Rao) wanted to show that Telugu speakers were still one people.
+"It has also been proved that language alone cannot keep people united", wrote మండలి వెంకట కృష్ణారావు (Mandali Venkata Krishna Rao), the education minister who ran the event.
 So they "should be brought together emotionally and culturally".
-The conference opened on Ugādi, the Telugu new year, 12 April 1975, and ran for a week at a stadium in Hyderabad.
+The conference opened on ఉగాది (Ugadi), the Telugu new year, 12 April 1975, and ran for a week at a stadium in Hyderabad.
 By the organizers' count 92 delegates and observers came from 16 countries, 921 from other Indian states and 4,489 from the districts.
 Scholars read about 100 papers by day, and music, dance and drama went on until four or five in the morning.
 About 80 short books on Telugu language, history and culture were printed for it.
@@ -145,10 +146,10 @@ The second conference met at Kuala Lumpur in 1981.
 
 Image: [The stadium at Fateh Maidan in Hyderabad, where the conference was held, seen about 2007.](https://commons.wikimedia.org/wiki/File:Lal_Bahadur_Shastri_Stadium.jpg) (Cephas 405 at English Wikipedia, Public domain).
 
-- *Telangana (తెలంగాణ):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
-- *Ugādi (ఉగాది):* The Telugu new year, which falls in March or April. Families mark it with ugādi paccaḍi, a relish that mixes sweet, sour and bitter tastes.
+- *తెలంగాణ (Telangana):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
+- *ఉగాది (Ugadi):* The Telugu new year, which falls in March or April. Families mark it with ఉగాది పచ్చడి (ugadi pachchadi), a relish that mixes sweet, sour and bitter tastes.
 
-Kind: States & movements · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Mandali Venkata Krishna Rao, Review](../SOURCES.md#mandali-wtc-review), whole article; [Buddha Prasad 2000](../SOURCES.md#buddhaprasad2000), scan pp. 12–13; [Rama Rao 1975](../SOURCES.md#ramarao1975), foreword by J. Vengala Rao, pp. iii–iv; [Wikipedia: World Telugu Conference](../SOURCES.md#wp-wtc), History · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
+Kind: States & movements · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [మండలి వెంకట కృష్ణారావు, Review](../SOURCES.md#mandali-wtc-review), whole article; [Buddha Prasad 2000](../SOURCES.md#buddhaprasad2000), scan pp. 12–13; [Rama Rao 1975](../SOURCES.md#ramarao1975), foreword by J. Vengala Rao, pp. iii–iv; [Wikipedia: World Telugu Conference](../SOURCES.md#wp-wtc), History · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
 
 ---
 
@@ -156,11 +157,11 @@ Kind: States & movements · Region: Hyderabad · Tags: `scholarly` · Status: `v
 
 <a id="krishnamurti-gwynn-grammar"></a>
 
-People: Bhadriraju Krishnamurti, J. P. L. Gwynn
+People: భద్రిరాజు కృష్ణమూర్తి (Bhadriraju Krishnamurti), J. P. L. Gwynn
 
 When the reformers of the 1910s asked for spoken Telugu in schools, one of the things that held them back was that nobody had written its grammar.
 This book, from Oxford University Press, is a full one.
-Its authors were the linguist Bhadriraju Krishnamurti and J.
+Its authors were the linguist భద్రిరాజు కృష్ణమూర్తి (Bhadriraju Krishnamurti) and J.
 P.
 L.
 Gwynn, the civil servant whose committee had led to the Telugu Akademi.
@@ -172,11 +173,11 @@ It did not grow from the speech of a capital city, as standard English and Frenc
 It grew from the educated speech of the Godavari, Krishna and Guntur districts, where the largest number of writers came from.
 They count four regional dialects, and find that educated speakers differ from region to region much less than others do.
 
-Image: [Bhadriraju Krishnamurti in 2010, with his later book The Dravidian Languages on the shelf behind him.](https://commons.wikimedia.org/wiki/File:Bhadriraju_krishnamurti.jpg) (Varttik (talk), Public domain).
+Image: [భద్రిరాజు కృష్ణమూర్తి (Bhadriraju Krishnamurti) in 2010, with his later book The Dravidian Languages on the shelf behind him.](https://commons.wikimedia.org/wiki/File:Bhadriraju_krishnamurti.jpg) (Varttik (talk), Public domain).
 
 - *Variant:* The title page says 1985, but a journal that reviewed the book notes that it came out in 1986. ([BSOAS review of Krishnamurti & Gwynn](../SOURCES.md#bsoas-gwynn-review), heading of the review)
 
-- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+- *వ్యావహారికము (Vyavaharika):* "Of use": the Telugu that educated people speak, as against the గ్రాంథిక (granthika) of books. Its defenders wanted it for prose and for schools; its enemies called it గ్రామ్య (gramya), "vulgar".
 
 Kind: Grammar & scholarship · Region: Hyderabad, Stanford and London · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985), copyright page; preface, p. vii; introduction, pp. xvii–xxi; [Krishnamurti 1979](../SOURCES.md#telugu-bhasha-charitra), ch. 9, §9.19, pp. 284–285 · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
 
@@ -186,12 +187,13 @@ Kind: Grammar & scholarship · Region: Hyderabad, Stanford and London · Tags: `
 
 <a id="telugu-university"></a>
 
-**తెలుగు విశ్వవిద్యాలయం** · People: N. T. Rama Rao
+**తెలుగు విశ్వవిద్యాలయం** · People: ఎన్.టి. రామారావు (N. T. Rama Rao)
 
 Andhra Pradesh had state academies for literature, music, theatre, dance and the fine arts.
-In 1983 the new chief minister, N.
+In 1983 the new chief minister, ఎన్.టి.
+రామారావు (N.
 T.
-Rama Rao, had them reviewed by a committee of one and then abolished them.
+Rama Rao), had them reviewed by a committee of one and then abolished them.
 Artists and writers protested loudly.
 What came in their place was a university for Telugu.
 The legislature passed its Act in 1985, and the university began work in Hyderabad on 2 December.
@@ -200,48 +202,49 @@ The Act gave it a wide task.
 It was to be "a high level research centre in Telugu language, literature and culture", to teach people "within and beyond India", to collect inscriptions and the words of trades and dialects, and to translate in both directions.
 It was also "to develop Telugu as a language of modern knowledge and medium of instruction".
 Its name has followed the politics of the state.
-In the 1990s it was named after Poṭṭi Śrīrāmulu, whose fast to the death had led to Andhra State.
-In March 2025 the assembly of Telangana voted to name it instead after Suravaram Pratāpa Reḍḍi, a Telangana writer and freedom fighter.
-Andhra Pradesh then ordered a Poṭṭi Śrīrāmulu Telugu University of its own, at Rajahmundry.
+In the 1990s it was named after పొట్టి శ్రీరాములు (Potti Sriramulu), whose fast to the death had led to Andhra State.
+In March 2025 the assembly of Telangana voted to name it instead after సురవరం ప్రతాప రెడ్డి (Suravaram Pratapa Reddi), a Telangana writer and freedom fighter.
+Andhra Pradesh then ordered a పొట్టి శ్రీరాములు Telugu University of its own, at Rajahmundry.
 
-Image: [The university's auditorium in Hyderabad in 2010, with the name of N. T. Rama Rao over the stage.](https://commons.wikimedia.org/wiki/File:Telugu_University_Auditorium.jpg) (Hindustanilanguage, CC BY-SA 3.0).
+Image: [The university's auditorium in Hyderabad in 2010, with the name of ఎన్.టి. రామారావు (N. T. Rama Rao) over the stage.](https://commons.wikimedia.org/wiki/File:Telugu_University_Auditorium.jpg) (Hindustanilanguage, CC BY-SA 3.0).
 
-- *Variant:* The Act was changed to carry Poṭṭi Śrīrāmulu's name by a law of 1996, but the Telugu Wikipedia article dates the new name to 1998. ([Telugu University Act 1985](../SOURCES.md#telugu-university-act1985), s. 1(1) and its footnote; [తెలుగు వికీపీడియా: సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం](../SOURCES.md#tewp-telugu-university), lead)
+- *Variant:* The Act was changed to carry పొట్టి శ్రీరాములు's name by a law of 1996, but the Telugu Wikipedia article dates the new name to 1998. ([Telugu University Act 1985](../SOURCES.md#telugu-university-act1985), s. 1(1) and its footnote; [తెలుగు వికీపీడియా: సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం](../SOURCES.md#tewp-telugu-university), lead)
 
-- *Telangana (తెలంగాణ):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
+- *తెలంగాణ (Telangana):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
 
 Kind: States & movements · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Telugu University Act 1985](../SOURCES.md#telugu-university-act1985), long title; ss. 1, 3, 4; [Telugu University, About Us](../SOURCES.md#telugu-university-about), University Profile; [తెలుగు వికీపీడియా: సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం](../SOURCES.md#tewp-telugu-university), lead; చరిత్ర; [Deccan Chronicle 2025](../SOURCES.md#deccan-chronicle2025), whole article; [The News Minute 2025](../SOURCES.md#newsminute2025), whole article; [తెలుగు వికీపీడియా: పొట్టి శ్రీరాములు తెలుగు విశ్వవిద్యాలయం (రాజమహేంద్రవరం)](../SOURCES.md#tewp-telugu-university-rajahmundry), lead; నేపధ్యం · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009)
 
 ---
 
-## 1988: C. Nārāyaṇa Reḍḍi wins the Jnanpith
+## 1988: సి. నారాయణరెడ్డి (C. Narayana Reddi) wins the Jnanpith
 
 <a id="cnr-jnanpith"></a>
 
-**సి. నారాయణరెడ్డికి జ్ఞానపీఠం** · People: C. Nārāyaṇa Reḍḍi
+**సి. నారాయణరెడ్డికి జ్ఞానపీఠం** · People: సి. నారాయణరెడ్డి (C. Narayana Reddi)
 
-The Jnanpith Award for 1988 went to C.
-Nārāyaṇa Reḍḍi, the second writer in Telugu to receive it, eighteen years after Viśvanātha Satyanārāyaṇa.
-Readers know him as Sināre, from his initials.
+The Jnanpith Award for 1988 went to సి.
+నారాయణరెడ్డి (C.
+Narayana Reddi), the second writer in Telugu to receive it, eighteen years after విశ్వనాథ సత్యనారాయణ (Viswanatha Satyanarayana).
+Readers know him as సినారె (Sinare), from his initials.
 He was born in 1931 to a farming family in a Telangana village under the Nizam.
 Schooling there was in Urdu, so he studied Telugu privately.
 He became a professor of Telugu, and the writer of more than 3,000 songs for films.
-The book named with the prize is Viśvambhara, a long poem in free verse from 1980.
+The book named with the prize is విశ్వంభర (Viswambhara), a long poem in free verse from 1980.
 The title is a name for the Earth.
 Its hero is Man, its stage is the universe, and it tells the human story without dates.
 Man appears in many forms, among them Alexander, the Buddha, Lincoln, Marx and Gandhi, and is wounded again and again but not defeated.
 When poetry raises its voice, in Amarendra's English translation, "the tapering swords became plowshares" and "spears became vibrant pens".
-Viśvanātha's prize had been for a Rāmāyaṇa in verse.
+విశ్వనాథ's prize had been for a రామాయణం (Ramayana) in verse.
 This was an epic too, its author said, but in free verse and with no old story behind it.
 
-Image: [C. Nārāyaṇa Reḍḍi in later life.](https://commons.wikimedia.org/wiki/File:C.narayanareddy.jpg) (Kvr.lohith, CC BY-SA 4.0).
+Image: [సి. నారాయణరెడ్డి (C. Narayana Reddi) in later life.](https://commons.wikimedia.org/wiki/File:C.narayanareddy.jpg) (Kvr.lohith, CC BY-SA 4.0).
 
-- *Variant:* The prize is usually said to be for Viśvambhara, but by then it was no longer tied to one book, and Wikipedia's list of winners gives "Lifetime contribution". ([Wikipedia: Jnanpith Award](../SOURCES.md#wp-jnanpith), lead; List of recipients, 1982 and 1988)
+- *Variant:* The prize is usually said to be for విశ్వంభర, but by then it was no longer tied to one book, and Wikipedia's list of winners gives "Lifetime contribution". ([Wikipedia: Jnanpith Award](../SOURCES.md#wp-jnanpith), lead; List of recipients, 1982 and 1988)
 
-- *Jnanpith Award (జ్ఞానపీఠ పురస్కారం):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and later to a writer's work as a whole. Writers in any of the main Indian languages could win it.
-- *Telangana (తెలంగాణ):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
+- *జ్ఞానపీఠ పురస్కారం (Jnanpith Award):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and later to a writer's work as a whole. Writers in any of the main Indian languages could win it.
+- *తెలంగాణ (Telangana):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
 
-Kind: Literature · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Jnanpith laureates, 2005](../SOURCES.md#jnanpith-laureates2005), 1970, 1988; [Chandra Mouli on Viśvambhara](../SOURCES.md#chandramouli-viswambhara), whole article; [Wikipedia: Viswambhara](../SOURCES.md#wp-viswambhara), lead; [Wikipedia: C. Narayana Reddy](../SOURCES.md#wp-narayana-reddy), lead; Early life and career; Film career; [తెలుగు వికీపీడియా: సింగిరెడ్డి నారాయణరెడ్డి](../SOURCES.md#tewp-narayana-reddy), lead; బాల్యం - విద్యాభ్యాసం
+Kind: Literature · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Jnanpith laureates, 2005](../SOURCES.md#jnanpith-laureates2005), 1970, 1988; [Chandra Mouli on విశ్వంభర](../SOURCES.md#chandramouli-viswambhara), whole article; [Wikipedia: Viswambhara](../SOURCES.md#wp-viswambhara), lead; [Wikipedia: C. Narayana Reddy](../SOURCES.md#wp-narayana-reddy), lead; Early life and career; Film career; [తెలుగు వికీపీడియా: సింగిరెడ్డి నారాయణరెడ్డి](../SOURCES.md#tewp-narayana-reddy), lead; బాల్యం - విద్యాభ్యాసం
 
 ---
 
@@ -267,10 +270,10 @@ Two rarer ones, ౘ (tsa) and ౙ (dza), came in 2008.
 
 Image: [The InScript keyboard for Telugu, as drawn by the Fedora Linux project in 2008.](https://commons.wikimedia.org/wiki/File:I18N_Indic_TeluguInscript.png) (Fedora project, CC BY-SA 3.0).
 
-- *Unicode (యూనికోడ్):* The standard that gives every character of every script its own number, used by almost all computers and phones. Before it, Telugu text made with one font or program often could not be read with another.
-- *Conjunct (ఒత్తు):* Two or more consonants written as one unit, with no vowel between them. In Telugu the second one usually sits below the first and often changes shape: క and క make క్క, kka.
+- *యూనికోడ్ (Unicode):* The standard that gives every character of every script its own number, used by almost all computers and phones. Before it, Telugu text made with one font or program often could not be read with another.
+- *ఒత్తు (Conjunct):* Two or more consonants written as one unit, with no vowel between them. In Telugu the second one usually sits below the first and often changes shape: క and క make క్క, kka.
 
-Kind: Script & inscriptions · Region: Worldwide · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Unicode 1.0](../SOURCES.md#unicode1991), vol. 1, pp. 55, 57, 65, 139; [Unicode release dates](../SOURCES.md#unicode-dates), Unicode Release Dates, 1.0.0 and 5.1.0; [Unicode, Derived Age](../SOURCES.md#unicode-derived-age), U+0C01–U+0C7F; [Unicode, Telugu block](../SOURCES.md#unicode-telugu), title page, range; [Wissink 2002](../SOURCES.md#wissink2002), whole message; [Wikipedia: Uniscribe](../SOURCES.md#wp-uniscribe), table of versions, Windows XP · More: [From Brāhmī to Unicode: The Evolution of the Telugu Script](../corpus/01-script/01-script-evolution.md)
+Kind: Script & inscriptions · Region: Worldwide · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Unicode 1.0](../SOURCES.md#unicode1991), vol. 1, pp. 55, 57, 65, 139; [Unicode release dates](../SOURCES.md#unicode-dates), Unicode Release Dates, 1.0.0 and 5.1.0; [Unicode, Derived Age](../SOURCES.md#unicode-derived-age), U+0C01–U+0C7F; [Unicode, Telugu block](../SOURCES.md#unicode-telugu), title page, range; [Wissink 2002](../SOURCES.md#wissink2002), whole message; [Wikipedia: Uniscribe](../SOURCES.md#wp-uniscribe), table of versions, Windows XP · More: [From బ్రాహ్మి (Brahmi) to Unicode: The Evolution of the Telugu Script](../corpus/01-script/01-script-evolution.md)
 
 ---
 
@@ -278,9 +281,9 @@ Kind: Script & inscriptions · Region: Worldwide · Tags: `scholarly` · Status:
 
 <a id="krishnamurti-dravidian-languages"></a>
 
-People: Bhadriraju Krishnamurti
+People: భద్రిరాజు కృష్ణమూర్తి (Bhadriraju Krishnamurti)
 
-For nearly a century, Bhadriraju Krishnamurti wrote, Robert Caldwell's grammar of 1856 had been "the solitary model in the field".
+For nearly a century, భద్రిరాజు కృష్ణమూర్తి (Bhadriraju Krishnamurti) wrote, Robert Caldwell's grammar of 1856 had been "the solitary model in the field".
 A full modern survey of the family came from Krishnamurti himself, a scholar of Telugu from Ongole.
 Cambridge University Press published it in 2003.
 He wrote it between 1999 and 2001, at Princeton, at Stanford and in Australia, and called the work his tapas, his penance.
@@ -309,16 +312,16 @@ Kind: Grammar & scholarship · Region: Princeton, Stanford and Melbourne · Tags
 
 <a id="telugu-wikipedia"></a>
 
-**తెలుగు వికీపీడియా** · People: Venna Nāgārjuna
+**తెలుగు వికీపీడియా** · People: వెన్న నాగార్జున (Venna Nagarjuna)
 
 On 10 December 2003 somebody saved the first version of a main page for an encyclopedia in Telugu.
 Apart from a line of English left over from the template, it held one word: తెలుగు, "Telugu".
-The start came from Venna Nāgārjuna, an engineer in Boston.
+The start came from వెన్న నాగార్జున (Venna Nagarjuna), an engineer in Boston.
 He had made Padma, a tool that let people write Telugu on an English keyboard.
 A Wikipedia administrator wrote to him, offering to set up a Telugu edition if he would look after it.
 For months nothing happened, and by August 2004 there was still not one article.
-Nāgārjuna went looking for writers in Telugu groups online.
-An early piece that drew people in was about pickles, and took its flavours from two classical poems, one of them Kr̥ṣṇadēvarāya's Āmuktamālyada.
+నాగార్జున went looking for writers in Telugu groups online.
+An early piece that drew people in was about pickles, and took its flavours from two classical poems, one of them కృష్ణదేవరాయలు's ఆముక్తమాల్యద (Krishnadevaraya's Amuktamalyada).
 In 2005 volunteers used a program to make pages for the districts and mandals of Andhra Pradesh, and others filled them in.
 The edition passed 100,000 articles in September 2024.
 Its sister dictionary, the Telugu Wiktionary, holds the whole of C.
@@ -327,7 +330,7 @@ Brown's English-Telugu dictionary.
 
 Image: [The main page of Telugu Wikipedia on 15 December 2013, ten years after it began.](https://commons.wikimedia.org/wiki/File:Telugu_Wikipedia_main_page_screenshot_15.12.2013.png) (Telugu Wikipedia contributors, CC BY-SA 4.0).
 
-- *Unicode (యూనికోడ్):* The standard that gives every character of every script its own number, used by almost all computers and phones. Before it, Telugu text made with one font or program often could not be read with another.
+- *యూనికోడ్ (Unicode):* The standard that gives every character of every script its own number, used by almost all computers and phones. Before it, Telugu text made with one font or program often could not be read with another.
 
 Kind: Grammar & scholarship · Region: Online · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [తెలుగు వికీపీడియా: the first main page](../SOURCES.md#tewp-first-main-page), whole text; date of the revision; [తెలుగు వికీపీడియా: తెలుగు వికీపీడియా](../SOURCES.md#tewp-telugu-wikipedia), ఆవిర్భావం; అభివృద్ధి; [Wikipedia: Telugu Wikipedia](../SOURCES.md#wp-telugu-wikipedia), lead; History
 
@@ -348,7 +351,7 @@ A committee of linguists found that Telugu met it, though not all of its members
 A lawyer in Madras, R.
 Gandhi, had gone to court to argue that only Tamil and Sanskrit deserved the name.
 The case lasted until August 2016.
-To show how old Telugu was, the state governments dated the Bhaṭṭiprōlu relic casket to 3000 BCE.
+To show how old Telugu was, the state governments dated the భట్టిప్రోలు (Bhattiprolu) relic casket to 3000 BCE.
 The judges corrected them: the third century was meant, "and not to the Millennium".
 But they let the declaration stand, saying that one language does not lose its prominence when another rises.
 A centre for the study of classical Telugu, first housed in Mysuru, was moved to Nellore by 2019.
@@ -358,7 +361,7 @@ Image: [A display on the evolution of the Telugu script in the Telugu Museum on 
 - *Variant:* A later government list dates the notification of Telugu to 31 October 2008, the day of the announcement, and not to 1 November. ([Press Information Bureau 2024](../SOURCES.md#pib-classical2024), table of languages and dates)
 - *Variant:* Wikipedia's article on Telugu gives 8 August 2008, which in the court's account is the day of a meeting of the expert committee. ([Wikipedia: Telugu language](../SOURCES.md#wp-telugu-language), Legal status; [Madras High Court 2016](../SOURCES.md#madras-hc-classical2016), para. 15)
 
-- *Classical language (ప్రాచీన భాష):* A title that the Government of India has given since 2004 to languages with a long recorded history and an old literature. It brings awards for scholars and centres for study. By 2024 eleven languages held it.
+- *ప్రాచీన భాష (Classical language):* A title that the Government of India has given since 2004 to languages with a long recorded history and an old literature. It brings awards for scholars and centres for study. By 2024 eleven languages held it.
 
 Kind: States & movements · Region: New Delhi and Madras · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Ministry of Culture 2008](../SOURCES.md#moc-classical2008), whole statement; [Press Information Bureau 2024](../SOURCES.md#pib-classical2024), Point Wise Detail & Background; [Madras High Court 2016](../SOURCES.md#madras-hc-classical2016), paras. 6, 11, 15, 32–38; [Deccan Herald 2019](../SOURCES.md#dh-classical-centre2019), whole report · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
 
@@ -382,38 +385,38 @@ The total for Telugu takes in about 198,000 people who had named Vadari as their
 
 Image: [Where Telugu was the largest mother tongue in 2011 (red), and where more than a quarter of people spoke it (light red).](https://commons.wikimedia.org/wiki/File:Telugu_speaker_map_India.svg) (C1MM, CC BY 4.0).
 
-- *Mother tongue, in the census (మాతృభాష):* The Indian census defines it as the language that a person's mother spoke to them in childhood. It counts first languages only, so people who learned Telugu later are not in the figure.
+- *మాతృభాష (Mother tongue, in the census):* The Indian census defines it as the language that a person's mother spoke to them in childhood. It counts first languages only, so people who learned Telugu later are not in the figure.
 
 Kind: Language · Region: India · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Census of India 2011](../SOURCES.md#census2011-language), General Note, paras. 2–4, pp. 3–4; Statements 1 and 4–7, pp. 6–18; Table C-16, Part A, p. 30; [Census Digital Library, Paper 1 of 2018](../SOURCES.md#census2011-language-catalogue), Date published
 
 ---
 
-## 2012: Rāvūri Bharadvāja wins the Jnanpith
+## 2012: రావూరి భరద్వాజ (Ravuri Bharadvaja) wins the Jnanpith
 
 <a id="ravuri-jnanpith"></a>
 
-**రావూరి భరద్వాజకు జ్ఞానపీఠం** · People: Rāvūri Bharadvāja
+**రావూరి భరద్వాజకు జ్ఞానపీఠం** · People: రావూరి భరద్వాజ (Ravuri Bharadvaja)
 
-Rāvūri Bharadvāja left school after the seventh or eighth class, too poor to go on.
+రావూరి భరద్వాజ (Ravuri Bharadvaja) left school after the seventh or eighth class, too poor to go on.
 He worked on farms, in factories and in a printing press, then on magazines, and from 1959 at All India Radio in Hyderabad.
 Along the way he wrote more than thirty volumes of short stories and seventeen novels.
 On 17 April 2013 he was chosen for the Jnanpith Award for 2012.
 He was the third Telugu writer to win it, and the first who was above all a storyteller.
 "I have never even dreamt of Jnanpith", he told a newspaper.
-His best-known novel is Pākuḍurāḷḷu, "slippery stones".
+His best-known novel is పాకుడురాళ్ళు (Pakudurallu), "slippery stones".
 It follows Mangamma, a girl who acts with a drama troupe near Guntur, as she goes to Madras, renames herself Manjari and becomes a film star.
-It shows the film world from behind the screen, and it first ran as a serial in the magazine Kr̥ṣṇā Patrika.
+It shows the film world from behind the screen, and it first ran as a serial in the magazine కృష్ణా పత్రిక (Krishna Patrika).
 Critics called his language plain.
 "You cannot adorn harsh realities with flowery language", he answered.
 The award was presented to him in Delhi on 11 October 2013, and he died a week later.
 
-Image: [Rāvūri Bharadvāja on 11 October 2013, the day he received the Jnanpith Award in Delhi.](https://commons.wikimedia.org/wiki/File:Ravuri_Bharadhwaja_bharat-s-tiwari-photography-IMG_8916_October_11%2C_2013.jpg) (Tiwaribharat, CC BY-SA 4.0).
+Image: [రావూరి భరద్వాజ (Ravuri Bharadvaja) on 11 October 2013, the day he received the Jnanpith Award in Delhi.](https://commons.wikimedia.org/wiki/File:Ravuri_Bharadhwaja_bharat-s-tiwari-photography-IMG_8916_October_11%2C_2013.jpg) (Tiwaribharat, CC BY-SA 4.0).
 
-- *Variant:* The award was for the novel Pākuḍurāḷḷu. The committee's statement, as the Press Trust of India reported it, praises his work as a whole and names the novel only among others. ([The Hans India 2013](../SOURCES.md#hansindia-ravuri2013), first and second paragraphs; [Chandra Mouli 2014](../SOURCES.md#chandramouli2014), on the Jnanpith Award; [Press Trust of India 2013](../SOURCES.md#pti-ravuri2013), whole report)
+- *Variant:* The award was for the novel పాకుడురాళ్ళు. The committee's statement, as the Press Trust of India reported it, praises his work as a whole and names the novel only among others. ([The Hans India 2013](../SOURCES.md#hansindia-ravuri2013), first and second paragraphs; [Chandra Mouli 2014](../SOURCES.md#chandramouli2014), on the Jnanpith Award; [Press Trust of India 2013](../SOURCES.md#pti-ravuri2013), whole report)
 
-- *Jnanpith Award (జ్ఞానపీఠ పురస్కారం):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and later to a writer's work as a whole. Writers in any of the main Indian languages could win it.
+- *జ్ఞానపీఠ పురస్కారం (Jnanpith Award):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and later to a writer's work as a whole. Writers in any of the main Indian languages could win it.
 
-Kind: Literature · Region: Hyderabad and Delhi · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Jnanpith laureates, 2014](../SOURCES.md#jnanpith-laureates2014), no. 53; [Press Trust of India 2013](../SOURCES.md#pti-ravuri2013), whole report; [Bharadvāja, interview 2013](../SOURCES.md#hansindia-ravuri-interview2013), introduction; on critics; [Deccan Herald 2013](../SOURCES.md#deccanherald-ravuri2013), whole report; [Chandra Mouli 2014](../SOURCES.md#chandramouli2014), on his schooling, work and the award; [Wikipedia: Ravuri Bharadhwaja](../SOURCES.md#wp-ravuri), lead; [తెలుగు వికీపీడియా: రావూరి భరద్వాజ](../SOURCES.md#tewp-ravuri), ప్రారంభ జీవితం; పాకుడురాళ్ళు; [తెలుగు వికీపీడియా: పాకుడురాళ్ళు](../SOURCES.md#tewp-pakudurallu), lead; నవలా స్వరూపం
+Kind: Literature · Region: Hyderabad and Delhi · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Jnanpith laureates, 2014](../SOURCES.md#jnanpith-laureates2014), no. 53; [Press Trust of India 2013](../SOURCES.md#pti-ravuri2013), whole report; [భరద్వాజ, interview 2013](../SOURCES.md#hansindia-ravuri-interview2013), introduction; on critics; [Deccan Herald 2013](../SOURCES.md#deccanherald-ravuri2013), whole report; [Chandra Mouli 2014](../SOURCES.md#chandramouli2014), on his schooling, work and the award; [Wikipedia: Ravuri Bharadhwaja](../SOURCES.md#wp-ravuri), lead; [తెలుగు వికీపీడియా: రావూరి భరద్వాజ](../SOURCES.md#tewp-ravuri), ప్రారంభ జీవితం; పాకుడురాళ్ళు; [తెలుగు వికీపీడియా: పాకుడురాళ్ళు](../SOURCES.md#tewp-pakudurallu), lead; నవలా స్వరూపం
 
 ---
 
@@ -440,6 +443,6 @@ Parliament decided otherwise in February 2014.
 
 Image: [Students at Osmania University, Hyderabad, march during the Telangana agitation. The placard on the left asks for the Telangana bill to be brought to Parliament at once.](https://commons.wikimedia.org/wiki/File:Students_Rally_in_Osmania_University_2010_Telangana_Agitation.jpg) (K Suree Yadav, CC0).
 
-- *Telangana (తెలంగాణ):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
+- *తెలంగాణ (Telangana):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
 
 Kind: States & movements · Region: Hyderabad and New Delhi · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [AP Reorganisation Act 2014](../SOURCES.md#ap-reorganisation-act2014), ss. 2–5; [AP Reorganisation (Removal of Difficulties) Order 2014](../SOURCES.md#ap-removal-of-difficulties2014), preamble; [Srikrishna Committee 2010](../SOURCES.md#srikrishna2010), §§7.14.01–7.14.08, pp. 391–395; §9.3, pp. 453–454; [Wikipedia: Telangana](../SOURCES.md#wp-telangana), Modern period; [Wikipedia: Andhra Pradesh Reorganisation Act, 2014](../SOURCES.md#wp-ap-reorganisation), lead · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)

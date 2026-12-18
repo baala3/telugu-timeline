@@ -4,25 +4,25 @@
   kind: script
   year: 575
   approx: true
-  title: The Kalamalla inscription, the first complete inscription in Telugu
+  title: The కలమళ్ళ (Kalamalla) inscription, the first complete inscription in Telugu
   te: కలమళ్ళ శాసనం
   summary: >-
-    A broken pillar in the courtyard of the Cennakēśava temple at Kalamalla, in today's Kadapa district, carries one of the oldest inscriptions written wholly in Telugu.
-    It seems to record a gift to, or by, one Rēvaṇakālu of Cirumbūru, at a time when Erikal-Mutturāju Dhanañjaya was ruling Rēnāṇḍu.
+    A broken pillar in the courtyard of the చెన్నకేశవ (Chennakesava) temple at కలమళ్ళ (Kalamalla), in today's Kadapa district, carries one of the oldest inscriptions written wholly in Telugu.
+    It seems to record a gift to, or by, one రేవణకాలు (Revanakalu) of చిరుంబూరు (Chirumburu), at a time when ఎరికల్ ముత్తురాజు ధనంజయుడు (Erikal-Mutturaju Dhananjaya) was ruling రేనాండు (Renandu).
     Much of it is worn away: several lines are effaced, and the second face is too damaged to read.
 
     K. A. Nilakanta Sastri and M. Venkataramayya, who edited it in 1947, wrote that although earlier Pallava records contain Telugu words,
     "this is the first complete inscription in Telugu so far known".
 
     The inscription carries no date.
-    Its editors placed it in the last quarter of the sixth century because its letters resemble those of a Western Gaṅga record of that time,
-    and on other grounds they assigned king Dhanañjaya a date "about c. 575 A.D.".
+    Its editors placed it in the last quarter of the sixth century because its letters resemble those of a Western గంగ (Ganga) record of that time,
+    and on other grounds they assigned king ధనంజయుడు a date "about c. 575 A.D.".
     The year 575 often given for it is that estimate.
-  actors: [Erikal-Mutturāju Dhanañjaya]
+  actors: [ఎరికల్ ముత్తురాజు ధనంజయుడు (Erikal-Mutturaju Dhananjaya)]
   tags: [scholarly]
   variants:
     - claim: >-
-        An inscription of an Erikal-Mutturāju at Erragudipadu, also in Kamalapuram taluk, resembles it "in almost every detail" of its letters,
+        An inscription of an ఎరికల్ ముత్తురాజు at Erragudipadu, also in Kamalapuram taluk, resembles it "in almost every detail" of its letters,
         and its editors assign it to the same period "or slightly later".
         Budaraju Radhakrishna dates both to 575–600 and prints Erragudipadu first,
         so "the first Telugu inscription" is better read as a pair of records than as one.
@@ -34,7 +34,7 @@
     - { key: budaraju1971, loc: "A-series no. 3, pp. 2–3" }
     - { key: wp-old-telugu, loc: "Attestation" }
   reading: [krishnamurti2003]
-  region: Kalamalla, Kamalapuram taluk, Kadapa district
+  region: కలమళ్ళ (Kalamalla), Kamalapuram taluk, Kadapa district
   terms: [palaeography, renadu]
   detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
   status: verified
@@ -44,29 +44,29 @@
   kind: script
   year: 600
   approx: true
-  title: The Cōḷas of Rēnāḍu leave the first run of Telugu inscriptions
+  title: The చోళులు (Cholas) of రేనాడు (Renadu) leave the first run of Telugu inscriptions
   summary: >-
-    The Kalamalla record is not alone.
-    In 1947 K. A. Nilakanta Sastri and M. Venkataramayya edited twelve records of the Cōḷas of Rēnāḍu from the Cuddapah and Anantapur districts.
-    "All the twelve records are in the early Telugu language", they wrote, in an early form of the Telugu-Kannada script like that of the Cāḷukyas of Bādāmi.
+    The కలమళ్ళ (Kalamalla) record is not alone.
+    In 1947 K. A. Nilakanta Sastri and M. Venkataramayya edited twelve records of the చోళులు (Cholas) of రేనాడు (Renadu) from the Cuddapah and Anantapur districts.
+    "All the twelve records are in the early Telugu language", they wrote, in an early form of the Telugu-Kannada script like that of the చాళుక్యులు (Chalukyas) of బాదామి (Badami).
     By the shapes of their letters they run from the second half of the sixth century to the end of the eighth.
 
     They are short, practical records of gifts.
-    The Erragudipadu stone records a gift and names the princes who stood witness (sākṣi).
-    The legible part of the Kalamalla stone breaks off at the words pañcamahāpātaka, "the five great sins".
+    The Erragudipadu stone records a gift and names the princes who stood witness (సాక్షి).
+    The legible part of the కలమళ్ళ stone breaks off at the words పంచమహాపాతకం (panchamahapataka), "the five great sins".
 
     None of them is dated in any era, so their order rests on palaeography and on genealogy, counted at twenty-five years a generation.
-    The family tree comes from the Sanskrit Malepadu plates of Puṇyakumāra:
-    three sons of one Nandivarman ruled at once in different places, and the line of the youngest, Dhanañjaya, the king of the Kalamalla record, held Rēnāḍu.
-    The family claimed descent from Karikāla, the Tamil Cōḷa hero.
-  actors: [Dhanañjaya, Puṇyakumāra]
+    The family tree comes from the Sanskrit Malepadu plates of పుణ్యకుమారుడు (Punyakumara):
+    three sons of one Nandivarman ruled at once in different places, and the line of the youngest, ధనంజయుడు (Dhananjaya), the king of the కలమళ్ళ record, held రేనాడు.
+    The family claimed descent from కరికాలుడు (Karikala), the Tamil చోళ hero.
+  actors: [ధనంజయుడు (Dhananjaya), పుణ్యకుమారుడు (Punyakumara)]
   tags: [scholarly]
   sources:
     - { key: nilakanta-venkataramayya1947, loc: "pp. 220, 224–225, 249–250" }
     - { key: budaraju1971, loc: "A-series nos. 2 and 3, pp. 1–3" }
     - { key: wp-telugu-chodas, loc: "Language and legacy; Renati Chodas" }
   reading: [krishnamurti2003]
-  region: Rēnāḍu, in today's Kadapa and Anantapur districts
+  region: రేనాడు (Renadu), in today's Kadapa and Anantapur districts
   terms: [renadu, palaeography, copper-plate-grant]
   detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
   status: verified
@@ -76,40 +76,40 @@
   kind: polity
   year: 624
   approx: true
-  title: The Eastern Cāḷukyas establish themselves at Vēṅgi
+  title: The Eastern చాళుక్యులు (Chalukyas) establish themselves at వేంగి (Vengi)
   summary: >-
-    In the early seventh century the Cāḷukya king Pulakēśin II of Bādāmi conquered the coastal Telugu country and set his younger brother, Kubja Viṣṇuvardhana, to govern it.
-    The Kopparam plates of Pulakēśin's twenty-first year, 631, still call Viṣṇuvardhana only yuvarāja, heir.
-    In his own later grants he styles himself Mahārāja, the same rank as his brother.
-    His line, the Eastern Cāḷukyas or Cāḷukyas of Vēṅgi, ruled the Godavari and Krishna deltas from Piṣṭapura, then Vēṅgi, then Rājamahēndravaram.
+    In the early seventh century the చాళుక్య (Chalukya) king పులకేశి II (Pulakesin II) of బాదామి (Badami) conquered the coastal Telugu country and set his younger brother, కుబ్జ విష్ణువర్ధనుడు (Kubja Vishnuvardhana), to govern it.
+    The Kopparam plates of పులకేశి's twenty-first year, 631, still call విష్ణువర్ధనుడు only యువరాజు (yuvaraja), heir.
+    In his own later grants he styles himself మహారాజు (Maharaja), the same rank as his brother.
+    His line, the Eastern చాళుక్యులు or చాళుక్యులు of వేంగి (Vengi), ruled the Godavari and Krishna deltas from పిష్టపుర (Pishtapura), then వేంగి, then రాజమహేంద్రవరం (Rajamahendravaram).
 
     The founding year is a calculation.
-    The early records give regnal years, not dates in an era, so N. Venkataramanayya worked back from Viṣṇuvardhana II, who came to the throne in 673:
+    The early records give regnal years, not dates in an era, so N. Venkataramanayya worked back from విష్ణువర్ధనుడు II, who came to the throne in 673:
     his two predecessors ruled 17 and 32 years, which gives 624.
     He adopted the date "as a working hypothesis" and set out the facts that tell against it.
 
     The dynasty's copper-plate grants are in Sanskrit, a few of them partly in Telugu.
-    Telugu verse first appears in inscriptions of the reign of Guṇaga Vijayāditya III (849–892), and Nannaya began the Telugu Mahābhārata at the court of Rājarāja Narēndra in the eleventh century.
+    Telugu verse first appears in inscriptions of the reign of గుణగ విజయాదిత్యుడు III (Gunaga Vijayaditya III, 849–892), and నన్నయ (Nannaya) began the Telugu మహాభారతం (Mahabharata) at the court of రాజరాజ నరేంద్రుడు (Rajaraja Narendra) in the eleventh century.
     Venkataramanayya puts it plainly: "Telugu literature owes its origin to the Calukyas."
-  actors: [Kubja Viṣṇuvardhana, Pulakēśin II]
+  actors: [కుబ్జ విష్ణువర్ధనుడు (Kubja Vishnuvardhana), పులకేశి II (Pulakesin II)]
   tags: [scholarly, disputed]
   variants:
     - claim: >-
-        The Kopparam plates show Viṣṇuvardhana still a subordinate yuvarāja in 631, which does not fit a kingdom founded in 624.
+        The Kopparam plates show విష్ణువర్ధనుడు still a subordinate యువరాజు in 631, which does not fit a kingdom founded in 624.
         Venkataramanayya concludes that he ruled as his brother's subordinate for his first seven or eight years and became sovereign only later.
       sources: [{ key: venkataramanayya1950, loc: "pp. 56–57" }]
     - claim: >-
-        On another reading, 624 is the year Viṣṇuvardhana was made governor, and the kingdom became independent later, possibly after Pulakēśin II died fighting the Pallavas.
+        On another reading, 624 is the year విష్ణువర్ధనుడు was made governor, and the kingdom became independent later, possibly after పులకేశి II died fighting the Pallavas.
       sources: [{ key: wp-eastern-chalukyas, loc: "Origin" }]
   sources:
     - { key: venkataramanayya1950, loc: "pp. 54–57, 292–293" }
     - { key: wp-eastern-chalukyas, loc: "lead; Origin; Literature" }
   reading: [narayanarao-shulman2002, talbot2001]
-  region: Vēṅgi, the Godavari and Krishna deltas
+  region: వేంగి (Vengi), the Godavari and Krishna deltas
   terms: [vengi, copper-plate-grant]
   image:
     file: Inscriptions of Vengi Chalukyas found at Kotadibba (Eluru Fort).jpg
-    caption: A pillared hall at Kotadibba, the old fort of Eluru near Vēṅgi, whose pillars carry inscriptions of the Cāḷukyas of Vēṅgi.
+    caption: A pillared hall at Kotadibba, the old fort of Eluru near వేంగి (Vengi), whose pillars carry inscriptions of the చాళుక్యులు (Chalukyas) of వేంగి.
     credit: Vamsi Janga
     license: CC BY-SA 4.0
   detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
@@ -124,22 +124,22 @@
   summary: >-
     For several centuries Telugu and Kannada were written in one script, used from the coast of Kanara to Rajahmundry.
     A. C. Burnell, in his Elements of South-Indian Palaeography of 1878, called it the Telugu-Canarese alphabet.
-    Like almost every Indian script it descends from Brāhmī, and it took its regional forms from the dynasties whose grants it was written in.
+    Like almost every Indian script it descends from బ్రాహ్మి (Brahmi), and it took its regional forms from the dynasties whose grants it was written in.
 
-    Burnell found the letters of the Eastern Cāḷukyas of Vēṅgi "remarkably square and upright", against the rightward slope of their western cousins' inscriptions,
+    Burnell found the letters of the Eastern చాళుక్యులు (Chalukyas) of వేంగి (Vengi) "remarkably square and upright", against the rightward slope of their western cousins' inscriptions,
     a difference that after about 650 is enough to tell where an inscription came from.
     About 700, he wrote, began the change that set the Telugu-Canarese alphabets apart from Grantha in the south:
     vowel signs started to move from the side of the consonant to its top.
 
     Budaraju Radhakrishna, following Bühler and Burnell, describes three stages of the common script:
-    an archaic one (c. 578 to 668), a middle or Cāḷukya one (c. 650 to 950) and a transitional one (c. 1000 to 1300).
+    an archaic one (c. 578 to 668), a middle or చాళుక్య one (c. 650 to 950) and a transitional one (c. 1000 to 1300).
     The first two are the scripts of the earliest Telugu inscriptions.
     Burnell held that the two alphabets diverged only after 1300, a divergence that printing widened,
-    though already about 1030 Al-Bīrūnī distinguished a Karnāṭa character from an Andhri one.
+    though already about 1030 Al-Biruni distinguished a కర్ణాట (Karnata) character from an Andhri one.
   tags: [scholarly]
   variants:
     - claim: >-
-        Another account has the Eastern Cāḷukyas bring the Kadamba script to the Telugu country, where it became the Telugu-Kannada script,
+        Another account has the Eastern చాళుక్యులు bring the Kadamba script to the Telugu country, where it became the Telugu-Kannada script,
         in use from the seventh to the eleventh century, with the two scripts separating between 1100 and 1400.
       sources: [{ key: wp-telugu-kannada-alphabet, loc: "History" }]
     - claim: >-
@@ -154,7 +154,7 @@
   terms: [brahmi, palaeography, vengi]
   image:
     file: South Indian script Burnell.png
-    caption: Burnell's 1878 map of the alphabets of South India, with the Cāḷukya alphabet shaded across both the Kannada and the Telugu country.
+    caption: Burnell's 1878 map of the alphabets of South India, with the చాళుక్య (Chalukya) alphabet shaded across both the Kannada and the Telugu country.
     credit: A. C. Burnell
     license: Public domain
   detail: corpus/01-script/01-script-evolution.md
@@ -165,32 +165,32 @@
   kind: script
   year: 848
   approx: true
-  title: The Addanki inscription of Paṇḍaraṅga, among the first Telugu verse
+  title: The అద్దంకి (Addanki) inscription of పండరంగడు (Pandaranga), among the first Telugu verse
   te: అద్దంకి శాసనం
   summary: >-
-    A stone at Addanki, south of the Krishna, records the deeds of Paṇḍaraṅga, a general of the Eastern Cāḷukyas.
-    In the first year after his coronation the king, proud of his strength, made Paṇḍaraṅga commander of the army and sent him out.
-    Paṇḍaraṅga took the twelve strongholds (koṭṭams) of the Bōyas and destroyed the fort of Kaṭṭem;
-    what the verse says of the Vēṅgi country, Kandukūru and Bejavāḍa is read in several ways.
-    The record ends with his gift of land at Dammavuram to the Sun god, Āditya-bhaṭāra.
+    A stone at అద్దంకి (Addanki), south of the Krishna, records the deeds of పండరంగడు (Pandaranga), a general of the Eastern చాళుక్యులు (Chalukyas).
+    In the first year after his coronation the king, proud of his strength, made పండరంగడు commander of the army and sent him out.
+    పండరంగడు took the twelve strongholds (కోట్టములు) of the బోయలు (Boyas) and destroyed the fort of కట్టెం (Kattem);
+    what the verse says of the వేంగి (Vengi) country, కందుకూరు (Kandukuru) and బెజవాడ (Bejavada) is read in several ways.
+    The record ends with his gift of land at Dammavuram to the Sun god, ఆదిత్య భటారుడు (Aditya-bhatara).
 
     Lines 2 to 8 are a Telugu verse.
     The stone was first published, with an indistinct plate, in the Nellore Inscriptions; K. V. Lakshmana Rao edited it again in Epigraphia Indica in 1928,
-    and J. Ramayya Pantulu called it "so valuable from the point of view of the history of the Telugu language and literature".
-    Its metre is usually given as taruvōja, and Budaraju Radhakrishna counts it among the six early Telugu inscriptions composed in verse.
+    and J. రామయ్య పంతులు (Ramayya Pantulu) called it "so valuable from the point of view of the history of the Telugu language and literature".
+    Its metre is usually given as తరువోజ (taruvoja), and Budaraju Radhakrishna counts it among the six early Telugu inscriptions composed in verse.
 
     The opening lines, with the king's name, are lost.
-    N. Venkataramanayya takes the king to be Guṇaga Vijayāditya III, who came to the throne about 848–49, so the campaign falls in the first year of his reign.
-    Ramayya Pantulu had called the Bezawada pillar of Yuddhamalla the earliest Telugu poetry known;
-    once he had read Addanki, he argued from the placing of the nasal sign that Addanki is the older of the two.
-  actors: [Paṇḍaraṅga, Guṇaga Vijayāditya III]
+    N. Venkataramanayya takes the king to be గుణగ విజయాదిత్యుడు III (Gunaga Vijayaditya III), who came to the throne about 848–49, so the campaign falls in the first year of his reign.
+    రామయ్య పంతులు had called the Bezawada pillar of యుద్ధమల్లుడు (Yuddhamalla) the earliest Telugu poetry known;
+    once he had read అద్దంకి, he argued from the placing of the nasal sign that అద్దంకి is the older of the two.
+  actors: [పండరంగడు (Pandaranga), గుణగ విజయాదిత్యుడు III (Gunaga Vijayaditya III)]
   tags: [scholarly, disputed]
   variants:
     - claim: >-
         The Epigraphia Indica edition dates the inscription 844–45, not 848.
       sources: [{ key: budaraju1971, loc: "A-series no. 81, p. 58 n. 96" }]
     - claim: >-
-        Addanki is not alone: an inscription at Kandukūru dated 848–49, which also names Paṇḍuraṅgu, is likewise composed in verse,
+        అద్దంకి is not alone: an inscription at కందుకూరు dated 848–49, which also names పండురంగు (Pandurangu), is likewise composed in verse,
         so the first Telugu verse is better spoken of as a pair of records.
       sources: [{ key: budaraju1971, loc: "p. xix n. 11; A-series no. 82, pp. 59–60" }]
   sources:
@@ -201,7 +201,7 @@
     - { key: venkataramanayya1950, loc: "pp. 21, 92–93" }
     - { key: wp-old-telugu, loc: "Attestation" }
   reading: [krishnamurti2003, narayanarao-shulman2002]
-  region: Addanki, then in Ongole taluk of Guntur district
+  region: అద్దంకి (Addanki), then in Ongole taluk of Guntur district
   terms: [jati-metre, vengi]
   detail: corpus/02-inscriptions/01-early-telugu-inscriptions.md
   status: verified
@@ -211,34 +211,34 @@
   kind: script
   year: 930
   approx: true
-  title: Yuddhamalla's Bezawada pillar in madhyākkara verse
+  title: యుద్ధమల్లుడు (Yuddhamalla)'s Bezawada pillar in మధ్యాక్కర (madhyakkara) verse
   te: యుద్ధమల్లుని బెజవాడ శాసనం
   summary: >-
-    A square stone pillar from the Mallēśvara temple at Bezawada (Vijayawada) carries a Telugu inscription in verse.
-    Its editor, J. Ramayya Pantulu, read five verses, part of a sixth and a short prose passage.
-    They praise a king Yuddhamalla, "lord of the Cāḷukya land", who built a temple to Kumārasvāmin (Kārttikēya) at Bejavāḍa with a monastery (maṭha) reserved for Śaiva devotees,
-    and later a front tower for a temple built by his grandfather, Mallapa-rāju.
+    A square stone pillar from the మల్లేశ్వరుడు (Malleswara) temple at Bezawada (Vijayawada) carries a Telugu inscription in verse.
+    Its editor, J. రామయ్య పంతులు (Ramayya Pantulu), read five verses, part of a sixth and a short prose passage.
+    They praise a king యుద్ధమల్లుడు (Yuddhamalla), "lord of the చాళుక్య land", who built a temple to కుమారస్వామి (Kumaraswamin, or Karttikeya) at బెజవాడ (Bejavada) with a monastery (మఠం) reserved for శైవ (Shaiva) devotees,
+    and later a front tower for a temple built by his grandfather, మల్లపరాజు (Mallapa-raju).
     The lines on the second face of the pillar run from the bottom up.
 
-    The verses are in madhyākkara, a metre of mora feet that Telugu shares with Kannada.
-    Ramayya noted that it is "non-Sanskritic", and that its caesura falls where Nannaya places it, not where later poets do.
+    The verses are in మధ్యాక్కర (madhyakkara), a metre of mora feet that Telugu shares with Kannada.
+    Ramayya noted that it is "non-Sanskritic", and that its caesura falls where నన్నయ (Nannaya) places it, not where later poets do.
     K. V. Lakshmana Rao pointed out three words written with ḻ, a sound otherwise known from Tamil, Malayalam and old Kannada,
     so the Telugu of the time had it too.
-    Writing in 1920, before Addanki was known as verse, Ramayya called the pillar "the earliest specimen of Telugu poetry yet discovered".
+    Writing in 1920, before అద్దంకి (Addanki) was known as verse, Ramayya called the pillar "the earliest specimen of Telugu poetry yet discovered".
 
-    Which Yuddhamalla is meant decides the date.
-    Ramayya read two records on the pillar: the temple under Yuddhamalla I about 890, and the tower some forty years later under his grandson.
-    N. Venkataramanayya gives both to Yuddhamalla II, who held part of the Vēṅgi country for about five years in the fighting between 922 and 935.
+    Which యుద్ధమల్లుడు is meant decides the date.
+    Ramayya read two records on the pillar: the temple under యుద్ధమల్లుడు I about 890, and the tower some forty years later under his grandson.
+    N. Venkataramanayya gives both to యుద్ధమల్లుడు II, who held part of the వేంగి (Vengi) country for about five years in the fighting between 922 and 935.
     The year 930 follows him.
-  actors: [Yuddhamalla]
+  actors: [యుద్ధమల్లుడు (Yuddhamalla)]
   tags: [scholarly, disputed]
   variants:
     - claim: >-
-        The temple and the first four verses belong to Yuddhamalla I, about 890, towards the close of Guṇaga Vijayāditya III's reign;
+        The temple and the first four verses belong to యుద్ధమల్లుడు I, about 890, towards the close of గుణగ విజయాదిత్యుడు III (Gunaga Vijayaditya III)'s reign;
         only the verse on the tower is about forty years later.
       sources: [{ key: ramayya1920, loc: "p. 154" }]
     - claim: >-
-        Budaraju Radhakrishna dates the inscription 898–934, a range covering both Yuddhamallas, and reports an earlier dating to Śaka 820 (898).
+        Budaraju Radhakrishna dates the inscription 898–934, a range covering both యుద్ధమల్లులు, and reports an earlier dating to శక (Saka) 820 (898).
       sources: [{ key: budaraju1971, loc: "A-series no. 89, pp. 71–72 n. 108" }]
   sources:
     - { key: ramayya1920, loc: "pp. 150–156, 159" }
@@ -256,35 +256,35 @@
   kind: script
   year: 945
   approx: true
-  title: The Kurkyāla inscription's Telugu kanda verses
+  title: The కుర్క్యాల (Kurkyala) inscription's Telugu kanda verses
   te: కుర్క్యాల శాసనం
   summary: >-
-    On Bommalagutta, a rocky hill near Kurkyāla in Karimnagar district, a long inscription is cut into the rock beside reliefs of Jain figures.
-    It records that Jinavallabha, younger brother of the Kannada poet Pampa, installed images of the first and last Jain Tīrthaṅkaras
-    and built a shrine (basadi) called Tribhuvanatilaka, a tank called Kavitāguṇārṇava and a garden called Madanavilāsa.
-    It also gives the family's genealogy: Pampa's forebears came from Vaṅgipaṟṟu in Kammanāḍu, near Addanki, in the Telugu country.
+    On Bommalagutta, a rocky hill near కుర్క్యాల (Kurkyala) in Karimnagar district, a long inscription is cut into the rock beside reliefs of Jain figures.
+    It records that జినవల్లభుడు (Jinavallabha), younger brother of the Kannada poet పంపడు (Pampa), installed images of the first and last Jain తీర్థంకరులు (Tirthankaras)
+    and built a shrine (basadi) called Tribhuvanatilaka, a tank called కవితాగుణార్ణవ (Kavitagunarnava) and a garden called మదనవిలాసం (Madanavilasa).
+    It also gives the family's genealogy: పంపడు's forebears came from వంగిపఱ్ఱు (Vangiparru) in కమ్మనాడు (Kammanadu), near అద్దంకి (Addanki), in the Telugu country.
 
     Most of the inscription is in Kannada and Sanskrit.
     Three verses in lines 9 and 10 are in Telugu, and the first is headed kandaṁ.
-    It asks which followers of the Jain faith could match Jinavallabha in raising Jain temples, worshipping the Jina and feeding Jain monks.
+    It asks which followers of the Jain faith could match జినవల్లభుడు in raising Jain temples, worshipping the Jina and feeding Jain monks.
     They are counted the oldest kanda verses in Telugu, and the inscription was among the evidence put forward for Telugu's classical status.
 
     The record is undated.
-    Its editor, P. V. Parabrahma Sastry, places it in the reign of Arikēsari II of the Cāḷukyas of Vēmulavāḍa, Pampa's patron,
-    and it already names Pampa's Vikramārjunavijaya.
+    Its editor, P. V. Parabrahma Sastry, places it in the reign of అరికేసరి II (Arikesari II) of the చాళుక్యులు (Chalukyas) of వేములవాడ (Vemulavada), పంపడు's patron,
+    and it already names పంపడు's విక్రమార్జున విజయం (Pampa's Vikramarjunavijaya).
     The year 945 is the date usually given.
-  actors: [Jinavallabha, Pampa, Arikēsari II]
+  actors: [జినవల్లభుడు (Jinavallabha), పంపడు (Pampa), అరికేసరి II (Arikesari II)]
   tags: [scholarly, disputed]
   variants:
     - claim: >-
-        Arikēsari II's sons Vāgarāja and Bhadradēva appear to have ruled from about 941, which would put an inscription of his reign before 945.
+        అరికేసరి II's sons వాగరాజు (Vagaraja) and భద్రదేవుడు (Bhadradeva) appear to have ruled from about 941, which would put an inscription of his reign before 945.
       sources: [{ key: wp-arikesari-ii, loc: "Kurikyala inscription; Successors" }]
   sources:
     - { key: parabrahmasastry1974, loc: "No. 3, pp. 10–11; p. xiv" }
     - { key: wp-bommalagutta, loc: "History" }
     - { key: wp-arikesari-ii, loc: "Kurikyala inscription" }
   reading: [narayanarao-shulman2002]
-  region: Bommalagutta, near Kurkyāla, Karimnagar district
+  region: Bommalagutta, near కుర్క్యాల (Kurkyala), Karimnagar district
   terms: [kanda, jati-metre]
   image:
     file: 10th century Bommalagutta Jain bas-reliefs and inscription, Telangana - 12.jpg
@@ -299,39 +299,39 @@
   kind: scholarship
   year: 950
   approx: true
-  title: Kavijanāśrayamu, a manual of Telugu prosody
+  title: కవిజనాశ్రయము (Kavijanasrayamu), a manual of Telugu prosody
   te: కవిజనాశ్రయము
   summary: >-
-    Kavijanāśrayamu, "the refuge of poets", is the oldest surviving manual of Telugu metre.
-    It sets out the metres Telugu took from Sanskrit and then the jātis "peculiar to Telugu", among them the akkaras.
-    Its first complete edition, by Jayanti Ramayya Pantulu in 1917, was collated from ten manuscripts,
-    and he found Appakavi's complaint that "perverse poets have interpolated many curious things" into it "fully borne out".
+    కవిజనాశ్రయము (Kavijanasrayamu), "the refuge of poets", is the oldest surviving manual of Telugu metre.
+    It sets out the metres Telugu took from Sanskrit and then the జాతులు (jatis) "peculiar to Telugu", among them the akkaras.
+    Its first complete edition, by జయంతి రామయ్య పంతులు (Jayanti Ramayya Pantulu) in 1917, was collated from ten manuscripts,
+    and he found అప్పకవి (Appakavi)'s complaint that "perverse poets have interpolated many curious things" into it "fully borne out".
 
-    The book presents itself as the work of Malliya Rēcana and is dedicated to him.
-    One manuscript adds seven verses saying that Vēmulavāḍa Bhīmakavi wrote it and gave it to Rēcana, and tradition credits Bhīmakavi.
-    Ramayya Pantulu accepted that tradition.
-    Nidadavolu Venkata Rao, introducing the 1950 Vavilla edition, takes the author to be Malliya Rēcana, a Jain,
+    The book presents itself as the work of మల్లియ రేచన (Malliya Rechana) and is dedicated to him.
+    One manuscript adds seven verses saying that వేములవాడ భీమకవి (Vemulavada Bhimakavi) wrote it and gave it to రేచన, and tradition credits భీమకవి.
+    రామయ్య పంతులు accepted that tradition.
+    Nidadavolu Venkata Rao, introducing the 1950 Vavilla edition, takes the author to be మల్లియ రేచన, a Jain,
     and Ramayya himself had noted it as perhaps the one Telugu book that can be traced to the Jains.
 
     Its date is open.
-    Ramayya put it after Nannaya, at the end of the eleventh century or a little later.
-    Venkata Rao argued that it follows the Kannada Chandōmbudhi of Nāgavarma, of about 990, and that a verse of it reappears, slightly changed, in Nannecōḍa's Kumārasambhavamu, and so put it about 1100.
-    P. V. Parabrahma Sastry has argued for about 950, identifying the Vācakābharaṇa it names with Jinavallabha of the Kurkyāla inscription.
+    Ramayya put it after నన్నయ (Nannaya), at the end of the eleventh century or a little later.
+    Venkata Rao argued that it follows the Kannada ఛందోంబుధి (Chandombudhi) of నాగవర్మ (Nagavarma), of about 990, and that a verse of it reappears, slightly changed, in నన్నెచోడ's కుమారసంభవము (Nannechoda's Kumarasambhavamu), and so put it about 1100.
+    P. V. Parabrahma Sastry has argued for about 950, identifying the వాచకాభరణుడు (Vachakabharana) it names with జినవల్లభుడు (Jinavallabha) of the కుర్క్యాల (Kurkyala) inscription.
     The year 950 here follows him, so the book's place in the Inscriptional Age is itself in dispute.
-  actors: [Malliya Rēcana, Vēmulavāḍa Bhīmakavi]
+  actors: [మల్లియ రేచన (Malliya Rechana), వేములవాడ భీమకవి (Vemulavada Bhimakavi)]
   tags: [disputed]
   variants:
     - claim: >-
-        Vēmulavāḍa Bhīmakavi wrote it about the close of the eleventh or the beginning of the twelfth century, after Nannaya.
+        వేములవాడ భీమకవి wrote it about the close of the eleventh or the beginning of the twelfth century, after నన్నయ.
       sources:
         - { key: ramayya1917, loc: "Preface, pp. 1–3" }
         - { key: ramayya1920, loc: "p. 155" }
     - claim: >-
-        Malliya Rēcana wrote it about 1100, after Nāgavarma's Chandōmbudhi (c. 990);
-        a Tamil prosody before the twelfth century already refers to a vaḍuga, that is Telugu, prosody by Rēci.
+        మల్లియ రేచన wrote it about 1100, after నాగవర్మ's ఛందోంబుధి (c. 990);
+        a Tamil prosody before the twelfth century already refers to a vaḍuga, that is Telugu, prosody by రేచి (Rechi).
       sources: [{ key: venkatarao1950, loc: "pp. 8, 19–21" }]
     - claim: >-
-        Malliya Rēcana wrote it about 950, in the circle of Jinavallabha at Vēmulavāḍa.
+        మల్లియ రేచన wrote it about 950, in the circle of జినవల్లభుడు at వేములవాడ.
       sources: [{ key: wp-malliya-rechana, loc: "Literary career" }]
   sources:
     - { key: ramayya1917, loc: "Preface, pp. 1–3" }
@@ -339,7 +339,7 @@
     - { key: ramayya1920, loc: "pp. 155–156" }
     - { key: wp-malliya-rechana, loc: "Early life; Literary career" }
   reading: [arudra-samagra, narayanarao-shulman2002]
-  region: The Telugu country; tradition links it with Vēmulavāḍa, Karimnagar district
+  region: The Telugu country; tradition links it with వేములవాడ (Vemulavada), Karimnagar district
   terms: [jati-metre, akkara, kanda]
   detail: corpus/03-literature/01-kavitrayam.md
   status: verified

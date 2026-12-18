@@ -30,176 +30,174 @@ Image: [Megasthenes at the court of Chandragupta Maurya, as imagined by Asit Kum
 - *Variant:* The Indica survives only in later writers, and reconstructions of it are not universally accepted: passages are sometimes credited to Megasthenes that their quoting authors did not attribute to him. Both the attribution of the Andarae passage and its date of around 300 BCE depend on such a reconstruction. ([Wikipedia: Indica (Megasthenes)](../SOURCES.md#wp-indica), Reconstruction)
 
 - *Megasthenes' Indica:* An account of India by Megasthenes, the Seleucid envoy to the court of Chandragupta Maurya around 300 BCE. The book is lost; what survives are quotations and paraphrases in later Greek and Latin writers such as Strabo, Arrian and Pliny.
-- *Andhra (ఆంధ్ర):* In the oldest sources, the name of a people. Later it names the Telugu land and its language, as in Nannaya's Āndhra Mahābhāratamu and in Andhra Pradesh. Whether the early Andhras spoke an early form of Telugu is not known.
+- *ఆంధ్ర (Andhra):* In the oldest sources, the name of a people. Later it names the Telugu land and its language, as in నన్నయ's ఆంధ్ర మహాభారతము (Nannaya's Andhra Mahabharatamu) and in Andhra Pradesh. Whether the early Andhras spoke an early form of Telugu is not known.
 
 Kind: Language · Region: The Deccan, between the Godavari and the Krishna (by McCrindle's identification) · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Pliny, Natural History 6](../SOURCES.md#pliny-nh), 6.22; [McCrindle 1877](../SOURCES.md#mccrindle1877), Fragm. LVI, pp. 129 and 138, with notes; [Wikipedia: Megasthenes](../SOURCES.md#wp-megasthenes), lead; Biography · More: [Telugu, Tenugu, Andhra: The Names of the Language](../corpus/00-foundations/02-names-of-the-language.md)
 
 ---
 
-## c. 257 BCE: Aśoka's Rock Edict XIII counts the Andhras among his subjects
+## c. 257 BCE: అశోకుడు (Ashoka)'s Rock Edict XIII counts the Andhras among his subjects
 
 <a id="ashoka-andhras"></a>
 
-People: Aśoka
+People: అశోకుడు (Ashoka)
 
-Aśoka's thirteenth rock edict looks back on his conquest of Kaliṅga and sets against it a "conquest by morality".
+అశోకుడు (Ashoka)'s thirteenth rock edict looks back on his conquest of కళింగ (Kalinga) and sets against it a "conquest by morality".
 That conquest, it says, has been won "here in the king's territory" too: "among the Yonas and Kambojas, among the Nabhakas and Nabhapanktis, among the Bhojas and Pitinikyas, among the Andhras and Paladas, everywhere people are conforming to Devanampriya's instruction in morality".
-Unlike the Aitareya Brāhmaṇa, which put the Andhras beyond the borders, the edict counts them inside the empire.
+Unlike the ఐతరేయ బ్రాహ్మణం (Aitareya Brahmana), which put the Andhras beyond the borders, the edict counts them inside the empire.
 The edict's editor, E.
 Hultzsch, notes that "Andhra is the old name of the Telugu country and people".
 Like the older sources, though, the edict names a people and says nothing of their language.
-Even in the south, Aśoka's edicts are in a northern Prakrit, written in Brāhmī, not in any local Dravidian language.
-The archaeologist Namita Sugandhi dates the Major Rock Edicts to about 257 BCE, in the twelfth or thirteenth year of Aśoka's rule.
+Even in the south, అశోకుడు's edicts are in a northern Prakrit, written in బ్రాహ్మి (Brahmi), not in any local Dravidian language.
+The archaeologist Namita Sugandhi dates the Major Rock Edicts to about 257 BCE, in the twelfth or thirteenth year of అశోకుడు's rule.
 All fourteen of them are inscribed at Erragudi, in today's Andhra Pradesh.
 
-Image: [Lines of an Aśokan edict in Brāhmī on a boulder at Erragudi, Andhra Pradesh.](https://commons.wikimedia.org/wiki/File:3rd-century_BCE_Jonnagiri_Erragudi_Yerragudi_Asoka_rock_edict_inscription%2C_Andhra_Pradesh_India_-_105.jpg) (Ms Sarah Welch, CC0).
+Image: [Lines of an అశోక (Ashokan) edict in బ్రాహ్మి (Brahmi) on a boulder at Erragudi, Andhra Pradesh.](https://commons.wikimedia.org/wiki/File:3rd-century_BCE_Jonnagiri_Erragudi_Yerragudi_Asoka_rock_edict_inscription%2C_Andhra_Pradesh_India_-_105.jpg) (Ms Sarah Welch, CC0).
 
-- *Andhra (ఆంధ్ర):* In the oldest sources, the name of a people. Later it names the Telugu land and its language, as in Nannaya's Āndhra Mahābhāratamu and in Andhra Pradesh. Whether the early Andhras spoke an early form of Telugu is not known.
-- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
-- *Brāhmī:* The script of Aśoka's edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
+- *ఆంధ్ర (Andhra):* In the oldest sources, the name of a people. Later it names the Telugu land and its language, as in నన్నయ's ఆంధ్ర మహాభారతము (Nannaya's Andhra Mahabharatamu) and in Andhra Pradesh. Whether the early Andhras spoke an early form of Telugu is not known.
+- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. అశోకుడు (Ashoka)'s edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+- *బ్రాహ్మి (Brahmi):* The script of అశోకుడు (Ashoka)'s edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
 
-Kind: Language · Region: The Maurya empire; the Andhras within it · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [Aśoka, Rock Edict XIII](../SOURCES.md#ashoka-re13), XIII, section R; [Hultzsch 1925](../SOURCES.md#hultzsch1925), p. 48 and n. 13; p. xxxix; [Wikipedia: Major Rock Edicts](../SOURCES.md#wp-major-rock-edicts), lead; [Wikipedia: Edicts of Ashoka](../SOURCES.md#wp-edicts-of-ashoka), Languages of the Edicts · More: [Telugu, Tenugu, Andhra: The Names of the Language](../corpus/00-foundations/02-names-of-the-language.md)
+Kind: Language · Region: The Maurya empire; the Andhras within it · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [అశోకుడు, Rock Edict XIII](../SOURCES.md#ashoka-re13), XIII, section R; [Hultzsch 1925](../SOURCES.md#hultzsch1925), p. 48 and n. 13; p. xxxix; [Wikipedia: Major Rock Edicts](../SOURCES.md#wp-major-rock-edicts), lead; [Wikipedia: Edicts of Ashoka](../SOURCES.md#wp-edicts-of-ashoka), Languages of the Edicts · More: [Telugu, Tenugu, Andhra: The Names of the Language](../corpus/00-foundations/02-names-of-the-language.md)
 
 ---
 
-## c. 200 BCE: The Bhaṭṭiprolu relic caskets and their unusual Brāhmī
+## c. 200 BCE: The భట్టిప్రోలు (Bhattiprolu) relic caskets and their unusual బ్రాహ్మి (Brahmi)
 
 <a id="bhattiprolu-script"></a>
 
 People: Kubiraka
 
-In 1892 Alexander Rea, digging into the Buddhist stūpa at Bhaṭṭiprolu in the Krishna delta, found three inscribed stone relic caskets.
+In 1892 Alexander Rea, digging into the Buddhist స్తూపం (stupa) at భట్టిప్రోలు (Bhattiprolu) in the Krishna delta, found three inscribed stone relic caskets.
 Georg Bühler published their inscriptions in 1894: nine on the caskets and a tenth scratched on a piece of crystal.
 The language is a Prakrit "of the type of the Pali".
 Two of the caskets are said to hold relics of the Buddha, and the inscriptions name a king Kubiraka.
-The letters are close to those of Aśoka's edicts but show "peculiarities met with nowhere else".
+The letters are close to those of అశోకుడు (Ashoka)'s edicts but show "peculiarities met with nowhere else".
 The most striking is the vowel notation.
-The stroke that marks long ā in Aśoka's Brāhmī marks short a here, and long ā gets a stroke with a vertical hanging from it, so that a consonant written without a vowel sign stands for the bare consonant.
+The stroke that marks long ā in అశోకుడు's బ్రాహ్మి (Ashoka's Brahmi) marks short a here, and long ā gets a stroke with a vertical hanging from it, so that a consonant written without a vowel sign stands for the bare consonant.
 Comparing the letters with dated inscriptions, Bühler judged that the caskets "cannot be placed later than 200 B.C., but may be somewhat earlier".
 He also found that, apart from the position of the letter da, "not one of the peculiarities of the Bhattiprolu alphabet has left any trace in the later Indian alphabets".
 
-Image: [An inscribed lid from the Bhaṭṭiprolu relic caskets, as displayed at the Aksharam museum, Kottayam.](https://commons.wikimedia.org/wiki/File:Bhattiprolu_Inscription_-_Aksharam_Museum_Kottayam.jpg) (Akhilan, CC BY-SA 4.0).
+Image: [An inscribed lid from the భట్టిప్రోలు (Bhattiprolu) relic caskets, as displayed at the Aksharam museum, Kottayam.](https://commons.wikimedia.org/wiki/File:Bhattiprolu_Inscription_-_Aksharam_Museum_Kottayam.jpg) (Akhilan, CC BY-SA 4.0).
 
-- *Variant:* A widely repeated account makes the Bhaṭṭiprolu script an ancestor of Telugu writing: the Kadamba script was derived from it and later developed into the Kannada-Telugu script. Bühler's finding that its peculiarities left no trace in later alphabets tells against a direct line. ([Wikipedia: Telugu script](../SOURCES.md#wp-telugu-script), History)
-- *Variant:* Richard Salomon argues that the script was first devised to write a Dravidian language and later applied to Prakrit, which would explain changes it shares with Tamil Brāhmī. ([Wikipedia: Bhattiprolu script](../SOURCES.md#wp-bhattiprolu-script), The script)
+- *Variant:* A widely repeated account makes the భట్టిప్రోలు script an ancestor of Telugu writing: the Kadamba script was derived from it and later developed into the Kannada-Telugu script. Bühler's finding that its peculiarities left no trace in later alphabets tells against a direct line. ([Wikipedia: Telugu script](../SOURCES.md#wp-telugu-script), History)
+- *Variant:* Richard Salomon argues that the script was first devised to write a Dravidian language and later applied to Prakrit, which would explain changes it shares with Tamil బ్రాహ్మి. ([Wikipedia: Bhattiprolu script](../SOURCES.md#wp-bhattiprolu-script), The script)
 - *Variant:* Other estimates spread the inscriptions across the third to first centuries BCE. ([Wikipedia: Bhattiprolu script](../SOURCES.md#wp-bhattiprolu-script), lead)
 
-- *Brāhmī:* The script of Aśoka's edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
-- *Stūpa:* A Buddhist mound built over relics. The Krishna valley was full of them, at Amarāvatī, Bhaṭṭiprolu and Nāgārjunakoṇḍa among other places, and their inscriptions are some of the oldest writing in the region.
-- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+- *బ్రాహ్మి (Brahmi):* The script of అశోకుడు (Ashoka)'s edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
+- *స్తూపం (Stupa):* A Buddhist mound built over relics. The Krishna valley was full of them, at అమరావతి (Amaravati), భట్టిప్రోలు (Bhattiprolu) and నాగార్జునకొండ (Nagarjunakonda) among other places, and their inscriptions are some of the oldest writing in the region.
+- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. అశోకుడు (Ashoka)'s edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
 
-Kind: Script & inscriptions · Region: Bhaṭṭiprolu, in the Krishna delta · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Bühler 1894](../SOURCES.md#buhler1894), pp. 323–326; [Wikipedia: Bhattiprolu script](../SOURCES.md#wp-bhattiprolu-script), lead; Discovery · Further reading (not checked for this event): [Salomon 1998](../SOURCES.md#salomon1998) · More: [From Brāhmī to Unicode: The Evolution of the Telugu Script](../corpus/01-script/01-script-evolution.md)
+Kind: Script & inscriptions · Region: భట్టిప్రోలు (Bhattiprolu), in the Krishna delta · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Bühler 1894](../SOURCES.md#buhler1894), pp. 323–326; [Wikipedia: Bhattiprolu script](../SOURCES.md#wp-bhattiprolu-script), lead; Discovery · Further reading (not checked for this event): [Salomon 1998](../SOURCES.md#salomon1998) · More: [From బ్రాహ్మి (Brahmi) to Unicode: The Evolution of the Telugu Script](../corpus/01-script/01-script-evolution.md)
 
 ---
 
-## c. 200 BCE: The "nāgabu" label, the earliest Telugu word?
+## c. 200 BCE: The "నాగబు" (nagabu) label, the earliest Telugu word?
 
 <a id="nagabu-claim"></a>
 
-**నాగబు**
-
-A short label in Brāhmī letters from Amarāvatī reads nāgabu.
+A short label in బ్రాహ్మి (Brahmi) letters from అమరావతి (Amaravati) reads నాగబు (nagabu).
 It is often called one of the earliest Telugu words and dated to around 200 BCE.
-The case rests on its ending: nāga is borrowed from Sanskrit, and -bu would be a Telugu suffix.
-Vēṭūri Prabhākara Śāstri published the label in the journal Bhārati in 1928 and dated it somewhere between 200 BCE and 200 CE.
+The case rests on its ending: నాగ (naga) is borrowed from Sanskrit, and -bu would be a Telugu suffix.
+వేటూరి ప్రభాకరశాస్త్రి (Veturi Prabhakara Sastri) published the label in the journal భారతి (Bharati) in 1928 and dated it somewhere between 200 BCE and 200 CE.
 Budaraju Radhakrishna's 1971 collection of early Telugu inscriptions puts it first in its list of Telugu texts, under the date 200 CE.
 
-Image: [A relief from the Amarāvatī stūpa, now in the Government Museum, Chennai.](https://commons.wikimedia.org/wiki/File:Amaravati_Stupa_relief_at_Museum.jpg) (Soham Banerjee, CC BY 2.0).
+Image: [A relief from the అమరావతి స్తూపం (Amaravati stupa), now in the Government Museum, Chennai.](https://commons.wikimedia.org/wiki/File:Amaravati_Stupa_relief_at_Museum.jpg) (Soham Banerjee, CC BY 2.0).
 
 - *Variant:* Budaraju himself doubts the form as read. The Old Telugu suffix for such nouns is -mbu, and he writes that "'-bu' without a preceding nasal is either a scribal mistake or an editorial mistake". ([Budaraju 1971](../SOURCES.md#budaraju1971), p. lxxxvii)
 - *Variant:* The date is uncertain by four centuries: its first editor gave 200 BCE to 200 CE, and Budaraju lists it at 200 CE. ([Budaraju 1971](../SOURCES.md#budaraju1971), A-series no. 1 and note)
 
-- *Stūpa:* A Buddhist mound built over relics. The Krishna valley was full of them, at Amarāvatī, Bhaṭṭiprolu and Nāgārjunakoṇḍa among other places, and their inscriptions are some of the oldest writing in the region.
-- *Brāhmī:* The script of Aśoka's edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
+- *స్తూపం (Stupa):* A Buddhist mound built over relics. The Krishna valley was full of them, at అమరావతి (Amaravati), భట్టిప్రోలు (Bhattiprolu) and నాగార్జునకొండ (Nagarjunakonda) among other places, and their inscriptions are some of the oldest writing in the region.
+- *బ్రాహ్మి (Brahmi):* The script of అశోకుడు (Ashoka)'s edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
 
-Kind: Script & inscriptions · Region: Amarāvatī, on the Krishna · Tags: `disputed` · Status: `verified` (2026-11-26) · Sources: [Budaraju 1971](../SOURCES.md#budaraju1971), A-series no. 1 and note; [Wikipedia: Telugu language](../SOURCES.md#wp-telugu-language), History: Earliest records · Further reading (not checked for this event): [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+Kind: Script & inscriptions · Region: అమరావతి (Amaravati), on the Krishna · Tags: `disputed` · Status: `verified` (2026-11-26) · Sources: [Budaraju 1971](../SOURCES.md#budaraju1971), A-series no. 1 and note; [Wikipedia: Telugu language](../SOURCES.md#wp-telugu-language), History: Earliest records · Further reading (not checked for this event): [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
-## c. 140 CE: Telugu words inside Sātavāhana Prakrit inscriptions
+## c. 140 CE: Telugu words inside సాతవాహన (Satavahana) Prakrit inscriptions
 
 <a id="satavahana-names"></a>
 
-The Sātavāhanas, whom the Purāṇas call Andhras, ruled much of the Deccan for some three centuries.
+The సాతవాహనులు (Satavahanas), whom the పురాణాలు (Puranas) call Andhras, ruled much of the Deccan for some three centuries.
 Their inscriptions and coin legends are in Prakrit.
 Telugu shows through only in a few names and words.
-One example is a rock inscription near Myakadoni, in today's Kurnool district, dated in the eighth year of "Siri-Pulumāvi, king of the Sātavāhanas".
+One example is a rock inscription near Myakadoni, in today's Kurnool district, dated in the eighth year of "Siri-Pulumāvi, king of the సాతవాహనులు".
 It records a tank dug by a householder of the village of Vepuraka.
 Its editor, V.
 S.
-Sukthankar, took the king to be Vāsiṣṭhīputra Pulumāvi, who came to the throne around 135 CE.
+Sukthankar, took the king to be వాసిష్ఠీపుత్ర పులుమావి (Vasishthiputra Pulumavi), who came to the throne around 135 CE.
 Budaraju Radhakrishna lists vepura from this record as the first Telugu word in his collection of Prakrit and Sanskrit inscriptions.
 Records of the next century from the Krishna valley add more: the place name kudūra in the Kondamudi plates, and the title talavara, "village headman", which Budaraju derives from Dravidian *talai "head".
 
-Image: [A silver coin of Vāsiṣṭhīputra Pulumāvi, about 132–159 CE (Los Angeles County Museum of Art).](https://commons.wikimedia.org/wiki/File:Coin_of_Vasishthiputra_Pulumavi_LACMA_M.81.154.1_(1_of_2).jpg) (Los Angeles County Museum of Art, Public domain).
+Image: [A silver coin of వాసిష్ఠీపుత్ర పులుమావి (Vasishthiputra Pulumavi), about 132–159 CE (Los Angeles County Museum of Art).](https://commons.wikimedia.org/wiki/File:Coin_of_Vasishthiputra_Pulumavi_LACMA_M.81.154.1_(1_of_2).jpg) (Los Angeles County Museum of Art, Public domain).
 
-- *Variant:* When Sātavāhana rule began is disputed. Most scholars place it in the late second or the first century BCE; a reading of the Purāṇas, which give the dynasty about 450 years, places it in the third century BCE. ([Wikipedia: Satavahana dynasty](../SOURCES.md#wp-satavahana), lead; History: Foundation)
+- *Variant:* When సాతవాహన rule began is disputed. Most scholars place it in the late second or the first century BCE; a reading of the పురాణాలు, which give the dynasty about 450 years, places it in the third century BCE. ([Wikipedia: Satavahana dynasty](../SOURCES.md#wp-satavahana), lead; History: Foundation)
 - *Variant:* Kittel derived talavara from Sanskrit sthalavara; Burrow treated it as a Dravidian word, and Budaraju follows him. ([Budaraju 1971](../SOURCES.md#budaraju1971), glossary, s.v. talavara)
 
-- *The Sātavāhanas:* The dynasty that ruled much of the Deccan from about the first century BCE into the early third century CE. The Purāṇas call them Andhras, but their inscriptions and coins are in Prakrit.
-- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+- *సాతవాహనులు (The Satavahanas):* The dynasty that ruled much of the Deccan from about the first century BCE into the early third century CE. The పురాణాలు (Puranas) call them Andhras, but their inscriptions and coins are in Prakrit.
+- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. అశోకుడు (Ashoka)'s edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
 
 Kind: Language · Region: The Deccan; this record near Adoni, Kurnool district · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Sukthankar 1917](../SOURCES.md#sukthankar1917), pp. 153–155; [Budaraju 1971](../SOURCES.md#budaraju1971), B-series nos. 1, 2 and 4; glossary, s.v. talavara; [Wikipedia: Satavahana dynasty](../SOURCES.md#wp-satavahana), lead; Language; [Wikipedia: Telugu language](../SOURCES.md#wp-telugu-language), History: Earliest records · Further reading (not checked for this event): [Krishnamurti 2003](../SOURCES.md#krishnamurti2003); [Salomon 1998](../SOURCES.md#salomon1998) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
-## c. 200 CE: Telugu words in the Gāhā Sattasaī
+## c. 200 CE: Telugu words in the గాహా సత్తసఈ (Gaha Sattasai)
 
 <a id="gatha-saptashati"></a>
 
-**గాథా సప్తశతి** · People: Hāla
+**గాథా సప్తశతి** · People: హాలుడు (Hala)
 
-The Gāhā Sattasaī, "seven hundred verses", is a Prakrit anthology of short poems, most of them about love.
-It is attributed to the Sātavāhana king Hāla, though its many poets and its varying manuscripts suggest it grew over time.
-Its vocabulary includes words that Prakrit grammarians and commentators class as dēśya, "local", and Telugu scholars have identified several of them as Telugu.
+The గాహా సత్తసఈ (Gaha Sattasai), "seven hundred verses", is a Prakrit anthology of short poems, most of them about love.
+It is attributed to the సాతవాహన (Satavahana) king హాలుడు (Hala), though its many poets and its varying manuscripts suggest it grew over time.
+Its vocabulary includes words that Prakrit grammarians and commentators class as దేశ్య (desya), "local", and Telugu scholars have identified several of them as Telugu.
 The clearest is attā, "mother-in-law", Telugu atta, which appears twelve times in Weber's text.
 Another is pīlua, a bird's young, as in Telugu pilla, used of a crow guarding its nest.
 T.
 Ramachandra and D.
 V.
-Avadhāni each wrote essays on the "Telugu words in the Gāthāsaptaśatī".
-Centuries later the poet Śrīnātha said that he had rendered the anthology into Telugu as the Śālivāhana Saptaśati.
+Avadhani each wrote essays on the "Telugu words in the గాథాసప్తశతి".
+Centuries later the poet శ్రీనాథుడు (Srinatha) said that he had rendered the anthology into Telugu as the శాలివాహన సప్తశతి (Salivahana Saptasati).
 That version is lost apart from a handful of verses.
 
-- *Variant:* Dates for the anthology run from the first century CE (Ram Karan Sharma) to the second to fourth centuries (Ludwik Sternbach) and the third to fourth centuries (Khoroche and Tieken), but before the seventh century, when Bāṇabhaṭṭa cites it. ([Wikipedia: Gaha Sattasai](../SOURCES.md#wp-gaha-sattasai), Authorship and date)
+- *Variant:* Dates for the anthology run from the first century CE (Ram Karan Sharma) to the second to fourth centuries (Ludwik Sternbach) and the third to fourth centuries (Khoroche and Tieken), but before the seventh century, when బాణభట్టుడు (Banabhatta) cites it. ([Wikipedia: Gaha Sattasai](../SOURCES.md#wp-gaha-sattasai), Authorship and date)
 
-- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
-- *Dēśya words (దేశ్యము):* Words that come neither from Sanskrit nor by regular sound change from it. Prakrit grammarians listed them separately as "local", and some of them are Dravidian.
-- *The Sātavāhanas:* The dynasty that ruled much of the Deccan from about the first century BCE into the early third century CE. The Purāṇas call them Andhras, but their inscriptions and coins are in Prakrit.
+- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. అశోకుడు (Ashoka)'s edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+- *దేశ్యము (Desya words):* Words that come neither from Sanskrit nor by regular sound change from it. Prakrit grammarians listed them separately as "local", and some of them are Dravidian.
+- *సాతవాహనులు (The Satavahanas):* The dynasty that ruled much of the Deccan from about the first century BCE into the early third century CE. The పురాణాలు (Puranas) call them Andhras, but their inscriptions and coins are in Prakrit.
 
-Kind: Language · Region: The Sātavāhana Deccan · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [Hāla, Sattasaī](../SOURCES.md#hala-weber1881), HSS 8, 102, 469, 497, 543, 550, 553, 558, 653, 665, 676, 811, 875; [తెలుగు వికీపీడియా: గాథా సప్తశతి](../SOURCES.md#tewp-gatha-saptashati), గాధా సప్తశతిలోని తెలుగుపదాలు; తెలుగు అనువాదాలు; [Budaraju 1971](../SOURCES.md#budaraju1971), Bibliography, s.v. Avadhani and Ramachandra; [Wikipedia: Gaha Sattasai](../SOURCES.md#wp-gaha-sattasai), lead; Authorship and date · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+Kind: Language · Region: The సాతవాహన (Satavahana) Deccan · Tags: `scholarly` `disputed` · Status: `verified` (2026-11-26) · Sources: [హాలుడు, సత్తసఈ](../SOURCES.md#hala-weber1881), HSS 8, 102, 469, 497, 543, 550, 553, 558, 653, 665, 676, 811, 875; [తెలుగు వికీపీడియా: గాథా సప్తశతి](../SOURCES.md#tewp-gatha-saptashati), గాధా సప్తశతిలోని తెలుగుపదాలు; తెలుగు అనువాదాలు; [Budaraju 1971](../SOURCES.md#budaraju1971), Bibliography, s.v. Avadhani and Ramachandra; [Wikipedia: Gaha Sattasai](../SOURCES.md#wp-gaha-sattasai), lead; Authorship and date · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
-## c. 250 CE: Ikṣvāku inscriptions at Nāgārjunakoṇḍa
+## c. 250 CE: ఇక్ష్వాకు (Ikshvaku) inscriptions at నాగార్జునకొండ (Nagarjunakonda)
 
 <a id="ikshvaku-nagarjunakonda"></a>
 
-People: Ikṣvāku dynasty, Vīrapuruṣadatta
+People: ఇక్ష్వాకు (Ikshvaku) dynasty, వీరపురుషదత్తుడు (Virapurushadatta)
 
 In March 1926 A.
 R.
-Sarasvati, the Telugu assistant in the Madras office of epigraphy, found inscribed marble pillars among the ruins of a Buddhist site at Nāgārjunakoṇḍa, on the Krishna.
+Sarasvati, the Telugu assistant in the Madras office of epigraphy, found inscribed marble pillars among the ruins of a Buddhist site at నాగార్జునకొండ (Nagarjunakonda), on the Krishna.
 Excavations over the next two years turned up many more, and J.
 Ph.
 Vogel edited them together in Epigraphia Indica.
-They are in Prakrit, in Brāhmī letters.
-Most record Buddhist foundations made by the queens and princesses of a royal house that called itself Ikhāku, after Ikṣvāku of legend.
+They are in Prakrit, in బ్రాహ్మి (Brahmi) letters.
+Most record Buddhist foundations made by the queens and princesses of a royal house that called itself Ikhāku, after ఇక్ష్వాకు (Ikshvaku) of legend.
 Vogel noted that here was "a line of rulers, settled in the Telugu country", claiming that ancestry.
 He accepted Bühler's placing of its king Siri-Vīrapurisadata in the third century CE.
 Later study puts the dynasty's rule from Vijayapuri, the ancient name of the site, in the third and early fourth centuries.
 Nothing in these records is written in Telugu.
-What shows through is a title, mahātalavara, borne by the husbands of the royal princesses.
+What shows through is a title, మహాతలవరుడు (mahatalavara), borne by the husbands of the royal princesses.
 Vogel judged that its second part "is not a Sanskrit word, but seems to be a term borrowed from some Dravidian language".
-Budaraju Radhakrishna lists talavara, with a few personal and place names, among the Telugu words found in the Nāgārjunakoṇḍa inscriptions.
+Budaraju Radhakrishna lists talavara, with a few personal and place names, among the Telugu words found in the నాగార్జునకొండ inscriptions.
 
-Image: [A rubbing of an āyaka-pillar inscription from Nāgārjunakoṇḍa, of the reign of Vīrapuruṣadatta.](https://commons.wikimedia.org/wiki/File:Nagarjunakonda_Ayaka_pillar_inscription_of_the_time_of_Vira-Purushadatta.jpg) (Rubbing of an Ikṣvāku-period inscription, no named creator, Public domain).
+Image: [A rubbing of an ఆయక (ayaka) pillar inscription from నాగార్జునకొండ (Nagarjunakonda), of the reign of వీరపురుషదత్తుడు (Virapurushadatta).](https://commons.wikimedia.org/wiki/File:Nagarjunakonda_Ayaka_pillar_inscription_of_the_time_of_Vira-Purushadatta.jpg) (Rubbing of an Ikshvaku-period inscription, no named creator, Public domain).
 
-- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
-- *Brāhmī:* The script of Aśoka's edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
-- *Stūpa:* A Buddhist mound built over relics. The Krishna valley was full of them, at Amarāvatī, Bhaṭṭiprolu and Nāgārjunakoṇḍa among other places, and their inscriptions are some of the oldest writing in the region.
+- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. అశోకుడు (Ashoka)'s edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+- *బ్రాహ్మి (Brahmi):* The script of అశోకుడు (Ashoka)'s edicts and the ancestor of almost every later Indian script, Telugu's included. Each consonant sign carries a vowel a unless another vowel sign is attached to it.
+- *స్తూపం (Stupa):* A Buddhist mound built over relics. The Krishna valley was full of them, at అమరావతి (Amaravati), భట్టిప్రోలు (Bhattiprolu) and నాగార్జునకొండ (Nagarjunakonda) among other places, and their inscriptions are some of the oldest writing in the region.
 
-Kind: Script & inscriptions · Region: Nāgārjunakoṇḍa (ancient Vijayapuri), on the Krishna in today's Palnadu district · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [Vogel 1929](../SOURCES.md#vogel1929), pp. 1, 4, 6–7; [Budaraju 1971](../SOURCES.md#budaraju1971), B-series no. 4, p. 168; [Wikipedia: Andhra Ikshvaku](../SOURCES.md#wp-andhra-ikshvaku), lead; Rulers · Further reading (not checked for this event): [Salomon 1998](../SOURCES.md#salomon1998) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
+Kind: Script & inscriptions · Region: నాగార్జునకొండ (Nagarjunakonda, ancient Vijayapuri), on the Krishna in today's Palnadu district · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [Vogel 1929](../SOURCES.md#vogel1929), pp. 1, 4, 6–7; [Budaraju 1971](../SOURCES.md#budaraju1971), B-series no. 4, p. 168; [Wikipedia: Andhra Ikshvaku](../SOURCES.md#wp-andhra-ikshvaku), lead; Rulers · Further reading (not checked for this event): [Salomon 1998](../SOURCES.md#salomon1998) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)
 
 ---
 
@@ -207,21 +205,21 @@ Kind: Script & inscriptions · Region: Nāgārjunakoṇḍa (ancient Vijayapuri)
 
 <a id="shift-to-sanskrit"></a>
 
-From Aśoka's edicts onward, the inscriptions of the Telugu country are in Prakrit.
+From అశోకుడు (Ashoka)'s edicts onward, the inscriptions of the Telugu country are in Prakrit.
 From the late third century CE Sanskrit begins to take its place.
-At Nāgārjunakoṇḍa, Sanskrit records stand beside Prakrit ones: they are the earliest substantial Sanskrit inscriptions in South India, probably from the late third or early fourth century.
-The Śālaṅkāyanas, who ruled from Vēṅgi between the Godavari and the Krishna from about 300 CE, show the change inside one dynasty.
+At నాగార్జునకొండ (Nagarjunakonda), Sanskrit records stand beside Prakrit ones: they are the earliest substantial Sanskrit inscriptions in South India, probably from the late third or early fourth century.
+The శాలంకాయనులు (Salankayanas), who ruled from వేంగి (Vengi) between the Godavari and the Krishna from about 300 CE, show the change inside one dynasty.
 Nine of their ten known inscriptions are copper-plate grants of land to Brahmins or to temples.
 The earliest four, of about 300 to 350 or 400, are in Prakrit with Sanskrit passages; the later ones are in Sanskrit.
 Telugu appears in these records only in names, above all the names of villages.
 Budaraju Radhakrishna collects them.
 A grant from Pedavegi of about 400 names tanks called cenceruva and kamburan ceruva, with ceruvu, the Telugu word for a tank, which he traces to Proto-Dravidian *keray.
-A grant of 426 from Chandaluru in Nellore district gives the village's name as Cendalūra.
+A grant of 426 from Chandaluru in Nellore district gives the village's name as చెందలూర (Chendalura).
 
-Image: [A Sanskrit inscription in Brāhmī letters from the Aṣṭabhujasvāmin temple at Nāgārjunakoṇḍa, of the third or fourth century CE.](https://commons.wikimedia.org/wiki/File:3rd_to_4th_century_CE_inscription%2C_Sanskrit%2C_Brahmi_script%2C_Ashtabhujaswami_temple%2C_Nagarjunakonda_Andhra_Pradesh%2C_India.jpg) (Ms Sarah Welch, CC0).
+Image: [A Sanskrit inscription in బ్రాహ్మి (Brahmi) letters from the అష్టభుజస్వామి (Ashtabhujaswamin) temple at నాగార్జునకొండ (Nagarjunakonda), of the third or fourth century CE.](https://commons.wikimedia.org/wiki/File:3rd_to_4th_century_CE_inscription%2C_Sanskrit%2C_Brahmi_script%2C_Ashtabhujaswami_temple%2C_Nagarjunakonda_Andhra_Pradesh%2C_India.jpg) (Ms Sarah Welch, CC0).
 
-- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. Aśoka's edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
+- *Prakrit:* The Middle Indo-Aryan languages, the everyday and literary descendants of the language of the Vedas. అశోకుడు (Ashoka)'s edicts and the early inscriptions of the Telugu country are in Prakrit, not Telugu.
 - *Copper-plate grant:* A royal gift of land or a village, engraved on copper plates strung together on a ring that carries the king's seal. The plates were kept by the receiving family or temple as their title deed. Most of what is known about the early dynasties of the Telugu country comes from them.
-- *Vēṅgi (వేంగి):* The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru. The Śālaṅkāyanas and later the Eastern Cāḷukyas ruled from it.
+- *వేంగి (Vengi):* The delta country between the Godavari and the Krishna, named after its old capital at today's Pedavegi, near Eluru. The శాలంకాయనులు (Salankayanas) and later the Eastern చాళుక్యులు (Chalukyas) ruled from it.
 
 Kind: Script & inscriptions · Region: The Krishna and Godavari valleys · Tags: `scholarly` · Status: `verified` (2026-11-26) · Sources: [Wikipedia: Nagarjunakonda](../SOURCES.md#wp-nagarjunakonda), Inscriptions; [Wikipedia: Salankayana dynasty](../SOURCES.md#wp-salankayana), lead; Political history; Inscriptions; [Budaraju 1971](../SOURCES.md#budaraju1971), B-series nos. 8 and 9, pp. 169–170; p. lxxvii · Further reading (not checked for this event): [Salomon 1998](../SOURCES.md#salomon1998) · More: [Early Telugu Inscriptions](../corpus/02-inscriptions/01-early-telugu-inscriptions.md)

@@ -65,41 +65,39 @@ Kind: Language · Region: Andhra Pradesh, Telangana and central and eastern Indi
 
 ---
 
-## c. 700 BCE: The Aitareya Brāhmaṇa names the Andhras
+## c. 700 BCE: The ఐతరేయ బ్రాహ్మణం (Aitareya Brahmana) names the Andhras
 
 <a id="aitareya-andhras"></a>
 
-The Aitareya Brāhmaṇa is a Vedic prose text of the Rigveda, composed most likely in the first half of the first millennium BCE.
+The ఐతరేయ బ్రాహ్మణం (Aitareya Brahmana) is a Vedic prose text of the Rigveda, composed most likely in the first half of the first millennium BCE.
 Published estimates run from about 800 to about 500 BCE, and the date here, about 700, is a middle value.
-In the story of Śunaḥśepa, the sage Viśvāmitra adopts the boy and asks his hundred and one sons to accept him as their elder.
-The fifty eldest refuse, and Viśvāmitra curses their offspring to "inherit the ends" of the earth.
-The text then names those descendants: "the Andhras, Puṇḍras, Śabaras, Pulindas and Mūtibas, who live in large numbers beyond the borders".
-It adds that most of the Dasyus descend from Viśvāmitra.
+In the story of శునశ్శేపుడు (Shunahshepa), the sage విశ్వామిత్రుడు (Viswamitra) adopts the boy and asks his hundred and one sons to accept him as their elder.
+The fifty eldest refuse, and విశ్వామిత్రుడు curses their offspring to "inherit the ends" of the earth.
+The text then names those descendants: "the Andhras, పుండ్రులు (Pundras), శబరులు (Sabaras), పుళిందులు (Pulindas) and మూతిబులు (Mutibas), who live in large numbers beyond the borders".
+It adds that most of the Dasyus descend from విశ్వామిత్రుడు.
 The translator A.
 B.
 Keith calls this the first reference to the Andhras, who appear here "as outside the Aryan sphere of action".
 The passage names a people, not a language.
 Nothing in it shows what the Andhras spoke.
 
-Image: [A page of an 18th-century manuscript of the Aitareya Brāhmaṇa.](https://commons.wikimedia.org/wiki/File:Aitareya_br%C4%81hma%E1%B9%87a%2C_en_deux_volumes%2C_complet._Aitareya_br%C4%81hma%E1%B9%87a_(vol._1)%2C_complet._-_btv1b100830507_(008_of_197).jpg) (Bibliothèque nationale de France, Sanscrit 234, Public domain).
+Image: [A page of an 18th-century manuscript of the ఐతరేయ బ్రాహ్మణం (Aitareya Brahmana).](https://commons.wikimedia.org/wiki/File:Aitareya_br%C4%81hma%E1%B9%87a%2C_en_deux_volumes%2C_complet._Aitareya_br%C4%81hma%E1%B9%87a_(vol._1)%2C_complet._-_btv1b100830507_(008_of_197).jpg) (Bibliothèque nationale de France, Sanscrit 234, Public domain).
 
 - *Variant:* A. B. Keith, who translated the text, argued for the sixth century BCE. Jan Bremmer gives about 800 BCE, and E. J. Rapson about 500 BCE for its later books. ([Wikipedia: Aitareya Brahmana](../SOURCES.md#wp-aitareya-brahmana), Date of composition)
 - *Variant:* Many accounts read the passage as the first mention of the Telugu people. Wikipedia's article on the Telugu people, for example, calls Andhra "an ethnonym used for Telugu people since antiquity" and cites this text as its earliest mention. The link rests on the later use of the name, not on anything in the passage. ([Wikipedia: Telugu people](../SOURCES.md#wp-telugu-people), lead)
 
-- *Brāhmaṇa:* A class of Vedic prose texts that explain the ritual and the hymns it uses, often with stories. Each belongs to one Veda; the Aitareya Brāhmaṇa belongs to the Rigveda.
-- *Andhra (ఆంధ్ర):* In the oldest sources, the name of a people. Later it names the Telugu land and its language, as in Nannaya's Āndhra Mahābhāratamu and in Andhra Pradesh. Whether the early Andhras spoke an early form of Telugu is not known.
+- *బ్రాహ్మణం (Brahmana):* A class of Vedic prose texts that explain the ritual and the hymns it uses, often with stories. Each belongs to one Veda; the ఐతరేయ బ్రాహ్మణం (Aitareya Brahmana) belongs to the Rigveda.
+- *ఆంధ్ర (Andhra):* In the oldest sources, the name of a people. Later it names the Telugu land and its language, as in నన్నయ's ఆంధ్ర మహాభారతము (Nannaya's Andhra Mahabharatamu) and in Andhra Pradesh. Whether the early Andhras spoke an early form of Telugu is not known.
 
-Kind: Language · Region: Vedic north India; the Andhras are placed beyond its borders · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-19) · Sources: [Aitareya Brāhmaṇa](../SOURCES.md#aitareya-brahmana), 7.18; [Keith 1920](../SOURCES.md#keith1920), p. 307 (translation of 7.18); p. 45; [Wikipedia: Aitareya Brahmana](../SOURCES.md#wp-aitareya-brahmana), Date of composition · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Telugu, Tenugu, Andhra: The Names of the Language](../corpus/00-foundations/02-names-of-the-language.md)
+Kind: Language · Region: Vedic north India; the Andhras are placed beyond its borders · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-19) · Sources: [ఐతరేయ బ్రాహ్మణం](../SOURCES.md#aitareya-brahmana), 7.18; [Keith 1920](../SOURCES.md#keith1920), p. 307 (translation of 7.18); p. 45; [Wikipedia: Aitareya Brahmana](../SOURCES.md#wp-aitareya-brahmana), Date of composition · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Telugu, Tenugu, Andhra: The Names of the Language](../corpus/00-foundations/02-names-of-the-language.md)
 
 ---
 
-## c. 600 BCE: Apical displacement, the change behind reṇḍu "two"
+## c. 600 BCE: Apical displacement, the change behind రెండు (rendu) "two"
 
 <a id="apical-displacement"></a>
 
-**రెండు**
-
-Where Tamil says iraṇṭu for "two" and Kannada eraḍu, Telugu says reṇḍu and Gondi ranḍ.
+Where Tamil says iraṇṭu for "two" and Kannada eraḍu, Telugu says రెండు (rendu) and Gondi ranḍ.
 In the Telugu and Gondi words the apical consonant r stands at the head of the word, and the first vowel is gone.
 This rearrangement is called apical displacement.
 It had begun in only a few words at the common South-Central Dravidian stage.
@@ -107,7 +105,7 @@ In the Telugu branch it later spread, independently, to many more.
 It was under way in what linguists call Pre-historic Telugu, from about 600 to 200 BCE, and the start of that period is the date given here.
 The change went on into historical times and is recorded in Old Telugu: *awanḏu "that man, he" became wānḏu, and puḻōl "city" became pḻōlu and then prōlu.
 
-- *Apical consonant:* A consonant made with the tip of the tongue: in Dravidian, the r and l sounds and the retroflexes such as ṭ, ḍ, ṇ and ḷ. The r, ṇ and ḍ of Telugu reṇḍu "two" are all apicals.
+- *Apical consonant:* A consonant made with the tip of the tongue: in Dravidian, the r and l sounds and the retroflexes such as ṭ, ḍ, ṇ and ḷ. The r, ṇ and ḍ of Telugu రెండు (rendu) "two" are all apicals.
 - *South-Central Dravidian (South Dravidian II):* The branch of the Dravidian family that Telugu belongs to. Its other members, among them Gondi, Koya, Konda, Kui, Kuvi, Pengo and Manda, are spoken in central and eastern India, mostly without a long written tradition.
 
 Kind: Language · Region: Telugu country and central India · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [DEDR](../SOURCES.md#burrow-emeneau1984), entry 474; [Wikipedia: Telugu language](../SOURCES.md#wp-telugu-language), History: Linguistics of Pre-historic Telugu; [Wikipedia: Old Telugu](../SOURCES.md#wp-old-telugu), Phonology · Further reading (not checked for this event): [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
