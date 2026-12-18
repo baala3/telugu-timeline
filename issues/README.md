@@ -14,7 +14,9 @@ Each issue is one Markdown file with a small front matter block.
 6. Work on a branch made from the latest `main`, named after the issue, for example `issue-006-events-36-40`.
    Commit with the message the issue asks for, push the branch, and open a pull request against `main`.
    `main` is protected: nothing is pushed to it directly, and the `verify` check must pass.
-   Leave merging to the owner unless they ask for it.
+   Once the `verify` check passes, squash-merge the pull request and delete the branch: `gh pr merge <number> --squash --delete-branch`.
+   Merging publishes the website, so then check that the `Website` run on `main` succeeds.
+   If `verify` fails, fix it on the branch first; never bypass the check.
    Never add a co-author line.
    Never use the em dash; use "-".
 
