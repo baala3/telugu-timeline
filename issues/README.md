@@ -11,7 +11,10 @@ Each issue is one Markdown file with a small front matter block.
    Verification issues also need the [verification playbook](verification-playbook.md).
 4. Do the work, and run `npm run verify` until it passes.
 5. In the same commit as the work, set `status: done` and add `done_in:` with a one-line note of what changed.
-6. Commit with the message the issue asks for, and push to `origin main`.
+6. Work on a branch made from the latest `main`, named after the issue, for example `issue-006-events-36-40`.
+   Commit with the message the issue asks for, push the branch, and open a pull request against `main`.
+   `main` is protected: nothing is pushed to it directly, and the `verify` check must pass.
+   Leave merging to the owner unless they ask for it.
    Never add a co-author line.
    Never use the em dash; use "-".
 

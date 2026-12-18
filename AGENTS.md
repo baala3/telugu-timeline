@@ -85,6 +85,7 @@ Every term must be used by some event.
    - that every document is reachable from `README.md` and has the standard shape;
    - that generated files match the data.
 4. Run `npm test` after changing anything in `tools/`.
+5. Never push to `main`. Commit on a branch and open a pull request; merging to `main` publishes the website.
 
 ## 6. Verifying an event
 

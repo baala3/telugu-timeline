@@ -47,4 +47,4 @@ Confirm each one in the source before relying on it.
 - [ ] New sources in `data/sources.yaml` have an open `url`, and Wikipedia sources are pinned to an `oldid`.
 - [ ] `npm run verify` passes.
 - [ ] Each event panel has been looked at in the browser at desktop and phone widths, and looks right.
-- [ ] One commit, subject `Verify events 51-55: Schultze's Bible to Brown's Vemana`, with this file set to `status: done` in it, pushed to `origin main`.
+- [ ] One commit, subject `Verify events 51-55: Schultze's Bible to Brown's Vemana`, with this file set to `status: done` in it, on its own branch, with a pull request open against `main`.
