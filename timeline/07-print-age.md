@@ -106,22 +106,25 @@ Kind: Grammar & scholarship · Region: Masulipatam and Madras · Tags: `scholarl
 
 People: C. P. Brown
 
-Brown's Telugu-English dictionary, with a companion English-Telugu volume, becomes the standard bilingual reference and is reprinted into the twenty-first century.
+C.
+P.
+Brown began his dictionary for himself.
+Sent to a Telugu district in 1820, he "was obliged to learn the language of the populace", and started a list of the expressions he heard every day.
+"Tradesmen, doctors, hunters and sailors, poets and painters all became my instructors", he wrote.
+Then he read the poets, and paid learned men to write commentaries in Telugu for him.
+The result was printed at Madras in 1852: 1,303 pages, taking in both "the colloquial style used in business" and "the poetical dialect".
+A companion volume from English to Telugu carries the same date.
+The Society for Promoting Christian Knowledge had asked for the work and paid for the printing.
+Telugu words often change their first letter in a compound: puli is a tiger, but a big tiger is beb-buli.
+So Brown filed the letters that change places together, and a learner could find either form.
+Some scholars disliked his spelling, which followed the poems and ordinary life.
+They wanted what he called "a pedantic style", admired "because conceited and far from clear".
+The dictionary outlived him.
+A revised edition came out at Madras in 1903, and it can be searched online today.
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Brown 1852](../SOURCES.md#brown1852); [Schmitthenner 2001](../SOURCES.md#schmitthenner2001) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
+Image: [A note in C. P. Brown's hand, dated December 1845, on an earlier glossary he compiled. It is shown here on a modern poster that calls him the restorer of the Telugu language.](https://commons.wikimedia.org/wiki/File:CP_Brown's_handwriting.JPG) (రహ్మానుద్దీన్, CC BY-SA 3.0).
 
----
-
-## c. 1855: Cinnayasūri's Bāla Vyākaraṇamu
-
-<a id="chinnayasuri-balavyakaranamu"></a>
-
-**బాల వ్యాకరణము** · People: Paravastu Cinnayasūri
-
-Paravastu Cinnayasūri's grammar codifies the language of the classical poets in Sanskrit-style sūtras written in Telugu.
-It becomes the authority for the formal written register, grānthika.
-
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Cinnayasūri, Bāla Vyākaraṇamu](../SOURCES.md#chinnayasuri-balavyakaranamu); [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
+Kind: Grammar & scholarship · Region: Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Brown 1852](../SOURCES.md#brown1852), title page; preface, pp. iii–v; p. 1303; [Brown 1852, English-Telugu](../SOURCES.md#brown1852-english), title page; preface; [Brown 1903](../SOURCES.md#brown1903), title and home page · Further reading (not checked for this event): [Schmitthenner 2001](../SOURCES.md#schmitthenner2001) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
 
 ---
 
@@ -131,10 +134,56 @@ Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sour
 
 People: Robert Caldwell
 
-Robert Caldwell sets out the comparative case for a Dravidian family of languages and popularizes the name "Dravidian".
-Telugu is placed with Tamil, Kannada and Malayalam as a major member.
+Robert Caldwell was a missionary in the far south of the Tamil country.
+In 1856, after seventeen years of studying Tamil, he published in London the first full comparison of the grammars of the southern languages.
+When he began he had not heard of Ellis, who had made the same case from words forty years before.
+The family needed a name.
+Other writers said "Tamulian", but Tamil was only one language of many, and Caldwell wanted a wider word.
+He chose "Dravidian", from Drāviḍa, which Sanskrit geographers had used for the languages of the south.
+He counted nine languages, with Telugu second after Tamil for the age of its culture and the wealth of its words.
+"In point of euphonic sweetness", he added, "it claims to occupy the first place".
+That Telugu came from Sanskrit was an idea "entirely destitute of foundation".
+The pronouns, the numerals, the endings and the order of words were all different.
+One of his own ideas has not lasted.
+He linked Dravidian to a "Scythian" group that took in Finnish and Turkish.
+Most specialists now reject a tie between Dravidian and the family of Finnish.
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Caldwell 1856](../SOURCES.md#caldwell1856); [Trautmann 2006](../SOURCES.md#trautmann2006) · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
+Image: [The statue of Robert Caldwell near the Marina Beach in Chennai, put up in 1967.](https://commons.wikimedia.org/wiki/File:MarinaBeach_RobertCaldwell.jpg) (Rasnaboy, CC BY-SA 3.0).
+
+- *The Dravidian family:* The language family of Telugu, Tamil, Kannada, Malayalam and many smaller languages, spoken mostly in southern and central India, with outliers such as Brahui in Pakistan. It is a separate family from Indo-European, to which Sanskrit and Hindi belong.
+- *Gentoo and Telinga:* Old European names for Telugu. Gentoo comes from a Portuguese word for "heathen", and Telinga from the name of the country, Telingana. Early missionaries also wrote Warugian, from the Tamil name for the language, Vaṭuku.
+
+Kind: Grammar & scholarship · Region: Tirunelveli and London · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Caldwell 1856](../SOURCES.md#caldwell1856), preface, pp. iv–v; introduction, pp. 1, 4–5, 26–31, 37; [Wikipedia: Robert Caldwell](../SOURCES.md#wp-caldwell), introduction; Early life; [Wikipedia: Dravidian languages](../SOURCES.md#wp-dravidian-languages), Name; Proposed relations with other families · Further reading (not checked for this event): [Trautmann 2006](../SOURCES.md#trautmann2006) · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
+
+---
+
+## 1858: Cinnayasūri's Bāla Vyākaraṇamu
+
+<a id="chinnayasuri-balavyakaranamu"></a>
+
+**బాల వ్యాకరణము** · People: Paravastu Cinnayasūri
+
+Paravastu Cinnayasūri, a Telugu pandit at the Presidency College in Madras, first wrote a grammar of Telugu in Sanskrit.
+It was too hard for the young, he says in his preface, so he put some of its rules into Telugu.
+He called the result the Bāla Vyākaraṇamu, "grammar for children".
+It has 465 short rules, or sūtras, in ten chapters, made to be learned by heart.
+They describe the language of the poets and scholars, not of speech.
+In spite of the name, says his biographer, even advanced scholars do not find it easy.
+Cinnayasūri did not claim to have settled everything.
+A verse at the front says that he is only pointing the way, and that the clever will learn the rest from the poets.
+Readers took him more strictly than that.
+From then on a word he allowed was held to be correct, and a form he left out was held to be wrong.
+So a schoolbook became the authority for grānthika, the formal written Telugu that reformers would attack fifty years later.
+
+Image: [Paravastu Cinnayasūri, as drawn for a Telugu encyclopaedia of 1962.](https://commons.wikimedia.org/wiki/File:Paravastu_Chinnayasuri_from_Sangraha_Andhra_Vijnana_Kosham_Volume_Three_(page_757_crop).jpg) (Sangraha Andhra Vijnana Kosham, vol. 3, Public domain).
+
+- *Variant:* The grammar is dated 1855 in the list of his works on Telugu Wikipedia. The two accounts of his life cited here both say that it was first printed in 1858. ([తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి](../SOURCES.md#tewp-chinnayasuri), రచనలు)
+- *Variant:* Some scholars held that he had only translated the Harikārikalu, Sanskrit verses on Telugu grammar by Śiṣṭu Kr̥ṣṇamūrti Śāstri. Vīrēśaliṅgam and others answered that the Sanskrit verses were made from Cinnayasūri's rules. ([Venkata Rao 1954](../SOURCES.md#venkatarao1954), ch. 8, p. 64; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Cinnayasūri, p. 699)
+
+- *Sūtra (సూత్రము):* A rule put in as few words as possible, so that it can be learned by heart. Sanskrit grammar was written in sūtras, with a teacher or a commentary to explain them.
+- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+
+Kind: Grammar & scholarship · Region: Madras · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Cinnayasūri, Bāla Vyākaraṇamu](../SOURCES.md#chinnayasuri-balavyakaranamu), title page; preface and opening verses; [Venkata Rao 1954](../SOURCES.md#venkatarao1954), ch. 8, pp. 61–67; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Cinnayasūri, pp. 696–699 · Further reading (not checked for this event): [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
 
 ---
 
@@ -142,12 +191,26 @@ Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sour
 
 <a id="viveka-vardhini"></a>
 
-People: Kandukūri Vīrēśaliṅgam
+**వివేకవర్ధని** · People: Kandukūri Vīrēśaliṅgam
 
-The social reformer's journal argues for widow remarriage and against corruption in a prose meant to be read widely.
-Vīrēśaliṅgam is often called the father of modern Telugu prose.
+In October 1874 Kandukūri Vīrēśaliṅgam, a young headmaster at Dhavaḷēśvaram, started a four-page monthly paper called Vivēka Vardhini, "that which increases good sense".
+The district had no printing press but the government's.
+He had the paper printed in Madras, until he and some friends set up a press of their own at Rajahmundry.
+He had two aims, he says: to improve the language and to improve the country.
+For the language, he promised to write simply, so that everyone could understand, and to leave out the hard joins between words.
+For the country, he went after what was close at hand.
+It was more use, he thought, to expose the faults of nearby officials than to abuse distant rulers.
+So the paper attacked bribery, the keeping of dancing girls and the sale of lawyers' licences at the Rajahmundry court.
+He argued for the education of women, and from 1879 for the remarriage of widows.
+When a rival editor said that newspapers too should be written in grānthika, he answered that such papers were useless to anyone but a pandit.
+Vivēka Vardhini ran until 1890.
 
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002)
+Image: [Kandukūri Vīrēśaliṅgam (1848–1919), teacher, editor and reformer.](https://commons.wikimedia.org/wiki/File:Kandukuri_Veeresalingam.jpg) (Unknown author, Public domain).
+
+- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *Widow remarriage:* Girls of the higher castes were often married as children, and a girl whose husband died was expected to stay a widow for life. An Act of 1856 made it legal for Hindu widows to marry again, but custom was still against it, and reformers took up the cause.
+
+Kind: Literature · Region: Dhavaḷēśvaram and Rajahmundry · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Veeresalingam, Svīya Caritramu 1](../SOURCES.md#veeresalingam-svc1), ch. 3, pp. 68, 71–74; [Anjaneyulu 1976](../SOURCES.md#anjaneyulu1976), pp. 15–21, 26–27, 132; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 11, pp. 75–76 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002)
 
 ---
 
@@ -157,11 +220,27 @@ Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Naray
 
 **రాజశేఖర చరిత్రము** · People: Kandukūri Vīrēśaliṅgam
 
-Vīrēśaliṅgam's novel, adapted from Oliver Goldsmith's The Vicar of Wakefield, is conventionally called the first Telugu novel.
+Rājaśēkhara is a well-off householder who cannot resist flattery or display.
+He spends too much on his daughter's wedding, then loses his silver and gold to a holy man who promises to teach him alchemy.
+Only after poverty, a pilgrimage and prison does he get his family and his fortune back.
+Vīrēśaliṅgam printed the story in parts in his own paper, Vivēka Vardhini, in 1878, and as a book in 1880.
+He had started to translate Oliver Goldsmith's The Vicar of Wakefield, but gave it up because its foreign world did not suit his readers.
+His preface admits some help from Goldsmith, and says that everything in the book is new all the same.
+The hero was no prince of legend but a man like the reader.
+The house in the book, the author said later, was more or less his own.
+An English translation, Fortune's Wheel, came out in London in 1887, and The Times praised its pictures of Hindu home life.
+Telugu had no word for a novel yet, so Vīrēśaliṅgam called it a prabandha in prose, and the first attempt at one.
+That is how it is usually remembered, though another was in print before it.
 
-- *Variant:* Narahari Gōpālakr̥ṣṇamma Ceṭṭi's Śrī Raṅgarāja Caritra (1872) is earlier and has also been called the first Telugu novel. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra))
+Image: [The cover of Vivēka Vardhini for February 1878. Rājaśēkhara Caritramu is listed at the top of the right-hand column.](https://commons.wikimedia.org/wiki/File:Vivekavardhani.png) (Kandukuri Veeresalingam, Public domain).
 
-Kind: Literature · Tags: `disputed` · Status: `unverified` · Sources: [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra)
+- *Variant:* Narahari Gōpālakr̥ṣṇamma Ceṭṭi, a deputy collector at Kurnool, had published Śrī Raṅgarāja Caritra in 1872. The Madras gazette called it the first Telugu novel, and Vīrēśaliṅgam had read it. ([Akkiraju 1975](../SOURCES.md#akkiraju1975), pp. 1–2; [Anjaneyulu 1976](../SOURCES.md#anjaneyulu1976), p. 88)
+- *Variant:* Kokkoṇḍa Vēṅkaṭaratnam's Mahāśvēta, older still, has also been put forward. On inspection it proved to be a close translation of an episode from the Sanskrit Kādambarī. ([Akkiraju 1975](../SOURCES.md#akkiraju1975), p. 1)
+- *Variant:* Chenchiah and Bhujanga Rao's history of 1928 calls Rājaśēkhara Caritramu "the earliest novel", and an adaptation of The Vicar of Wakefield. ([Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), p. 116)
+
+- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
+
+Kind: Literature · Region: Rajahmundry · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Veeresalingam, Rājaśēkhara Caritramu](../SOURCES.md#rajasekhara-text), preface to the first edition, dated 20 July 1880; [Vivēka Vardhini, February 1878](../SOURCES.md#vivekavardhini1878), cover, table of contents; [Akkiraju 1975](../SOURCES.md#akkiraju1975), pp. 1–3; [Anjaneyulu 1976](../SOURCES.md#anjaneyulu1976), pp. 88–90; [Barnett 1912](../SOURCES.md#barnett1912), col. 314 · Further reading (not checked for this event): [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra)
 
 ---
 

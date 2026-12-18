@@ -18,13 +18,18 @@
 - **Carey, 1814.** The Serampore mission prints William Carey's grammar of "the Telinga language", written with the Telugu pandit Subba Śāstri. It traces Telugu, like the northern languages, to Sanskrit. ([Carey 1814](../../SOURCES.md#carey1814), preface, pp. i–iii) → [event](../../timeline/07-print-age.md#carey-grammar)
 - **Campbell, 1816.** A. D. Campbell's grammar, printed at Madras, rejects Carey's view and carries F. W. Ellis's argument for a separate southern family. ([Campbell 1816](../../SOURCES.md#campbell1816), introduction, pp. xviii–xxiv; note to the introduction, pp. 1–3) → [event](../../timeline/07-print-age.md#ellis-dravidian-proof)
 - **Brown's Vēmana, 1829.** Charles Philip Brown collates nine manuscripts and prints a selection of Vēmana's verses with translations. ([Brown 1829](../../SOURCES.md#brown1829), preface, pp. i–ii; [Barnett 1912](../../SOURCES.md#barnett1912), cols. 269–270) → [event](../../timeline/07-print-age.md#brown-vemana)
-- **Brown's dictionary, 1852.** Brown edits and prints Telugu classics and compiles the Telugu-English dictionary of 1852, still in print. ([Brown 1852](../../SOURCES.md#brown1852); [Schmitthenner 2001](../../SOURCES.md#schmitthenner2001)) → [event](../../timeline/07-print-age.md#brown-dictionary)
-  - *Note:* Schmitthenner argues that Brown's printed editions helped fix a single canon and text for works that had circulated in variant manuscripts.
+- **Brown's dictionary, 1852.** Brown's Telugu-English dictionary grew out of the word lists he kept for himself from 1820. It runs to 1,303 pages and covers both "the colloquial style used in business" and "the poetical dialect". ([Brown 1852](../../SOURCES.md#brown1852), title page; preface, pp. iii–v; p. 1303) → [event](../../timeline/07-print-age.md#brown-dictionary)
+  - *Its arrangement:* Letters that replace one another at the start of a word, such as *p* and *b*, are filed together, so that either form can be found. ([Brown 1852](../../SOURCES.md#brown1852), preface, p. iv)
+  - *Companion and later editions:* An English-Telugu volume is also dated 1852. A revised Telugu-English edition of 1903 is online. ([Brown 1852, English-Telugu](../../SOURCES.md#brown1852-english), title page; [Brown 1903](../../SOURCES.md#brown1903))
+  - *Further reading:* [Schmitthenner 2001](../../SOURCES.md#schmitthenner2001), on Brown's work as an editor of Telugu classics.
 
 ## Cinnayasūri and the grānthika standard
 
-- **Bāla Vyākaraṇamu.** Paravastu Cinnayasūri writes a grammar of the classical poetic language in Sanskrit-style sūtras, in Telugu, around the 1850s. ([Cinnayasūri, Bāla Vyākaraṇamu](../../SOURCES.md#chinnayasuri-balavyakaranamu)) → [event](../../timeline/07-print-age.md#chinnayasuri-balavyakaranamu)
-- **Its effect.** It becomes the authority for *grānthika*, the formal written register taught in schools and used in prose. Grānthika followed the grammar of poets from centuries earlier and was far from any spoken Telugu. ([Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985))
+- **Bāla Vyākaraṇamu, 1858.** Paravastu Cinnayasūri of the Presidency College, Madras, describes the language of the poets and scholars in 465 Telugu sūtras, in ten chapters. He drew them in part from a grammar he had already written in Sanskrit. ([Venkata Rao 1954](../../SOURCES.md#venkatarao1954), ch. 8, pp. 61–67; [Cinnayasūri, Bāla Vyākaraṇamu](../../SOURCES.md#chinnayasuri-balavyakaranamu), preface) `disputed` → [event](../../timeline/07-print-age.md#chinnayasuri-balavyakaranamu)
+  - *Variant:* Telugu Wikipedia's list of his works dates it 1855. ([తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి](../../SOURCES.md#tewp-chinnayasuri), రచనలు)
+  - *Variant:* Some held that it only translates the Sanskrit *Harikārikalu* of Śiṣṭu Kr̥ṣṇamūrti Śāstri. Vīrēśaliṅgam and others answered that the borrowing went the other way. ([Venkata Rao 1954](../../SOURCES.md#venkatarao1954), ch. 8, p. 64; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3), p. 699)
+- **Its effect.** It pushed the older grammars aside and became the authority for *grānthika*, the formal written register: a word he allowed was correct, and a form he left out was not. ([Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3), p. 699)
+  - *Note:* He had claimed less himself. His opening verses say that the book only points the way. ([Cinnayasūri, Bāla Vyākaraṇamu](../../SOURCES.md#chinnayasuri-balavyakaranamu), opening verses)
 - **The reaction.** The gap between grānthika and speech is what the spoken-language movement fought. See [The spoken-language movement](../05-language-movements/01-spoken-language-movement.md).
 
 ## Modern linguistics
@@ -46,3 +51,8 @@
 - [Fenger 1863](../../SOURCES.md#fenger1863)
 - [Brown 1829](../../SOURCES.md#brown1829)
 - [Barnett 1912](../../SOURCES.md#barnett1912)
+- [Brown 1852, English-Telugu](../../SOURCES.md#brown1852-english)
+- [Brown 1903](../../SOURCES.md#brown1903)
+- [Venkata Rao 1954](../../SOURCES.md#venkatarao1954)
+- [Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3)
+- [తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి](../../SOURCES.md#tewp-chinnayasuri)

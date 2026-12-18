@@ -6,7 +6,7 @@
 ## The family
 
 - **Telugu is Dravidian.** It descends from Proto-Dravidian, the reconstructed common ancestor of a family spoken mainly in South and Central India, with outliers such as Brahui in Pakistan, and by over 200 million people today. ([Kolipakam et al. 2018](../../SOURCES.md#kolipakam2018), §1; [Wikipedia: Dravidian languages](../../SOURCES.md#wp-dravidian-languages), "Distribution") → [event](../../timeline/00-dravidian-roots.md#proto-dravidian)
-- **It is not descended from Sanskrit.** Caldwell concluded that the Dravidian languages "are neither derived from the Sanscrit, nor are capable of being affiliated with it". ([Caldwell 1856](../../SOURCES.md#caldwell1856), p. 36)
+- **It is not descended from Sanskrit.** Caldwell concluded that the Dravidian languages "are neither derived from the Sanscrit, nor are capable of being affiliated with it". ([Caldwell 1856](../../SOURCES.md#caldwell1856), p. 37)
 - **It has borrowed heavily from Sanskrit.** Telugu, like Kannada and Malayalam, has a large number of loanwords from Sanskrit and the later Indo-Aryan languages. ([Wikipedia: Dravidian languages](../../SOURCES.md#wp-dravidian-languages), "Vocabulary")
   - *Variant (traditional):* Older Telugu grammarians, working in the Sanskrit tradition, classified Telugu words by their relation to Sanskrit and often treated the language as derived from it. See [the grammatical tradition](../04-grammar-and-lexicography/01-grammatical-tradition.md).
 - **The four branches.** Dravidian languages are conventionally grouped into North, Central, South (South Dravidian I: Tamil, Malayalam, Kannada and others) and South-Central (South Dravidian II). ([Kolipakam et al. 2018](../../SOURCES.md#kolipakam2018), §1)
@@ -31,7 +31,10 @@
   - *Variant:* William Carey had written in 1814 that the southern languages "have the same origin" as the northern ones, that is, Sanskrit. ([Carey 1814](../../SOURCES.md#carey1814), preface, p. i)
   - *Note:* Campbell held that the Telugu grammarians themselves, from Nannaya on, had kept the two languages apart, because they set the "language of the land" beside words from Sanskrit. ([Campbell 1816](../../SOURCES.md#campbell1816), introduction, p. xxi)
   - *Further reading:* [Trautmann 2006](../../SOURCES.md#trautmann2006), on what he calls "the Dravidian proof".
-- **Caldwell, 1856.** Robert Caldwell's comparative grammar laid out the evidence systematically and gave the family the name "Dravidian". ([Caldwell 1856](../../SOURCES.md#caldwell1856)) → [event](../../timeline/07-print-age.md#caldwell-comparative-grammar)
+- **Caldwell, 1856.** Robert Caldwell's comparative grammar laid out the evidence systematically and gave the family the name "Dravidian", which he took from Sanskrit writers in preference to "Tamulian". ([Caldwell 1856](../../SOURCES.md#caldwell1856), introduction, pp. 26–27) → [event](../../timeline/07-print-age.md#caldwell-comparative-grammar)
+  - *His evidence:* The pronouns, numerals, inflexions and word order of the Dravidian languages are "originally and radically different from the Sanscrit". ([Caldwell 1856](../../SOURCES.md#caldwell1856), introduction, p. 30)
+  - *Note:* He began without knowing of Ellis's work, and later named Ellis as the first in the field. ([Caldwell 1856](../../SOURCES.md#caldwell1856), preface, p. iv)
+  - *Note:* He also tied Dravidian to a "Scythian" group that included Finnish. Most specialists now reject a link with Uralic, the family of Finnish. ([Caldwell 1856](../../SOURCES.md#caldwell1856), preface, p. v; [Wikipedia: Dravidian languages](../../SOURCES.md#wp-dravidian-languages), "Proposed relations with other families")
 - **Krishnamurti, 2003.** The Telugu linguist Bhadriraju Krishnamurti's *The Dravidian Languages* replaced Caldwell as the standard survey. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)) → [event](../../timeline/09-modern-age.md#krishnamurti-dravidian-languages)
 
 ## Sources
