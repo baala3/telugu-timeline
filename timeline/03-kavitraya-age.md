@@ -345,5 +345,6 @@ Image: [The temple of Virūpākṣa at Hampi, the god of the founding story, see
 - *Variant:* Bukka, not Harihara, built the "city of Victory", says an inscription of 1378. ([Venkataramanayya 1933](../SOURCES.md#venkataramanayya1933), pp. 52–53)
 
 - *Copper-plate grant:* A royal gift of land or a village, engraved on copper plates strung together on a ring that carries the king's seal. The plates were kept by the receiving family or temple as their title deed. Most of what is known about the early dynasties of the Telugu country comes from them.
+- *Vijayanagara (విజయనగరము):* An empire that ruled most of southern India from its capital on the Tungabhadra, now the ruins at Hampi. It was founded about 1336, and its capital was sacked in 1565, after the battle of Talikota.
 
 Kind: States & movements · Region: Hampi, on the Tungabhadra · Tags: `scholarly` `traditional` `disputed` · Status: `verified` (2026-12-18) · Sources: [Venkataramanayya 1933](../SOURCES.md#venkataramanayya1933), pp. 48–54, 130; [Wikipedia: Vijayanagara Empire](../SOURCES.md#wp-vijayanagara-empire), lead and the section on language · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002)

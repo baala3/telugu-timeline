@@ -4,20 +4,35 @@
 
 > 1500–1600 · 9 events · [All eras](../TIMELINE.md) · Previous: [The Age of Śrīnātha and Potana](04-srinatha-age.md) · Next: [The Southern and Deccan Courts](06-southern-courts.md)
 
-Vijayanagara under Kṛṣṇadevarāya makes Telugu its prestige literary language.
+Vijayanagara under Kr̥ṣṇadēvarāya makes Telugu its prestige literary language.
 The prabandha becomes the defining classical form.
 
 ---
 
-## 1509–1529: Kṛṣṇadēvarāya rules Vijayanagara
+## 1509–1529: Kr̥ṣṇadēvarāya rules Vijayanagara
 
 <a id="krishnadevaraya-reign"></a>
 
-**శ్రీకృష్ణదేవరాయలు** · People: Kṛṣṇadēvarāya
+**శ్రీకృష్ణదేవరాయలు** · People: Kr̥ṣṇadēvarāya, Domingo Paes
 
-Under Kṛṣṇadēvarāya the empire is at its height, and Telugu becomes the first language of its literary court, alongside Sanskrit, Kannada and Tamil.
+Kr̥ṣṇadēvarāya came to the throne of Vijayanagara in 1509, after his half-brother Vīranarasiṁha.
+Under him the empire was at its height.
+He took the forts of Udayagiri, Koṇḍavīḍu and Koṇḍapalli from the Gajapati king of Orissa, whose daughter he married, and in 1520 he won Raichur from the sultan of Bijapur.
+The Portuguese traveller Domingo Paes saw him about that year.
+He describes a cheerful man, marked by smallpox, "a great ruler and a man of much justice, but subject to sudden fits of rage".
+He sums him up as "gallant and perfect" in all things.
+The king supported poets in Sanskrit, Kannada and Tamil, but Telugu was the main literary language of his court.
+He wrote in it himself.
+In his Āmuktamālyada a god addresses him as the king of Kannada, and asks him for a poem in Telugu.
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002); [Reddy 2010](../SOURCES.md#reddy2010)
+Image: [Bronze statues of Kr̥ṣṇadēvarāya and his queens Cinnādēvi and Tirumaladēvi in the temple at Tirumala, photographed for a report of 1930.](https://commons.wikimedia.org/wiki/File:Bronze_statues_of_King_Krishnadevaraya_and_his_queen_consorts%2C_Chinna_Devi_and_Tirumala_Devi.jpg) (The Tirupati Devasthanam Epigraphical Report (1930), Public domain).
+
+- *Variant:* He died on 17 October 1529. ([Wikipedia: Krishnadevaraya](../SOURCES.md#wp-krishnadevaraya), lead)
+- *Variant:* His reign ran to 1530, the year in which his brother Acyuta followed him. ([Sewell 1900](../SOURCES.md#sewell1900), p. 180 (table); [Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Kr̥ṣṇadēvarāyalu, p. 9; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 5, p. 101)
+
+- *Vijayanagara (విజయనగరము):* An empire that ruled most of southern India from its capital on the Tungabhadra, now the ruins at Hampi. It was founded about 1336, and its capital was sacked in 1565, after the battle of Talikota.
+
+Kind: States & movements · Region: Vijayanagara (Hampi), on the Tungabhadra · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Sewell 1900](../SOURCES.md#sewell1900), pp. 120–122; Narrative of Domingo Paes, pp. 246–247; [Reddy 2011](../SOURCES.md#reddy2011), pp. 44, 49–50, 61, 67–68, 119 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002); [Reddy 2010](../SOURCES.md#reddy2010) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
 
 ---
 
@@ -25,13 +40,30 @@ Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources
 
 <a id="amuktamalyada"></a>
 
-**దేశ భాషలందు తెలుగు లెస్స** · People: Kṛṣṇadēvarāya
+**దేశ భాషలందు తెలుగు లెస్స** · People: Kr̥ṣṇadēvarāya, Āṇḍāḷ, Vinukoṇḍa Vallabharāya
 
-The emperor's own Telugu poem tells the story of Āṇḍāḷ.
-In its opening, the god Āndhra Viṣṇu tells him to write in Telugu, because among the regional languages Telugu is the finest.
-The line is still the most quoted praise of the language.
+On his way to war in Kaliṅga, Kr̥ṣṇadēvarāya writes, he fasted for a day at the temple of Āndhra Viṣṇu at Śrīkākuḷam, in the Krishna delta.
+Before dawn the god came to him in a dream.
+You have written all these works in Sanskrit, he said; is a poem in Telugu beyond you?
+Then comes the most quoted praise of the language.
+Why Telugu?
+Because the country is Telugu, the god is a Telugu king, and Telugu is one of a kind.
+"After speaking with all your lords at court, didn't you realize - among all the regional languages, Telugu is the best!"
+The line has an older twin.
+A verse in Vinukoṇḍa Vallabharāya's play Krīḍābhirāmamu, of about a century before, has the same words, "dēśa bhāṣalandu tenugu lessa".
+There Sanskrit is the mother of all languages, and Telugu the daughter who is finer than her mother.
+The story the god asks for is his own wedding to Āṇḍāḷ, the Tamil poet-saint who wore his garlands before they were offered to him. Āmuktamālyada means "she who gave the garland she had worn".
 
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Āmuktamālyada](../SOURCES.md#amuktamalyada); [Reddy 2010](../SOURCES.md#reddy2010) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+Image: [The title page of an edition of the Āmuktamālyada with a Telugu commentary, printed at Madras in 1907.](https://commons.wikimedia.org/wiki/File:Amuktamalyada_by_Krishnadevaraya.jpg) (Telugu Collection for the British Library, London, Public domain).
+
+- *Variant:* The dream, if it is to be dated, fell on 27 January 1519, or on 3 November of that year. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 5, p. 92)
+- *Variant:* Verses in the poem recall the king's battles as late as 1522 and 1523, so it was finished after them. ([Reddy 2011](../SOURCES.md#reddy2011), p. 67 (table))
+- *Variant:* Allasāni Peddana wrote the poem for the king. Arudra traces the claim to the grammarian Appakavi, and both he and Veeresalingam reject it. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 5, pp. 89–92; [Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Kr̥ṣṇadēvarāyalu, p. 34)
+
+- *The Āḻvārs (ఆళ్వారులు):* Twelve poet-saints of the Tamil country, devoted to Viṣṇu, who lived in the second half of the first millennium. Āṇḍāḷ, also called Gōdādēvi, is the only woman among them.
+- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
+
+Kind: Literature · Region: Śrīkākuḷam, Krishna delta · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Āmuktamālyada](../SOURCES.md#amuktamalyada), 1.11–17, pp. 3–5; [Reddy 2011](../SOURCES.md#reddy2011), pp. 4, 49–50, 119–120; [Vallabharāya, Krīḍābhirāmamu](../SOURCES.md#kridabhiramamu), verse 37, p. 95; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), pp. 66, 70–71; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 5, pp. 76–77 · Further reading (not checked for this event): [Reddy 2010](../SOURCES.md#reddy2010) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
 
 ---
 
@@ -39,12 +71,26 @@ Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Āmuk
 
 <a id="manucharitramu"></a>
 
-**మనుచరిత్రము** · People: Allasāni Peddana, Kṛṣṇadēvarāya
+**మనుచరిత్రము** · People: Allasāni Peddana, Kr̥ṣṇadēvarāya
 
-Peddana expands a short Purāṇic episode into an ornate, self-contained narrative poem.
-Manucaritramu sets the pattern for the prabandha, and Peddana is honoured as āndhra kavitā pitāmaha, grandfather of Telugu poetry.
+Kr̥ṣṇadēvarāya sat among scholars in his hall Bhuvanavijaya, "Conquest of the World", and asked Allasāni Peddana for a poem.
+Of the seven things a man can leave behind, from a son to a temple, only a poem does not decay, he said.
+He called Peddana āndhra kavitā pitāmaha, the grandfather of Telugu poetry, and chose the subject himself: the birth of Svārōciṣa Manu, as the Mārkaṇḍēya Purāṇa tells it.
+So Peddana describes it at the start of the Manucaritramu, which he dedicated to the king.
+In the story a pious Brahmin travels by magic to the Himalaya, where a heavenly woman falls in love with him.
+He refuses her.
+A gandharva who wants her takes on the Brahmin's shape and is accepted, and the Manu is descended from their union.
+Earlier Telugu poets had mostly retold whole epics and Purāṇas.
+Peddana took one episode and filled it out with description and invention of his own, and poets took his way of doing it as their model.
+In a verse said to be Peddana's, written after the king's death, he remembers that Kr̥ṣṇadēvarāya lifted his palanquin with his own hand when the poem was presented.
 
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+- *Variant:* The founder of the prabandha was the king himself, with the Āmuktamālyada; Peddana made it the standard form. ([Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), pp. 70, 72)
+- *Variant:* The Manucaritramu came first. The Āmuktamālyada takes most of its praise of the royal line from it. ([Reddy 2011](../SOURCES.md#reddy2011), p. 111; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 5, pp. 89–90)
+
+- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
+- *Vijayanagara (విజయనగరము):* An empire that ruled most of southern India from its capital on the Tungabhadra, now the ruins at Hampi. It was founded about 1336, and its capital was sacked in 1565, after the battle of Talikota.
+
+Kind: Literature · Region: Vijayanagara (Hampi), on the Tungabhadra · Tags: `scholarly` `traditional` · Status: `verified` (2026-12-18) · Sources: [Peddana, Manucaritramu](../SOURCES.md#manucharitramu-text), 1.13–17, pp. 16–18; colophon of canto 1, p. 80; [Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Allasāni Peddanna, pp. 39, 42–43; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), pp. 72–74; [Krishnaswami Aiyangar 1919](../SOURCES.md#krishnaswami1919), pp. 132, 152–153 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
 
 ---
 
@@ -52,14 +98,30 @@ Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Naray
 
 <a id="ashtadiggajas"></a>
 
-**అష్టదిగ్గజాలు**
+**అష్టదిగ్గజాలు** · People: Allasāni Peddana, Nandi Timmana, Dhūrjaṭi, Piṅgaḷi Sūranna, Tenāli Rāmakr̥ṣṇa, Kr̥ṣṇadēvarāya
 
-Tradition seats eight great poets at Kṛṣṇadēvarāya's court, usually Peddana, Nandi Timmana, Dhūrjaṭi, Mādayagāri Mallana, Ayyalarāju Rāmabhadruḍu, Piṅgaḷi Sūranna, Rāmarājabhūṣaṇuḍu and Tenāli Rāmakr̥ṣṇa.
+Tradition seats eight great Telugu poets around Kr̥ṣṇadēvarāya, as the eight elephants of the directions stand around the world.
+The usual list is Allasāni Peddana, Nandi Timmana, Ayyalarāju Rāmabhadruḍu, Dhūrjaṭi, Mādayagāri Mallana, Piṅgaḷi Sūranna, Rāmarājabhūṣaṇuḍu and Tenāli Rāmakr̥ṣṇa.
+There does seem to have been such a group.
+An inscription from Tippalūru, in the Kadapa country, says that the king had given that village to the aṣṭadiggajas.
+But it was set up later, by others, and it does not name the poets or say in what languages they wrote.
+The names are therefore guesswork, and they do not all fit.
+Peddana and Timmana dedicated poems to the king.
+The last three on the list almost certainly wrote after his time, under Rāma Rāya, who was defeated at Talikota in 1565, or later still.
+Tenāli Rāmakr̥ṣṇa is remembered across the Telugu country as the court jester of a hundred stories.
+The poet who wrote the Pāṇḍuraṅga Māhātmyamu under that name is serious and devout.
 
-- *Variant:* The list is a later tradition. Several of the eight wrote after Kṛṣṇadēvarāya's death, and the membership differs between sources. ([Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002))
-- *Variant:* Tenāli Rāmakr̥ṣṇa's fame as the court jester comes from folk tales that are separate from the poet's own work. ([Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002))
+Image: [A modern model of Kr̥ṣṇadēvarāya's court, with the eight poets seated on either side of the king.](https://commons.wikimedia.org/wiki/File:Model_of_court_in_Sri_Krishnadevaraya_asthanam.jpg) (IM3847, CC BY-SA 4.0).
 
-Kind: Literature · Tags: `traditional` `folk` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+- *Variant:* The eight cannot be named for certain, and need not all have been Telugu poets. Scholars have drawn up differing lists, some of which bring in Rādhāmādhavakavi or Rudrakavi. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 5, pp. 95–97)
+- *Variant:* Ayyalarāju Rāmabhadruḍu was a very young poet in the king's time, and began a book at his order. ([Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Kr̥ṣṇadēvarāyalu, p. 30)
+- *Variant:* Rāmabhadruḍu lived about 1550, and it cannot be said whether he was there in the king's time. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 6, p. 55)
+
+- *Diggaja (దిగ్గజము):* One of the eight elephants that, in Hindu tradition, hold up the world at the eight points of the compass. The word is also used for a person who is a pillar of a field of learning.
+- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
+- *Vijayanagara (విజయనగరము):* An empire that ruled most of southern India from its capital on the Tungabhadra, now the ruins at Hampi. It was founded about 1336, and its capital was sacked in 1565, after the battle of Talikota.
+
+Kind: Literature · Region: Vijayanagara (Hampi), on the Tungabhadra · Tags: `traditional` `disputed` `folk` · Status: `verified` (2026-12-18) · Sources: [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 5, pp. 95–96; [Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Kr̥ṣṇadēvarāyalu, pp. 29–30; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), pp. 26, 72, 83; [Reddy 2011](../SOURCES.md#reddy2011), p. 50 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
 
 ---
 

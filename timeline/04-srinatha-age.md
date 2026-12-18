@@ -100,13 +100,26 @@ Kind: Song & performance · Region: Tirumala · Tags: `scholarly` `traditional` 
 
 <a id="potana-bhagavatamu"></a>
 
-**పోతన భాగవతము** · People: Bammera Pōtana
+**పోతన భాగవతము** · People: Bammera Pōtana, Veligandala Nāraya
 
-Pōtana's Telugu Bhāgavata Purāṇa becomes the most loved devotional text in Telugu, its verses memorized across classes.
-Tradition says he refused to dedicate it to a king and offered it to Rāma.
+Nannaya, Tikkana and the others put the old stories into Telugu, writes Bammera Pōtana, but by his own good fortune they left the Bhāgavata undone.
+He would do it, and so not be born again.
+His preface tells how it began.
+On the night of a lunar eclipse he bathed in the Gaṅgā, probably here the Gōdāvarī, and sat on the sand to meditate on Śiva.
+A kingly figure with a bow appeared, said that he was Rāmabhadra, and told him to write the Bhāgavata in Telugu in his name.
+"They say that what is spoken is the Bhāgavata, and that he who makes me speak is Rāmabhadra", Pōtana answers; why then tell any other tale?
+He gave the poem to no king.
+Rather than hand it to "these wretched lords of men" for towns and carriages, he says, he told it to Hari for the good of the world.
+Part of his text was lost early, and others filled the gaps: Gaṅgana, Ērcūri Siṅgana and Veligandala Nāraya.
+Portions of it, the rescue of the elephant king and the wedding of Rukmiṇī above all, became known even to people who could not read.
 
-- *Variant:* Pōtana is traditionally placed at Bammera near Warangal in Telangana. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra))
-- *Variant:* A rival tradition places him at Ontimitta in the Kadapa region. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra))
-- *Variant:* A folk story makes Śrīnātha his brother-in-law and rival. It is a legend with no documentary support. ([Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002))
+Image: [A modern statue of Pōtana, holding his palm-leaf book, in the village of Bammera.](https://commons.wikimedia.org/wiki/File:Bammera-village_potana-2007dec3.JPG) (V Sambasiva Rao, CC BY-SA 3.0).
 
-Kind: Literature · Tags: `scholarly` `traditional` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002); [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+- *Variant:* He lived at Warangal, the Ēkaśilānagara of his preface, and his family came from the village of Bammera nearby. ([Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Bammera Pōtarāju, pp. 581–584)
+- *Variant:* His home was Oṇṭimiṭṭa in the Kadapa country. The first printed edition of the poem said so, and Veeresalingam argues against it. ([Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Bammera Pōtarāju, pp. 581–584; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), p. 63)
+- *Variant:* Siṅgama Nāyaka, lord of Rācakoṇḍa, asked for the dedication, was refused, and had the book buried in the ground, where worms ate parts of it. Others say that it decayed in the box where Pōtana kept it. ([Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Bammera Pōtarāju, pp. 590–592)
+- *Variant:* Śrīnātha was his brother-in-law, and came in a palanquin to persuade him to sell the poem to a king. Veeresalingam tells this among the stories that later people made up. ([Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Bammera Pōtarāju, pp. 589, 592–594)
+
+- *Bhāgavata Purāṇa (భాగవత పురాణము):* A Sanskrit scripture in twelve books about Viṣṇu and his devotees. Its long tenth book, the life of Kr̥ṣṇa, is the best loved.
+
+Kind: Literature · Region: Warangal country, Telangana · Tags: `scholarly` `traditional` `disputed` `folk` · Status: `verified` (2026-12-18) · Sources: [Pōtana, Bhāgavatamu](../SOURCES.md#potana-bhagavatamu-text), 1.13–23; [Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Bammera Pōtarāju, pp. 582–584, 586, 590–592; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), pp. 63–65 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002); [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)

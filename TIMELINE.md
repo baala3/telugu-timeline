@@ -6,7 +6,7 @@
 > Each era has its own file in [`timeline/`](timeline/), and each event links to the file that treats it in depth.
 > Back to the [README](README.md) · see [AGENTS.md](AGENTS.md) for how to read the tags · machine-readable in [`data/events.jsonl`](data/events.jsonl).
 
-**84 events** across 10 eras · 35 verified against their sources, 49 not yet verified.
+**84 events** across 10 eras · 40 verified against their sources, 44 not yet verified.
 
 ## Eras
 
@@ -26,7 +26,7 @@
    Court poetry under the Reddi kings, Potana's Bhāgavatamu, and Annamayya's songs at Tirumala.
 
 6. **[The Prabandha Age](timeline/05-prabandha-age.md)** (ప్రబంధ యుగం) · 1500–1600 · 9 events  
-   Vijayanagara under Kṛṣṇadevarāya makes Telugu its prestige literary language. The prabandha becomes the defining classical form.
+   Vijayanagara under Kr̥ṣṇadēvarāya makes Telugu its prestige literary language. The prabandha becomes the defining classical form.
 
 7. **[The Southern and Deccan Courts](timeline/06-southern-courts.md)** (దక్షిణాంధ్ర యుగం) · 1600–1800 · 7 events  
    After Vijayanagara, Telugu literature flourishes in the Nāyaka courts of the Tamil country and at Golconda: dance-drama, padams and the songs of the composers.
