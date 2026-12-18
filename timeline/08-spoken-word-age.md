@@ -12,13 +12,29 @@ The fight to write as people speak, new poetry, and the movement that made Andhr
 
 <a id="vyavaharika-movement"></a>
 
-**వ్యావహారిక భాషోద్యమం** · People: Giḍugu Veṅkaṭa Rāmamūrti, Gurajāḍa Appārāvu
+**వ్యావహారిక భాషోద్యమం** · People: Giḍugu Vēṅkaṭa Rāmamūrti, Gurajāḍa Appārāvu, J. A. Yates, P. T. Srinivasa Iyengar, Jayanti Rāmayya
 
-Giḍugu Veṅkaṭa Rāmamūrti argues that schools and modern prose should use vyāvahārika, the educated spoken language, instead of the grānthika register codified by Cinnayasūri.
-Gurajāḍa supports him.
-The fight runs for decades, and the spoken standard eventually wins.
+In 1906 J.
+A.
+Yates, an English inspector of schools who was learning Telugu, asked why the language of books was so far from the one people spoke.
+He was sent to two men: Gurajāḍa Appārāvu, who had already written a play in spoken Telugu, and Giḍugu Vēṅkaṭa Rāmamūrti, a history lecturer at Parlakimidi.
+Rāmamūrti asked for time to study the question.
+In 1909 and 1910 he told conferences of teachers that languages change, and that schools should teach pupils to write living Telugu.
+The pandits answered with a petition to the government, signed by thousands.
+They called the leaders, an Englishman, a Tamil and two Telugus, the "wicked four".
+In 1914 the University of Madras declared itself "unable to accept what is known as Modern Telugu".
+Rāmamūrti then toured the country with a cartload of books and manuscripts, showing that the old poets, and his opponents too, used the very forms they condemned.
+His plea was for prose, not for poetry.
+It was no revolution, he said: people had written prose that way until Cinnayasūri put a stop to it.
+By the time he died in 1940 writers and newspapers had taken up spoken Telugu, but the universities had not.
+Madras allowed it in examinations only in the 1950s.
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985); [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
+Image: [Giḍugu Rāmamūrti, his hand on a pile of books, in the library journal Andhra Granthalayam in 1940, the year he died.](https://commons.wikimedia.org/wiki/File:Gidugu_Venkata_Ramamurthy_from_Andhra_Granthalayam_1940_03%2C06_01_Volume_No_01_Issue_No_03%2C04_1_(page_5_crop).jpg) (Andhra Desa library association, Public domain).
+
+- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+
+Kind: States & movements · Region: Parlakimidi and Visakhapatnam · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 139–145; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Giḍugu Vēṅkaṭa Rāmamūrti, pp. 354–355; [Gurajāḍa, Kanyāśulkam](../SOURCES.md#kanyasulkam1909), preface of 1 May 1909 · Further reading (not checked for this event): [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985); [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
 
 ---
 
@@ -26,22 +42,57 @@ Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources
 
 <a id="andhra-mahasabha-1913"></a>
 
-Telugu speakers in Madras Presidency organize to demand a separate province for the Telugu-speaking districts.
-It is the start of the Andhra movement.
+**ప్రథమాంధ్ర మహాసభ** · People: Bayyā Narasiṁhēśvara Śarma, Koṇḍa Vēṅkaṭappayya, Vēmavarapu Rāmadāsu
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
+In 1911 the British undid the partition of Bengal and drew new provinces, much of them along lines of language.
+In the Telugu districts of Madras Presidency, young men at Guntur began to ask why there should not be an Andhra province too.
+The first Andhra Mahāsabha, or great assembly, met at Bapatla on 26 May 1913, the day after a political conference of Guntur district.
+The president, Bayyā Narasiṁhēśvara Śarma, was garlanded like a prince on his way to be crowned and led in with music.
+He spoke of the old Andhra kings, and only hinted at a province.
+Then Vēmavarapu Rāmadāsu moved that a separate Andhra province be formed, and the hall was in uproar.
+Three of the best-known Telugu politicians were against it, and an official in the audience protested that nobody had warned him it would be raised.
+Koṇḍa Vēṅkaṭappayya, who wanted the province himself, feared that a split would kill the young movement.
+At his urging the assembly put off the demand, and set up a standing committee to win people over first.
+The assembly met every year after that.
+In 1917 the Congress agreed to make the Telugu districts a province within its own organization.
+
+- *Variant:* The assembly first passed the demand for a province at its fourth meeting, at Kakinada in 1916, says Ayyadēvara Kāḷēśvararāvu. ([Kaleswara Rao 1959](../SOURCES.md#kaleswararao1959), pp. 225–226)
+- *Variant:* It had already asked the government for a province at its third, at Visakhapatnam in 1915, says Koṇḍa Vēṅkaṭappayya. ([Konda Venkatappayya 1952](../SOURCES.md#konda1952), p. 222)
+
+- *Madras Presidency:* The British province that covered most of South India, governed from Madras (now Chennai). It took in speakers of Telugu, Tamil, Kannada and Malayalam. The Telugu-speaking districts to its north-west, around Hyderabad, belonged to the Nizam's state instead.
+
+Kind: States & movements · Region: Bapatla, Guntur district · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Konda Venkatappayya 1952](../SOURCES.md#konda1952), pp. 207–211; [Kaleswara Rao 1959](../SOURCES.md#kaleswararao1959), pp. 215–224; [Syam Sundar 2019](../SOURCES.md#syamsundar2019), whole article; [Pattabhi Sitaramayya 1935](../SOURCES.md#pattabhi1935), p. 250 · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
 
 ---
 
-## c. 1915: Bhāva kavitvam, romantic poetry
+## c. 1913: Bhāva kavitvam, romantic poetry
 
 <a id="bhava-kavitvam"></a>
 
-**భావ కవిత్వం** · People: Rāyaprōlu Subbārāvu, Dēvulapalli Kr̥ṣṇaśāstri
+**భావ కవిత్వం** · People: Rāyaprōlu Subbārāvu, Dēvulapalli Kr̥ṣṇaśāstri, G. Harisarvōttama Rāvu
 
-Rāyaprōlu Subbārāvu, Dēvulapalli Kr̥ṣṇaśāstri and others write personal lyric poetry in a modern idiom, breaking with the prabandha tradition.
+Two young people love each other but cannot marry.
+They promise to be friends for life, he ties a bracelet of grass wet with tears on her wrist, and they call each other brother and sister.
+This is Tr̥ṇakaṅkaṇamu, "The Bracelet of Grass", by Rāyaprōlu Subbārāvu, who was about twenty when he wrote it.
+Young poets who had read Keats and Shelley took it as a beginning.
+They wrote short poems about their own joys and sorrows, about nature, and about love, above all love in separation.
+Their publisher advertised the books in 1916 under an English heading, "The Telugu Romantic Poetry".
+Dēvulapalli Kr̥ṣṇaśāstri became one of the most famous of them.
+The name came later.
+G.
+Harisarvōttama Rāvu, editor of the newspaper Andhra Patrika, coined bhāva kavitvam, "poetry of feeling", in 1920.
+Older critics were offended: was there no feeling in the classics?
+The answer was that the old poets had worked to bring out a rasa, and the new ones cared for the feeling itself.
 
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao 2003](../SOURCES.md#narayanarao2003)
+Image: [The title page of Tenugu Tōṭa, "The Telugu Garden", another of Rāyaprōlu Subbārāvu's early books, in the silver jubilee edition of 1938.](https://commons.wikimedia.org/wiki/File:Tenugu_Thota_Cover_page_(page_3_crop).jpg) (Rayaprolu Subba Rao, Public domain).
+
+- *Variant:* Gurajāḍa Appārāvu came first. His Mutyāla Saramulu, in a new metre taken from folk song, was written two years before Tr̥ṇakaṅkaṇamu. ([Raju 1944](../SOURCES.md#raju1944), p. 59; [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 175, 177)
+- *Variant:* It was Subbārāvu himself who gave bhāva kavitvam its name. ([Madhunapantula 1940](../SOURCES.md#andhra-racayitalu), Rāyaprōlu Subbārāvu, p. 462)
+
+- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
+- *Rasa (రసము):* The lasting mood, such as love, pity or courage, that a poem or play should leave its audience with. Sanskrit critics counted eight or nine, each built up from passing feelings called bhāvas.
+
+Kind: Literature · Region: Coastal Andhra · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Rāyaprōlu, Tr̥ṇakaṅkaṇamu](../SOURCES.md#trinakankanamu), opening page, "Silver Jubilee Edition: 1913–1938"; [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 116, 175–181; [Raju 1944](../SOURCES.md#raju1944), pp. 59–61; [Granthālaya Sarvasvamu 1916](../SOURCES.md#sarvasvamu1916), advertisement, p. 86 · Further reading (not checked for this event): [Narayana Rao 2003](../SOURCES.md#narayanarao2003)
 
 ---
 
@@ -49,10 +100,28 @@ Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Naray
 
 <a id="tallapaka-plates-found"></a>
 
-Copper plates inscribed with the songs of Annamayya and his descendants are found in a sealed room at the Tirumala temple.
-Their publication restores Annamayya to Telugu literature and music.
+People: Sadhu Subrahmanya Sastry, Vēṭūri Prabhākara Śāstri, Rāḷḷapalli Anantakr̥ṣṇa Śarma
 
-Kind: Song & performance · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2005](../SOURCES.md#narayanarao-shulman2005) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
+In the sixteenth century the songs of Annamayya and his family were cut into copper plates.
+They were kept at Tirumala in a small stone room beside the shrine, called the saṅkīrtana bhāṇḍāram, the treasury of songs.
+In time the songs dropped out of use and the room was forgotten.
+The plates are usually said to have been rediscovered in 1922.
+By 1930 the temple's archaeologist, Sadhu Subrahmanya Sastry, could report about three thousand of them.
+The historian K.
+A.
+Nilakanta Sastri, introducing his report, asked for a large selection to be printed.
+The temple published them slowly, from the 1930s on.
+Vēṭūri Prabhākara Śāstri, who took charge of the plates, wrote that it had been his first wish on coming to Tirupati to make all the Tāḷḷapāka poets' work known.
+Rāḷḷapalli Anantakr̥ṣṇa Śarma set songs to new music, since the plates name the rāgas but the old tunes were lost.
+They are now an integral part of Carnatic concerts.
+
+- *Variant:* They had never been quite lost. A. D. Campbell heard of "some thousand sheets of copper" in the temple before 1816 and sent a man to look. He had a treatise on grammar copied, and passed over the rest as "nothing but voluminous hymns in praise of the deity". ([Campbell 1816](../SOURCES.md#campbell1816), introduction, p. xv, note)
+- *Variant:* The government epigraphist's report for 1915 already mentions plates in "the Tallapakamvari-kottu on the Tirupati hill". ([Subrahmanya Sastry 1930](../SOURCES.md#subrahmanyasastry1930), p. 281)
+- *Variant:* They were discovered by Vēṭūri Prabhākara Śāstri, in the late 1940s. ([Rajanikanta Rao 1978](../SOURCES.md#rajanikantarao1978), opening paragraphs)
+
+- *Saṅkīrtana (సంకీర్తన):* A song in praise of a god, made to be sung. The Tāḷḷapāka poets also called it a padam, and sorted theirs into songs of love (śr̥ṅgāra) and songs of the spirit (adhyātma).
+
+Kind: Song & performance · Region: Tirumala · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Sriram V. 2019](../SOURCES.md#sriram2019), whole article; [Subrahmanya Sastry 1930](../SOURCES.md#subrahmanyasastry1930), foreword by K. A. Nilakanta Sastri; pp. 279–290; [Veturi 1945](../SOURCES.md#veturi1945), preface, pp. xvi–xviii; [Veturi, Annamācārya Caritra Pīṭhika](../SOURCES.md#veturi-pithika), p. 118 · Further reading (not checked for this event): [Narayana Rao & Shulman 2005](../SOURCES.md#narayanarao-shulman2005) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
 
 ---
 

@@ -10,7 +10,9 @@
 - **How many.** About 3,000 copper plates with some 9,000 songs, by Annamayya, his son and his grandson, had been transcribed by 1930. ([Subrahmanya Sastry 1930](../../SOURCES.md#subrahmanyasastry1930), p. 2)
   - *Variant (traditional):* Annamayya alone composed 32,000, says his grandson. ([Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu](../../SOURCES.md#annamacharya-charitramu), pp. 48–49)
   - *Variant:* 14,904 of his songs survive. ([Wikipedia: Annamacharya](../../SOURCES.md#wp-annamacharya), lead)
-- **Rediscovery.** The copper plates came to light in a sealed room at Tirumala in 1922, and their publication brought Annamayya back into literature and concert music. → [event](../../timeline/08-spoken-word-age.md#tallapaka-plates-found)
+- **Rediscovery.** The copper plates, in a small stone room beside the shrine at Tirumala, are usually said to have been rediscovered in 1922. Their slow publication from the 1930s on brought Annamayya back into literature and concert music. ([Sriram V. 2019](../../SOURCES.md#sriram2019); [Subrahmanya Sastry 1930](../../SOURCES.md#subrahmanyasastry1930), p. 290; [Veturi 1945](../../SOURCES.md#veturi1945), preface, pp. xvi–xviii) → [event](../../timeline/08-spoken-word-age.md#tallapaka-plates-found)
+  - *Variant:* They were never quite lost. Campbell had them examined before 1816, and found "nothing but voluminous hymns in praise of the deity". ([Campbell 1816](../../SOURCES.md#campbell1816), introduction, p. xv)
+  - *Variant:* Vēṭūri Prabhākara Śāstri discovered them in the late 1940s. ([Rajanikanta Rao 1978](../../SOURCES.md#rajanikantarao1978))
 
 ## The Tanjavur court
 
@@ -54,6 +56,10 @@
 
 ## Sources
 
+- [Sriram V. 2019](../../SOURCES.md#sriram2019)
+- [Veturi 1945](../../SOURCES.md#veturi1945)
+- [Campbell 1816](../../SOURCES.md#campbell1816)
+- [Rajanikanta Rao 1978](../../SOURCES.md#rajanikantarao1978)
 - [Ramanujan et al. 1994](../../SOURCES.md#ramanujan-et-al1994)
 - [Brown 1829](../../SOURCES.md#brown1829)
 - [Subrahmanya Sastry 1930](../../SOURCES.md#subrahmanyasastry1930)

@@ -7,52 +7,163 @@
   title: Giḍugu Rāmamūrti's campaign for spoken Telugu
   te: వ్యావహారిక భాషోద్యమం
   summary: >-
-    Giḍugu Veṅkaṭa Rāmamūrti argues that schools and modern prose should use vyāvahārika, the educated spoken language,
-    instead of the grānthika register codified by Cinnayasūri. Gurajāḍa supports him.
-    The fight runs for decades, and the spoken standard eventually wins.
-  actors: [Giḍugu Veṅkaṭa Rāmamūrti, Gurajāḍa Appārāvu]
+    In 1906 J. A. Yates, an English inspector of schools who was learning Telugu, asked why the language of books was so far from the one people spoke.
+    He was sent to two men: Gurajāḍa Appārāvu, who had already written a play in spoken Telugu, and Giḍugu Vēṅkaṭa Rāmamūrti, a history lecturer at Parlakimidi.
+
+    Rāmamūrti asked for time to study the question.
+    In 1909 and 1910 he told conferences of teachers that languages change, and that schools should teach pupils to write living Telugu.
+    The pandits answered with a petition to the government, signed by thousands.
+    They called the leaders, an Englishman, a Tamil and two Telugus, the "wicked four".
+
+    In 1914 the University of Madras declared itself "unable to accept what is known as Modern Telugu".
+    Rāmamūrti then toured the country with a cartload of books and manuscripts, showing that the old poets, and his opponents too, used the very forms they condemned.
+    His plea was for prose, not for poetry.
+    It was no revolution, he said: people had written prose that way until Cinnayasūri put a stop to it.
+
+    By the time he died in 1940 writers and newspapers had taken up spoken Telugu, but the universities had not.
+    Madras allowed it in examinations only in the 1950s.
+  actors: [Giḍugu Vēṅkaṭa Rāmamūrti, Gurajāḍa Appārāvu, J. A. Yates, P. T. Srinivasa Iyengar, Jayanti Rāmayya]
   tags: [scholarly]
-  sources: [krishnamurti-gwynn1985, mitchell2009]
+  sources:
+    - { key: sitapati1968, loc: "pp. 139–145" }
+    - { key: sangraha-vijnana3, loc: "Giḍugu Vēṅkaṭa Rāmamūrti, pp. 354–355" }
+    - { key: kanyasulkam1909, loc: "preface of 1 May 1909" }
+  reading: [krishnamurti-gwynn1985, mitchell2009]
+  region: Parlakimidi and Visakhapatnam
+  terms: [granthika, vyavaharika]
+  image:
+    file: Gidugu Venkata Ramamurthy from Andhra Granthalayam 1940 03,06 01 Volume No 01 Issue No 03,04 1 (page 5 crop).jpg
+    caption: Giḍugu Rāmamūrti, his hand on a pile of books, in the library journal Andhra Granthalayam in 1940, the year he died.
+    credit: Andhra Desa library association
+    license: Public domain
   detail: corpus/05-language-movements/01-spoken-language-movement.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: andhra-mahasabha-1913
   kind: polity
   year: 1913
   title: The first Andhra Mahāsabha meets at Bapatla
+  te: ప్రథమాంధ్ర మహాసభ
   summary: >-
-    Telugu speakers in Madras Presidency organize to demand a separate province for the Telugu-speaking districts.
-    It is the start of the Andhra movement.
-  tags: [scholarly]
-  sources: [mitchell2009]
+    In 1911 the British undid the partition of Bengal and drew new provinces, much of them along lines of language.
+    In the Telugu districts of Madras Presidency, young men at Guntur began to ask why there should not be an Andhra province too.
+
+    The first Andhra Mahāsabha, or great assembly, met at Bapatla on 26 May 1913, the day after a political conference of Guntur district.
+    The president, Bayyā Narasiṁhēśvara Śarma, was garlanded like a prince on his way to be crowned and led in with music.
+    He spoke of the old Andhra kings, and only hinted at a province.
+
+    Then Vēmavarapu Rāmadāsu moved that a separate Andhra province be formed, and the hall was in uproar.
+    Three of the best-known Telugu politicians were against it, and an official in the audience protested that nobody had warned him it would be raised.
+    Koṇḍa Vēṅkaṭappayya, who wanted the province himself, feared that a split would kill the young movement.
+    At his urging the assembly put off the demand, and set up a standing committee to win people over first.
+
+    The assembly met every year after that.
+    In 1917 the Congress agreed to make the Telugu districts a province within its own organization.
+  actors: [Bayyā Narasiṁhēśvara Śarma, Koṇḍa Vēṅkaṭappayya, Vēmavarapu Rāmadāsu]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: The assembly first passed the demand for a province at its fourth meeting, at Kakinada in 1916, says Ayyadēvara Kāḷēśvararāvu.
+      sources: [{ key: kaleswararao1959, loc: "pp. 225–226" }]
+    - claim: It had already asked the government for a province at its third, at Visakhapatnam in 1915, says Koṇḍa Vēṅkaṭappayya.
+      sources: [{ key: konda1952, loc: "p. 222" }]
+  sources:
+    - { key: konda1952, loc: "pp. 207–211" }
+    - { key: kaleswararao1959, loc: "pp. 215–224" }
+    - { key: syamsundar2019, loc: "whole article" }
+    - { key: pattabhi1935, loc: "p. 250" }
+  reading: [mitchell2009]
+  region: Bapatla, Guntur district
+  terms: [madras-presidency]
   detail: corpus/05-language-movements/02-linguistic-states.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: bhava-kavitvam
   kind: literature
-  year: 1915
+  year: 1913
   approx: true
   title: Bhāva kavitvam, romantic poetry
   te: భావ కవిత్వం
   summary: >-
-    Rāyaprōlu Subbārāvu, Dēvulapalli Kr̥ṣṇaśāstri and others write personal lyric poetry in a modern idiom,
-    breaking with the prabandha tradition.
-  actors: [Rāyaprōlu Subbārāvu, Dēvulapalli Kr̥ṣṇaśāstri]
-  tags: [scholarly]
-  sources: [narayanarao2003]
-  status: unverified
+    Two young people love each other but cannot marry.
+    They promise to be friends for life, he ties a bracelet of grass wet with tears on her wrist, and they call each other brother and sister.
+    This is Tr̥ṇakaṅkaṇamu, "The Bracelet of Grass", by Rāyaprōlu Subbārāvu, who was about twenty when he wrote it.
+
+    Young poets who had read Keats and Shelley took it as a beginning.
+    They wrote short poems about their own joys and sorrows, about nature, and about love, above all love in separation.
+    Their publisher advertised the books in 1916 under an English heading, "The Telugu Romantic Poetry".
+    Dēvulapalli Kr̥ṣṇaśāstri became one of the most famous of them.
+
+    The name came later.
+    G. Harisarvōttama Rāvu, editor of the newspaper Andhra Patrika, coined bhāva kavitvam, "poetry of feeling", in 1920.
+    Older critics were offended: was there no feeling in the classics?
+    The answer was that the old poets had worked to bring out a rasa, and the new ones cared for the feeling itself.
+  actors: [Rāyaprōlu Subbārāvu, Dēvulapalli Kr̥ṣṇaśāstri, G. Harisarvōttama Rāvu]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        Gurajāḍa Appārāvu came first.
+        His Mutyāla Saramulu, in a new metre taken from folk song, was written two years before Tr̥ṇakaṅkaṇamu.
+      sources: [{ key: raju1944, loc: "p. 59" }, { key: sitapati1968, loc: "pp. 175, 177" }]
+    - claim: It was Subbārāvu himself who gave bhāva kavitvam its name.
+      sources: [{ key: andhra-racayitalu, loc: "Rāyaprōlu Subbārāvu, p. 462" }]
+  sources:
+    - { key: trinakankanamu, loc: "opening page, \"Silver Jubilee Edition: 1913–1938\"" }
+    - { key: sitapati1968, loc: "pp. 116, 175–181" }
+    - { key: raju1944, loc: "pp. 59–61" }
+    - { key: sarvasvamu1916, loc: "advertisement, p. 86" }
+  reading: [narayanarao2003]
+  region: Coastal Andhra
+  terms: [prabandha, rasa]
+  image:
+    file: Tenugu Thota Cover page (page 3 crop).jpg
+    caption: The title page of Tenugu Tōṭa, "The Telugu Garden", another of Rāyaprōlu Subbārāvu's early books, in the silver jubilee edition of 1938.
+    credit: Rayaprolu Subba Rao
+    license: Public domain
+  status: verified
+  verified_on: 2026-12-18
 
 - id: tallapaka-plates-found
   kind: song
   year: 1922
   title: The Tāḷḷapāka copper plates come to light
   summary: >-
-    Copper plates inscribed with the songs of Annamayya and his descendants are found in a sealed room at the Tirumala temple.
-    Their publication restores Annamayya to Telugu literature and music.
-  tags: [scholarly]
-  sources: [narayanarao-shulman2005]
+    In the sixteenth century the songs of Annamayya and his family were cut into copper plates.
+    They were kept at Tirumala in a small stone room beside the shrine, called the saṅkīrtana bhāṇḍāram, the treasury of songs.
+    In time the songs dropped out of use and the room was forgotten.
+
+    The plates are usually said to have been rediscovered in 1922.
+    By 1930 the temple's archaeologist, Sadhu Subrahmanya Sastry, could report about three thousand of them.
+    The historian K. A. Nilakanta Sastri, introducing his report, asked for a large selection to be printed.
+
+    The temple published them slowly, from the 1930s on.
+    Vēṭūri Prabhākara Śāstri, who took charge of the plates, wrote that it had been his first wish on coming to Tirupati to make all the Tāḷḷapāka poets' work known.
+    Rāḷḷapalli Anantakr̥ṣṇa Śarma set songs to new music, since the plates name the rāgas but the old tunes were lost.
+    They are now an integral part of Carnatic concerts.
+  actors: [Sadhu Subrahmanya Sastry, Vēṭūri Prabhākara Śāstri, Rāḷḷapalli Anantakr̥ṣṇa Śarma]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        They had never been quite lost.
+        A. D. Campbell heard of "some thousand sheets of copper" in the temple before 1816 and sent a man to look.
+        He had a treatise on grammar copied, and passed over the rest as "nothing but voluminous hymns in praise of the deity".
+      sources: [{ key: campbell1816, loc: "introduction, p. xv, note" }]
+    - claim: The government epigraphist's report for 1915 already mentions plates in "the Tallapakamvari-kottu on the Tirupati hill".
+      sources: [{ key: subrahmanyasastry1930, loc: "p. 281" }]
+    - claim: They were discovered by Vēṭūri Prabhākara Śāstri, in the late 1940s.
+      sources: [{ key: rajanikantarao1978, loc: "opening paragraphs" }]
+  sources:
+    - { key: sriram2019, loc: "whole article" }
+    - { key: subrahmanyasastry1930, loc: "foreword by K. A. Nilakanta Sastri; pp. 279–290" }
+    - { key: veturi1945, loc: "preface, pp. xvi–xviii" }
+    - { key: veturi-pithika, loc: "p. 118" }
+  reading: [narayanarao-shulman2005]
+  region: Tirumala
+  terms: [sankirtana]
   detail: corpus/03-literature/03-song-traditions.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: gidugu-dies
   kind: polity
