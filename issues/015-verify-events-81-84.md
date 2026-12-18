@@ -46,4 +46,4 @@ Confirm each one in the source before relying on it.
 - [ ] New sources in `data/sources.yaml` have an open `url`, and Wikipedia sources are pinned to an `oldid`.
 - [ ] `npm run verify` passes.
 - [ ] Each event panel has been looked at in the browser at desktop and phone widths, and looks right.
-- [ ] One commit, subject `Verify events 81-84: classical status to Telangana`, with this file set to `status: done` in it, on its own branch, with a pull request open against `main`.
+- [ ] One commit, subject `Verify events 81-84: classical status to Telangana`, with this file set to `status: done` in it, on its own branch, with a pull request against `main`, squash-merged once the `verify` check passes.

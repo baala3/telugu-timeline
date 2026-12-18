@@ -30,3 +30,4 @@ The first is better: no letterboxing, and no jump.
 - [ ] Opening any event with an image shows the picture's space reserved from the first paint; nothing below it moves when the image arrives.
 - [ ] Checked in the browser at 1440 x 900 and 390 x 844, with a throttled network.
 - [ ] `npm run verify` passes.
+- [ ] One commit, with this file set to `status: done` in it, on its own branch, with a pull request against `main`, squash-merged once the `verify` check passes.
