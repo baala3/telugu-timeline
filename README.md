@@ -3,6 +3,8 @@
 A source-cited history of the Telugu language, from its Dravidian roots to the present.
 Every event carries its sources, its reliability tags and the disagreements around it.
 
+Explore it at [kaalachakram.balashekhar.me](https://kaalachakram.balashekhar.me/).
+
 > **Status: seed corpus.**
 > The structure, tools and website are complete; the content is a first draft.
 > Every event is marked `unverified` until someone checks it against the cited sources.
@@ -49,6 +51,7 @@ timeline/<era>.md      generated: one readable file per era
 SOURCES.md             generated: the bibliography
 tools/                 generator, checker and tests (Node)
 site/                  the website (Astro): one page, the కాలచక్రం wheel, built from data/
+.github/workflows/     checks and publishes the website on every push to main
 ```
 
 Start with the [corpus](corpus/README.md) to read by topic, or with the [timeline](TIMELINE.md) to read in order.
