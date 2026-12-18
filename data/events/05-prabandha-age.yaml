@@ -187,30 +187,93 @@
   title: Molla's Rāmāyaṇamu
   te: మొల్ల రామాయణము
   summary: >-
-    A short, lucid Telugu Rāmāyaṇa by Ātukūri Molla, a woman poet from a potter family.
-    It is one of the most widely read Rāmāyaṇas in Telugu.
+    I know nothing of metre, grammar or figures of speech, Molla says at the start of her Rāmāyaṇamu.
+    She learned to make poems by the grace of Śrīkaṇṭha Mallēśvara, the god of Gōpavaram, near Nellore.
+    She names her father, Ātukūri Kēsana, a devotee of Śiva, and says that Rāma himself told her to write.
+
+    Then she says exactly what a poem should be.
+    Telugu should touch the tongue like honey, with its meaning plain at once.
+    A poem stitched from obscure words is "the mute chatting with the deaf".
+
+    The poem is short, 871 verses and prose passages in all.
+    She did not simply follow Vālmīki.
+    In one scene the boatman Guha has heard that the dust of Rāma's feet turned a stone into a woman, and he washes them before he lets him near the boat.
+    Boys once learned the poem in village schools, and in 1928 it was called the most widely read of all the Telugu Rāmāyaṇas.
+
+    She is remembered as Kummari Molla, Molla of the potters.
+    The poem itself does not mention her caste.
   actors: [Ātukūri Molla]
-  tags: [scholarly, disputed]
+  tags: [scholarly, traditional, disputed]
   variants:
-    - claim: Her dates are uncertain. Most place her in the sixteenth century, but earlier dates have been proposed.
-      sources: [arudra-samagra]
-  sources: [arudra-samagra]
+    - claim: >-
+        She lived in Kr̥ṣṇadēvarāya's time (1509 to 1529).
+        Many stories put her there, and she praises none of his poets, as a later writer might have done.
+      sources: [{ key: veeresalingam-akc2, loc: "Kummara Molla, p. 90" }, { key: chenchiah1928, loc: "pp. 54, 77, 103" }]
+    - claim: >-
+        She wrote a little after 1550, since some of her verses resemble those of Baicarāju Vēṅkaṭanātha, and before 1581.
+      sources: [{ key: arudra-samagra, loc: "vol. 6, pp. 50–51" }]
+    - claim: >-
+        She was of the time of Tikkana, in the thirteenth century.
+        Veeresalingam rejects this, because she praises Śrīnātha, who lived long after Tikkana.
+      sources: [{ key: veeresalingam-akc2, loc: "Kummara Molla, pp. 89–90" }]
+    - claim: >-
+        She offered the poem to the Kākatīya king Pratāparudra.
+        His scholars objected that it was the work of a Śūdra, and he honoured her but took another Rāmāyaṇa.
+        The story is in Ēkāmranātha's Pratāpacaritra, written after 1581.
+      sources: [{ key: arudra-samagra, loc: "vol. 6, pp. 50–51" }]
+  sources:
+    - { key: molla-ramayanamu-text, loc: "preface, verses 9–17; colophon of the Bālakāṇḍa" }
+    - { key: arudra-samagra, loc: "vol. 6, pp. 48–51" }
+    - { key: veeresalingam-akc2, loc: "Kummara Molla, pp. 89–91" }
+    - { key: chenchiah1928, loc: "p. 103" }
+  region: Gōpavaram, near Nellore
+  terms: [sudra]
   detail: corpus/03-literature/02-court-poetry.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: ibrahim-qutb-shah
   kind: polity
   year: 1550
   end: 1580
   title: Ibrāhīm Quṭb Shāh patronizes Telugu poets at Golconda
+  te: మల్కిభరాముడు
   summary: >-
-    The Golconda sultan, remembered by Telugu poets as Malki Bharāmu, supports Telugu poetry at his court.
-    Addaṅki Gaṅgādhara dedicates his Tapatī Saṁvaraṇamu to him.
-  actors: [Ibrāhīm Quṭb Shāh, Addaṅki Gaṅgādhara]
+    Before he was sultan of Golconda, Ibrāhīm Quṭb Shāh was a refugee.
+    While his brother Jamshīd ruled, he lived at Vijayanagara under the protection of Rāma Rāya.
+    Veeresalingam says it was there, in the company of poets, that he came to love Telugu literature.
+    He was crowned on 27 July 1550, and reigned until his death on 2 June 1580.
+
+    Telugu poets turned his name into Malkibharāma.
+    Addaṅki Gaṅgādhara, a Brahmin poet of his court, dedicated to him the Tapatī Saṁvaraṇamu, a love story from the Mahābhārata.
+    In its preface the sultan chooses the subject himself.
+    He has been given many poems, he says, but as Kr̥ṣṇa among all the cowherd girls loved Rādhā best, so he longs for this one.
+
+    The poem describes his court, with scholars of the Vedas and Purāṇas in one place and poets in another.
+    It is the only surviving poem known to be dedicated to him, though one of his officers received another, the Yayāti Caritramu.
+  actors: [Ibrāhīm Quṭb Shāh, Addaṅki Gaṅgādhara, Rāma Rāya]
   tags: [scholarly]
-  sources: [narayanarao-shulman2002]
+  variants:
+    - claim: It was Kr̥ṣṇadēvarāya who gave him refuge.
+      sources: [{ key: chenchiah1928, loc: "p. 84" }]
+    - claim: He reigned until 1581.
+      sources: [{ key: veeresalingam-akc2, loc: "Addaṅki Gaṅgādharakavi, p. 122" }]
+  sources:
+    - { key: briggs-ferishta3, loc: "pp. 391–394, 445" }
+    - { key: veeresalingam-akc2, loc: "Addaṅki Gaṅgādharakavi, pp. 118–122" }
+    - { key: arudra-samagra, loc: "vol. 6, pp. 67–70" }
+    - { key: krishnaswami1919, loc: "p. 238" }
+  reading: [narayanarao-shulman2002]
+  region: Golconda, near Hyderabad
+  terms: [qutb-shahis, prabandha]
+  image:
+    file: Tomb of Ibrahim Quli Qutb Shah.jpg
+    caption: The tomb of Ibrāhīm Quṭb Shāh at Hyderabad.
+    credit: Bernard Gagnon
+    license: CC BY-SA 3.0
   detail: corpus/03-literature/02-court-poetry.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: kalapurnodayamu
   kind: literature
@@ -219,36 +282,126 @@
   title: Piṅgaḷi Sūranna's Kaḷāpūrṇōdayamu, an original plot
   te: కళాపూర్ణోదయము
   summary: >-
-    Unlike most Telugu kāvyas, which retell Sanskrit stories, Kaḷāpūrṇōdayamu invents an intricate plot
-    of mistaken identity and rebirth. Scholars have compared it to a novel.
-  actors: [Piṅgaḷi Sūranna]
-  tags: [scholarly]
-  sources: [narayanarao-shulman2002]
-  detail: corpus/03-literature/02-court-poetry.md
-  status: unverified
+    Telugu poets took their stories from the epics and Purāṇas.
+    Piṅgaḷi Sūranna made one up.
+    In his preface he promises Kr̥ṣṇarāja, the lord of Nandyāla who had asked him for a poem, "a most unheard-of story, wonderfully put together".
 
-- id: yayati-charitramu
-  kind: literature
-  year: 1560
-  approx: true
-  title: Yayāti Caritramu, a kāvya in pure Telugu
-  te: యయాతి చరిత్రము
-  summary: >-
-    Ponnagaṇṭi Telaganārya writes a full kāvya in accha telugu, avoiding Sanskrit loanwords,
-    and dedicates it to Amīn Khān, an officer of the Golconda sultanate.
-  actors: [Ponnagaṇṭi Telaganārya, Amīn Khān]
+    It begins with a boast.
+    The heavenly dancer Rambhā is sure that no one can part her from her lover Nalakūbara, and the sage Nārada foretells that she will meet her double.
+    Soon there are two Rambhās and two Nalakūbaras, because a courtesan of Dvārakā and Nārada's own pupil have taken on their shapes.
+    The tale moves on to magicians, human sacrifice and rebirth.
+    Midway, a child two months old explains to a king's court who everyone there had been in their last lives.
+
+    Much of this is told out of order, by the characters themselves.
+    Critics have reached for other forms to describe it.
+    Arudra finds it part novel, part play and part film, and a history of 1928 calls it Telugu's Comedy of Errors.
+  actors: [Piṅgaḷi Sūranna, Kr̥ṣṇarāja of Nandyāla]
   tags: [scholarly]
-  sources: [narayanarao-shulman2002]
+  variants:
+    - claim: It was written around 1550.
+      sources: [{ key: arudra-samagra, loc: "vol. 6, p. 106" }]
+    - claim: Its patron lived around 1560, going by his descent from Āravīṭi Bukkarāju.
+      sources: [{ key: veeresalingam-akc2, loc: "Piṅgaḷi Sūranāryuḍu, pp. 108, 114" }]
+  sources:
+    - { key: kalapurnodayamu-text, loc: "1.10–16, pp. 3–6" }
+    - { key: chenchiah1928, loc: "pp. 77–80" }
+    - { key: arudra-samagra, loc: "vol. 6, pp. 105–106, 116" }
+    - { key: veeresalingam-akc2, loc: "Piṅgaḷi Sūranāryuḍu, p. 116" }
+  reading: [narayanarao-shulman2002]
+  region: Nandyāla, Rayalaseema
+  terms: [kavya, prabandha]
   detail: corpus/03-literature/02-court-poetry.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: talikota
   kind: polity
   year: 1565
   title: The battle of Talikota
+  te: తళ్ళికోట యుద్ధం
   summary: >-
-    A coalition of Deccan sultanates defeats Vijayanagara and its capital is sacked.
-    Telugu patronage moves south to the Nāyaka courts and continues at Golconda.
+    By the 1560s Vijayanagara was ruled by Rāma Rāya, who held the power while the king, Sadāśiva, lived in seclusion.
+    The sultans of Ahmadnagar, Bijapur, Bidar and Golconda sealed an alliance with two royal marriages and marched against him.
+    Ibrāhīm Quṭb Shāh of Golconda, whom he had once sheltered, was among them.
+
+    The armies met in January 1565 south of the Krishna, some twenty miles from the town of Talikota.
+    The old regent directed the battle from a litter.
+    His bearers dropped it when an elephant charged, and he was captured and beheaded.
+    His head was raised on a spear, and his army fled.
+
+    The victors went on to plunder the capital, Vijayanagara, which never recovered.
+    The court moved to Penukoṇḍa.
+
+    For Telugu it was a turning point too.
+    Poets trained in the great days kept the kāvya going for about half a century more.
+    After that, new work came mostly from the far south, from Tanjavur, Madurai, Pudukkottai and Mysore.
+  actors: [Rāma Rāya, Ḥusain Niẓām Shāh, ʿAlī ʿĀdil Shāh, Ibrāhīm Quṭb Shāh]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: The battle was fought on Tuesday, 23 January 1565.
+      sources: [{ key: sewell1900, loc: "p. 202" }, { key: wp-talikota, loc: "lead" }]
+    - claim: It was fought on Friday, 25 January 1565.
+      sources: [{ key: briggs-ferishta3, loc: "p. 414" }]
+    - claim: Vijayanagara lost because two Muslim commanders in its army changed sides.
+      sources: [{ key: briggs-ferishta3, loc: "p. 130, note, after Caesar Frederick" }]
+    - claim: Many scholars reject the story of treachery, and explain the defeat by the sultans' better use of gunpowder.
+      sources: [{ key: wp-talikota, loc: "Analysis of defeat" }]
+    - claim: The whole city was laid waste, over five months.
+      sources: [{ key: sewell1900, loc: "pp. 207–208" }]
+    - claim: There is little evidence of damage beyond the royal centre, which was destroyed for what it stood for.
+      sources: [{ key: wp-talikota, loc: "Aftermath" }]
+  sources:
+    - { key: briggs-ferishta3, loc: "pp. 125–131, 391–392, 413–414" }
+    - { key: sewell1900, loc: "pp. 199–208" }
+    - { key: chenchiah1928, loc: "p. 86" }
+  reading: [narayanarao-shulman2002]
+  region: South of the Krishna, near Talikota
+  terms: [vijayanagara, deccan-sultanates, kavya]
+  image:
+    file: Battle of Talikota (formatted).jpg
+    caption: The battle, and the beheading of Rāma Rāya before Ḥusain Niẓām Shāh, in the Taʿrīf-i Ḥusain Shāhī, a chronicle made for the sultan's court.
+    credit: Unknown artist, Taʿrīf-i Ḥusain Shāhī
+    license: Public domain
+  detail: corpus/03-literature/02-court-poetry.md
+  status: verified
+  verified_on: 2026-12-18
+
+- id: yayati-charitramu
+  kind: literature
+  year: 1578
+  approx: true
+  title: Yayāti Caritramu, a kāvya in pure Telugu
+  te: యయాతి చరిత్రము
+  summary: >-
+    Earlier poets had sometimes slipped a verse of accha telugu, Telugu without Sanskrit words, into a poem, and people marvelled at it.
+    Ponnikaṇṭi Telaganna wrote a whole book that way, in five cantos.
+    It is the first known.
+
+    He says in his preface how it came about.
+    Amīn Khān, an officer of Ibrāhīm Quṭb Shāh of Golconda, heard of the poem and asked for it through a go-between, Maringaṇṭi Appana.
+    If one such verse wins praise, the poet was told, think what they will say of a whole book.
+    Telaganna allowed himself one exception.
+    Names and titles sound wrong in translation, so he left them "in the language of the gods".
+
+    The poem tells how king Yayāti came to marry both Dēvayāni and Śarmiṣṭhā, a story from the Mahābhārata.
+    Its preface is also a portrait of a Golconda household that read Telugu.
+    Amīn Khān's wife Baḍē Bībī gives dowries to brides and milk to infants, and his sons write Telugu along with Arabic and Persian.
+  actors: [Ponnikaṇṭi Telaganna, Amīn Khān, Ibrāhīm Quṭb Shāh]
   tags: [scholarly]
-  sources: [narayanarao-shulman2002]
-  status: unverified
+  variants:
+    - claim: It was written between 1574 and 1581, since it mentions both Śrīraṅga Rāya as king and Ibrāhīm as sultan.
+      sources: [{ key: veeresalingam-akc2, loc: "Ponnikaṇṭi Telaganna, pp. 124–125" }]
+    - claim: It appeared in 1575.
+      sources: [{ key: arudra-samagra, loc: "vol. 6, p. 73" }]
+  sources:
+    - { key: yayati-text, loc: "1.1–15, pp. 1–4" }
+    - { key: veeresalingam-akc2, loc: "Ponnikaṇṭi Telaganna, pp. 123–125" }
+    - { key: arudra-samagra, loc: "vol. 6, pp. 73–76" }
+    - { key: chenchiah1928, loc: "pp. 84, 89" }
+    - { key: krishnaswami1919, loc: "p. 236" }
+  reading: [narayanarao-shulman2002]
+  region: Golconda, near Hyderabad
+  terms: [accha-telugu, qutb-shahis, kavya]
+  detail: corpus/03-literature/02-court-poetry.md
+  status: verified
+  verified_on: 2026-12-18

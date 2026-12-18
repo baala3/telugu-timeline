@@ -5,7 +5,7 @@
 
 ## The convention behind the eras
 
-- **Literary historians divide Telugu by its poets.** The standard histories name periods after their dominant figures: the age of Nannaya, of Tikkana, of Śrīnātha, the Prabandha age and so on. ([Chenchiah & Bhujanga Rao 1928](../../SOURCES.md#chenchiah-bhujangarao1928); [Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra))
+- **Literary historians divide Telugu by its poets.** The standard histories name periods after their dominant figures: the age of Nannaya, of Tikkana, of Śrīnātha, the Prabandha age and so on. ([Chenchiah & Bhujanga Rao 1928](../../SOURCES.md#chenchiah1928); [Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra))
 - **This timeline is about the language, not only the literature.** So it adds eras before literature begins (the Dravidian roots, the Prakrit age, the inscriptional age), and it breaks the modern period at events that changed how the language is used: printing, the spoken-language movement and the formation of linguistic states.
 
 ## The ten eras and why each boundary is there
@@ -29,6 +29,6 @@
 
 ## Sources
 
-- [Chenchiah & Bhujanga Rao 1928](../../SOURCES.md#chenchiah-bhujangarao1928)
+- [Chenchiah & Bhujanga Rao 1928](../../SOURCES.md#chenchiah1928)
 - [Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)
 - [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)

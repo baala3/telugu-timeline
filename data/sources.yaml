@@ -425,6 +425,38 @@
   url: https://te.wikisource.org/wiki/%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%A1%E0%B0%BE%E0%B0%AD%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%81_(%E0%B0%8E%E0%B0%AE%E0%B1%86%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%8B)/%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%A1%E0%B0%BE%E0%B0%AD%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%81
   note: A street play set in Warangal.
 
+- key: molla-ramayanamu-text
+  short: "Molla, Rāmāyaṇamu"
+  kind: primary
+  author: Ātukūri Molla
+  title: Molla Rāmāyaṇamu
+  te: మొల్ల రామాయణము
+  publisher: Telugu Wikisource
+  url: https://te.wikisource.org/wiki/%E0%B0%AE%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2_%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81/%E0%B0%85%E0%B0%B5%E0%B0%A4%E0%B0%BE%E0%B0%B0%E0%B0%BF%E0%B0%95/%E0%B0%AE%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2_%E0%B0%95%E0%B0%B5%E0%B0%BF%E0%B0%A4%E0%B0%BE_%E0%B0%B5%E0%B0%BF%E0%B0%B2%E0%B0%B8%E0%B0%A8%E0%B0%AE%E0%B1%81
+  note: The link is to the part of the preface where Molla speaks of her own learning and of how to write in Telugu.
+
+- key: kalapurnodayamu-text
+  short: "Sūranna, Kaḷāpūrṇōdayamu"
+  kind: primary
+  author: Piṅgaḷi Sūranna
+  title: Kaḷāpūrṇōdayamu
+  te: కళాపూర్ణోదయము
+  publisher: Edition of 1943, on Telugu Wikisource
+  year: 1943
+  url: https://te.wikisource.org/wiki/%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%AA%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%A3%E0%B1%8B%E0%B0%A6%E0%B0%AF%E0%B0%AE%E0%B1%81_(1943)/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81
+  note: The link is to the first canto.
+
+- key: yayati-text
+  short: "Telaganna, Yayāti Caritramu"
+  kind: primary
+  author: Ponnikaṇṭi Telaganna
+  title: Yayāti Caritramu
+  te: యయాతిచరిత్రము
+  publisher: Edition of 1930, on Telugu Wikisource
+  year: 1930
+  url: https://te.wikisource.org/wiki/%E0%B0%AF%E0%B0%AF%E0%B0%BE%E0%B0%A4%E0%B0%BF%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81
+  note: The link is to the first canto, which describes Golconda and the family of Amīn Khān.
+
 - key: reddy2010
   short: "Reddy 2010"
   kind: secondary
@@ -495,14 +527,6 @@
   publisher: Oxford University Press
   year: 1991
 
-- key: chenchiah-bhujangarao1928
-  short: "Chenchiah & Bhujanga Rao 1928"
-  kind: secondary
-  author: P. Chenchiah and Raja M. Bhujanga Rao
-  title: A History of Telugu Literature
-  publisher: Oxford University Press (Heritage of India series)
-  year: 1928
-
 - key: arudra-samagra
   short: "Arudra, Samagra Āndhra Sāhityam"
   kind: secondary
@@ -542,6 +566,16 @@
   publisher: Association Press, Calcutta, and Oxford University Press, London (The Heritage of India Series)
   year: 1928
   url: https://archive.org/details/historyoftelugul00chen
+
+- key: briggs-ferishta3
+  short: "Ferishta, trans. Briggs, vol. 3"
+  kind: primary
+  author: Muḥammad Qāsim Ferishta, translated by John Briggs
+  title: History of the Rise of the Mahomedan Power in India, till the Year A.D. 1612, vol. 3
+  publisher: R. Cambray, Calcutta (reprint of 1910; first published 1829)
+  year: 1910
+  url: https://archive.org/details/historyofriseofm03feri
+  note: Ferishta wrote at Bijapur within a lifetime of the battle of Talikota. The volume also has a separate history of the kings of Golconda.
 
 - key: sewell1900
   short: "Sewell 1900"
@@ -1008,3 +1042,10 @@
   title: Krishnadevaraya
   publisher: Wikipedia, revision of 21 November 2026
   url: https://en.wikipedia.org/w/index.php?title=Krishnadevaraya&oldid=1386872675
+
+- key: wp-talikota
+  short: "Wikipedia: Battle of Talikota"
+  kind: reference
+  title: Battle of Talikota
+  publisher: Wikipedia, revision of 25 September 2026
+  url: https://en.wikipedia.org/w/index.php?title=Battle_of_Talikota&oldid=1376679482
