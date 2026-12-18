@@ -26,8 +26,11 @@
 
 ## How the family was discovered
 
-- **Ellis, 1816.** F. W. Ellis, a Madras civil servant, argued in a note prefaced to A. D. Campbell's Telugu grammar that Telugu, Tamil, Kannada and their neighbours formed a family distinct from Sanskrit. ([Campbell 1816](../../SOURCES.md#campbell1816); [Trautmann 2006](../../SOURCES.md#trautmann2006)) → [event](../../timeline/07-print-age.md#ellis-dravidian-proof)
-  - *Note:* Trautmann calls this "the Dravidian proof" and argues that it, not later European work, is where the idea of the family begins.
+- **Ellis, 1816.** F. W. Ellis, a Madras civil servant, argued in a note to A. D. Campbell's Telugu grammar that Tamil, Telugu, Kannada and their neighbours "form a distinct family of languages", with which Sanskrit has mixed but "has no radical connexion". ([Campbell 1816](../../SOURCES.md#campbell1816), note to the introduction, pp. 2–3) → [event](../../timeline/07-print-age.md#ellis-dravidian-proof)
+  - *His evidence:* None of the forty Telugu roots he lists agrees with a Sanskrit one, while the roots, common words and sentence patterns of Telugu, Tamil and Kannada match. ([Campbell 1816](../../SOURCES.md#campbell1816), note to the introduction, pp. 3–4, 19, 23)
+  - *Variant:* William Carey had written in 1814 that the southern languages "have the same origin" as the northern ones, that is, Sanskrit. ([Carey 1814](../../SOURCES.md#carey1814), preface, p. i)
+  - *Note:* Campbell held that the Telugu grammarians themselves, from Nannaya on, had kept the two languages apart, because they set the "language of the land" beside words from Sanskrit. ([Campbell 1816](../../SOURCES.md#campbell1816), introduction, p. xxi)
+  - *Further reading:* [Trautmann 2006](../../SOURCES.md#trautmann2006), on what he calls "the Dravidian proof".
 - **Caldwell, 1856.** Robert Caldwell's comparative grammar laid out the evidence systematically and gave the family the name "Dravidian". ([Caldwell 1856](../../SOURCES.md#caldwell1856)) → [event](../../timeline/07-print-age.md#caldwell-comparative-grammar)
 - **Krishnamurti, 2003.** The Telugu linguist Bhadriraju Krishnamurti's *The Dravidian Languages* replaced Caldwell as the standard survey. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)) → [event](../../timeline/09-modern-age.md#krishnamurti-dravidian-languages)
 
@@ -41,3 +44,4 @@
 - [Caldwell 1856](../../SOURCES.md#caldwell1856)
 - [Campbell 1816](../../SOURCES.md#campbell1816)
 - [Trautmann 2006](../../SOURCES.md#trautmann2006)
+- [Carey 1814](../../SOURCES.md#carey1814)

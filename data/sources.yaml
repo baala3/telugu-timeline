@@ -708,6 +708,7 @@
   title: A Grammar of the Telinga Language
   publisher: Mission Press, Serampore
   year: 1814
+  url: https://archive.org/details/10572550bsb
 
 - key: campbell1816
   short: "Campbell 1816"
@@ -724,6 +725,7 @@
   kind: primary
   author: C. P. Brown
   title: Verses of Vemana
+  publisher: College Press, Madras
   year: 1829
   url: https://archive.org/details/in.ernet.dli.2015.367308
   note: Read in the reprint of 1911 (Madras), which keeps Brown's preface and translation. Verses are cited by book and number.
@@ -733,7 +735,9 @@
   kind: primary
   author: C. P. Brown
   title: A Dictionary, Telugu and English
+  publisher: Christian Knowledge Society's Press, Madras
   year: 1852
+  url: https://archive.org/details/brown-a-dictionary-telugu-and-english
 
 - key: brown1857
   short: "Brown 1857"
@@ -1175,3 +1179,108 @@
   title: Nizam of Hyderabad
   publisher: Wikipedia, revision of 26 November 2026
   url: https://en.wikipedia.org/w/index.php?title=Nizam_of_Hyderabad&oldid=1388171968
+
+- key: schultze-notices
+  short: "Notices of Madras and Cuddalore"
+  kind: primary
+  author: Benjamin Schultze and other missionaries
+  title: Notices of Madras and Cuddalore in the Last Century, from the Journals and Letters of the Earlier Missionaries
+  publisher: Longman, London
+  year: 1858
+  url: https://archive.org/details/noticesmadrasan01schugoog
+  note: Includes Schultze's journal of his move to Madras in 1726, in English translation.
+
+- key: fenger1863
+  short: "Fenger 1863"
+  kind: secondary
+  author: J. Ferd. Fenger, translated by Emil Francke
+  title: History of the Tranquebar Mission, Worked Out from the Original Papers
+  publisher: Evangelical Lutheran Mission Press, Tranquebar
+  year: 1863
+  url: https://archive.org/details/historyoftranque00fengrich
+
+- key: vormbaum1850
+  short: "Vormbaum 1850"
+  kind: secondary
+  author: Reinhold Vormbaum
+  title: Benjamin Schultze, evangelischer Missionar in Trankebar und Madras, und seine Mitarbeiter
+  publisher: Schaub, Düsseldorf
+  year: 1850
+  url: https://archive.org/details/dli.GkII72_Schultze
+  note: A short life in German. It calls Telugu "Warugian".
+
+- key: bible-every-land
+  short: "The Bible of Every Land"
+  kind: reference
+  title: "The Bible of Every Land: A History of the Sacred Scriptures in Every Language and Dialect into Which Translations Have Been Made"
+  publisher: Samuel Bagster and Sons, London (new edition)
+  year: 1860
+  url: https://archive.org/details/bibleofeveryla00samu
+
+- key: lsi4
+  short: "Linguistic Survey of India 4"
+  kind: reference
+  author: Edited by G. A. Grierson
+  title: "Linguistic Survey of India, vol. 4: Muṇḍā and Dravidian Languages"
+  publisher: Superintendent of Government Printing, Calcutta
+  year: 1906
+  url: https://archive.org/details/india.history.resource.89129
+  note: The Telugu chapter lists the early European accounts and grammars of the language.
+
+- key: barnett1912
+  short: "Barnett 1912"
+  kind: reference
+  author: L. D. Barnett
+  title: A Catalogue of the Telugu Books in the Library of the British Museum
+  publisher: British Museum, London
+  year: 1912
+  url: https://archive.org/details/telugubooks00brit
+
+- key: raghavan1957
+  short: "Raghavan 1957"
+  kind: secondary
+  author: V. Raghavan, with translations by C. Ramanujachari
+  title: The Spiritual Heritage of Tyagaraja
+  publisher: Ramakrishna Mission Students' Home, Madras
+  year: 1957
+  url: https://archive.org/details/SpiritualHeritageOfThyagarajaByVRaghavan
+  note: The songs in Devanagari with English translations. Raghavan's introduction draws his life from the songs and from his pupils' families.
+
+- key: ramaswami-aiyar
+  short: "Ramaswami Aiyar, Thiagaraja"
+  kind: secondary
+  author: M. S. Ramaswami Aiyar
+  title: "Thiagaraja: A Great Musician Saint"
+  publisher: Everymans Press, Madras
+  url: https://archive.org/details/thyagarajaagreatmusiciansaintramswamiaiyarm.s.
+  note: Undated; the preface follows lectures given in 1926. The author had talked with a man who met Tyāgarāja in 1843.
+
+- key: narayanarao1937
+  short: "C. Narayana Rao, Songs of Tyāgarāja"
+  kind: secondary
+  author: C. Narayana Rao
+  title: The Songs of Tyāgarāja, English Translation with Originals
+  publisher: Sarada Press, Madras
+  url: https://archive.org/details/songsoftyagarajanarayanaraoc.
+  note: Undated; the preface was written ninety years after Tyāgarāja's death, so about 1937.
+
+- key: wp-tyagaraja
+  short: "Wikipedia: Tyagaraja"
+  kind: reference
+  title: Tyagaraja
+  publisher: Wikipedia, revision of 26 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Tyagaraja&oldid=1388083001
+
+- key: wp-ellis
+  short: "Wikipedia: Francis Whyte Ellis"
+  kind: reference
+  title: Francis Whyte Ellis
+  publisher: Wikipedia, revision of 8 June 2026
+  url: https://en.wikipedia.org/w/index.php?title=Francis_Whyte_Ellis&oldid=1358365011
+
+- key: wp-brown
+  short: "Wikipedia: Charles Philip Brown"
+  kind: reference
+  title: Charles Philip Brown
+  publisher: Wikipedia, revision of 13 September 2026
+  url: https://en.wikipedia.org/w/index.php?title=Charles_Philip_Brown&oldid=1374617660

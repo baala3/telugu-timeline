@@ -172,16 +172,32 @@ Kind: States & movements · Region: Golconda, near Hyderabad · Tags: `scholarly
 
 ---
 
-## c. 1727: Benjamin Schultze translates the Bible into Telugu
+## 1727–1732: Benjamin Schultze translates the Bible into Telugu
 
 <a id="schultze-bible"></a>
 
 People: Benjamin Schultze
 
-A German missionary of the Danish-Halle mission completes a Telugu translation of the Bible, one of the first long prose texts written in Telugu by a European.
-It was not printed in his lifetime.
+Benjamin Schultze was a German missionary of the Danish mission at Tranquebar, and in 1726 he moved north to Madras.
+He stood at his door every morning between nine and ten and preached to whoever passed.
+Much of the town, he found, spoke Telugu, which he did not know.
+"I saw the need of learning it", he wrote in his journal that October, and he engaged a Brahmin to teach him for an hour a day.
+He already knew Tamil, and he thought the two were as close as German and Danish.
+By 1727 he was translating the New Testament, and by 1732 he had finished the whole Bible.
+He worked from the Greek and the Hebrew, and wrote a Telugu grammar as well.
+The Linguistic Survey of India calls him the first European to study the language thoroughly.
+The Bible was never printed, for reasons that a history of Bible translations still called "unexplained" in 1860.
+After he went home to Halle in 1743 he had Telugu type cast there, and printed a catechism and other small books with it in 1746 and 1747.
+Telugu Gospels were printed at Serampore in 1812, but from a new translation made at Vizagapatam.
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Schmitthenner 2001](../SOURCES.md#schmitthenner2001)
+Image: [Benjamin Schultze at fifty-eight, after twenty-four years as a missionary in India, in an eighteenth-century engraving.](https://commons.wikimedia.org/wiki/File:Benjamin_Schultze.jpg) (Unknown author, Public domain).
+
+- *Variant:* What he translated between 1727 and 1732 was the whole New Testament, not the whole Bible. ([Vormbaum 1850](../SOURCES.md#vormbaum1850), p. 23)
+
+- *The Danish-Halle mission:* A Protestant mission founded in 1706 at Tranquebar, a Danish trading post on the Tamil coast. The king of Denmark paid for it, and most of its missionaries were Germans trained at Halle.
+- *Gentoo and Telinga:* Old European names for Telugu. Gentoo comes from a Portuguese word for "heathen", and Telinga from the name of the country, Telingana. Early missionaries also wrote Warugian, from the Tamil name for the language, Vaṭuku.
+
+Kind: Grammar & scholarship · Region: Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Notices of Madras and Cuddalore](../SOURCES.md#schultze-notices), journal, 16 October 1726, p. 25; [Fenger 1863](../SOURCES.md#fenger1863), pp. 141, 144; [The Bible of Every Land](../SOURCES.md#bible-every-land), Telinga, pp. 139–140; [Linguistic Survey of India 4](../SOURCES.md#lsi4), p. 581; [Barnett 1912](../SOURCES.md#barnett1912), cols. 46, 193 · Further reading (not checked for this event): [Schmitthenner 2001](../SOURCES.md#schmitthenner2001)
 
 ---
 
@@ -191,8 +207,27 @@ Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sour
 
 **త్యాగరాజు** · People: Tyāgarāja
 
-Tyāgarāja (1767 to 1847), from a Telugu family settled in Tiruvaiyaru in the Tamil country, composes the kr̥tis that become the core of Carnatic music.
-Almost all are in Telugu.
-Telugu becomes the main language of South Indian classical song.
+"Tell me in truth, mind", sings Tyāgarāja, "is treasure highly gratifying or the enjoyment of the presence of the Lord?" The story goes that this song, Nidhi cāla sukhamā, was his answer when the king of Tanjavur invited him to court.
+He lived on alms instead, and went about singing to Rāma.
+His family were Telugu Brahmins who had long been settled in the Tamil country.
+He was born at Tiruvarur and lived at Tiruvaiyaru, on the Kaveri.
+The Telugu of his songs is the simple, everyday kind that such families spoke at home.
+Tradition says he composed 24,000 songs, to match the verses of the Rāmāyaṇa.
+About 700 or 800 are known today, most of them in Telugu and some in Sanskrit.
+He died on 6 January 1847, soon after becoming a sannyāsi, a man who has given up the world.
+Each year on that day of the lunar calendar musicians gather at his grave and sing five of his songs together.
+With his contemporaries Śyāma Śāstri and Muttusvāmi Dīkṣitar he makes up the Trinity of Carnatic music.
+Many who sing him do not speak his language.
+A Telugu writer of the 1930s remarked that Tamil and Kannada singers loved these songs more than their own.
+A Telugu who wanted to learn them had to go to Tanjore or Mysore.
 
-Kind: Song & performance · Tags: `scholarly` · Status: `unverified` · Sources: [Jackson 1991](../SOURCES.md#jackson1991) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
+Image: [The shrine at Tyāgarāja's grave in Tiruvaiyaru, where musicians gather every year.](https://commons.wikimedia.org/wiki/File:Sri_Tyagaraja_Swamy_samadhi_mandir_in_Tiruvaiyaru.JPG) (Msvamsi, CC BY-SA 4.0).
+
+- *Variant:* He was born on 4 May 1767. ([Raghavan 1957](../SOURCES.md#raghavan1957), p. 9, as one tradition; [Wikipedia: Tyagaraja](../SOURCES.md#wp-tyagaraja), lead)
+- *Variant:* He was born in 1759, and lived to eighty-eight. He is said to have given his own age as seventy-nine in 1838. ([Ramaswami Aiyar, Thiagaraja](../SOURCES.md#ramaswami-aiyar), pp. 30–31; [C. Narayana Rao, Songs of Tyāgarāja](../SOURCES.md#narayanarao1937), preface, p. ix, as the general opinion)
+- *Variant:* He was born at Tiruvaiyaru, not at Tiruvarur. ([Wikipedia: Tyagaraja](../SOURCES.md#wp-tyagaraja), Biography, as the view of B. M. Sundaram)
+
+- *Kr̥ti (కృతి):* The main kind of song in a Carnatic concert. It has an opening refrain, a second section that answers it, and one or more verses, and a singer may vary each line at length.
+- *Carnatic music (కర్ణాటక సంగీతం):* The classical music of South India. Its songs are in Telugu, Sanskrit, Tamil and Kannada, and the same repertoire is shared across the whole south.
+
+Kind: Song & performance · Region: Tiruvaiyaru, on the Kaveri · Tags: `scholarly` `traditional` `disputed` · Status: `verified` (2026-12-18) · Sources: [Raghavan 1957](../SOURCES.md#raghavan1957), pp. 6–9, 13–14, 25, 33, 59; [Ramaswami Aiyar, Thiagaraja](../SOURCES.md#ramaswami-aiyar), pp. 27–28; [C. Narayana Rao, Songs of Tyāgarāja](../SOURCES.md#narayanarao1937), preface, pp. iii–iv; [Wikipedia: Tyagaraja](../SOURCES.md#wp-tyagaraja), lead; Musical career; Remembrance; Compositions · Further reading (not checked for this event): [Jackson 1991](../SOURCES.md#jackson1991) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)

@@ -33,7 +33,7 @@
 - **Verses against show.** Vēmana's short verses, most of them ending *Viśvadābhirāma vinura Vēma*, mock caste, image worship and empty ritual in everyday Telugu. `folk` ([Brown 1829](../../SOURCES.md#brown1829), preface, pp. iii–iv; verses 1.102, 2.186–187, 3.190, 3.201) → [event](../../timeline/06-southern-courts.md#vemana)
   - *Variant:* His dates are given anywhere from the fourteenth century to the early eighteenth. Brown put him at the beginning of the seventeenth, and Rallapalli at the beginning of the eighteenth. `disputed` ([Brown 1829](../../SOURCES.md#brown1829), preface, p. iii; [Chenchiah & Bhujanga Rao 1928](../../SOURCES.md#chenchiah1928), p. 99; [Rallapalli 1929](../../SOURCES.md#rallapalli1929), lecture 2, pp. 21–32)
 - **No fixed text.** The manuscripts Brown collected from 1824 agreed in neither order nor length, and gave him about two thousand different verses. ([Brown 1829](../../SOURCES.md#brown1829), preface, p. i) Some are probably by a later yogi who took Vēmana's name. ([Rallapalli 1929](../../SOURCES.md#rallapalli1929), lecture 2, p. 25)
-- **Brown's edition.** C. P. Brown printed a selection of the verses with English translations in 1829. ([Brown 1829](../../SOURCES.md#brown1829), preface, pp. i–ii) → [event](../../timeline/07-print-age.md#brown-vemana)
+- **Brown's edition.** C. P. Brown printed about a third of the verses with English translations in 1829, leaving out the mystic ones. ([Brown 1829](../../SOURCES.md#brown1829), preface, pp. i–ii; [Brown 1852](../../SOURCES.md#brown1852), p. xiv) → [event](../../timeline/07-print-age.md#brown-vemana)
 
 ## Bhadrācala Rāmadāsu
 
@@ -43,14 +43,19 @@
 
 ## Tyāgarāja and Carnatic music
 
-- **Telugu in the Tamil country.** Tyāgarāja (1767 to 1847), from a Telugu family settled at Tiruvaiyaru, composes the kr̥tis at the centre of the Carnatic repertoire, almost all in Telugu. ([Jackson 1991](../../SOURCES.md#jackson1991)) → [event](../../timeline/06-southern-courts.md#tyagaraja)
-- **Consequence.** Musicians who do not speak Telugu learn to sing it, and Telugu becomes the main language of South Indian classical song.
+- **Telugu in the Tamil country.** Tyāgarāja, from a Telugu Brahmin family long settled in the Tamil country, lives at Tiruvaiyaru on alms and sings to Rāma in simple spoken Telugu. ([Raghavan 1957](../../SOURCES.md#raghavan1957), pp. 8–9, 14, 25) → [event](../../timeline/06-southern-courts.md#tyagaraja)
+- **His dates.** He died on 6 January 1847. ([Ramaswami Aiyar, Thiagaraja](../../SOURCES.md#ramaswami-aiyar), pp. 27–28)
+  - *Variant:* He was born on 4 May 1767. ([Raghavan 1957](../../SOURCES.md#raghavan1957), p. 9; [Wikipedia: Tyagaraja](../../SOURCES.md#wp-tyagaraja), lead) `disputed`
+  - *Variant:* He was born in 1759, and lived to eighty-eight. ([Ramaswami Aiyar, Thiagaraja](../../SOURCES.md#ramaswami-aiyar), pp. 30–31; [C. Narayana Rao, Songs of Tyāgarāja](../../SOURCES.md#narayanarao1937), preface, p. ix) `disputed`
+- **How many songs.** Some 700 to 800 are known, most of them in Telugu and some in Sanskrit. ([Raghavan 1957](../../SOURCES.md#raghavan1957), p. 33; [Wikipedia: Tyagaraja](../../SOURCES.md#wp-tyagaraja), Musical career)
+  - *Variant (traditional):* He composed 24,000, as many as the verses of the Rāmāyaṇa. ([Raghavan 1957](../../SOURCES.md#raghavan1957), p. 33)
+- **The king's invitation.** He is said to have turned down the Tanjavur court with the song *Nidhi cāla sukhamā*. `traditional` ([Raghavan 1957](../../SOURCES.md#raghavan1957), p. 13)
+- **Sung beyond Telugu.** By the 1930s Tamil and Kannada musicians sang his Telugu songs in preference to their own, and a Telugu who wanted to learn them had to go to Tanjore or Mysore. ([C. Narayana Rao, Songs of Tyāgarāja](../../SOURCES.md#narayanarao1937), preface, p. iii)
 
 ## Sources
 
 - [Ramanujan et al. 1994](../../SOURCES.md#ramanujan-et-al1994)
 - [Brown 1829](../../SOURCES.md#brown1829)
-- [Jackson 1991](../../SOURCES.md#jackson1991)
 - [Subrahmanya Sastry 1930](../../SOURCES.md#subrahmanyasastry1930)
 - [Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu](../../SOURCES.md#annamacharya-charitramu)
 - [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc)
@@ -68,3 +73,8 @@
 - [Rāmadāsu, Dāśarathi Śatakamu](../../SOURCES.md#dasarathi-satakamu)
 - [Sarkar 1930](../../SOURCES.md#sarkar1930)
 - [Wikipedia: Bhadrachala Ramadasu](../../SOURCES.md#wp-ramadasu)
+- [Raghavan 1957](../../SOURCES.md#raghavan1957)
+- [Ramaswami Aiyar, Thiagaraja](../../SOURCES.md#ramaswami-aiyar)
+- [C. Narayana Rao, Songs of Tyāgarāja](../../SOURCES.md#narayanarao1937)
+- [Wikipedia: Tyagaraja](../../SOURCES.md#wp-tyagaraja)
+- [Brown 1852](../../SOURCES.md#brown1852)
