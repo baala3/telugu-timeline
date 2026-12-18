@@ -401,7 +401,7 @@ export function startWheel() {
       ${e.te ? `<p class="d-te" lang="te">${esc(e.te)}</p>` : ""}
       ${e.image ? `<figure class="d-figure" data-id="${attr(e.id)}">
         <a href="${attr(e.image.page)}" target="_blank" rel="noopener"><img src="${attr(e.image.src)}" alt="${attr(e.image.caption)}" decoding="async"></a>
-        <figcaption>${esc(e.image.caption)} <span class="credit">${esc(e.image.credit)} · ${esc(e.image.license)} <span class="nowrap">· <a href="${attr(e.image.page)}" target="_blank" rel="noopener">Wikimedia Commons ↗</a></span></span></figcaption>
+        <figcaption>${esc(e.image.caption)} <span class="credit">${esc(e.image.credit)} · ${esc(e.image.license)}&nbsp;· <span class="nowrap"><a href="${attr(e.image.page)}" target="_blank" rel="noopener">Wikimedia Commons ↗</a></span></span></figcaption>
       </figure>` : ""}
       <div class="d-summary">${e.summary.split(/\n+/).map((p) => `<p>${esc(p)}</p>`).join("")}</div>
       ${e.actors.length ? `<p class="d-people"><span class="label">People</span>${e.actors.map(esc).join(" · ")}</p>` : ""}
