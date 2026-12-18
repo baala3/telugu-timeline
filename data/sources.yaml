@@ -536,7 +536,7 @@
   title: Samagra Āndhra Sāhityam
   te: సమగ్ర ఆంధ్ర సాహిత్యం
   url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%AE%E0%B0%97%E0%B1%8D%E0%B0%B0_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%BE%E0%B0%B9%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82_(5)
-  note: Multi-volume history of Telugu literature, the fullest survey in Telugu. The link is to volume 5 (1989); volume 6 is on Telugu Wikisource too.
+  note: Multi-volume history of Telugu literature, the fullest survey in Telugu. The link is to volume 5 (1989); volumes 6 and 11 are on Telugu Wikisource too.
 
 # --- History and society ---
 
@@ -754,6 +754,9 @@
   author: Paravastu Cinnayasūri
   title: Bāla Vyākaraṇamu
   te: బాల వ్యాకరణము
+  publisher: Kalaratnakaram Press, Madras (fourth edition; first printed in 1858)
+  year: 1871
+  url: https://archive.org/details/balavyakaranamu00cinnsher
 
 # --- Official records and registries ---
 
@@ -1284,3 +1287,96 @@
   title: Charles Philip Brown
   publisher: Wikipedia, revision of 13 September 2026
   url: https://en.wikipedia.org/w/index.php?title=Charles_Philip_Brown&oldid=1374617660
+
+- key: wp-caldwell
+  short: "Wikipedia: Robert Caldwell"
+  kind: reference
+  title: Robert Caldwell
+  publisher: Wikipedia, revision of 24 September 2026
+  url: https://en.wikipedia.org/w/index.php?title=Robert_Caldwell&oldid=1376459414
+
+- key: tewp-chinnayasuri
+  short: "తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి"
+  kind: reference
+  title: పరవస్తు చిన్నయ సూరి
+  publisher: Telugu Wikipedia, revision of 19 November 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=5022257
+
+- key: brown1852-english
+  short: "Brown 1852, English-Telugu"
+  kind: primary
+  author: C. P. Brown
+  title: A Dictionary, English and Telugu
+  publisher: Christian Knowledge Society's Press, Madras
+  year: 1852
+  url: https://archive.org/details/brown-an-english-and-telugu-dictionary-1852
+
+- key: brown1903
+  short: "Brown 1903"
+  kind: reference
+  author: C. P. Brown
+  title: A Telugu-English Dictionary, new edition, revised
+  publisher: Promoting Christian Knowledge, Madras; online at Digital Dictionaries of South Asia, University of Chicago
+  year: 1903
+  url: https://dsal.uchicago.edu/dictionaries/brown/
+
+- key: venkatarao1954
+  short: "Venkata Rao 1954"
+  kind: secondary
+  author: Nidudavolu Venkata Rao
+  title: Cinnayasūri Jīvitamu
+  te: చిన్నయసూరి జీవితము
+  publisher: The author, Madras
+  year: 1954
+  url: https://te.wikisource.org/wiki/%E0%B0%9A%E0%B0%BF%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AF%E0%B0%B8%E0%B1%82%E0%B0%B0%E0%B0%BF_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4%E0%B0%AE%E0%B1%81
+  note: A life of Cinnayasūri, with a chapter on the Bāla Vyākaraṇamu and the grammars in use before it.
+
+- key: veeresalingam-svc1
+  short: "Veeresalingam, Svīya Caritramu 1"
+  kind: primary
+  author: Kandukuri Veeresalingam
+  title: Svīya Caritramu, part 1
+  te: స్వీయ చరిత్రము
+  year: 1911
+  url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B1%8D%E0%B0%B5%E0%B1%80%E0%B0%AF_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81
+  note: His autobiography. Chapter 3 tells how and why he started Vivēka Vardhini.
+
+- key: vivekavardhini1878
+  short: "Vivēka Vardhini, February 1878"
+  kind: primary
+  author: Kandukuri Veeresalingam (editor)
+  title: Sri Vivekavarthani, vol. 3, no. 2
+  te: వివేకవర్ధని
+  publisher: Vivekavarthani Press, Rajahmundry
+  year: 1878
+  url: https://commons.wikimedia.org/wiki/File:Vivekavardhani.png
+  note: Only the cover was seen. It carries the contents of the issue.
+
+- key: rajasekhara-text
+  short: "Veeresalingam, Rājaśēkhara Caritramu"
+  kind: primary
+  author: Kandukuri Veeresalingam
+  title: Rājaśēkhara Caritramu
+  te: రాజశేఖర చరిత్రము
+  publisher: M. Seshachalam & Co. (reprint of 1987; first published as a book in 1880)
+  url: https://archive.org/details/RajasekharaCharitramuKandukuriVeeresalingam
+
+- key: akkiraju1975
+  short: "Akkiraju 1975"
+  kind: secondary
+  author: Akkiraju Ramapati Rao
+  title: Telugu Navala
+  te: తెలుగు నవల
+  publisher: Andhra Pradesh Sahitya Akademi, Hyderabad
+  year: 1975
+  url: https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%A8%E0%B0%B5%E0%B0%B2
+  note: A short history of the Telugu novel.
+
+- key: anjaneyulu1976
+  short: "Anjaneyulu 1976"
+  kind: secondary
+  author: D. Anjaneyulu
+  title: Kandukuri Veeresalingam (Builders of Modern India)
+  publisher: Publications Division, Government of India, New Delhi
+  year: 1976
+  url: https://archive.org/details/kandukuriveeresa00anja
