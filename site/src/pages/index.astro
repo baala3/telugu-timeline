@@ -204,10 +204,12 @@ const json = JSON.stringify(payload).replace(/</g, "\\u003c");
           and each citation gives the page, section or entry where the claim is found.
           Sources under "Further reading" are relevant but were not used to check that event.
         </p>
-        <p>
-          The rest are a first draft, sourced but not yet checked page by page.
-          Read anything marked <span class="w-chip status-unverified">unverified</span> as a lead to follow, not a settled fact.
-        </p>
+        {verified < events.length && (
+          <p>
+            The rest are a first draft, sourced but not yet checked page by page.
+            Read anything marked <span class="w-chip status-unverified">unverified</span> as a lead to follow, not a settled fact.
+          </p>
+        )}
         <h3>Images</h3>
         <p>
           Pictures come from Wikimedia Commons and are shown with their creator and licence.

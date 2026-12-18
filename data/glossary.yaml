@@ -440,3 +440,18 @@
   note: >-
     Two or more consonants written as one unit, with no vowel between them.
     In Telugu the second one usually sits below the first and often changes shape: క and క make క్క, kka.
+
+- key: classical-language
+  term: Classical language
+  te: ప్రాచీన భాష
+  note: >-
+    A title that the Government of India has given since 2004 to languages with a long recorded history and an old literature.
+    It brings awards for scholars and centres for study.
+    By 2024 eleven languages held it.
+
+- key: mother-tongue-census
+  term: Mother tongue, in the census
+  te: మాతృభాష
+  note: >-
+    The Indian census defines it as the language that a person's mother spoke to them in childhood.
+    It counts first languages only, so people who learned Telugu later are not in the figure.

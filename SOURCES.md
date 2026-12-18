@@ -19,12 +19,19 @@
   Cited by: [official-language-act](timeline/09-modern-age.md#official-language-act).
 - <a id="ap-official-language-act1966-text"></a>**AP Official Language Act 1966, as passed**: *The Andhra Pradesh Official Language Act, 1966, text before the amendments*. Université Laval, L'aménagement linguistique dans le monde, 1966. <https://axl.cefan.ulaval.ca/EtatsNsouverains/inde-andhra_pradesh-loi1966.htm>
   Cited by: [official-language-act](timeline/09-modern-age.md#official-language-act).
+- <a id="ap-removal-of-difficulties2014"></a>**AP Reorganisation (Removal of Difficulties) Order 2014**: *The Andhra Pradesh Reorganisation (Removal of Difficulties) Order, 2014*. Gazette of India, 15 October 2014; copy on the website of the High Court of Tripura. <https://www.thc.nic.in/Central%20Governmental%20Ordinances/Andhra%20Pradesh%20Reorganisation%20(Removal%20of%20Difficulties)%20Order,%202014..pdf>
+  Cites notification S.O. 655(E) of 4 March 2014, which fixed 2 June 2014 as the appointed day.
+  Cited by: [telangana-formed](timeline/09-modern-age.md#telangana-formed).
+- <a id="ap-reorganisation-act2014"></a>**AP Reorganisation Act 2014**: *The Andhra Pradesh Reorganisation Act, 2014 (Act 6 of 2014)*. Gazette of India, 1 March 2014; copy on the website of the High Court of Tripura. <https://thc.nic.in/Central%20Governmental%20Acts/Andhra%20Pradesh%20Reorganisation%20Act,%202014..pdf>
+  Cited by: [telangana-formed](timeline/09-modern-age.md#telangana-formed).
 - <a id="vavilla1928-aranya"></a>**Āraṇyaparvamu, ed. Vavilla 1928**: Nannaya and Errāpragaḍa, *Śrīmadāndhra Mahābhāratamu, Āraṇyaparvamu* (ఆరణ్యపర్వము). Vavilla Ramaswamy Sastrulu & Sons, Madras, 1928. <https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%82-%E0%B0%86%E0%B0%B0%E0%B0%A3%E0%B1%8D%E0%B0%AF%E0%B0%82>
   Marks the verse at which Nannaya's text ends and Errāpragaḍa's begins.
   Cited by: [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [errana-completes-bharatamu](timeline/03-kavitraya-age.md#errana-completes-bharatamu).
 - <a id="ashoka-re13"></a>**Aśoka, Rock Edict XIII**: Aśoka, *Rock Edict XIII*.
   Lists the Andhras among peoples within the emperor's dominions.
   Cited by: [ashoka-andhras](timeline/01-prakrit-age.md#ashoka-andhras).
+- <a id="hansindia-ravuri-interview2013"></a>**Bharadvāja, interview 2013**: Rāvūri Bharadvāja, interviewed by Rajeshwari Kalyanam, *'I have never dreamt of Jnanpith'*. The Hans India, 2013. <https://www.thehansindia.com/posts/index/Andhra-Pradesh/2013-07-26/I-have-never-dreamt-of-Jnanpith/27067>
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="brown1829"></a>**Brown 1829**: C. P. Brown, *Verses of Vemana*. College Press, Madras, 1829. <https://archive.org/details/in.ernet.dli.2015.367308>
   Read in the reprint of 1911 (Madras), which keeps Brown's preface and translation. Verses are cited by book and number.
   Cited by: [vemana](timeline/06-southern-courts.md#vemana), [brown-vemana](timeline/07-print-age.md#brown-vemana).
@@ -47,6 +54,8 @@
   Cited by: [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [carey-grammar](timeline/07-print-age.md#carey-grammar), [ellis-dravidian-proof](timeline/07-print-age.md#ellis-dravidian-proof), [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
 - <a id="carey1814"></a>**Carey 1814**: William Carey, *A Grammar of the Telinga Language*. Mission Press, Serampore, 1814. <https://archive.org/details/10572550bsb>
   Cited by: [carey-grammar](timeline/07-print-age.md#carey-grammar).
+- <a id="census2011-language"></a>**Census of India 2011**: *Census of India 2011: Language (Paper 1 of 2018)*. Office of the Registrar General, India, 2018. <https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf>
+  Cited by: [census-2011](timeline/09-modern-age.md#census-2011).
 - <a id="annamacharya-charitramu"></a>**Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu**: Tāḷḷapāka Cina Tiruvēṅgaḷanātha, *Tāḷḷapāka Annamācāryula Jīvitacaritramu* (తాళ్లపాక అన్నమాచార్యుల జీవితచరిత్రము). Edition of 2000, on Telugu Wikisource, 2000. <https://te.wikisource.org/wiki/%E0%B0%A4%E0%B0%BE%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B0%AA%E0%B0%BE%E0%B0%95_%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%B2_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81>
   A sixteenth-century life in dvipada verse by Annamayya's grandson.
   Cited by: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas).
@@ -101,12 +110,16 @@
   Cited by: [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription).
 - <a id="madras-assembly-1953-07-25"></a>**Madras Assembly Debates, 25 July 1953**: Madras Legislative Assembly, *The Andhra State Bill, 1953, debate of 25 July 1953*. Government of Madras, 1953. <https://archive.org/details/TNLA-DB-01-1953-4-9-11-BC_1953-07-25>
   Cited by: [andhra-state](timeline/08-spoken-word-age.md#andhra-state).
+- <a id="madras-hc-classical2016"></a>**Madras High Court 2016**: *R. Gandhi vs The Secretary to the Government (W.P. 28334 of 2008 and others)*. Madras High Court, 8 August 2016; copy on Indian Kanoon. <https://indiankanoon.org/doc/24294042/>
+  Cited by: [classical-language](timeline/09-modern-age.md#classical-language).
 - <a id="major1857"></a>**Major 1857**: R. H. Major (ed.), *India in the Fifteenth Century, being a Collection of Narratives of Voyages to India*. Hakluyt Society, London, 1857. <https://archive.org/details/indiainfifteenth00majo>
   Contains J. Winter Jones's translation of Niccolò de' Conti's travels, from Poggio Bracciolini's Latin.
   Cited by: [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian).
 - <a id="mandali-wtc-review"></a>**Mandali Venkata Krishna Rao, Review**: Mandali Venkata Krishna Rao, *The First World Telugu Conference, A Review*. World Telugu Conference. <https://worldteluguconference.com/en/firstWTC-review.html>
   By the education minister who organized the conference.
   Cited by: [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference).
+- <a id="moc-classical2008"></a>**Ministry of Culture 2008**: *Declaration of Telugu and Kannada as classical languages*. Press Information Bureau, Government of India, 31 October 2008. <https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=44340>
+  Cited by: [classical-language](timeline/09-modern-age.md#classical-language).
 - <a id="molla-ramayanamu-text"></a>**Molla, Rāmāyaṇamu**: Ātukūri Molla, *Molla Rāmāyaṇamu* (మొల్ల రామాయణము). Telugu Wikisource. <https://te.wikisource.org/wiki/%E0%B0%AE%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2_%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81/%E0%B0%85%E0%B0%B5%E0%B0%A4%E0%B0%BE%E0%B0%B0%E0%B0%BF%E0%B0%95/%E0%B0%AE%E0%B1%8A%E0%B0%B2%E0%B1%8D%E0%B0%B2_%E0%B0%95%E0%B0%B5%E0%B0%BF%E0%B0%A4%E0%B0%BE_%E0%B0%B5%E0%B0%BF%E0%B0%B2%E0%B0%B8%E0%B0%A8%E0%B0%AE%E0%B1%81>
   The link is to the part of the preface where Molla speaks of her own learning and of how to write in Telugu.
   Cited by: [molla-ramayanamu](timeline/05-prabandha-age.md#molla-ramayanamu).
@@ -140,6 +153,9 @@
 - <a id="potana-bhagavatamu-text"></a>**Pōtana, Bhāgavatamu**: Bammera Pōtana, *Āndhra Mahābhāgavatamu* (పోతన తెలుగు భాగవతము). Telugu Wikisource, with a modern paraphrase. <https://te.wikisource.org/wiki/%E0%B0%AA%E0%B1%8B%E0%B0%A4%E0%B0%A8_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%B5%E0%B0%A4%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B0%82%E0%B0%A7%E0%B0%AE%E0%B1%81/%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF%E0%B0%AA%E0%B0%A4%E0%B0%BF_%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B1%8D%E0%B0%A3%E0%B0%AF%E0%B0%AE%E0%B1%81>
   The link is to the part of the preface where Pōtana tells how and for whom he wrote the poem.
   Cited by: [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu).
+- <a id="pib-classical2024"></a>**Press Information Bureau 2024**: *Cabinet approves conferring status of Classical Language to Marathi, Pali, Prakrit, Assamese and Bengali languages*. Press Information Bureau, Government of India, 3 October 2024. <https://pib.gov.in/PressReleasePage.aspx?PRID=2061661>
+  Gives the history of the status, the criteria and the date of each language.
+  Cited by: [classical-language](timeline/09-modern-age.md#classical-language).
 - <a id="ramarao1975"></a>**Rama Rao 1975**: Cēkūri Rāmārāvu, *Telugu Vākyaṁ* (తెలుగు వాక్యం). Andhra Pradesh Sahitya Akademi, 1975. <https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%B5%E0%B0%BE%E0%B0%95%E0%B1%8D%E0%B0%AF%E0%B0%82>
   One of the books printed for the conference, with the chief minister's foreword on its aims.
   Cited by: [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference).
@@ -159,6 +175,8 @@
 - <a id="palkuriki-basavapuranamu"></a>**Sōmanātha, Basavapurāṇamu**: Pālkuriki Sōmanātha; edited by Veturi Prabhakara Sastri, *Basavapurāṇamu* (బసవపురాణము). Tirumala Tirupati Devasthanams, Tirupati, 2013. <https://te.wikisource.org/wiki/%E0%B0%AC%E0%B0%B8%E0%B0%B5%E0%B0%AA%E0%B1%81%E0%B0%B0%E0%B0%BE%E0%B0%A3%E0%B0%AE%E0%B1%81>
   Read on Telugu Wikisource. The editor's long preface argues for a date of about 1190.
   Cited by: [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha).
+- <a id="srikrishna2010"></a>**Srikrishna Committee 2010**: Committee for Consultations on the Situation in Andhra Pradesh (B. N. Srikrishna, chairperson), *Report*. Ministry of Home Affairs, Government of India, December 2010. <https://web.archive.org/web/20210316150534/https://www.mha.gov.in/sites/default/files/CCSAP-REPORT-060111.pdf>
+  Cited by: [telangana-formed](timeline/09-modern-age.md#telangana-formed).
 - <a id="srinatha-naishadhamu"></a>**Śrīnātha, Śr̥ṅgāra Naiṣadhamu**: Śrīnātha, *Śr̥ṅgāra Naiṣadhamu* (శృంగారనైషధము). Edition of 1951, on Telugu Wikisource, 1951. <https://te.wikisource.org/wiki/%E0%B0%B6%E0%B1%83%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B0%E0%B0%A8%E0%B1%88%E0%B0%B7%E0%B0%A7%E0%B0%AE%E0%B1%81>
   Cited by: [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet).
 - <a id="src1955"></a>**States Reorganisation Commission 1955**: S. Fazl Ali, H. N. Kunzru and K. M. Panikkar, *Report of the States Reorganisation Commission*. Government of India, 1955. <https://archive.org/details/dli.csl.995>
@@ -239,6 +257,8 @@
 - <a id="narayanarao1937"></a>**C. Narayana Rao, Songs of Tyāgarāja**: C. Narayana Rao, *The Songs of Tyāgarāja, English Translation with Originals*. Sarada Press, Madras. <https://archive.org/details/songsoftyagarajanarayanaraoc.>
   Undated; the preface was written ninety years after Tyāgarāja's death, so about 1937.
   Cited by: [tyagaraja](timeline/06-southern-courts.md#tyagaraja).
+- <a id="chandramouli2014"></a>**Chandra Mouli 2014**: T. S. Chandra Mouli, *Incarnation of Humility: Ravuri Bharadwaja*. Boloji, 23 March 2014. <https://www.boloji.com/articles/15666/incarnation-of-humility-ravuri-bharadwaja>
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="chandramouli-viswambhara"></a>**Chandra Mouli on Viśvambhara**: T. S. Chandra Mouli, *Dialectics of Man's Evolution: Viswambhara, A Modern Epic*. Boloji.com. <https://www.boloji.com/poem-articles/24/dialectics-of-mans-evolution>
   Reports the poet's foreword and quotes the English translation by Amarendra.
   Cited by: [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith).
@@ -387,28 +407,30 @@
 
 - <a id="andhra-state-act1953"></a>**Andhra State Act 1953**: *The Andhra State Act, 1953 (Act 30 of 1953)*. Government of India; text as given by Tilak Marg, 1953. <https://tilakmarg.com/acts/andhra-state-act-1953/>
   Cited by: [andhra-state](timeline/08-spoken-word-age.md#andhra-state).
-- <a id="ap-reorganisation-act2014"></a>**AP Reorganisation Act 2014**: *The Andhra Pradesh Reorganisation Act, 2014*. Government of India.
-  Cited by: [telangana-formed](timeline/09-modern-age.md#telangana-formed).
 - <a id="barnett1912"></a>**Barnett 1912**: L. D. Barnett, *A Catalogue of the Telugu Books in the Library of the British Museum*. British Museum, London, 1912. <https://archive.org/details/telugubooks00brit>
   Cited by: [schultze-bible](timeline/06-southern-courts.md#schultze-bible), [carey-grammar](timeline/07-print-age.md#carey-grammar), [brown-vemana](timeline/07-print-age.md#brown-vemana), [rajasekhara-charitramu](timeline/07-print-age.md#rajasekhara-charitramu).
 - <a id="brown1903"></a>**Brown 1903**: C. P. Brown, *A Telugu-English Dictionary, new edition, revised*. Promoting Christian Knowledge, Madras; online at Digital Dictionaries of South Asia, University of Chicago, 1903. <https://dsal.uchicago.edu/dictionaries/brown/>
   Cited by: [brown-dictionary](timeline/07-print-age.md#brown-dictionary).
-- <a id="census2011-language"></a>**Census of India 2011**: *Census of India 2011: Language (Paper 1 of 2018)*. Office of the Registrar General, India, 2018. <https://censusindia.gov.in/>
+- <a id="census2011-language-catalogue"></a>**Census Digital Library, Paper 1 of 2018**: *Language (Paper 1 of 2018) - Census of India 2011: catalogue entry*. Office of the Registrar General, India. <https://censusindia.gov.in/nada/index.php/catalog/42458>
   Cited by: [census-2011](timeline/09-modern-age.md#census-2011).
+- <a id="deccanherald-ravuri2013"></a>**Deccan Herald 2013**: *Telugu author wins Jnanpith*. Deccan Herald, 18 April 2013. <https://www.deccanherald.com/india/telugu-author-wins-jnanpith-2255337>
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
+- <a id="dh-classical-centre2019"></a>**Deccan Herald 2019**: Prakash Kumar, *Union govt shifts Telugu studies centre from Mysuru*. Deccan Herald, 19 November 2019. <https://www.deccanherald.com/india/karnataka/union-govt-shifts-telugu-studies-centre-from-mysuru-777824.html>
+  Cited by: [classical-language](timeline/09-modern-age.md#classical-language).
 - <a id="burrow-emeneau1984"></a>**DEDR**: T. Burrow and M. B. Emeneau, *A Dravidian Etymological Dictionary, second edition*. Clarendon Press, Oxford, 1984. <https://dsal.uchicago.edu/dictionaries/burrow/>
   Cited by entry number. Searchable online through the Digital Dictionaries of South Asia.
   Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement).
 - <a id="glottolog"></a>**Glottolog 5.4**: Harald Hammarström, Robert Forkel, Martin Haspelmath and Sebastian Bank, *Glottolog 5.4: South Dravidian II*. Max Planck Institute for Evolutionary Anthropology, Leipzig. <https://glottolog.org/resource/languoid/id/sout3139>
   Cited by: [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian).
-- <a id="jnanpith-laureates"></a>**Jnanpith laureates**: *Jnanpith Award, list of laureates*. Bharatiya Jnanpith. <https://jnanpith.net/>
-  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="jnanpith-laureates2005"></a>**Jnanpith laureates, 2005**: *Jnanpith Laureates, as listed in February 2005*. Bharatiya Jnanpith, 2005. <https://web.archive.org/web/20050204223023/http://jnanpith.net/laureates/index.html>
   Cited by: [viswanatha-jnanpith](timeline/09-modern-age.md#viswanatha-jnanpith), [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith).
+- <a id="jnanpith-laureates2014"></a>**Jnanpith laureates, 2014**: *Jnanpith Laureates, as listed in December 2014*. Bharatiya Jnanpith, 2014. <https://web.archive.org/web/20141224060638/http://jnanpith.net/page/jnanpith-laureates>
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="lsi4"></a>**Linguistic Survey of India 4**: Edited by G. A. Grierson, *Linguistic Survey of India, vol. 4: Muṇḍā and Dravidian Languages*. Superintendent of Government Printing, Calcutta, 1906. <https://archive.org/details/india.history.resource.89129>
   The Telugu chapter lists the early European accounts and grammars of the language.
   Cited by: [schultze-bible](timeline/06-southern-courts.md#schultze-bible), [carey-grammar](timeline/07-print-age.md#carey-grammar).
-- <a id="moc-classical2008"></a>**Ministry of Culture 2008**: *Declaration of Telugu and Kannada as classical languages*. Ministry of Culture, Government of India, 2008.
-  Cited by: [classical-language](timeline/09-modern-age.md#classical-language).
+- <a id="pti-ravuri2013"></a>**Press Trust of India 2013**: *Telugu writer chosen for Jnanpith award*. Press Trust of India, in Business Standard, 17 April 2013. <https://www.business-standard.com/article/pti-stories/telugu-writer-chosen-for-jnanpith-award-113041700390_1.html>
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="sangraha-vijnana1"></a>**Saṅgraha Āndhra Vijñāna Kōśamu 1**: *Saṅgraha Āndhra Vijñāna Kōśamu, vol. 1* (సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము, మొదటి సంపుటము). Telugu Wikisource, 1958. <https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%8D%E0%B0%B0%E0%B0%B9_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B5%E0%B0%BF%E0%B0%9C%E0%B1%8D%E0%B0%9E%E0%B0%BE%E0%B0%A8_%E0%B0%95%E0%B1%8B%E0%B0%B6%E0%B0%AE%E0%B1%81/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF_%E0%B0%B8%E0%B0%82%E0%B0%AA%E0%B1%81%E0%B0%9F%E0%B0%AE%E0%B1%81/%E0%B0%85%E0%B0%95%E0%B1%8D%E0%B0%95%E0%B0%A8%E0%B1%8D%E0%B0%A8_%E0%B0%AE%E0%B0%BE%E0%B0%A6%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%B2%E0%B1%81>
   A Telugu encyclopedia. The link is to the article on Akkanna and Mādanna.
   Cited by: [bhadrachala-ramadasu](timeline/06-southern-courts.md#bhadrachala-ramadasu), [golconda-falls](timeline/06-southern-courts.md#golconda-falls).
@@ -421,6 +443,8 @@
   Cited by: [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913).
 - <a id="bible-every-land"></a>**The Bible of Every Land**: *The Bible of Every Land: A History of the Sacred Scriptures in Every Language and Dialect into Which Translations Have Been Made*. Samuel Bagster and Sons, London (new edition), 1860. <https://archive.org/details/bibleofeveryla00samu>
   Cited by: [schultze-bible](timeline/06-southern-courts.md#schultze-bible).
+- <a id="hansindia-ravuri2013"></a>**The Hans India 2013**: *Ravuri gets Jnanpith*. The Hans India, 2013. <https://www.thehansindia.com/posts/index/Top-Stories/2013-07-26/Ravuri-gets-Jnanpith/26992>
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="unicode-dates"></a>**Unicode release dates**: *History of Unicode Release and Publication Dates*. Unicode Consortium. <https://www.unicode.org/history/publicationdates.html>
   Cited by: [unicode-telugu](timeline/09-modern-age.md#unicode-telugu).
 - <a id="unicode-derived-age"></a>**Unicode, Derived Age**: *Unicode Character Database: DerivedAge.txt*. Unicode Consortium. <https://www.unicode.org/Public/UCD/latest/ucd/DerivedAge.txt>
@@ -434,6 +458,8 @@
   Cited by: [ikshvaku-nagarjunakonda](timeline/01-prakrit-age.md#ikshvaku-nagarjunakonda).
 - <a id="wp-andhra-pradesh"></a>**Wikipedia: Andhra Pradesh**: *Andhra Pradesh*. Wikipedia, revision of 16 December 2026. <https://en.wikipedia.org/w/index.php?title=Andhra_Pradesh&oldid=1391823469>
   Cited by: [andhra-pradesh-formed](timeline/09-modern-age.md#andhra-pradesh-formed).
+- <a id="wp-ap-reorganisation"></a>**Wikipedia: Andhra Pradesh Reorganisation Act, 2014**: *Andhra Pradesh Reorganisation Act, 2014*. Wikipedia, revision of 13 December 2026. <https://en.wikipedia.org/w/index.php?title=Andhra_Pradesh_Reorganisation_Act,_2014&oldid=1391360492>
+  Cited by: [telangana-formed](timeline/09-modern-age.md#telangana-formed).
 - <a id="wp-andhra-state"></a>**Wikipedia: Andhra State**: *Andhra State*. Wikipedia, revision of 13 December 2026. <https://en.wikipedia.org/w/index.php?title=Andhra_State&oldid=1391362850>
   Cited by: [andhra-state](timeline/08-spoken-word-age.md#andhra-state).
 - <a id="wp-annamacharya"></a>**Wikipedia: Annamacharya**: *Annamacharya*. Wikipedia, revision of 23 October 2026. <https://en.wikipedia.org/w/index.php?title=Annamacharya&oldid=1381659086>
@@ -504,6 +530,8 @@
   Cited by: [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu).
 - <a id="wp-ranganatha-ramayanamu"></a>**Wikipedia: Ranganatha Ramayanamu**: *Ranganatha Ramayanamu*. Wikipedia, revision of 30 October 2026. <https://en.wikipedia.org/w/index.php?title=Ranganatha_Ramayanamu&oldid=1382784782>
   Cited by: [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu).
+- <a id="wp-ravuri"></a>**Wikipedia: Ravuri Bharadhwaja**: *Ravuri Bharadhwaja*. Wikipedia, revision of 26 November 2026. <https://en.wikipedia.org/w/index.php?title=Ravuri_Bharadhwaja&oldid=1388057209>
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="wp-caldwell"></a>**Wikipedia: Robert Caldwell**: *Robert Caldwell*. Wikipedia, revision of 24 September 2026. <https://en.wikipedia.org/w/index.php?title=Robert_Caldwell&oldid=1376459414>
   Cited by: [caldwell-comparative-grammar](timeline/07-print-age.md#caldwell-comparative-grammar).
 - <a id="wp-salankayana"></a>**Wikipedia: Salankayana dynasty**: *Salankayana dynasty*. Wikipedia, revision of 6 May 2026. <https://en.wikipedia.org/w/index.php?title=Salankayana_dynasty&oldid=1352899757>
@@ -514,8 +542,10 @@
   Cited by: [golconda-falls](timeline/06-southern-courts.md#golconda-falls).
 - <a id="wp-src"></a>**Wikipedia: States Reorganisation Commission**: *States Reorganisation Commission*. Wikipedia, revision of 15 January 2026. <https://en.wikipedia.org/w/index.php?title=States_Reorganisation_Commission&oldid=1333137665>
   Cited by: [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [andhra-pradesh-formed](timeline/09-modern-age.md#andhra-pradesh-formed).
+- <a id="wp-telangana"></a>**Wikipedia: Telangana**: *Telangana*. Wikipedia, revision of 5 December 2026. <https://en.wikipedia.org/w/index.php?title=Telangana&oldid=1389791565>
+  Cited by: [telangana-formed](timeline/09-modern-age.md#telangana-formed).
 - <a id="wp-telugu-language"></a>**Wikipedia: Telugu language**: *Telugu language*. Wikipedia, revision of 24 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_language&oldid=1387571769>
-  Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names).
+  Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [classical-language](timeline/09-modern-age.md#classical-language).
 - <a id="wp-telugu-people"></a>**Wikipedia: Telugu people**: *Telugu people*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_people&oldid=1387761275>
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="wp-telugu-script"></a>**Wikipedia: Telugu script**: *Telugu script*. Wikipedia, revision of 21 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_script&oldid=1386902690>
@@ -551,12 +581,16 @@
   Cited by: [telugu-wikipedia](timeline/09-modern-age.md#telugu-wikipedia).
 - <a id="tewp-chinnayasuri"></a>**తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి**: *పరవస్తు చిన్నయ సూరి*. Telugu Wikipedia, revision of 19 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5022257>
   Cited by: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu).
+- <a id="tewp-pakudurallu"></a>**తెలుగు వికీపీడియా: పాకుడురాళ్ళు**: *పాకుడురాళ్ళు*. Telugu Wikipedia, revision of 22 September 2026. <https://te.wikipedia.org/w/index.php?oldid=4964127>
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="tewp-telugu-university-rajahmundry"></a>**తెలుగు వికీపీడియా: పొట్టి శ్రీరాములు తెలుగు విశ్వవిద్యాలయం (రాజమహేంద్రవరం)**: *పొట్టి శ్రీరాములు తెలుగు విశ్వవిద్యాలయం (రాజమహేంద్రవరం)*. Telugu Wikipedia, revision of 25 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5030146>
   Cited by: [telugu-university](timeline/09-modern-age.md#telugu-university).
 - <a id="tewp-mahaprasthanam"></a>**తెలుగు వికీపీడియా: మహాప్రస్థానం**: *మహాప్రస్థానం*. Telugu Wikipedia, revision of 15 September 2026. <https://te.wikipedia.org/w/index.php?oldid=4959001>
   Cited by: [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
 - <a id="tewp-kalpavrikshamu"></a>**తెలుగు వికీపీడియా: రామాయణ కల్పవృక్షం**: *రామాయణ కల్పవృక్షం*. Telugu Wikipedia, revision of 20 September 2026. <https://te.wikipedia.org/w/index.php?oldid=4963299>
   Cited by: [viswanatha-jnanpith](timeline/09-modern-age.md#viswanatha-jnanpith).
+- <a id="tewp-ravuri"></a>**తెలుగు వికీపీడియా: రావూరి భరద్వాజ**: *రావూరి భరద్వాజ*. Telugu Wikipedia, revision of 21 October 2026. <https://te.wikipedia.org/w/index.php?oldid=4985213>
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="tewp-srisri"></a>**తెలుగు వికీపీడియా: శ్రీశ్రీ**: *శ్రీశ్రీ*. Telugu Wikipedia, revision of 22 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5025101>
   Quotes Śrī Śrī's own preface to the London edition of 1981.
   Cited by: [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
