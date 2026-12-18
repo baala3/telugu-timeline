@@ -19,7 +19,10 @@
 - **The argument.** Giḍugu Vēṅkaṭa Rāmamūrti tells teachers' conferences in 1909 and 1910 that schools should teach living Telugu. He argues for prose, not poetry, and shows that the pandits themselves used the forms they condemned. ([Sitapati 1968](../../SOURCES.md#sitapati1968), pp. 140–144) → [event](../../timeline/08-spoken-word-age.md#vyavaharika-movement)
 - **The opposition.** The pandits, led by Jayanti Rāmayya, petition the government with thousands of signatures, holding that the classical language had not changed since Nannaya. In 1914 the University of Madras refuses to accept modern Telugu. ([Sitapati 1968](../../SOURCES.md#sitapati1968), pp. 142–143)
 - **The outcome.** By 1940 writers and newspapers had taken up the spoken standard. The University of Madras allowed it in examinations in the 1950s. ([Sitapati 1968](../../SOURCES.md#sitapati1968), pp. 144–145; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3), Giḍugu Vēṅkaṭa Rāmamūrti, p. 355)
-- **Telugu Language Day.** Giḍugu's birthday, 29 August, is observed as Telugu Bhāṣā Dinōtsavam. ([Mitchell 2009](../../SOURCES.md#mitchell2009)) → [event](../../timeline/08-spoken-word-age.md#gidugu-dies)
+- **The last appeal.** In January 1940, about a week before his death at Madras, Giḍugu thanks the journalists for taking up spoken Telugu and asks them to win over the government and the universities. ([Sitapati 1968](../../SOURCES.md#sitapati1968), p. 144; [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../../SOURCES.md#tewp-gidugu), వచనభాష సంస్కరణోద్యమం)
+- **The date of his death.** His son gives 20 January 1940. ([Sitapati 1968](../../SOURCES.md#sitapati1968), p. 144; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3), Giḍugu Vēṅkaṭa Rāmamūrti, p. 355)
+  - *Variant:* 22 January, the date usually given. ([Madhunapantula 1940, Giḍugu](../../SOURCES.md#andhra-racayitalu-gidugu), p. 176; [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../../SOURCES.md#tewp-gidugu), lead)
+- **Telugu Language Day.** Andhra Pradesh observes his birthday, 29 August, as Telugu Bhāṣā Dinōtsavam. ([తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../../SOURCES.md#tewp-gidugu), వచనభాష సంస్కరణోద్యమం) → [event](../../timeline/08-spoken-word-age.md#gidugu-dies)
 
 ## Which spoken Telugu?
 
@@ -33,4 +36,5 @@
 - [Gurajāḍa, Kanyāśulkam](../../SOURCES.md#kanyasulkam1909)
 - [Eswara Rao 1986](../../SOURCES.md#eswararao1986)
 - [Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3)
-- [Mitchell 2009](../../SOURCES.md#mitchell2009)
+- [Madhunapantula 1940, Giḍugu](../../SOURCES.md#andhra-racayitalu-gidugu)
+- [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../../SOURCES.md#tewp-gidugu)

@@ -6,7 +6,7 @@
 > Each era has its own file in [`timeline/`](timeline/), and each event links to the file that treats it in depth.
 > Back to the [README](README.md) · see [AGENTS.md](AGENTS.md) for how to read the tags · machine-readable in [`data/events.jsonl`](data/events.jsonl).
 
-**84 events** across 10 eras · 65 verified against their sources, 19 not yet verified.
+**84 events** across 10 eras · 70 verified against their sources, 14 not yet verified.
 
 ## Eras
 
@@ -35,7 +35,7 @@
    Grammars, dictionaries and printing presses. Colonial Madras proves the Dravidian family, and the first Telugu novels and plays appear.
 
 9. **[The Spoken Word and the Nation](timeline/08-spoken-word-age.md)** (వ్యావహారిక భాషా యుగం) · 1900–1956 · 8 events  
-   The fight to write as people speak, new poetry, and the movement that made Andhra India's first linguistic state.
+   The fight to write as people speak, new poetry, and the movement that made Andhra the first linguistic state of independent India.
 
 10. **[Modern Telugu](timeline/09-modern-age.md)** (ఆధునిక తెలుగు) · 1956 to the present · 15 events  
    Two Telugu states, an official and classical language, some eighty million speakers, and a script that now lives on screens.
