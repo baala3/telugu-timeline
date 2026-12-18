@@ -13,12 +13,16 @@
 
 ## Poṭṭi Śrīrāmulu and Andhra State
 
-- **The fast.** Poṭṭi Śrīrāmulu dies on 15 December 1952 after fasting for more than fifty days for an Andhra state. ([Mitchell 2009](../../SOURCES.md#mitchell2009)) → [event](../../timeline/08-spoken-word-age.md#potti-sriramulu)
-- **Andhra State, 1 October 1953.** The Telugu-majority districts of Madras State become India's first state formed on linguistic lines, with Kurnool as capital. ([Andhra State Act 1953](../../SOURCES.md#andhra-state-act1953)) → [event](../../timeline/08-spoken-word-age.md#andhra-state)
+- **The fast.** Poṭṭi Śrīrāmulu begins to fast at Madras on 19 October 1952, for an Andhra state with Madras as its capital, and dies on 15 December, the fifty-eighth day. ([Turlapati, Nā Kalaṁ - Nā Gaḷaṁ](../../SOURCES.md#turlapati), pp. 43–45; [Janamaddi 1994](../../SOURCES.md#janamaddi1994), p. 13; [Wikipedia: Potti Sreeramulu](../../SOURCES.md#wp-sriramulu), Statehood for Andhra) → [event](../../timeline/08-spoken-word-age.md#potti-sriramulu)
+- **The announcement.** On 19 December 1952 Nehru tells parliament that there will be an Andhra State, "but not including the city of Madras". ([Parliamentary Debates, 19 December 1952](../../SOURCES.md#lok-sabha-1952-12-19), Part I, cols. 1864–1866)
+- **Andhra State, 1 October 1953.** Eleven districts of Madras State, with the Alur, Adoni and Rayadrug taluks of Bellary, become the first linguistic state of independent India. Orissa had been formed for Odia speakers under the British. ([Andhra State Act 1953](../../SOURCES.md#andhra-state-act1953), ss. 2–3; [Wikipedia: Andhra State](../../SOURCES.md#wp-andhra-state), Creation of Andhra State) → [event](../../timeline/08-spoken-word-age.md#andhra-state)
+- **Kurnool.** Telugu legislators choose it as temporary capital in June 1953. In July the Madras Assembly rejects a capital between Guntur and Vijayawada by 63 votes to 62, with 94 neutral. ([Madras Assembly Debates, 25 July 1953](../../SOURCES.md#madras-assembly-1953-07-25), pp. 1383, 1396–1397, 1409–1411)
 
 ## Andhra Pradesh
 
-- **1 November 1956.** The States Reorganisation Act merges Andhra State with the Telugu-speaking Telangana districts of Hyderabad State, and Hyderabad becomes the capital. ([States Reorganisation Act 1956](../../SOURCES.md#states-reorganisation-act1956)) → [event](../../timeline/09-modern-age.md#andhra-pradesh-formed)
+- **The commission's advice, 1955.** It finds the case for a united state impressive, but advises keeping Telangana separate until about 1961 and uniting only with the consent of two-thirds of its legislature. ([States Reorganisation Commission 1955](../../SOURCES.md#src1955), paras. 375–388, pp. 105–108)
+- **The Gentlemen's Agreement.** Leaders of the two sides agree on 20 February 1956 to unite, with promises to safeguard Telangana's interests. ([Wikipedia: States Reorganisation Commission](../../SOURCES.md#wp-src), Andhra-Telangana)
+- **1 November 1956.** The States Reorganisation Act merges Andhra State with the Telugu-speaking Telangana districts of Hyderabad State, and Hyderabad becomes the capital. ([States Reorganisation Act 1956](../../SOURCES.md#states-reorganisation-act1956), ss. 2–3; [Wikipedia: Andhra Pradesh](../../SOURCES.md#wp-andhra-pradesh), Post-Independence) → [event](../../timeline/09-modern-age.md#andhra-pradesh-formed)
 - **Official language, 1966.** Telugu becomes the language of state administration. ([AP Official Language Act 1966](../../SOURCES.md#ap-official-language-act1966)) → [event](../../timeline/09-modern-age.md#official-language-act)
 - **Classical language, 2008.** The Government of India declares Telugu a classical language. ([Ministry of Culture 2008](../../SOURCES.md#moc-classical2008)) → [event](../../timeline/09-modern-age.md#classical-language)
 
@@ -34,7 +38,16 @@
 - [Syam Sundar 2019](../../SOURCES.md#syamsundar2019)
 - [Pattabhi Sitaramayya 1935](../../SOURCES.md#pattabhi1935)
 - [Mitchell 2009](../../SOURCES.md#mitchell2009)
+- [Turlapati, Nā Kalaṁ - Nā Gaḷaṁ](../../SOURCES.md#turlapati)
+- [Janamaddi 1994](../../SOURCES.md#janamaddi1994)
+- [Wikipedia: Potti Sreeramulu](../../SOURCES.md#wp-sriramulu)
+- [Parliamentary Debates, 19 December 1952](../../SOURCES.md#lok-sabha-1952-12-19)
 - [Andhra State Act 1953](../../SOURCES.md#andhra-state-act1953)
+- [Wikipedia: Andhra State](../../SOURCES.md#wp-andhra-state)
+- [Madras Assembly Debates, 25 July 1953](../../SOURCES.md#madras-assembly-1953-07-25)
+- [States Reorganisation Commission 1955](../../SOURCES.md#src1955)
+- [Wikipedia: States Reorganisation Commission](../../SOURCES.md#wp-src)
+- [Wikipedia: Andhra Pradesh](../../SOURCES.md#wp-andhra-pradesh)
 - [States Reorganisation Act 1956](../../SOURCES.md#states-reorganisation-act1956)
 - [AP Official Language Act 1966](../../SOURCES.md#ap-official-language-act1966)
 - [Ministry of Culture 2008](../../SOURCES.md#moc-classical2008)

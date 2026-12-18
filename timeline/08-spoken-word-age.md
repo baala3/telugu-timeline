@@ -4,7 +4,7 @@
 
 > 1900–1956 · 8 events · [All eras](../TIMELINE.md) · Previous: [Print and the Colonial Encounter](07-print-age.md) · Next: [Modern Telugu](09-modern-age.md)
 
-The fight to write as people speak, new poetry, and the movement that made Andhra India's first linguistic state.
+The fight to write as people speak, new poetry, and the movement that made Andhra the first linguistic state of independent India.
 
 ---
 
@@ -129,11 +129,30 @@ Kind: Song & performance · Region: Tirumala · Tags: `scholarly` `disputed` · 
 
 <a id="gidugu-dies"></a>
 
-People: Giḍugu Veṅkaṭa Rāmamūrti
+**గిడుగు వేంకట రామమూర్తి** · People: Giḍugu Vēṅkaṭa Rāmamūrti
 
-His birthday, 29 August, is observed as Telugu Language Day (Telugu Bhāṣā Dinōtsavam).
+In January 1940 Giḍugu Rāmamūrti, aged seventy-six, came to Madras ill, to be treated.
+About a week before he died he spoke in a feeble voice to a small gathering of friends and newspaper editors.
+He was pleased with how far spoken Telugu had come.
+Hundreds of books had been written in it, and he thanked the journalists for taking it up.
+But the government and the universities still held to grānthika, the language of old books.
+That language, he told them, is seen in books and never heard, like an idol.
+"You have the newspapers in your hands", he said, and asked them to finish the work.
+He died away from the town where he had taught for thirty years.
+When Orissa became a province in 1936, Parlakimidi was put in it.
+He had fought that, and he moved to Rajahmundry, vowing not to go back until the town was joined to the Telugu country again.
+Andhra Pradesh keeps his birthday, 29 August, as Telugu Language Day.
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
+Image: [A bust of Giḍugu Rāmamūrti in Srikakulam, the district where he was born.](https://commons.wikimedia.org/wiki/File:Gidugu_Ramamurthy2.JPG) (Rajasekhar1961, CC BY-SA 3.0).
+
+- *Variant:* He died on 20 January, says his son G. V. Sitapati, in two separate accounts. ([Sitapati 1968](../SOURCES.md#sitapati1968), p. 144; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Giḍugu Vēṅkaṭa Rāmamūrti, p. 355)
+- *Variant:* He died on 22 January, the date usually given now and already in print in a book of writers' lives dated 1940. ([Madhunapantula 1940, Giḍugu](../SOURCES.md#andhra-racayitalu-gidugu), p. 176; [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../SOURCES.md#tewp-gidugu), lead)
+- *Variant:* That same book puts his birth on 12 August 1863, not 29 August. ([Madhunapantula 1940, Giḍugu](../SOURCES.md#andhra-racayitalu-gidugu), p. 176)
+
+- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+
+Kind: States & movements · Region: Madras · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 144–145; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Giḍugu Vēṅkaṭa Rāmamūrti, p. 355; [Madhunapantula 1940, Giḍugu](../SOURCES.md#andhra-racayitalu-gidugu), pp. 176–177; [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../SOURCES.md#tewp-gidugu), వ్యక్తిత్వం; వచనభాష సంస్కరణోద్యమం · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
 
 ---
 
@@ -141,11 +160,25 @@ Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources
 
 <a id="mahaprasthanam"></a>
 
-**మహాప్రస్థానం** · People: Śrī Śrī
+**మహాప్రస్థానం** · People: Śrī Śrī, Calam, Viśvanātha Satyanārāyaṇa
 
-Śrīrangam Śrīnivāsarāvu's collection of revolutionary poems, written mostly in the 1930s, makes the working poor the subject of Telugu poetry.
+"Another world, another world": the first poem in the book calls its readers to get up and march there. Śrīraṅgam Śrīnivāsarāvu, who signed himself Śrī Śrī, had begun as a romantic poet.
+In the hungry 1930s he left that behind, along with the old metres, and wrote about labourers and the jobless, in the language people spoke.
+The poems were famous long before they were a book.
+At a writers' meeting he read out one of them, Kavitā! Ō Kavitā!, in a near-mumble.
+Viśvanātha Satyanārāyaṇa, already a celebrated poet, was in the chair.
+He embraced Śrī Śrī with tears in his eyes and offered to publish the poems himself.
+The writer Calam wrote a preface in 1940, but Viśvanātha's edition never came out.
+The book had to wait until 1950, when it was printed with money from Naḷinīkumār.
+Its forty poems are mostly from 1934 to 1940.
+They are often read as Marxist poems. Śrī Śrī said later that when he wrote them he did not know there was such a philosophy as Marxism behind writing of that kind.
 
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao 2003](../SOURCES.md#narayanarao2003)
+Image: [Śrī Śrī, on the right in white, at a theatre festival with the dramatist A. Krishna Rao, who is at the microphone.](https://commons.wikimedia.org/wiki/File:Attili_krishna_rao_speaking_at_microphone.jpg) (PPranati, CC BY 4.0).
+
+- *Abhyudaya kavitvam, progressive poetry (అభ్యుదయ కవిత్వం):* Poetry on the side of workers and the poor, written from the 1930s on in plain language and free rhythms. It turned away from the private feelings of bhāva kavitvam, the romantic poetry of the generation before.
+- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+
+Kind: Literature · Region: Visakhapatnam and Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 194–196; [తెలుగు వికీపీడియా: మహాప్రస్థానం](../SOURCES.md#tewp-mahaprasthanam), lead; రచనా నేపథ్యం; ఇతివృత్తాలు; యోగ్యతా పత్రం; [తెలుగు వికీపీడియా: శ్రీశ్రీ](../SOURCES.md#tewp-srisri), సాహితీ వ్యాసంగం; [Ammanuḍi, August 2015](../SOURCES.md#ammanudi2015), p. 39 · Further reading (not checked for this event): [Narayana Rao 2003](../SOURCES.md#narayanarao2003)
 
 ---
 
@@ -153,20 +186,51 @@ Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Naray
 
 <a id="potti-sriramulu"></a>
 
-**పొట్టి శ్రీరాములు** · People: Poṭṭi Śrīrāmulu
+**పొట్టి శ్రీరాములు** · People: Poṭṭi Śrīrāmulu, Jawaharlal Nehru, Ṭaṅguṭūri Prakāśaṁ, Bulusu Sāmbamūrti
 
-Poṭṭi Śrīrāmulu dies on 15 December after a fast of more than fifty days for a separate Telugu state.
-The unrest that follows forces the central government to concede.
+Poṭṭi Śrīrāmulu had left a railway job in Bombay to join Gandhi.
+He had already fasted to have temples opened to the castes kept out of them.
+On 19 October 1952, in a house in Madras, he stopped eating again, this time for an Andhra state with Madras as its capital.
+Madras was the difficulty.
+Nehru was ready to make a state of the undisputed Telugu districts, but not to give it the city, which Tamils claimed too.
+On the fiftieth day party leaders came to the bedside and asked Śrīrāmulu to stop.
+"Has Nehru said he will give the Andhra state?" he asked.
+Told that nothing had been announced, he waved them away and turned his face to the wall.
+He died late on 15 December, the fifty-eighth day.
+Crowds attacked public property across the Telugu districts, and police fire killed several people.
+In parliament the next day Nehru paid his respects, and regretted that the question had become "entangled with the self sacrifice of this gentleman".
+On 19 December he announced that there would be an Andhra state, "but not including the city of Madras".
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
+Image: [A statue of Poṭṭi Śrīrāmulu at a street crossing. The plinth calls him amarajīvi, "the immortal".](https://commons.wikimedia.org/wiki/File:Potti_sriramulu_statue.jpg) (2300031135 Deekshitha Reddy, CC BY-SA 4.0).
+
+- *The JVP Committee:* A Congress committee of Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya, named after their initials. It reported in 1949 that states based on language should wait, but that Andhra could come first if the Telugu side gave up its claim to Madras city.
+- *Madras Presidency:* The British province that covered most of South India, governed from Madras (now Chennai). It took in speakers of Telugu, Tamil, Kannada and Malayalam. The Telugu-speaking districts to its north-west, around Hyderabad, belonged to the Nizam's state instead.
+
+Kind: States & movements · Region: Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Parliamentary Debates, 16 December 1952](../SOURCES.md#lok-sabha-1952-12-16), Part II, cols. 2439–2442; [Parliamentary Debates, 19 December 1952](../SOURCES.md#lok-sabha-1952-12-19), Part I, cols. 1864–1866; [Turlapati, Nā Kalaṁ - Nā Gaḷaṁ](../SOURCES.md#turlapati), pp. 43–46; [Janamaddi 1994](../SOURCES.md#janamaddi1994), pp. 11–13; [Time, 29 December 1952](../SOURCES.md#time1952), whole article; [Wikipedia: Potti Sreeramulu](../SOURCES.md#wp-sriramulu), Statehood for Andhra · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
 
 ---
 
-## 1953: Andhra State is formed, India's first linguistic state
+## 1953: Andhra State is formed, the first linguistic state of independent India
 
 <a id="andhra-state"></a>
 
-On 1 October the Telugu-majority districts of Madras State become Andhra State, with Kurnool as capital.
-It sets the precedent for redrawing India's states by language.
+**ఆంధ్ర రాష్ట్రం** · People: Ṭaṅguṭūri Prakāśaṁ
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Andhra State Act 1953](../SOURCES.md#andhra-state-act1953); [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
+On 1 October 1953 eleven districts of Madras State, and three taluks of a twelfth, became the State of Andhra. Ṭaṅguṭūri Prakāśaṁ, a veteran of the freedom movement, was its first chief minister.
+It had no obvious capital, since Madras had been refused.
+In June the Telugu legislators had chosen Kurnool, in the dry inland region of Rayalaseema, by a majority.
+In July the choice came up again in the Madras Assembly, and the Communists pressed for Vijayawada.
+An amendment to put the capital between Guntur and Vijayawada failed by one vote, 62 to 63, with 94 members neutral.
+Kurnool was only ever meant to be temporary.
+The deputy home minister told parliament that Andhra was a province which "approximated as much as possible to a linguistic province".
+But other language groups now asked for the same.
+In December 1953 a commission was set up to look at the map of the whole country.
+Andhra was the first such state after independence, not the first ever.
+Under the British, Orissa had been made a province for speakers of Odia.
+
+Image: [The eleven districts of Andhra State. The Telangana districts to the north-west were still in Hyderabad State.](https://commons.wikimedia.org/wiki/File:Andhra_State_(1953_-_1956).png) (456legend, CC BY-SA 4.0).
+
+- *Rayalaseema (రాయలసీమ):* The dry inland south of the Telugu country, around Kurnool, Anantapur, Kadapa and Chittoor. It suffered repeated famines, and its people wanted guarantees that the richer coast would not run the new state for itself.
+- *The JVP Committee:* A Congress committee of Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya, named after their initials. It reported in 1949 that states based on language should wait, but that Andhra could come first if the Telugu side gave up its claim to Madras city.
+
+Kind: States & movements · Region: Coastal Andhra and Rayalaseema · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Andhra State Act 1953](../SOURCES.md#andhra-state-act1953), ss. 2–4; [Madras Assembly Debates, 25 July 1953](../SOURCES.md#madras-assembly-1953-07-25), pp. 1383, 1396–1397, 1409–1411; [States Reorganisation Commission 1955](../SOURCES.md#src1955), paras. 68–71, pp. 18–19; [Wikipedia: Andhra State](../SOURCES.md#wp-andhra-state), Creation of Andhra State; [Wikipedia: States Reorganisation Commission](../SOURCES.md#wp-src), lead; Background · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)

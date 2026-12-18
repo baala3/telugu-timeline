@@ -763,14 +763,18 @@
 - key: andhra-state-act1953
   short: "Andhra State Act 1953"
   kind: reference
-  title: The Andhra State Act, 1953
-  publisher: Government of India
+  title: The Andhra State Act, 1953 (Act 30 of 1953)
+  publisher: Government of India; text as given by Tilak Marg
+  year: 1953
+  url: https://tilakmarg.com/acts/andhra-state-act-1953/
 
 - key: states-reorganisation-act1956
   short: "States Reorganisation Act 1956"
   kind: reference
-  title: The States Reorganisation Act, 1956
-  publisher: Government of India
+  title: The States Reorganisation Act, 1956 (Act 37 of 1956)
+  publisher: Government of India; copy on the website of the High Court of Tripura
+  year: 1956
+  url: https://thc.nic.in/Central%20Governmental%20Acts/States%20Re-Organisation%20Act%2C%201956.pdf
 
 - key: ap-reorganisation-act2014
   short: "AP Reorganisation Act 2014"
@@ -1544,3 +1548,138 @@
   publisher: Telugu Wikisource
   url: https://te.wikisource.org/wiki/%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0_%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%9A%E0%B1%81%E0%B0%B0%E0%B0%A3_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%B0%E0%B0%BE%E0%B0%B2%E0%B1%81
   note: His long introduction to the life of Annamayya by the poet's grandson.
+
+- key: andhra-racayitalu-gidugu
+  short: "Madhunapantula 1940, Giḍugu"
+  kind: secondary
+  author: Madhunāpantula Satyanārāyaṇa Śāstri
+  title: Āndhra Racayitalu, the life of Giḍugu Vēṅkaṭa Rāmamūrti
+  te: ఆంధ్ర రచయితలు
+  year: 1940
+  url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B0%E0%B0%9A%E0%B0%AF%E0%B0%BF%E0%B0%A4%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%A1%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%B5%E0%B1%87%E0%B0%82%E0%B0%95%E0%B0%9F_%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%A4%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B1%81
+
+- key: tewp-gidugu
+  short: "తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి"
+  kind: reference
+  title: గిడుగు వెంకట రామమూర్తి
+  publisher: Telugu Wikipedia, revision of 10 November 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=5006646
+  note: Quotes the closing words of his last appeal, to newspaper editors in January 1940.
+
+- key: tewp-mahaprasthanam
+  short: "తెలుగు వికీపీడియా: మహాప్రస్థానం"
+  kind: reference
+  title: మహాప్రస్థానం
+  publisher: Telugu Wikipedia, revision of 15 September 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=4959001
+
+- key: tewp-srisri
+  short: "తెలుగు వికీపీడియా: శ్రీశ్రీ"
+  kind: reference
+  title: శ్రీశ్రీ
+  publisher: Telugu Wikipedia, revision of 22 November 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=5025101
+  note: Quotes Śrī Śrī's own preface to the London edition of 1981.
+
+- key: ammanudi2015
+  short: "Ammanuḍi, August 2015"
+  kind: secondary
+  author: Divikumar
+  title: Article on the poet C. V. in Ammanuḍi, August 2015
+  te: అమ్మనుడి
+  year: 2015
+  url: https://te.wikisource.org/wiki/%E0%B0%AA%E0%B1%81%E0%B0%9F:Ammanudi_August_2015_-_Samala_Raameshbabu.pdf/39
+  note: Gives 1950 as the first printing of Mahāprasthānam.
+
+- key: lok-sabha-1952-12-16
+  short: "Parliamentary Debates, 16 December 1952"
+  kind: primary
+  author: House of the People
+  title: Parliamentary Debates, Part II, 16 December 1952
+  publisher: Parliament of India
+  year: 1952
+  url: https://archive.org/details/eparlib.nic.in.55472
+  note: Nehru's statement on the death of Poṭṭi Śrīrāmulu.
+
+- key: lok-sabha-1952-12-19
+  short: "Parliamentary Debates, 19 December 1952"
+  kind: primary
+  author: House of the People
+  title: Parliamentary Debates, Part I, 19 December 1952
+  publisher: Parliament of India
+  year: 1952
+  url: https://archive.org/details/eparlib.nic.in.55489
+  note: Nehru announces the decision to form an Andhra State.
+
+- key: turlapati
+  short: "Turlapati, Nā Kalaṁ - Nā Gaḷaṁ"
+  kind: primary
+  author: Turlapāṭi Kuṭumbarāvu
+  title: Nā Kalaṁ - Nā Gaḷaṁ
+  te: నా కలం - నా గళం
+  publisher: Telugu Wikisource
+  url: https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BE_%E0%B0%95%E0%B0%B2%E0%B0%82_-_%E0%B0%A8%E0%B0%BE_%E0%B0%97%E0%B0%B3%E0%B0%82/%E0%B0%86%E0%B0%A4%E0%B1%8D%E0%B0%AE%E0%B0%95%E0%B0%A5_%E0%B0%B5%E0%B0%BF%E0%B0%B7%E0%B0%AF%E0%B0%AA%E0%B1%87%E0%B0%9C%E0%B1%80%E0%B0%B2%E0%B1%81
+  note: Memoirs of a newspaper editor who went with the party leaders to Poṭṭi Śrīrāmulu's bedside.
+
+- key: janamaddi1994
+  short: "Janamaddi 1994"
+  kind: secondary
+  author: Jānamaddi Hanumacchāstri
+  title: Suprasiddhula Jīvita Viśēṣālu
+  te: సుప్రసిద్ధుల జీవిత విశేషాలు
+  year: 1994
+  url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B1%81%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%A7%E0%B1%81%E0%B0%B2_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4_%E0%B0%B5%E0%B0%BF%E0%B0%B6%E0%B1%87%E0%B0%B7%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B1%8A%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B0%BF_%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B1%81%E0%B0%B2%E0%B1%81
+
+- key: time1952
+  short: "Time, 29 December 1952"
+  kind: primary
+  title: "India: Fast & Win"
+  publisher: Time
+  year: 1952
+  url: https://content.time.com/time/subscriber/article/0,33009,822565,00.html
+
+- key: wp-sriramulu
+  short: "Wikipedia: Potti Sreeramulu"
+  kind: reference
+  title: Potti Sreeramulu
+  publisher: Wikipedia, revision of 22 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Potti_Sreeramulu&oldid=1387149212
+
+- key: madras-assembly-1953-07-25
+  short: "Madras Assembly Debates, 25 July 1953"
+  kind: primary
+  author: Madras Legislative Assembly
+  title: The Andhra State Bill, 1953, debate of 25 July 1953
+  publisher: Government of Madras
+  year: 1953
+  url: https://archive.org/details/TNLA-DB-01-1953-4-9-11-BC_1953-07-25
+
+- key: src1955
+  short: "States Reorganisation Commission 1955"
+  kind: primary
+  author: S. Fazl Ali, H. N. Kunzru and K. M. Panikkar
+  title: Report of the States Reorganisation Commission
+  publisher: Government of India
+  year: 1955
+  url: https://archive.org/details/dli.csl.995
+
+- key: wp-andhra-state
+  short: "Wikipedia: Andhra State"
+  kind: reference
+  title: Andhra State
+  publisher: Wikipedia, revision of 13 December 2026
+  url: https://en.wikipedia.org/w/index.php?title=Andhra_State&oldid=1391362850
+
+- key: wp-src
+  short: "Wikipedia: States Reorganisation Commission"
+  kind: reference
+  title: States Reorganisation Commission
+  publisher: Wikipedia, revision of 15 January 2026
+  url: https://en.wikipedia.org/w/index.php?title=States_Reorganisation_Commission&oldid=1333137665
+
+- key: wp-andhra-pradesh
+  short: "Wikipedia: Andhra Pradesh"
+  kind: reference
+  title: Andhra Pradesh
+  publisher: Wikipedia, revision of 16 December 2026
+  url: https://en.wikipedia.org/w/index.php?title=Andhra_Pradesh&oldid=1391823469

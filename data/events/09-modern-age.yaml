@@ -4,13 +4,41 @@
   kind: polity
   year: 1956
   title: Andhra Pradesh unites the Telugu-speaking regions
+  te: ఆంధ్ర ప్రదేశ్
   summary: >-
-    On 1 November, under the States Reorganisation Act, Andhra State merges with the Telugu-speaking Telangana districts
-    of Hyderabad State. Hyderabad becomes the capital.
+    After 1953 the Telugu country was still in two parts.
+    Andhra State had the coast and Rayalaseema.
+    Telangana, the Telugu-speaking part of the old Nizam's dominions, was in Hyderabad State.
+    Many people on the Andhra side wanted one large state, Visalandhra.
+
+    The commission on the states reported in 1955, and it was cautious.
+    The case for union was "impressive", it said, but opinion in Telangana had "still to crystallise itself".
+    People there were poorer in schooling, and feared being "swamped and exploited by the more advanced people of the coastal area".
+    It advised keeping Telangana separate until about 1961, and joining the two only if two-thirds of its legislature agreed.
+
+    The politicians did not wait.
+    In February 1956 leaders of the two sides made what is called the Gentlemen's Agreement, with promises to protect Telangana's interests.
+    On 1 November the States Reorganisation Act added the Telangana districts to Andhra and gave the state a new name, Andhra Pradesh.
+    Hyderabad became the capital.
+
+    The commission had also written that if Telangana opinion set against union, it "will have to continue as a separate unit".
+    In 2014 it became a state of its own.
   tags: [scholarly]
-  sources: [states-reorganisation-act1956]
+  sources:
+    - { key: states-reorganisation-act1956, loc: "ss. 2(a), 3" }
+    - { key: src1955, loc: "paras. 369–389, pp. 103–108" }
+    - { key: wp-src, loc: "Andhra-Telangana" }
+    - { key: wp-andhra-pradesh, loc: "Post-Independence (1947–present)" }
+  region: Andhra and Telangana
+  terms: [telangana-region, rayalaseema]
+  image:
+    file: India Andhra Pradesh locator map (1956-2014).svg
+    caption: Andhra Pradesh as it was from 1956 to 2014, with Telangana in the north-west.
+    credit: PlaneMad
+    license: CC BY-SA 3.0
   detail: corpus/05-language-movements/02-linguistic-states.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: official-language-act
   kind: polity

@@ -12,10 +12,29 @@ Two Telugu states, an official and classical language, some eighty million speak
 
 <a id="andhra-pradesh-formed"></a>
 
-On 1 November, under the States Reorganisation Act, Andhra State merges with the Telugu-speaking Telangana districts of Hyderabad State.
-Hyderabad becomes the capital.
+**ఆంధ్ర ప్రదేశ్**
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [States Reorganisation Act 1956](../SOURCES.md#states-reorganisation-act1956) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
+After 1953 the Telugu country was still in two parts.
+Andhra State had the coast and Rayalaseema.
+Telangana, the Telugu-speaking part of the old Nizam's dominions, was in Hyderabad State.
+Many people on the Andhra side wanted one large state, Visalandhra.
+The commission on the states reported in 1955, and it was cautious.
+The case for union was "impressive", it said, but opinion in Telangana had "still to crystallise itself".
+People there were poorer in schooling, and feared being "swamped and exploited by the more advanced people of the coastal area".
+It advised keeping Telangana separate until about 1961, and joining the two only if two-thirds of its legislature agreed.
+The politicians did not wait.
+In February 1956 leaders of the two sides made what is called the Gentlemen's Agreement, with promises to protect Telangana's interests.
+On 1 November the States Reorganisation Act added the Telangana districts to Andhra and gave the state a new name, Andhra Pradesh.
+Hyderabad became the capital.
+The commission had also written that if Telangana opinion set against union, it "will have to continue as a separate unit".
+In 2014 it became a state of its own.
+
+Image: [Andhra Pradesh as it was from 1956 to 2014, with Telangana in the north-west.](https://commons.wikimedia.org/wiki/File:India_Andhra_Pradesh_locator_map_(1956-2014).svg) (PlaneMad, CC BY-SA 3.0).
+
+- *Telangana (తెలంగాణ):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
+- *Rayalaseema (రాయలసీమ):* The dry inland south of the Telugu country, around Kurnool, Anantapur, Kadapa and Chittoor. It suffered repeated famines, and its people wanted guarantees that the richer coast would not run the new state for itself.
+
+Kind: States & movements · Region: Andhra and Telangana · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [States Reorganisation Act 1956](../SOURCES.md#states-reorganisation-act1956), ss. 2(a), 3; [States Reorganisation Commission 1955](../SOURCES.md#src1955), paras. 369–389, pp. 103–108; [Wikipedia: States Reorganisation Commission](../SOURCES.md#wp-src), Andhra-Telangana; [Wikipedia: Andhra Pradesh](../SOURCES.md#wp-andhra-pradesh), Post-Independence (1947–present) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
 
 ---
 

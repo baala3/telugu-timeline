@@ -89,6 +89,8 @@
 - <a id="lakshmanarao1928"></a>**Lakshmana Rao 1928**: K. V. Lakshmana Rao, *The Addanki Stone Inscription of Pandaranga*. Epigraphia Indica 19, pp. 271–275, 1928. <https://archive.org/details/mpl.411.754.epi.19.1049>
   The archive.org scan lacks pp. 272–273; the text, translation and pp. 271, 274–275 are present.
   Cited by: [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription).
+- <a id="madras-assembly-1953-07-25"></a>**Madras Assembly Debates, 25 July 1953**: Madras Legislative Assembly, *The Andhra State Bill, 1953, debate of 25 July 1953*. Government of Madras, 1953. <https://archive.org/details/TNLA-DB-01-1953-4-9-11-BC_1953-07-25>
+  Cited by: [andhra-state](timeline/08-spoken-word-age.md#andhra-state).
 - <a id="major1857"></a>**Major 1857**: R. H. Major (ed.), *India in the Fifteenth Century, being a Collection of Narratives of Voyages to India*. Hakluyt Society, London, 1857. <https://archive.org/details/indiainfifteenth00majo>
   Contains J. Winter Jones's translation of Niccolò de' Conti's travels, from Poggio Bracciolini's Latin.
   Cited by: [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian).
@@ -110,6 +112,12 @@
 - <a id="parabrahmasastry1974"></a>**Parabrahma Sastry 1974**: P. V. Parabrahma Sastry (ed.), *Inscriptions of Andhra Pradesh: Karimnagar District*. Government of Andhra Pradesh, Hyderabad, 1974. <https://archive.org/details/InscriptionsOfAPKarimnagarDistrict>
   Prints the Kurkyāla inscription as No. 3, with a historical introduction on the Cāḷukyas of Vēmulavāḍa.
   Cited by: [kurkyala-inscription](timeline/02-inscriptional-age.md#kurkyala-inscription).
+- <a id="lok-sabha-1952-12-16"></a>**Parliamentary Debates, 16 December 1952**: House of the People, *Parliamentary Debates, Part II, 16 December 1952*. Parliament of India, 1952. <https://archive.org/details/eparlib.nic.in.55472>
+  Nehru's statement on the death of Poṭṭi Śrīrāmulu.
+  Cited by: [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu).
+- <a id="lok-sabha-1952-12-19"></a>**Parliamentary Debates, 19 December 1952**: House of the People, *Parliamentary Debates, Part I, 19 December 1952*. Parliament of India, 1952. <https://archive.org/details/eparlib.nic.in.55489>
+  Nehru announces the decision to form an Andhra State.
+  Cited by: [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu).
 - <a id="manucharitramu-text"></a>**Peddana, Manucaritramu**: Allasāni Peddana, *Manucaritramu* (మనుచరిత్రము). Edition of 1951, on Telugu Wikisource, 1951. <https://te.wikisource.org/wiki/%E0%B0%AE%E0%B0%A8%E0%B1%81%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81>
   With a Telugu commentary. The link is to the first canto.
   Cited by: [manucharitramu](timeline/05-prabandha-age.md#manucharitramu).
@@ -137,6 +145,8 @@
   Cited by: [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha).
 - <a id="srinatha-naishadhamu"></a>**Śrīnātha, Śr̥ṅgāra Naiṣadhamu**: Śrīnātha, *Śr̥ṅgāra Naiṣadhamu* (శృంగారనైషధము). Edition of 1951, on Telugu Wikisource, 1951. <https://te.wikisource.org/wiki/%E0%B0%B6%E0%B1%83%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B0%E0%B0%A8%E0%B1%88%E0%B0%B7%E0%B0%A7%E0%B0%AE%E0%B1%81>
   Cited by: [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet).
+- <a id="src1955"></a>**States Reorganisation Commission 1955**: S. Fazl Ali, H. N. Kunzru and K. M. Panikkar, *Report of the States Reorganisation Commission*. Government of India, 1955. <https://archive.org/details/dli.csl.995>
+  Cited by: [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [andhra-pradesh-formed](timeline/09-modern-age.md#andhra-pradesh-formed).
 - <a id="sukthankar1917"></a>**Sukthankar 1917**: V. S. Sukthankar, *A New Andhra Inscription of Siri-Pulumavi*. Epigraphia Indica 14, pp. 153–155, 1917. <https://archive.org/details/in.ernet.dli.2015.180702>
   Cited by: [satavahana-names](timeline/01-prakrit-age.md#satavahana-names).
 - <a id="kalapurnodayamu-text"></a>**Sūranna, Kaḷāpūrṇōdayamu**: Piṅgaḷi Sūranna, *Kaḷāpūrṇōdayamu* (కళాపూర్ణోదయము). Edition of 1943, on Telugu Wikisource, 1943. <https://te.wikisource.org/wiki/%E0%B0%95%E0%B0%B3%E0%B0%BE%E0%B0%AA%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%A3%E0%B1%8B%E0%B0%A6%E0%B0%AF%E0%B0%AE%E0%B1%81_(1943)/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81>
@@ -151,6 +161,11 @@
 - <a id="tikkana-virata"></a>**Tikkana, Virāṭaparvamu**: Tikkana, *Śrīmadāndhra Bhāratamu: Virāṭa and Udyōga parvas* (శ్రీమదాంధ్రభారతము, విరాటోద్యోగపర్వములు). Vavilla Ramaswami Sastrulu & Sons, Madras, 1915. <https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%82-%E0%B0%B5%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%9F%E0%B1%8B%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B1%8B%E0%B0%97%E0%B0%82>
   Read on Telugu Wikisource. Verses are cited as parva canto.verse.
   Cited by: [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu).
+- <a id="time1952"></a>**Time, 29 December 1952**: *India: Fast & Win*. Time, 1952. <https://content.time.com/time/subscriber/article/0,33009,822565,00.html>
+  Cited by: [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu).
+- <a id="turlapati"></a>**Turlapati, Nā Kalaṁ - Nā Gaḷaṁ**: Turlapāṭi Kuṭumbarāvu, *Nā Kalaṁ - Nā Gaḷaṁ* (నా కలం - నా గళం). Telugu Wikisource. <https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BE_%E0%B0%95%E0%B0%B2%E0%B0%82_-_%E0%B0%A8%E0%B0%BE_%E0%B0%97%E0%B0%B3%E0%B0%82/%E0%B0%86%E0%B0%A4%E0%B1%8D%E0%B0%AE%E0%B0%95%E0%B0%A5_%E0%B0%B5%E0%B0%BF%E0%B0%B7%E0%B0%AF%E0%B0%AA%E0%B1%87%E0%B0%9C%E0%B1%80%E0%B0%B2%E0%B1%81>
+  Memoirs of a newspaper editor who went with the party leaders to Poṭṭi Śrīrāmulu's bedside.
+  Cited by: [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu).
 - <a id="kridabhiramamu"></a>**Vallabharāya, Krīḍābhirāmamu**: Vinukoṇḍa Vallabharāya, *Krīḍābhirāmamu* (క్రీడాభిరామము). Emesco edition of 1972, on Telugu Wikisource, 1972. <https://te.wikisource.org/wiki/%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%A1%E0%B0%BE%E0%B0%AD%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%81_(%E0%B0%8E%E0%B0%AE%E0%B1%86%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%8B)/%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%A1%E0%B0%BE%E0%B0%AD%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%81>
   A street play set in Warangal.
   Cited by: [amuktamalyada](timeline/05-prabandha-age.md#amuktamalyada).
@@ -170,6 +185,9 @@
 - <a id="akkiraju1975"></a>**Akkiraju 1975**: Akkiraju Ramapati Rao, *Telugu Navala* (తెలుగు నవల). Andhra Pradesh Sahitya Akademi, Hyderabad, 1975. <https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%A8%E0%B0%B5%E0%B0%B2>
   A short history of the Telugu novel.
   Cited by: [rajasekhara-charitramu](timeline/07-print-age.md#rajasekhara-charitramu).
+- <a id="ammanudi2015"></a>**Ammanuḍi, August 2015**: Divikumar, *Article on the poet C. V. in Ammanuḍi, August 2015* (అమ్మనుడి). 2015. <https://te.wikisource.org/wiki/%E0%B0%AA%E0%B1%81%E0%B0%9F:Ammanudi_August_2015_-_Samala_Raameshbabu.pdf/39>
+  Gives 1950 as the first printing of Mahāprasthānam.
+  Cited by: [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
 - <a id="anjaneyulu1976"></a>**Anjaneyulu 1976**: D. Anjaneyulu, *Kandukuri Veeresalingam (Builders of Modern India)*. Publications Division, Government of India, New Delhi, 1976. <https://archive.org/details/kandukuriveeresa00anja>
   Cited by: [viveka-vardhini](timeline/07-print-age.md#viveka-vardhini), [rajasekhara-charitramu](timeline/07-print-age.md#rajasekhara-charitramu).
 - <a id="arudra-samagra"></a>**Arudra, Samagra Āndhra Sāhityam**: Arudra, *Samagra Āndhra Sāhityam* (సమగ్ర ఆంధ్ర సాహిత్యం). <https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%AE%E0%B0%97%E0%B1%8D%E0%B0%B0_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%BE%E0%B0%B9%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82_(5)>
@@ -191,6 +209,8 @@
   Cited by: [schultze-bible](timeline/06-southern-courts.md#schultze-bible).
 - <a id="jackson1991"></a>**Jackson 1991**: William J. Jackson, *Tyāgarāja: Life and Lyrics*. Oxford University Press, 1991.
   Further reading for: [tyagaraja](timeline/06-southern-courts.md#tyagaraja).
+- <a id="janamaddi1994"></a>**Janamaddi 1994**: Jānamaddi Hanumacchāstri, *Suprasiddhula Jīvita Viśēṣālu* (సుప్రసిద్ధుల జీవిత విశేషాలు). 1994. <https://te.wikisource.org/wiki/%E0%B0%B8%E0%B1%81%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%BF%E0%B0%A6%E0%B1%8D%E0%B0%A7%E0%B1%81%E0%B0%B2_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4_%E0%B0%B5%E0%B0%BF%E0%B0%B6%E0%B1%87%E0%B0%B7%E0%B0%BE%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B1%8A%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B0%BF_%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B1%81%E0%B0%B2%E0%B1%81>
+  Cited by: [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu).
 - <a id="kolipakam2018"></a>**Kolipakam et al. 2018**: Vishnupriya Kolipakam, Fiona M. Jordan, Michael Dunn, Simon J. Greenhill, Remco Bouckaert, Russell D. Gray and Annemarie Verkerk, *A Bayesian phylogenetic study of the Dravidian language family*. Royal Society Open Science 5 (3), 171504, 2018. <https://doi.org/10.1098/rsos.171504>
   Open access. Dates the family and tests its subgrouping on lexical data, and summarizes earlier views, Krishnamurti's among them.
   Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian).
@@ -207,12 +227,14 @@
 - <a id="andhra-racayitalu"></a>**Madhunapantula 1940**: Madhunāpantula Satyanārāyaṇa Śāstri, *Āndhra Racayitalu* (ఆంధ్ర రచయితలు). 1940. <https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B0%E0%B0%9A%E0%B0%AF%E0%B0%BF%E0%B0%A4%E0%B0%B2%E0%B1%81/%E0%B0%B0%E0%B0%BE%E0%B0%AF%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B1%8B%E0%B0%B2%E0%B1%81_%E0%B0%B8%E0%B1%81%E0%B0%AC%E0%B1%8D%E0%B0%AC%E0%B0%BE%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81>
   Short lives of modern Telugu writers. The link is to the one on Rāyaprōlu Subbārāvu.
   Cited by: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam).
+- <a id="andhra-racayitalu-gidugu"></a>**Madhunapantula 1940, Giḍugu**: Madhunāpantula Satyanārāyaṇa Śāstri, *Āndhra Racayitalu, the life of Giḍugu Vēṅkaṭa Rāmamūrti* (ఆంధ్ర రచయితలు). 1940. <https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B0%E0%B0%9A%E0%B0%AF%E0%B0%BF%E0%B0%A4%E0%B0%B2%E0%B1%81/%E0%B0%97%E0%B0%BF%E0%B0%A1%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%B5%E0%B1%87%E0%B0%82%E0%B0%95%E0%B0%9F_%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%A4%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B1%81>
+  Cited by: [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies).
 - <a id="mccrindle1877"></a>**McCrindle 1877**: J. W. McCrindle, *Ancient India as Described by Megasthenês and Arrian*. Trübner, London, 1877. <https://archive.org/details/ancientindiaasd02mccrgoog>
   Translates the fragments of Megasthenes collected by Schwanbeck, with notes.
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
 - <a id="mitchell2009"></a>**Mitchell 2009**: Lisa Mitchell, *Language, Emotion, and Politics in South India: The Making of a Mother Tongue*. Indiana University Press, 2009.
-  Cited by: [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies), [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu), [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [telugu-akademi](timeline/09-modern-age.md#telugu-akademi), [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference), [telugu-university](timeline/09-modern-age.md#telugu-university).
-  Further reading for: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras), [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913).
+  Cited by: [telugu-akademi](timeline/09-modern-age.md#telugu-akademi), [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference), [telugu-university](timeline/09-modern-age.md#telugu-university).
+  Further reading for: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras), [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913), [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies), [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu), [andhra-state](timeline/08-spoken-word-age.md#andhra-state).
 - <a id="narayanarao-shulman2002"></a>**Narayana Rao & Shulman 2002**: Velcheru Narayana Rao and David Shulman, *Classical Telugu Poetry: An Anthology*. University of California Press, 2002. <https://publishing.cdlib.org/ucpressebooks/public/book/classical-telugu-poetry-an-anthology.html>
   Translations with a long historical introduction covering Nannaya to the nineteenth century.
   Cited by: [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams), [bhadrachala-ramadasu](timeline/06-southern-courts.md#bhadrachala-ramadasu).
@@ -221,8 +243,7 @@
   Annamayya's songs in translation, with an account of the Tallapaka copper plates.
   Further reading for: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas), [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
 - <a id="narayanarao2003"></a>**Narayana Rao 2003**: Velcheru Narayana Rao, *Hibiscus on the Lake: Twentieth-Century Telugu Poetry from India*. University of Wisconsin Press, 2003.
-  Cited by: [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
-  Further reading for: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam).
+  Further reading for: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam), [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
 - <a id="narayanarao2007"></a>**Narayana Rao 2007**: Velcheru Narayana Rao (translator), *Girls for Sale: Kanyasulkam, a Play from Colonial India*. Indiana University Press, 2007.
   Further reading for: [kanyasulkam](timeline/07-print-age.md#kanyasulkam).
 - <a id="parabrahmasastry1975"></a>**Parabrahma Sastry 1975**: P. V. Parabrahma Sastry, *The Kakatiyas and their Times*. PhD thesis, Karnatak University, 1975. <https://archive.org/details/the-kakatiyas-and-their-times>
@@ -267,7 +288,7 @@
   Cited by: [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign), [talikota](timeline/05-prabandha-age.md#talikota).
 - <a id="sitapati1968"></a>**Sitapati 1968**: G. V. Sitapati, *History of Telugu Literature*. Sahitya Akademi, New Delhi, 1968. <https://archive.org/details/dli.bengal.10689.12227>
   The author was Giḍugu Rāmamūrti's son and assistant, and tells the story of the spoken-Telugu campaign as a witness and partisan.
-  Cited by: [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam).
+  Cited by: [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam), [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies), [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
 - <a id="somasekharasarma1948"></a>**Somasekhara Sarma 1948**: M. Somasekhara Sarma, *History of the Reddi Kingdoms (circa 1325 A.D. to circa 1448 A.D.)*. Andhra University, Waltair, 1948. <https://archive.org/details/dli.ernet.11500>
   Cited by: [kakatiya-fall](timeline/03-kavitraya-age.md#kakatiya-fall), [reddi-kingdom](timeline/03-kavitraya-age.md#reddi-kingdom), [errana-completes-bharatamu](timeline/03-kavitraya-age.md#errana-completes-bharatamu), [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet).
 - <a id="sriram2019"></a>**Sriram V. 2019**: Sriram V., *Annamayya and the College of Fort St George*. The Hindu, 17 May; also on the author's website, 2019. <https://sriramv.com/2019/05/17/annamayya-and-the-college-of-fort-st-george/>
@@ -311,7 +332,7 @@
 
 ## Official records and registries
 
-- <a id="andhra-state-act1953"></a>**Andhra State Act 1953**: *The Andhra State Act, 1953*. Government of India.
+- <a id="andhra-state-act1953"></a>**Andhra State Act 1953**: *The Andhra State Act, 1953 (Act 30 of 1953)*. Government of India; text as given by Tilak Marg, 1953. <https://tilakmarg.com/acts/andhra-state-act-1953/>
   Cited by: [andhra-state](timeline/08-spoken-word-age.md#andhra-state).
 - <a id="ap-official-language-act1966"></a>**AP Official Language Act 1966**: *The Andhra Pradesh Official Language Act, 1966*. Government of Andhra Pradesh.
   Cited by: [official-language-act](timeline/09-modern-age.md#official-language-act).
@@ -340,8 +361,8 @@
   Cited by: [bhadrachala-ramadasu](timeline/06-southern-courts.md#bhadrachala-ramadasu), [golconda-falls](timeline/06-southern-courts.md#golconda-falls).
 - <a id="sangraha-vijnana3"></a>**Saṅgraha Āndhra Vijñāna Kōśamu 3**: *Saṅgraha Āndhra Vijñāna Kōśamu, vol. 3* (సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము, మూడవ సంపుటము). Telugu Wikisource. <https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%8D%E0%B0%B0%E0%B0%B9_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B5%E0%B0%BF%E0%B0%9C%E0%B1%8D%E0%B0%9E%E0%B0%BE%E0%B0%A8_%E0%B0%95%E0%B1%8B%E0%B0%B6%E0%B0%AE%E0%B1%81/%E0%B0%AE%E0%B1%82%E0%B0%A1%E0%B0%B5_%E0%B0%B8%E0%B0%82%E0%B0%AA%E0%B1%81%E0%B0%9F%E0%B0%AE%E0%B1%81/%E0%B0%95%E0%B1%8D%E0%B0%B7%E0%B1%87%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AF%E0%B1%8D%E0%B0%AF-I>
   The link is to the first article on Kṣētrayya, by Vissa Appa Rao. The article on the Golconda sultans is in the same volume.
-  Cited by: [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams), [golconda-falls](timeline/06-southern-courts.md#golconda-falls), [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement).
-- <a id="states-reorganisation-act1956"></a>**States Reorganisation Act 1956**: *The States Reorganisation Act, 1956*. Government of India.
+  Cited by: [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams), [golconda-falls](timeline/06-southern-courts.md#golconda-falls), [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies).
+- <a id="states-reorganisation-act1956"></a>**States Reorganisation Act 1956**: *The States Reorganisation Act, 1956 (Act 37 of 1956)*. Government of India; copy on the website of the High Court of Tripura, 1956. <https://thc.nic.in/Central%20Governmental%20Acts/States%20Re-Organisation%20Act%2C%201956.pdf>
   Cited by: [andhra-pradesh-formed](timeline/09-modern-age.md#andhra-pradesh-formed).
 - <a id="syamsundar2019"></a>**Syam Sundar 2019**: V. L. Syam Sundar, *Bapatla played crucial role in freeing Andhra from Madras Presidency*. The Hans India, 1 November, 2019. <https://thehansindia.com/andhra-pradesh/bapatla-played-crucial-role-in-freeing-andhra-from-madras-presidency-577390>
   Cited by: [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913).
@@ -355,6 +376,10 @@
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="wp-andhra-ikshvaku"></a>**Wikipedia: Andhra Ikshvaku**: *Andhra Ikshvaku*. Wikipedia, revision of 1 November 2026. <https://en.wikipedia.org/w/index.php?title=Andhra_Ikshvaku&oldid=1383163891>
   Cited by: [ikshvaku-nagarjunakonda](timeline/01-prakrit-age.md#ikshvaku-nagarjunakonda).
+- <a id="wp-andhra-pradesh"></a>**Wikipedia: Andhra Pradesh**: *Andhra Pradesh*. Wikipedia, revision of 16 December 2026. <https://en.wikipedia.org/w/index.php?title=Andhra_Pradesh&oldid=1391823469>
+  Cited by: [andhra-pradesh-formed](timeline/09-modern-age.md#andhra-pradesh-formed).
+- <a id="wp-andhra-state"></a>**Wikipedia: Andhra State**: *Andhra State*. Wikipedia, revision of 13 December 2026. <https://en.wikipedia.org/w/index.php?title=Andhra_State&oldid=1391362850>
+  Cited by: [andhra-state](timeline/08-spoken-word-age.md#andhra-state).
 - <a id="wp-annamacharya"></a>**Wikipedia: Annamacharya**: *Annamacharya*. Wikipedia, revision of 23 October 2026. <https://en.wikipedia.org/w/index.php?title=Annamacharya&oldid=1381659086>
   Cited by: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas).
 - <a id="wp-arikesari-ii"></a>**Wikipedia: Arikesari II**: *Arikesari II*. Wikipedia, revision of 7 October 2025. <https://en.wikipedia.org/w/index.php?title=Arikesari_II&oldid=1315615578>
@@ -409,6 +434,8 @@
   Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription).
 - <a id="wp-origin-vijayanagara"></a>**Wikipedia: Origin of the Vijayanagara Empire**: *Origin of the Vijayanagara Empire*. Wikipedia, revision of 7 October 2026. <https://en.wikipedia.org/w/index.php?title=Origin_of_the_Vijayanagara_Empire&oldid=1379047887>
   Cited by: [vijayanagara-founded](timeline/03-kavitraya-age.md#vijayanagara-founded).
+- <a id="wp-sriramulu"></a>**Wikipedia: Potti Sreeramulu**: *Potti Sreeramulu*. Wikipedia, revision of 22 November 2026. <https://en.wikipedia.org/w/index.php?title=Potti_Sreeramulu&oldid=1387149212>
+  Cited by: [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu).
 - <a id="wp-ranganatha-ramayanamu"></a>**Wikipedia: Ranganatha Ramayanamu**: *Ranganatha Ramayanamu*. Wikipedia, revision of 30 October 2026. <https://en.wikipedia.org/w/index.php?title=Ranganatha_Ramayanamu&oldid=1382784782>
   Cited by: [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu).
 - <a id="wp-caldwell"></a>**Wikipedia: Robert Caldwell**: *Robert Caldwell*. Wikipedia, revision of 24 September 2026. <https://en.wikipedia.org/w/index.php?title=Robert_Caldwell&oldid=1376459414>
@@ -419,6 +446,8 @@
   Cited by: [satavahana-names](timeline/01-prakrit-age.md#satavahana-names).
 - <a id="wp-siege-golconda"></a>**Wikipedia: Siege of Golconda**: *Siege of Golconda*. Wikipedia, revision of 3 September 2026. <https://en.wikipedia.org/w/index.php?title=Siege_of_Golconda&oldid=1373044350>
   Cited by: [golconda-falls](timeline/06-southern-courts.md#golconda-falls).
+- <a id="wp-src"></a>**Wikipedia: States Reorganisation Commission**: *States Reorganisation Commission*. Wikipedia, revision of 15 January 2026. <https://en.wikipedia.org/w/index.php?title=States_Reorganisation_Commission&oldid=1333137665>
+  Cited by: [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [andhra-pradesh-formed](timeline/09-modern-age.md#andhra-pradesh-formed).
 - <a id="wp-telugu-language"></a>**Wikipedia: Telugu language**: *Telugu language*. Wikipedia, revision of 24 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_language&oldid=1387571769>
   Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names).
 - <a id="wp-telugu-people"></a>**Wikipedia: Telugu people**: *Telugu people*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_people&oldid=1387761275>
@@ -437,5 +466,13 @@
   Cited by: [kanyasulkam](timeline/07-print-age.md#kanyasulkam).
 - <a id="tewp-gatha-saptashati"></a>**తెలుగు వికీపీడియా: గాథా సప్తశతి**: *Gāthā Saptaśati (Telugu Wikipedia)* (గాథా సప్తశతి). Telugu Wikipedia, revision of 18 April 2026. <https://te.wikipedia.org/w/index.php?oldid=4804936>
   Cited by: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati).
+- <a id="tewp-gidugu"></a>**తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి**: *గిడుగు వెంకట రామమూర్తి*. Telugu Wikipedia, revision of 10 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5006646>
+  Quotes the closing words of his last appeal, to newspaper editors in January 1940.
+  Cited by: [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies).
 - <a id="tewp-chinnayasuri"></a>**తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి**: *పరవస్తు చిన్నయ సూరి*. Telugu Wikipedia, revision of 19 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5022257>
   Cited by: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu).
+- <a id="tewp-mahaprasthanam"></a>**తెలుగు వికీపీడియా: మహాప్రస్థానం**: *మహాప్రస్థానం*. Telugu Wikipedia, revision of 15 September 2026. <https://te.wikipedia.org/w/index.php?oldid=4959001>
+  Cited by: [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
+- <a id="tewp-srisri"></a>**తెలుగు వికీపీడియా: శ్రీశ్రీ**: *శ్రీశ్రీ*. Telugu Wikipedia, revision of 22 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5025101>
+  Quotes Śrī Śrī's own preface to the London edition of 1981.
+  Cited by: [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
