@@ -131,12 +131,27 @@ Kind: Literature · Region: Vijayanagara (Hampi), on the Tungabhadra · Tags: `t
 
 **మొల్ల రామాయణము** · People: Ātukūri Molla
 
-A short, lucid Telugu Rāmāyaṇa by Ātukūri Molla, a woman poet from a potter family.
-It is one of the most widely read Rāmāyaṇas in Telugu.
+I know nothing of metre, grammar or figures of speech, Molla says at the start of her Rāmāyaṇamu.
+She learned to make poems by the grace of Śrīkaṇṭha Mallēśvara, the god of Gōpavaram, near Nellore.
+She names her father, Ātukūri Kēsana, a devotee of Śiva, and says that Rāma himself told her to write.
+Then she says exactly what a poem should be.
+Telugu should touch the tongue like honey, with its meaning plain at once.
+A poem stitched from obscure words is "the mute chatting with the deaf".
+The poem is short, 871 verses and prose passages in all.
+She did not simply follow Vālmīki.
+In one scene the boatman Guha has heard that the dust of Rāma's feet turned a stone into a woman, and he washes them before he lets him near the boat.
+Boys once learned the poem in village schools, and in 1928 it was called the most widely read of all the Telugu Rāmāyaṇas.
+She is remembered as Kummari Molla, Molla of the potters.
+The poem itself does not mention her caste.
 
-- *Variant:* Her dates are uncertain. Most place her in the sixteenth century, but earlier dates have been proposed. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra))
+- *Variant:* She lived in Kr̥ṣṇadēvarāya's time (1509 to 1529). Many stories put her there, and she praises none of his poets, as a later writer might have done. ([Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Kummara Molla, p. 90; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), pp. 54, 77, 103)
+- *Variant:* She wrote a little after 1550, since some of her verses resemble those of Baicarāju Vēṅkaṭanātha, and before 1581. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 6, pp. 50–51)
+- *Variant:* She was of the time of Tikkana, in the thirteenth century. Veeresalingam rejects this, because she praises Śrīnātha, who lived long after Tikkana. ([Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Kummara Molla, pp. 89–90)
+- *Variant:* She offered the poem to the Kākatīya king Pratāparudra. His scholars objected that it was the work of a Śūdra, and he honoured her but took another Rāmāyaṇa. The story is in Ēkāmranātha's Pratāpacaritra, written after 1581. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 6, pp. 50–51)
 
-Kind: Literature · Tags: `scholarly` `disputed` · Status: `unverified` · Sources: [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+- *Śūdra (శూద్రుడు):* The lowest of the four classes into which Brahmanical texts divide society, below Brahmins, warriors and merchants. Potters were counted in it, and orthodox scholars could hold that a Śūdra had no business writing sacred poetry.
+
+Kind: Literature · Region: Gōpavaram, near Nellore · Tags: `scholarly` `traditional` `disputed` · Status: `verified` (2026-12-18) · Sources: [Molla, Rāmāyaṇamu](../SOURCES.md#molla-ramayanamu-text), preface, verses 9–17; colophon of the Bālakāṇḍa; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 6, pp. 48–51; [Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Kummara Molla, pp. 89–91; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), p. 103 · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
 
 ---
 
@@ -144,12 +159,28 @@ Kind: Literature · Tags: `scholarly` `disputed` · Status: `unverified` · Sour
 
 <a id="ibrahim-qutb-shah"></a>
 
-People: Ibrāhīm Quṭb Shāh, Addaṅki Gaṅgādhara
+**మల్కిభరాముడు** · People: Ibrāhīm Quṭb Shāh, Addaṅki Gaṅgādhara, Rāma Rāya
 
-The Golconda sultan, remembered by Telugu poets as Malki Bharāmu, supports Telugu poetry at his court.
-Addaṅki Gaṅgādhara dedicates his Tapatī Saṁvaraṇamu to him.
+Before he was sultan of Golconda, Ibrāhīm Quṭb Shāh was a refugee.
+While his brother Jamshīd ruled, he lived at Vijayanagara under the protection of Rāma Rāya.
+Veeresalingam says it was there, in the company of poets, that he came to love Telugu literature.
+He was crowned on 27 July 1550, and reigned until his death on 2 June 1580.
+Telugu poets turned his name into Malkibharāma.
+Addaṅki Gaṅgādhara, a Brahmin poet of his court, dedicated to him the Tapatī Saṁvaraṇamu, a love story from the Mahābhārata.
+In its preface the sultan chooses the subject himself.
+He has been given many poems, he says, but as Kr̥ṣṇa among all the cowherd girls loved Rādhā best, so he longs for this one.
+The poem describes his court, with scholars of the Vedas and Purāṇas in one place and poets in another.
+It is the only surviving poem known to be dedicated to him, though one of his officers received another, the Yayāti Caritramu.
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+Image: [The tomb of Ibrāhīm Quṭb Shāh at Hyderabad.](https://commons.wikimedia.org/wiki/File:Tomb_of_Ibrahim_Quli_Qutb_Shah.jpg) (Bernard Gagnon, CC BY-SA 3.0).
+
+- *Variant:* It was Kr̥ṣṇadēvarāya who gave him refuge. ([Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), p. 84)
+- *Variant:* He reigned until 1581. ([Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Addaṅki Gaṅgādharakavi, p. 122)
+
+- *The Quṭb Shāhīs (కుతుబ్ షాహీలు):* The sultans of Golconda, who ruled much of the Telugu country from the early sixteenth century. Their state was one of those that replaced the Bahmani kingdom, and the Mughals conquered it in 1687.
+- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
+
+Kind: States & movements · Region: Golconda, near Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Ferishta, trans. Briggs, vol. 3](../SOURCES.md#briggs-ferishta3), pp. 391–394, 445; [Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Addaṅki Gaṅgādharakavi, pp. 118–122; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 6, pp. 67–70; [Krishnaswami Aiyangar 1919](../SOURCES.md#krishnaswami1919), p. 238 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
 
 ---
 
@@ -157,24 +188,27 @@ Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources
 
 <a id="kalapurnodayamu"></a>
 
-**కళాపూర్ణోదయము** · People: Piṅgaḷi Sūranna
+**కళాపూర్ణోదయము** · People: Piṅgaḷi Sūranna, Kr̥ṣṇarāja of Nandyāla
 
-Unlike most Telugu kāvyas, which retell Sanskrit stories, Kaḷāpūrṇōdayamu invents an intricate plot of mistaken identity and rebirth.
-Scholars have compared it to a novel.
+Telugu poets took their stories from the epics and Purāṇas.
+Piṅgaḷi Sūranna made one up.
+In his preface he promises Kr̥ṣṇarāja, the lord of Nandyāla who had asked him for a poem, "a most unheard-of story, wonderfully put together".
+It begins with a boast.
+The heavenly dancer Rambhā is sure that no one can part her from her lover Nalakūbara, and the sage Nārada foretells that she will meet her double.
+Soon there are two Rambhās and two Nalakūbaras, because a courtesan of Dvārakā and Nārada's own pupil have taken on their shapes.
+The tale moves on to magicians, human sacrifice and rebirth.
+Midway, a child two months old explains to a king's court who everyone there had been in their last lives.
+Much of this is told out of order, by the characters themselves.
+Critics have reached for other forms to describe it.
+Arudra finds it part novel, part play and part film, and a history of 1928 calls it Telugu's Comedy of Errors.
 
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+- *Variant:* It was written around 1550. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 6, p. 106)
+- *Variant:* Its patron lived around 1560, going by his descent from Āravīṭi Bukkarāju. ([Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Piṅgaḷi Sūranāryuḍu, pp. 108, 114)
 
----
+- *Kāvya (కావ్యము):* Poetry as a learned art, in the Sanskrit tradition: verse, or verse and prose, with elaborate figures of speech and set descriptions. Telugu court poets took over its subjects and standards, often by remaking a Sanskrit poem in Telugu.
+- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
 
-## c. 1560: Yayāti Caritramu, a kāvya in pure Telugu
-
-<a id="yayati-charitramu"></a>
-
-**యయాతి చరిత్రము** · People: Ponnagaṇṭi Telaganārya, Amīn Khān
-
-Ponnagaṇṭi Telaganārya writes a full kāvya in accha telugu, avoiding Sanskrit loanwords, and dedicates it to Amīn Khān, an officer of the Golconda sultanate.
-
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+Kind: Literature · Region: Nandyāla, Rayalaseema · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Sūranna, Kaḷāpūrṇōdayamu](../SOURCES.md#kalapurnodayamu-text), 1.10–16, pp. 3–6; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), pp. 77–80; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 6, pp. 105–106, 116; [Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Piṅgaḷi Sūranāryuḍu, p. 116 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
 
 ---
 
@@ -182,7 +216,61 @@ Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Naray
 
 <a id="talikota"></a>
 
-A coalition of Deccan sultanates defeats Vijayanagara and its capital is sacked.
-Telugu patronage moves south to the Nāyaka courts and continues at Golconda.
+**తళ్ళికోట యుద్ధం** · People: Rāma Rāya, Ḥusain Niẓām Shāh, ʿAlī ʿĀdil Shāh, Ibrāhīm Quṭb Shāh
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002)
+By the 1560s Vijayanagara was ruled by Rāma Rāya, who held the power while the king, Sadāśiva, lived in seclusion.
+The sultans of Ahmadnagar, Bijapur, Bidar and Golconda sealed an alliance with two royal marriages and marched against him.
+Ibrāhīm Quṭb Shāh of Golconda, whom he had once sheltered, was among them.
+The armies met in January 1565 south of the Krishna, some twenty miles from the town of Talikota.
+The old regent directed the battle from a litter.
+His bearers dropped it when an elephant charged, and he was captured and beheaded.
+His head was raised on a spear, and his army fled.
+The victors went on to plunder the capital, Vijayanagara, which never recovered.
+The court moved to Penukoṇḍa.
+For Telugu it was a turning point too.
+Poets trained in the great days kept the kāvya going for about half a century more.
+After that, new work came mostly from the far south, from Tanjavur, Madurai, Pudukkottai and Mysore.
+
+Image: [The battle, and the beheading of Rāma Rāya before Ḥusain Niẓām Shāh, in the Taʿrīf-i Ḥusain Shāhī, a chronicle made for the sultan's court.](https://commons.wikimedia.org/wiki/File:Battle_of_Talikota_(formatted).jpg) (Unknown artist, Taʿrīf-i Ḥusain Shāhī, Public domain).
+
+- *Variant:* The battle was fought on Tuesday, 23 January 1565. ([Sewell 1900](../SOURCES.md#sewell1900), p. 202; [Wikipedia: Battle of Talikota](../SOURCES.md#wp-talikota), lead)
+- *Variant:* It was fought on Friday, 25 January 1565. ([Ferishta, trans. Briggs, vol. 3](../SOURCES.md#briggs-ferishta3), p. 414)
+- *Variant:* Vijayanagara lost because two Muslim commanders in its army changed sides. ([Ferishta, trans. Briggs, vol. 3](../SOURCES.md#briggs-ferishta3), p. 130, note, after Caesar Frederick)
+- *Variant:* Many scholars reject the story of treachery, and explain the defeat by the sultans' better use of gunpowder. ([Wikipedia: Battle of Talikota](../SOURCES.md#wp-talikota), Analysis of defeat)
+- *Variant:* The whole city was laid waste, over five months. ([Sewell 1900](../SOURCES.md#sewell1900), pp. 207–208)
+- *Variant:* There is little evidence of damage beyond the royal centre, which was destroyed for what it stood for. ([Wikipedia: Battle of Talikota](../SOURCES.md#wp-talikota), Aftermath)
+
+- *Vijayanagara (విజయనగరము):* An empire that ruled most of southern India from its capital on the Tungabhadra, now the ruins at Hampi. It was founded about 1336, and its capital was sacked in 1565, after the battle of Talikota.
+- *The Deccan sultanates:* Five states that grew out of the Bahmani kingdom around 1500: Ahmadnagar, Bijapur, Bidar, Berar and Golconda. They fought one another as often as they fought Vijayanagara.
+- *Kāvya (కావ్యము):* Poetry as a learned art, in the Sanskrit tradition: verse, or verse and prose, with elaborate figures of speech and set descriptions. Telugu court poets took over its subjects and standards, often by remaking a Sanskrit poem in Telugu.
+
+Kind: States & movements · Region: South of the Krishna, near Talikota · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Ferishta, trans. Briggs, vol. 3](../SOURCES.md#briggs-ferishta3), pp. 125–131, 391–392, 413–414; [Sewell 1900](../SOURCES.md#sewell1900), pp. 199–208; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), p. 86 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+
+---
+
+## c. 1578: Yayāti Caritramu, a kāvya in pure Telugu
+
+<a id="yayati-charitramu"></a>
+
+**యయాతి చరిత్రము** · People: Ponnikaṇṭi Telaganna, Amīn Khān, Ibrāhīm Quṭb Shāh
+
+Earlier poets had sometimes slipped a verse of accha telugu, Telugu without Sanskrit words, into a poem, and people marvelled at it.
+Ponnikaṇṭi Telaganna wrote a whole book that way, in five cantos.
+It is the first known.
+He says in his preface how it came about.
+Amīn Khān, an officer of Ibrāhīm Quṭb Shāh of Golconda, heard of the poem and asked for it through a go-between, Maringaṇṭi Appana.
+If one such verse wins praise, the poet was told, think what they will say of a whole book.
+Telaganna allowed himself one exception.
+Names and titles sound wrong in translation, so he left them "in the language of the gods".
+The poem tells how king Yayāti came to marry both Dēvayāni and Śarmiṣṭhā, a story from the Mahābhārata.
+Its preface is also a portrait of a Golconda household that read Telugu.
+Amīn Khān's wife Baḍē Bībī gives dowries to brides and milk to infants, and his sons write Telugu along with Arabic and Persian.
+
+- *Variant:* It was written between 1574 and 1581, since it mentions both Śrīraṅga Rāya as king and Ibrāhīm as sultan. ([Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Ponnikaṇṭi Telaganna, pp. 124–125)
+- *Variant:* It appeared in 1575. ([Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 6, p. 73)
+
+- *Accha telugu (అచ్చ తెలుగు):* "Pure Telugu": Telugu written without words borrowed from Sanskrit. It is a literary feat, because the ordinary language of Telugu poetry is full of such words.
+- *The Quṭb Shāhīs (కుతుబ్ షాహీలు):* The sultans of Golconda, who ruled much of the Telugu country from the early sixteenth century. Their state was one of those that replaced the Bahmani kingdom, and the Mughals conquered it in 1687.
+- *Kāvya (కావ్యము):* Poetry as a learned art, in the Sanskrit tradition: verse, or verse and prose, with elaborate figures of speech and set descriptions. Telugu court poets took over its subjects and standards, often by remaking a Sanskrit poem in Telugu.
+
+Kind: Literature · Region: Golconda, near Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Telaganna, Yayāti Caritramu](../SOURCES.md#yayati-text), 1.1–15, pp. 1–4; [Veeresalingam, Āndhra Kavula Caritramu 2](../SOURCES.md#veeresalingam-akc2), Ponnikaṇṭi Telaganna, pp. 123–125; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 6, pp. 73–76; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), pp. 84, 89; [Krishnaswami Aiyangar 1919](../SOURCES.md#krishnaswami1919), p. 236 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
