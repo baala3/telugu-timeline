@@ -484,6 +484,7 @@
   title: "Classical Telugu Poetry: An Anthology"
   publisher: University of California Press
   year: 2002
+  url: https://publishing.cdlib.org/ucpressebooks/public/book/classical-telugu-poetry-an-anthology.html
   note: Translations with a long historical introduction covering Nannaya to the nineteenth century.
 
 - key: narayanarao-shulman2005
@@ -502,6 +503,7 @@
   title: "When God Is a Customer: Telugu Courtesan Songs by Kṣetrayya and Others"
   publisher: University of California Press
   year: 1994
+  url: https://publishing.cdlib.org/ucpressebooks/public/book/when-god-is-a-customer-telugu-courtesan-songs-by-ksetrayya-and-others.html
 
 - key: narayanarao2003
   short: "Narayana Rao 2003"
@@ -723,6 +725,8 @@
   author: C. P. Brown
   title: Verses of Vemana
   year: 1829
+  url: https://archive.org/details/in.ernet.dli.2015.367308
+  note: Read in the reprint of 1911 (Madras), which keeps Brown's preface and translation. Verses are cited by book and number.
 
 - key: brown1852
   short: "Brown 1852"
@@ -1049,3 +1053,125 @@
   title: Battle of Talikota
   publisher: Wikipedia, revision of 25 September 2026
   url: https://en.wikipedia.org/w/index.php?title=Battle_of_Talikota&oldid=1376679482
+
+# --- The southern courts and the fall of Golconda ---
+
+- key: kshetrayya-vedukato
+  short: "Kṣētrayya, Vēḍukatō"
+  kind: primary
+  author: Kṣētrayya
+  title: Vēḍukatō naḍacukonna viṭarāyaḍē (padam)
+  te: వేడుకతో నడచుకొన్న విటరాయడే
+  publisher: Telugu Wikisource
+  url: https://te.wikisource.org/wiki/%E0%B0%B5%E0%B1%87%E0%B0%A1%E0%B1%81%E0%B0%95%E0%B0%A4%E0%B1%8B_%E0%B0%A8%E0%B0%A1%E0%B1%81%E0%B0%9A%E0%B1%81%E0%B0%95%E0%B1%8A%E0%B0%A8%E0%B1%8D%E0%B0%A8_-_%E0%B0%B5%E0%B0%BF%E0%B0%9F%E0%B0%B0%E0%B0%BE%E0%B0%AF%E0%B0%A1%E0%B1%87
+  note: The song in which he counts his padams and names the three courts he sang them for.
+
+- key: dasarathi-satakamu
+  short: "Rāmadāsu, Dāśarathi Śatakamu"
+  kind: primary
+  author: Kañcerla Gōpanna (Rāmadāsu)
+  title: Dāśarathi Śatakamu, in Bhaktirasa Śataka Sampuṭamu, vol. 1
+  te: దాశరథి శతకము
+  publisher: Telugu Wikisource
+  year: 1926
+  url: https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%95%E0%B1%8D%E0%B0%A4%E0%B0%BF%E0%B0%B0%E0%B0%B8%E0%B0%B6%E0%B0%A4%E0%B0%95%E0%B0%B8%E0%B0%82%E0%B0%AA%E0%B1%81%E0%B0%9F%E0%B0%AE%E0%B1%81/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF%E0%B0%B8%E0%B0%82%E0%B0%AA%E0%B1%81%E0%B0%9F%E0%B0%AE%E0%B1%81/%E0%B0%A6%E0%B0%BE%E0%B0%B6%E0%B0%B0%E0%B0%A5%E0%B0%BF%E0%B0%B6%E0%B0%A4%E0%B0%95%E0%B0%AE%E0%B1%81
+  note: The editor's introduction gives the traditions about the poet.
+
+- key: raghunathanayakabhyudayamu1951
+  short: "Raghunāthanāyakābhyudayamu 1951"
+  kind: secondary
+  title: Raghunāthanāyakābhyudayamu of Vijayarāghava Nāyaka, editor's introduction
+  te: రఘునాథనాయకాభ్యుదయము, పీఠిక
+  publisher: Tanjore Saraswathi Mahal Series 32 (Madras Government Oriental Series 49)
+  year: 1951
+  url: https://te.wikisource.org/wiki/%E0%B0%B0%E0%B0%98%E0%B1%81%E0%B0%A8%E0%B0%BE%E0%B0%A5%E0%B0%A8%E0%B0%BE%E0%B0%AF%E0%B0%95%E0%B0%BE%E0%B0%AD%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%A6%E0%B0%AF%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95
+  note: Works out the dates of Raghunātha and Vijayarāghava, and describes the poets of their courts. Pages are cited as printed, one less than Wikisource's numbering.
+
+- key: yakshaganamulu1971
+  short: "Yakṣagānamulu 1971"
+  kind: secondary
+  title: Yakṣagānamulu (Tanjavur), introduction to the plays of Vijayarāghava's court
+  te: యక్షగానములు (తంజావూరు), ఉపోద్ఘాతము
+  publisher: Telugu Wikisource
+  year: 1971
+  url: https://te.wikisource.org/wiki/%E0%B0%AF%E0%B0%95%E0%B1%8D%E0%B0%B7%E0%B0%97%E0%B0%BE%E0%B0%A8%E0%B0%AE%E0%B1%81_-_%E0%B0%89%E0%B0%AA%E0%B1%8B%E0%B0%A6%E0%B1%8D%E0%B0%98%E0%B0%BE%E0%B0%A4%E0%B0%AE%E0%B1%81
+  note: The second introduction on the page, with roman page numbers. It lists Vijayarāghava's works and says which survive.
+
+- key: veturi1914
+  short: "Veturi 1914"
+  kind: secondary
+  author: Veturi Prabhakara Sastri
+  title: Introduction to the history of Tanjavur, in Vēṭūrivāri Pīṭhikalu, part 1
+  te: తంజావూరి చరిత్ర పీఠిక
+  year: 1914
+  url: https://te.wikisource.org/wiki/%E0%B0%B5%E0%B1%87%E0%B0%9F%E0%B1%82%E0%B0%B0%E0%B0%BF%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95%E0%B0%B2%E0%B1%81/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/1._%E0%B0%A4%E0%B1%8A%E0%B0%A1%E0%B0%BF%E0%B0%AE_-_%E0%B0%A4%E0%B0%82%E0%B0%9C%E0%B0%BE%E0%B0%B5%E0%B1%82%E0%B0%B0%E0%B0%BF_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0_%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95_(_1914)
+
+- key: parthasarathy1983
+  short: "Parthasarathy 1983"
+  kind: secondary
+  author: T. S. Parthasarathy
+  title: Kshetrajna and Other Pada Composers
+  publisher: Sangeet Natak
+  year: 1983
+  url: https://archive.org/details/dli.ministry.15969
+
+- key: rallapalli1929
+  short: "Rallapalli 1929"
+  kind: secondary
+  author: Rallapalli Anantakrishna Sarma
+  title: Vēmana
+  te: వేమన
+  publisher: Andhra University, Waltair
+  year: 1929
+  url: https://te.wikisource.org/wiki/%E0%B0%B5%E0%B1%87%E0%B0%AE%E0%B0%A8/%E0%B0%B0%E0%B1%86%E0%B0%82%E0%B0%A1%E0%B0%B5_%E0%B0%AF%E0%B1%81%E0%B0%AA%E0%B0%A8%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81
+  note: Lectures on the poet. The link is to the second, on his date and country, which weighs the earlier theories.
+
+- key: sarkar1930
+  short: "Sarkar 1930"
+  kind: secondary
+  author: Jadunath Sarkar
+  title: "History of Aurangzib, vol. 4: Southern India, 1645-1689"
+  publisher: M. C. Sarkar & Sons, Calcutta (second edition)
+  year: 1930
+  url: https://archive.org/details/in.ernet.dli.2015.62679
+  note: Built on the Persian court histories, above all Khāfī Khān and the Maʾās̱ir-i ʿĀlamgīrī, and on European records.
+
+- key: sangraha-vijnana1
+  short: "Saṅgraha Āndhra Vijñāna Kōśamu 1"
+  kind: reference
+  title: Saṅgraha Āndhra Vijñāna Kōśamu, vol. 1
+  te: సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము, మొదటి సంపుటము
+  publisher: Telugu Wikisource
+  year: 1958
+  url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%8D%E0%B0%B0%E0%B0%B9_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B5%E0%B0%BF%E0%B0%9C%E0%B1%8D%E0%B0%9E%E0%B0%BE%E0%B0%A8_%E0%B0%95%E0%B1%8B%E0%B0%B6%E0%B0%AE%E0%B1%81/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF_%E0%B0%B8%E0%B0%82%E0%B0%AA%E0%B1%81%E0%B0%9F%E0%B0%AE%E0%B1%81/%E0%B0%85%E0%B0%95%E0%B1%8D%E0%B0%95%E0%B0%A8%E0%B1%8D%E0%B0%A8_%E0%B0%AE%E0%B0%BE%E0%B0%A6%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%B2%E0%B1%81
+  note: A Telugu encyclopedia. The link is to the article on Akkanna and Mādanna.
+
+- key: sangraha-vijnana3
+  short: "Saṅgraha Āndhra Vijñāna Kōśamu 3"
+  kind: reference
+  title: Saṅgraha Āndhra Vijñāna Kōśamu, vol. 3
+  te: సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము, మూడవ సంపుటము
+  publisher: Telugu Wikisource
+  url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%8D%E0%B0%B0%E0%B0%B9_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B5%E0%B0%BF%E0%B0%9C%E0%B1%8D%E0%B0%9E%E0%B0%BE%E0%B0%A8_%E0%B0%95%E0%B1%8B%E0%B0%B6%E0%B0%AE%E0%B1%81/%E0%B0%AE%E0%B1%82%E0%B0%A1%E0%B0%B5_%E0%B0%B8%E0%B0%82%E0%B0%AA%E0%B1%81%E0%B0%9F%E0%B0%AE%E0%B1%81/%E0%B0%95%E0%B1%8D%E0%B0%B7%E0%B1%87%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AF%E0%B1%8D%E0%B0%AF-I
+  note: The link is to the first article on Kṣētrayya, by Vissa Appa Rao. The article on the Golconda sultans is in the same volume.
+
+- key: wp-ramadasu
+  short: "Wikipedia: Bhadrachala Ramadasu"
+  kind: reference
+  title: Bhadrachala Ramadasu
+  publisher: Wikipedia, revision of 10 October 2026
+  url: https://en.wikipedia.org/w/index.php?title=Bhadrachala_Ramadasu&oldid=1379593889
+
+- key: wp-siege-golconda
+  short: "Wikipedia: Siege of Golconda"
+  kind: reference
+  title: Siege of Golconda
+  publisher: Wikipedia, revision of 3 September 2026
+  url: https://en.wikipedia.org/w/index.php?title=Siege_of_Golconda&oldid=1373044350
+
+- key: wp-nizam
+  short: "Wikipedia: Nizam of Hyderabad"
+  kind: reference
+  title: Nizam of Hyderabad
+  publisher: Wikipedia, revision of 26 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Nizam_of_Hyderabad&oldid=1388171968

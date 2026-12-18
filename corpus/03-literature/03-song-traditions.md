@@ -12,20 +12,34 @@
   - *Variant:* 14,904 of his songs survive. ([Wikipedia: Annamacharya](../../SOURCES.md#wp-annamacharya), lead)
 - **Rediscovery.** The copper plates came to light in a sealed room at Tirumala in 1922, and their publication brought Annamayya back into literature and concert music. → [event](../../timeline/08-spoken-word-age.md#tallapaka-plates-found)
 
+## The Tanjavur court
+
+- **A Telugu court in the Tamil country.** Raghunātha Nāyaka (from about 1600) and his son Vijayarāghava (1633 to 1673) write in Telugu and keep Telugu poets around them. ([Raghunāthanāyakābhyudayamu 1951](../../SOURCES.md#raghunathanayakabhyudayamu1951), introduction, pp. 27, 31; [Veturi 1914](../../SOURCES.md#veturi1914), p. 16) → [event](../../timeline/06-southern-courts.md#thanjavur-nayakas)
+- **The yakṣagāna comes to court.** Under Vijayarāghava this sung drama leaves the villages for the royal hall, and he writes many himself. ([Yakṣagānamulu 1971](../../SOURCES.md#yakshaganamulu1971), introduction, pp. ii–iii)
+- **Women poets.** Madhuravāṇi and Rāmabhadrāmba write at Raghunātha's court, and Raṅgājamma at Vijayarāghava's. ([Veturi 1914](../../SOURCES.md#veturi1914), p. 18; [Krishnaswami Aiyangar 1919](../../SOURCES.md#krishnaswami1919), p. 284; [Raghunāthanāyakābhyudayamu 1951](../../SOURCES.md#raghunathanayakabhyudayamu1951), introduction, pp. 41–42)
+- **The Southern school.** This is the historians' name for the Telugu writing of Tanjavur, Madurai, Pudukkottai and Mysore. ([Chenchiah & Bhujanga Rao 1928](../../SOURCES.md#chenchiah1928), p. 91)
+  - *Variant:* It was mostly a decline, and the Vijayavilāsamu was perhaps the last Telugu work of real merit. ([Chenchiah & Bhujanga Rao 1928](../../SOURCES.md#chenchiah1928), pp. 91–92)
+  - *Variant:* It was a new kind of literature, in which the king is worshipped as a god and the poets are often women or non-Brahmins. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002), pp. 48–49)
+
 ## The courtesan's voice: Kṣētrayya
 
-- **Padams to Muvva Gōpāla.** Kṣētrayya's songs speak in the voice of a courtesan to the god as her lover or customer. They became core repertoire for dance. ([Ramanujan et al. 1994](../../SOURCES.md#ramanujan-et-al1994)) → [event](../../timeline/06-southern-courts.md#kshetrayya-padams)
+- **Padams to Muvva Gōpāla.** Most of Kṣētrayya's songs are spoken by a courtesan to a lover who is also the god. They were kept alive by courtesans and by the Brahmin dancers of Kūcipūḍi. ([Ramanujan et al. 1994](../../SOURCES.md#ramanujan-et-al1994), pp. 3–4, 23–25) → [event](../../timeline/06-southern-courts.md#kshetrayya-padams)
+- **His own count.** One padam claims two thousand songs for Tirumala Nāyaka of Madurai, a thousand for Vijayarāghava of Tanjavur and fifteen hundred for the Pādshāh of Golconda. This dates him to the middle of the seventeenth century; fewer than four hundred survive. ([Kṣētrayya, Vēḍukatō](../../SOURCES.md#kshetrayya-vedukato); [Ramanujan et al. 1994](../../SOURCES.md#ramanujan-et-al1994), p. 3)
+  - *Variant:* He was Varadayya of Movva in Krishna district, a devotee who went from shrine to shrine. ([Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3), Kṣētrayya I, pp. 156–158)
+  - *Variant:* The link with Movva is far from certain, and he belongs to the courtesans' quarters more than to the temple. ([Ramanujan et al. 1994](../../SOURCES.md#ramanujan-et-al1994), pp. 3–4; [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002), p. 239)
 
 ## Vēmana
 
-- **Verses against hypocrisy.** Vēmana's *āṭaveladi* verses, ending with the refrain *Viśvadābhirāma vinura Vēma*, attack caste, ritual and religious pretence in blunt colloquial Telugu. `folk` ([Schmitthenner 2001](../../SOURCES.md#schmitthenner2001)) → [event](../../timeline/06-southern-courts.md#vemana)
-  - *Variant:* His dates are given anywhere from the fourteenth to the eighteenth century. Some scholars doubt that a single author wrote the whole corpus. `disputed`
-- **Brown's edition.** C. P. Brown printed the verses with English translations in 1829. ([Brown 1829](../../SOURCES.md#brown1829)) → [event](../../timeline/07-print-age.md#brown-vemana)
+- **Verses against show.** Vēmana's short verses, most of them ending *Viśvadābhirāma vinura Vēma*, mock caste, image worship and empty ritual in everyday Telugu. `folk` ([Brown 1829](../../SOURCES.md#brown1829), preface, pp. iii–iv; verses 1.102, 2.186–187, 3.190, 3.201) → [event](../../timeline/06-southern-courts.md#vemana)
+  - *Variant:* His dates are given anywhere from the fourteenth century to the early eighteenth. Brown put him at the beginning of the seventeenth, and Rallapalli at the beginning of the eighteenth. `disputed` ([Brown 1829](../../SOURCES.md#brown1829), preface, p. iii; [Chenchiah & Bhujanga Rao 1928](../../SOURCES.md#chenchiah1928), p. 99; [Rallapalli 1929](../../SOURCES.md#rallapalli1929), lecture 2, pp. 21–32)
+- **No fixed text.** The manuscripts Brown collected from 1824 agreed in neither order nor length, and gave him about two thousand different verses. ([Brown 1829](../../SOURCES.md#brown1829), preface, p. i) Some are probably by a later yogi who took Vēmana's name. ([Rallapalli 1929](../../SOURCES.md#rallapalli1929), lecture 2, p. 25)
+- **Brown's edition.** C. P. Brown printed a selection of the verses with English translations in 1829. ([Brown 1829](../../SOURCES.md#brown1829), preface, pp. i–ii) → [event](../../timeline/07-print-age.md#brown-vemana)
 
 ## Bhadrācala Rāmadāsu
 
-- **Kañcerla Gōpanna**, a revenue official under the last Golconda sultan, composes kīrtanas to Rāma of Bhadrachalam. ([Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)) → [event](../../timeline/06-southern-courts.md#bhadrachala-ramadasu)
-  - *Variant (traditional):* He was jailed for spending state revenue on the temple and released by divine intervention.
+- **Kañcerla Gōpanna**, revenue collector at Bhadrachalam under the last Golconda sultan and nephew of his ministers Akkanna and Mādanna, composes kīrtanas to Rāma and the Dāśarathi Śatakamu. ([Rāmadāsu, Dāśarathi Śatakamu](../../SOURCES.md#dasarathi-satakamu), introduction, pp. 181–183; [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002), p. 247; [Saṅgraha Āndhra Vijñāna Kōśamu 1](../../SOURCES.md#sangraha-vijnana1), Akkanna Mādannalu, p. 65) → [event](../../timeline/06-southern-courts.md#bhadrachala-ramadasu)
+  - *Variant (traditional):* He was jailed for spending six lakhs of state revenue on the temple. Rāma and Lakṣmaṇa paid the sultan in disguise, and he was freed. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002), p. 247; [Sarkar 1930](../../SOURCES.md#sarkar1930), p. 421)
+  - *Variant:* He was held for twelve years ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002), p. 247), or for fourteen ([Wikipedia: Bhadrachala Ramadasu](../../SOURCES.md#wp-ramadasu), lead).
 
 ## Tyāgarāja and Carnatic music
 
@@ -35,11 +49,22 @@
 ## Sources
 
 - [Ramanujan et al. 1994](../../SOURCES.md#ramanujan-et-al1994)
-- [Schmitthenner 2001](../../SOURCES.md#schmitthenner2001)
 - [Brown 1829](../../SOURCES.md#brown1829)
-- [Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)
 - [Jackson 1991](../../SOURCES.md#jackson1991)
 - [Subrahmanya Sastry 1930](../../SOURCES.md#subrahmanyasastry1930)
 - [Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu](../../SOURCES.md#annamacharya-charitramu)
 - [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc)
 - [Wikipedia: Annamacharya](../../SOURCES.md#wp-annamacharya)
+- [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)
+- [Chenchiah & Bhujanga Rao 1928](../../SOURCES.md#chenchiah1928)
+- [Krishnaswami Aiyangar 1919](../../SOURCES.md#krishnaswami1919)
+- [Raghunāthanāyakābhyudayamu 1951](../../SOURCES.md#raghunathanayakabhyudayamu1951)
+- [Yakṣagānamulu 1971](../../SOURCES.md#yakshaganamulu1971)
+- [Veturi 1914](../../SOURCES.md#veturi1914)
+- [Kṣētrayya, Vēḍukatō](../../SOURCES.md#kshetrayya-vedukato)
+- [Saṅgraha Āndhra Vijñāna Kōśamu 1](../../SOURCES.md#sangraha-vijnana1)
+- [Saṅgraha Āndhra Vijñāna Kōśamu 3](../../SOURCES.md#sangraha-vijnana3)
+- [Rallapalli 1929](../../SOURCES.md#rallapalli1929)
+- [Rāmadāsu, Dāśarathi Śatakamu](../../SOURCES.md#dasarathi-satakamu)
+- [Sarkar 1930](../../SOURCES.md#sarkar1930)
+- [Wikipedia: Bhadrachala Ramadasu](../../SOURCES.md#wp-ramadasu)

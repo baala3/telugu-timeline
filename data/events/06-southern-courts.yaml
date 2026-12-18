@@ -3,31 +3,102 @@
 - id: thanjavur-nayakas
   kind: song
   year: 1600
+  end: 1673
   approx: true
   title: Telugu at the Tanjavur Nāyaka court
+  te: తంజావూరు నాయకులు
   summary: >-
-    In the Tamil country, the Telugu Nāyaka kings of Tanjavur, above all Raghunātha and Vijayarāghava,
-    make their court the centre of Telugu letters: yakṣagāna dance-drama, prose and music.
-    Literary historians call this the southern school.
-  actors: [Raghunātha Nāyaka, Vijayarāghava Nāyaka]
+    The Nāyakas of Tanjavur were a Telugu family, set over the Kaveri delta by Vijayanagara.
+    They ruled a Tamil country and kept a Telugu court.
+
+    Raghunātha Nāyaka, who came to the throne around 1600, wrote in both Telugu and Sanskrit.
+    A poem in his praise says that as a boy he dictated a whole kāvya, the Pārijātāpaharaṇamu, in six hours, so fast that the scribes could hardly keep up.
+    The courtesan Madhuravāṇi turned his Telugu Rāmāyaṇa into Sanskrit, and the poet Rāmabhadrāmba wrote his life.
+
+    His son Vijayarāghava, who ruled from 1633, gave his heart to the stage.
+    The yakṣagāna, a sung drama that had lived in out-of-the-way places, now came into the royal hall, and he wrote many himself.
+    One has his father for its hero.
+    Raṅgājamma, a courtesan of his court, retold the epics so well that he had her showered with gold.
+
+    It ended in 1673, when Madurai attacked and Vijayarāghava, by then an old man, died fighting.
+    Historians call the Telugu writing of these southern courts the Southern school.
+  actors: [Raghunātha Nāyaka, Vijayarāghava Nāyaka, Madhuravāṇi, Rāmabhadrāmba, Raṅgājamma]
   tags: [scholarly]
-  sources: [narayanarao-shulman2002]
-  status: unverified
+  variants:
+    - claim: Raghunātha's reign began in 1614, when his father's ended.
+      sources: [{ key: yakshaganamulu1971, loc: "introduction, p. i" }]
+    - claim: >-
+        The Southern school was mostly a decline.
+        Cēmakūra Vēṅkaṭakavi's Vijayavilāsamu, written for Raghunātha, is "perhaps, the last work of real merit in Telugu literature".
+      sources: [{ key: chenchiah1928, loc: "pp. 91–92" }]
+    - claim: >-
+        It was a new kind of literature.
+        The king was worshipped as a god, and poetry passed from Brahmin scholars to non-Brahmin poets, kings and women.
+      sources: [{ key: narayanarao-shulman2002, loc: "pp. 48–49" }]
+  sources:
+    - { key: krishnaswami1919, loc: "pp. 254–255, 269–270, 284" }
+    - { key: raghunathanayakabhyudayamu1951, loc: "introduction, pp. 27, 31, 41–42" }
+    - { key: yakshaganamulu1971, loc: "introduction, pp. i–iii" }
+    - { key: veturi1914, loc: "pp. 16, 18, 28" }
+    - { key: chenchiah1928, loc: "p. 91" }
+    - { key: narayanarao-shulman2002, loc: "pp. 48–49, 293" }
+  region: Tanjavur, in the Kaveri delta
+  terms: [nayakas, yakshagana, kavya]
+  image:
+    file: Thanjavur Architecture 01.jpg
+    caption: A courtyard of the palace at Tanjavur, first built by the Nāyakas and later enlarged by the Marathas.
+    credit: Abilesh Kannah
+    license: CC BY-SA 4.0
+  detail: corpus/03-literature/03-song-traditions.md
+  status: verified
+  verified_on: 2026-12-18
 
 - id: kshetrayya-padams
   kind: song
   year: 1650
   approx: true
   title: Kṣētrayya's padams
-  te: క్షేత్రయ్య
+  te: క్షేత్రయ్య పదాలు
   summary: >-
-    Kṣētrayya composes padams in which a courtesan speaks to the god Muvva Gōpāla as her lover.
-    The songs pass into the repertoire of Bharatanatyam and Carnatic music.
-  actors: [Kṣētrayya]
-  tags: [scholarly]
-  sources: [ramanujan-et-al1994]
+    One of Kṣētrayya's songs adds up his own work.
+    He sang two thousand padams for Tirumala Nāyaka of Madurai, a thousand for Vijayarāghava of Tanjavur, and fifteen hundred, in forty days, before the Pādshāh of Golconda.
+    That song is the best evidence for when he lived, the middle of the seventeenth century.
+    Fewer than four hundred of the padams survive.
+
+    Most of them are spoken by a woman, usually a courtesan, to a lover who is also the god Muvva Gōpāla.
+    She teases, quarrels, sulks and makes up.
+    His translators place these songs in the courtesans' quarters of the Nāyaka towns rather than in the temple.
+    An age that worshipped its kings as gods could let one song address a god, a king and a paying customer together.
+
+    Courtesans kept the songs alive, and so did the Brahmin men of the Kūcipūḍi tradition who danced women's roles.
+    They are still sung and danced.
+
+    Nothing solid is known of his life.
+    In a favourite story the poets of Tanjavur grew jealous of him, so he left a song two lines short and dared them to finish it.
+    Three months later they gave up.
+  actors: [Kṣētrayya, Vijayarāghava Nāyaka, Tirumala Nāyaka]
+  tags: [scholarly, traditional]
+  variants:
+    - claim: He came from Movva, near Kūcipūḍi in Krishna district, and his own name was Varadayya.
+      sources: [{ key: sangraha-vijnana3, loc: "Kṣētrayya I, p. 156" }]
+    - claim: >-
+        The link with Movva is far from certain.
+        There are other Muvvas further south, and Muvva Gōpāla may only mean "Gōpāla of the jingling bells".
+      sources: [{ key: ramanujan-et-al1994, loc: "p. 3" }, { key: narayanarao-shulman2002, loc: "p. 239" }]
+    - claim: >-
+        He was a saint on pilgrimage, named for the holy places (kṣētras) he visited.
+        His love songs stand for the soul's longing for god.
+      sources: [{ key: sangraha-vijnana3, loc: "Kṣētrayya I, pp. 156–158" }]
+  sources:
+    - { key: kshetrayya-vedukato, loc: "all three verses" }
+    - { key: ramanujan-et-al1994, loc: "pp. 3–4, 23–25, 31" }
+    - { key: narayanarao-shulman2002, loc: "pp. 239, 244" }
+    - { key: parthasarathy1983, loc: "pp. 5–7" }
+  region: Tanjavur, Madurai and Golconda
+  terms: [padam, nayakas]
   detail: corpus/03-literature/03-song-traditions.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: vemana
   kind: literature
@@ -36,16 +107,51 @@
   title: Vēmana's verses
   te: వేమన
   summary: >-
-    The āṭaveladi verses ending "Viśvadābhirāma vinura Vēma" mock caste, ritual and hypocrisy in blunt colloquial Telugu.
-    They circulated orally and in manuscripts with no fixed text.
+    "Why should you revile a Pariar when you see him?" asks Vēmana.
+    "Of what caste is He who speaks in the Pariar?"
+    His verses are short, in everyday Telugu, and most end with the same call: Viśvadābhirāma vinura Vēma.
+    Nobody is sure what it means.
+    C. P. Brown took it as "Listen, O Vema, dear to the Lord of all!"
+
+    He has no patience with show.
+    The hermit's solitude is that of a dog, he says, and the holy bath is the bathing of a frog.
+    Why bow to stones, when god lives in the body?
+    How can a man be a Brahmin, if his mother was never given the sacred thread?
+
+    Brown began collecting the verses in 1824.
+    No two manuscripts had the same order, and they varied in length "from two to eight hundred epigrams".
+    He counted about two thousand different ones in all.
+    Some are probably not Vēmana's: a later yogi took his name and wrote in his manner, and a few verses turn up under both.
+
+    Of the man himself very little is known.
+    Tradition makes him a farmer by birth, and his speech points to the south-west of the Telugu country.
   actors: [Vēmana]
   tags: [disputed, folk]
   variants:
-    - claim: Dates proposed for Vēmana range from the fourteenth to the eighteenth century, and some doubt a single author.
-      sources: [schmitthenner2001]
-  sources: [schmitthenner2001, brown1829]
+    - claim: He was a prince, the younger brother of a Reḍḍi king of Koṇḍavīḍu, in the fourteenth or early fifteenth century. This is the popular life.
+      sources: [{ key: rallapalli1929, loc: "lecture 2, p. 21, which rejects it" }]
+    - claim: He probably lived at the beginning of the fifteenth century.
+      sources: [{ key: chenchiah1928, loc: "p. 99" }]
+    - claim: He lived about the beginning of the seventeenth century.
+      sources: [{ key: brown1829, loc: "preface, p. iii" }, { key: rallapalli1929, loc: "lecture 2, pp. 31–32, giving Prabhākara Śāstri's view" }]
+    - claim: >-
+        He lived late in the seventeenth century, or early in the eighteenth.
+        One verse praises the minister Guṇṭupalli Muttanna, who died in 1623, so it cannot be older than that.
+      sources: [{ key: rallapalli1929, loc: "lecture 2, pp. 29, 32" }]
+  sources:
+    - { key: brown1829, loc: "preface, pp. i–iv; verses 1.1, 1.102, 2.186–187, 3.190, 3.201" }
+    - { key: rallapalli1929, loc: "lecture 2, pp. 21–34" }
+  reading: [schmitthenner2001]
+  region: Probably Rayalaseema
+  terms: [satakam, sudra]
+  image:
+    file: VEmana.jpg
+    caption: The statue of Vēmana on Tank Bund, Hyderabad.
+    credit: Chavakiran
+    license: Public domain
   detail: corpus/03-literature/03-song-traditions.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: bhadrachala-ramadasu
   kind: song
@@ -54,25 +160,89 @@
   title: Bhadrācala Rāmadāsu
   te: భద్రాచల రామదాసు
   summary: >-
-    Kañcerla Gōpanna, a revenue officer under the last Golconda sultan Abul Hasan Tānā Shāh,
-    composes kīrtanas to Rāma of Bhadrachalam and the Dāśarathi Śatakamu.
-    Tradition says he was jailed for spending state revenue on the temple.
-  actors: [Kañcerla Gōpanna, Abul Hasan Tānā Shāh]
+    Kañcerla Gōpanna collected the revenue at Bhadrachalam, on the Godavari, for Abul Hasan Tānā Shāh, the last sultan of Golconda.
+    His uncles were Akkanna and Mādanna, the Brahmin ministers who ran the kingdom.
+    People know him as Rāmadāsu, the servant of Rāma.
+
+    The story everyone tells is that he spent six lakhs of the sultan's money on Rāma's temple and was thrown into prison for it.
+    He sang to Rāma from his cell.
+    After twelve years Rāma and his brother Lakṣmaṇa came to the sultan in disguise, paid the whole sum and took a receipt, and he was freed.
+
+    Besides his kīrtanas he left the Dāśarathi Śatakamu, whose verses call on Rāma as an ocean of compassion.
+    In one he climbs an elephant and beats a drum to tell the world that there is no second god like Rāma.
+    In another he is sorry that he once gave a poem away to wicked men.
+    It is said that he threw the verses into the Godavari one by one, and kept those that swam back.
+  actors: [Kañcerla Gōpanna, Abul Hasan Tānā Shāh, Akkanna, Mādanna]
   tags: [scholarly, traditional]
-  sources: [arudra-samagra]
+  variants:
+    - claim: He was in prison for fourteen years.
+      sources: [{ key: wp-ramadasu, loc: "lead; Career" }]
+    - claim: He came from Nēlakoṇḍapalli, near Khammam.
+      sources: [{ key: dasarathi-satakamu, loc: "introduction, p. 182, as the older tradition" }, { key: wp-ramadasu, loc: "lead" }]
+    - claim: He came from Kañcarla, near Vinukoṇḍa.
+      sources: [{ key: dasarathi-satakamu, loc: "introduction, p. 182, as the view of some" }]
+  sources:
+    - { key: dasarathi-satakamu, loc: "introduction, pp. 181–183; verses 6–7, 34" }
+    - { key: narayanarao-shulman2002, loc: "pp. 247–248" }
+    - { key: sarkar1930, loc: "p. 421" }
+    - { key: sangraha-vijnana1, loc: "Akkanna Mādannalu, p. 65" }
+  reading: [arudra-samagra]
+  region: Bhadrachalam, on the Godavari
+  terms: [satakam, sankirtana, qutb-shahis]
+  image:
+    file: Carvings of Hanuman, Ram, and Lakshma inside the jail cell within Golconda Fort, in Hyderabad.jpg
+    caption: Reliefs of Rāma, Lakṣmaṇa and Hanumān in the cell at Golconda fort where Rāmadāsu is said to have been held, and to have carved them himself.
+    credit: Laszlo Ilyes
+    license: CC BY 2.0
   detail: corpus/03-literature/03-song-traditions.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: golconda-falls
   kind: polity
   year: 1687
   title: Golconda falls to Aurangzeb
+  te: గోలకొండ పతనం
   summary: >-
-    The Mughal conquest ends the Quṭb Shāhī state and its Telugu patronage.
-    The Telugu country is split among Mughal successors and, later, the Nizams.
+    Golconda was the last sultanate left in the Deccan, and the Mughal emperor Aurangzeb wanted it.
+    Among his complaints was that two Brahmins, Mādanna and Akkanna, governed it for the sultan, Abul Hasan Tānā Shāh.
+    In March 1686 nobles of the sultan's own court had the brothers murdered in the street, and a mob attacked the Hindu quarter of the fort.
+
+    It did not save the kingdom.
+    Aurangzeb besieged Golconda early in 1687.
+    His mines blew up his own men, and famine and floods wasted his camp.
+    Nearly eight months in, at about three in the morning on 21 September, an officer inside who had been bribed left a small gate open.
+    One man, Abdur Razzāq Lārī, rode alone at the Mughals as they poured in, and was found the next day with seventy wounds.
+    Abul Hasan received his captors politely and finished his breakfast before they led him away.
+    He died a prisoner at Daulatabad.
+
+    The sultans of Golconda had been patrons of Telugu since Ibrāhīm Quṭb Shāh.
+    Their kingdom became a Mughal province, governed from Hyderabad.
+    In 1724 its governor, Āṣaf Jāh, made himself all but independent, and his line, the Nizams, ruled there until 1948.
+  actors: [Aurangzeb, Abul Hasan Tānā Shāh, Mādanna, Akkanna, Abdur Razzāq Lārī]
   tags: [scholarly]
-  sources: [talbot2001]
-  status: unverified
+  variants:
+    - claim: The officer who opened the gate was Abdullāh Pani, an Afghan who had already changed sides twice.
+      sources: [{ key: sarkar1930, loc: "pp. 451–452" }]
+    - claim: He was a Golconda noble named Sarandāz Khān.
+      sources: [{ key: wp-siege-golconda, loc: "Capitulation" }]
+    - claim: On the night of the murders two thousand Brahmin families were killed, and countless palm-leaf books were burned.
+      sources: [{ key: sangraha-vijnana1, loc: "Akkanna Mādannalu, pp. 70–71" }]
+  sources:
+    - { key: sarkar1930, loc: "pp. 416–419, 446–454" }
+    - { key: wp-siege-golconda, loc: "Prelude; Siege; Aftermath" }
+    - { key: sangraha-vijnana3, loc: "Gōlakoṇḍa Sultānulu, pp. 485, 487" }
+    - { key: wp-nizam, loc: "lead" }
+  reading: [talbot2001]
+  region: Golconda, near Hyderabad
+  terms: [qutb-shahis, deccan-sultanates]
+  image:
+    file: Emperor Aurangzeb at the Siege of Golconda, 1687.png
+    caption: Aurangzeb, carried on a litter, directs the siege of Golconda, in an Indian painting of the mid to late eighteenth century.
+    credit: Unknown artist
+    license: Public domain
+  status: verified
+  verified_on: 2026-12-18
 
 - id: schultze-bible
   kind: scholarship
