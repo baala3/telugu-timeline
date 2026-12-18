@@ -290,27 +290,60 @@ Kind: States & movements · Region: Addaṅki, and later Koṇḍavīḍu, in co
 
 ---
 
-## 1336: Vijayanagara is founded
-
-<a id="vijayanagara-founded"></a>
-
-People: Harihara I, Bukka Rāya I
-
-Founded by the brothers Harihara and Bukka, the empire later becomes the greatest patron Telugu literature ever had.
-The year 1336 is the traditional founding date.
-
-Kind: States & movements · Tags: `traditional` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002)
-
----
-
-## c. 1350: Errana completes the Mahābhārata, and the Kavitrayam is whole
+## c. 1330: Errana completes the Mahābhārata, and the Kavitrayam is whole
 
 <a id="errana-completes-bharatamu"></a>
 
-**ఎర్రన** · People: Errana, Prōlaya Vēma Reḍḍi
+**ఎర్రన** · People: Errana
 
-Errāpragaḍa, under Prōlaya Vēma, finishes the Araṇya parva that Nannaya left incomplete.
-The first part of his addition is composed in Nannaya's manner, so that the join would not show.
-Nannaya, Tikkana and Errana together are called the Kavitrayam, the poet-trinity.
+Nannaya had stopped in the middle of the Araṇya parva, and Tikkana had passed over the gap.
+Errāpragaḍa, of Guḍlūru in Pākanāḍu, filled it, and the Telugu Mahābhārata was complete some three hundred years after it was begun.
+He did not sign the work.
+He finished it in Nannaya's name and left it dedicated to Nannaya's king, Rājarāja.
+M.
+Somasekhara Sarma finds his style there almost indistinguishable from that of the poets before him.
+Veeresalingam thought he was afraid that the book would bring him harm, as it was believed to have done to Nannaya.
+He speaks of it in a later poem, the Nr̥siṁhapurāṇamu.
+There his grandfather appears to him and praises him for completing the rest of the Araṇya parva "in the Andhra tongue", out of devotion to Nannaya and Tikkana, and calls him Prabandhaparamēśvara, "supreme lord of the prabandha".
+Nannaya, Tikkana and Errana are together the Kavitrayam, the three poets.
+Later writers took their usage as the standard, and one grammarian is said to have ruled that no word they had not used should be used at all.
 
-Kind: Literature · Tags: `scholarly` `traditional` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [The Kavitrayam: Nannaya, Tikkana and Errana](../corpus/03-literature/01-kavitrayam.md)
+Image: [A modern statue of Errana on Tank Bund in Hyderabad.](https://commons.wikimedia.org/wiki/File:Errapragada.jpg) (Chavakiran, Public domain).
+
+- *Variant:* When he wrote it, and for whom, is not known, says Somasekhara Sarma. The year given here is an estimate: the work came before the Nr̥siṁhapurāṇamu, and Errana's other poems were written for Prōlaya Vēma, who ruled from 1325. ([Somasekhara Sarma 1948](../SOURCES.md#somasekharasarma1948), pp. 496–498)
+- *Variant:* He wrote it at Guḍlūru before he came to the Reḍḍi court, according to the Āndhra Kavi Taraṅgiṇi. ([Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Eṟṟāpragaḍa, p. 174 (editors' note))
+- *Variant:* Some have held that he finished it before Tikkana began, which would explain why Tikkana credits Nannaya with three whole parvas. The editors of Veeresalingam reject this, since Errana was probably not born in Tikkana's lifetime. ([Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Eṟṟāpragaḍa, pp. 196–197 (editors' note))
+
+- *Parva (పర్వము):* One of the eighteen books of the Mahābhārata. In Telugu, Nannaya rendered the first two and part of the third (the Araṇya), Errana finished the third, and Tikkana rendered the fourth (the Virāṭa) to the eighteenth.
+- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
+
+Kind: Literature · Region: Guḍlūru, in today's Andhra Pradesh · Tags: `scholarly` `traditional` `disputed` · Status: `verified` (2026-12-18) · Sources: [Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Eṟṟāpragaḍa, pp. 174–176, 179; [Somasekhara Sarma 1948](../SOURCES.md#somasekharasarma1948), pp. 496–498; [Āraṇyaparvamu, ed. Vavilla 1928](../SOURCES.md#vavilla1928-aranya), 4.142–143 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [The Kavitrayam: Nannaya, Tikkana and Errana](../corpus/03-literature/01-kavitrayam.md)
+
+---
+
+## c. 1336: Vijayanagara is founded
+
+<a id="vijayanagara-founded"></a>
+
+**విజయనగరము** · People: Harihara I, Bukka I, Vidyāraṇya
+
+The brothers Harihara and Bukka, sons of Saṅgama, built a kingdom on the Tungabhadra in the years after the armies of Delhi had broken the old powers of the south.
+Two copper-plate grants dated 1336 tell the story of the city.
+Harihara, out hunting on the south bank of the river, saw a hare bite a hound.
+He told the sage Vidyāraṇya, who said that the place deserved "to be the residence of a family of great kings", and Harihara built the city there.
+Both grants have been condemned as spurious, and N.
+Venkataramanayya, who examined them in 1933, would not take them as proof.
+He still thought the date roughly right.
+By 1339-40 Harihara's inscriptions call him lord of the land from the eastern to the western sea, which would have taken some years to win, and inscriptions name Vijayanagara as the capital from 1347.
+The kingdom came to rule Kannada, Telugu and Tamil country, and its inscriptions are in all three languages and in Sanskrit.
+Most of the Telugu ones belong to the years after 1500.
+
+Image: [The temple of Virūpākṣa at Hampi, the god of the founding story, seen from Hēmakūṭa hill.](https://commons.wikimedia.org/wiki/File:Virupaksha_-_Hemakuta_Hill_-_5.jpg) (Ingo Mehling, CC BY-SA 4.0).
+
+- *Variant:* The founders came from the Telugu country. Their grandfather held part of Nellore under the Kākatīya king Pratāparudra, argues Venkataramanayya, and they brought Kākatīya institutions with them. ([Venkataramanayya 1933](../SOURCES.md#venkataramanayya1933), pp. 100, 111)
+- *Variant:* The founders were Kannada chiefs who served the Hoysaḷa king Ballāḷa III on his northern frontier. Venkataramanayya reports this view and rejects it; many other historians hold it. ([Venkataramanayya 1933](../SOURCES.md#venkataramanayya1933), pp. 57–59; [Wikipedia: Origin of the Vijayanagara Empire](../SOURCES.md#wp-origin-vijayanagara), Kannadiga origin theory)
+- *Variant:* Bukka, not Harihara, built the "city of Victory", says an inscription of 1378. ([Venkataramanayya 1933](../SOURCES.md#venkataramanayya1933), pp. 52–53)
+
+- *Copper-plate grant:* A royal gift of land or a village, engraved on copper plates strung together on a ring that carries the king's seal. The plates were kept by the receiving family or temple as their title deed. Most of what is known about the early dynasties of the Telugu country comes from them.
+
+Kind: States & movements · Region: Hampi, on the Tungabhadra · Tags: `scholarly` `traditional` `disputed` · Status: `verified` (2026-12-18) · Sources: [Venkataramanayya 1933](../SOURCES.md#venkataramanayya1933), pp. 48–54, 130; [Wikipedia: Vijayanagara Empire](../SOURCES.md#wp-vijayanagara-empire), lead and the section on language · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002)

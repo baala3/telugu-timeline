@@ -430,30 +430,98 @@
   status: verified
   verified_on: 2026-12-18
 
-- id: vijayanagara-founded
-  kind: polity
-  year: 1336
-  title: Vijayanagara is founded
-  summary: >-
-    Founded by the brothers Harihara and Bukka, the empire later becomes the greatest patron Telugu literature ever had.
-    The year 1336 is the traditional founding date.
-  actors: [Harihara I, Bukka Rāya I]
-  tags: [traditional]
-  sources: [narayanarao-shulman2002]
-  status: unverified
-
 - id: errana-completes-bharatamu
   kind: literature
-  year: 1350
+  year: 1330
   approx: true
   title: Errana completes the Mahābhārata, and the Kavitrayam is whole
   te: ఎర్రన
   summary: >-
-    Errāpragaḍa, under Prōlaya Vēma, finishes the Araṇya parva that Nannaya left incomplete.
-    The first part of his addition is composed in Nannaya's manner, so that the join would not show.
-    Nannaya, Tikkana and Errana together are called the Kavitrayam, the poet-trinity.
-  actors: [Errana, Prōlaya Vēma Reḍḍi]
-  tags: [scholarly, traditional]
-  sources: [narayanarao-shulman2002]
+    Nannaya had stopped in the middle of the Araṇya parva, and Tikkana had passed over the gap.
+    Errāpragaḍa, of Guḍlūru in Pākanāḍu, filled it, and the Telugu Mahābhārata was complete some three hundred years after it was begun.
+
+    He did not sign the work.
+    He finished it in Nannaya's name and left it dedicated to Nannaya's king, Rājarāja.
+    M. Somasekhara Sarma finds his style there almost indistinguishable from that of the poets before him.
+    Veeresalingam thought he was afraid that the book would bring him harm, as it was believed to have done to Nannaya.
+
+    He speaks of it in a later poem, the Nr̥siṁhapurāṇamu.
+    There his grandfather appears to him and praises him for completing the rest of the Araṇya parva "in the Andhra tongue", out of devotion to Nannaya and Tikkana, and calls him Prabandhaparamēśvara, "supreme lord of the prabandha".
+
+    Nannaya, Tikkana and Errana are together the Kavitrayam, the three poets.
+    Later writers took their usage as the standard, and one grammarian is said to have ruled that no word they had not used should be used at all.
+  actors: [Errana]
+  tags: [scholarly, traditional, disputed]
+  variants:
+    - claim: >-
+        When he wrote it, and for whom, is not known, says Somasekhara Sarma.
+        The year given here is an estimate: the work came before the Nr̥siṁhapurāṇamu, and Errana's other poems were written for Prōlaya Vēma, who ruled from 1325.
+      sources: [{ key: somasekharasarma1948, loc: "pp. 496–498" }]
+    - claim: >-
+        He wrote it at Guḍlūru before he came to the Reḍḍi court, according to the Āndhra Kavi Taraṅgiṇi.
+      sources: [{ key: veeresalingam-akc, loc: "Eṟṟāpragaḍa, p. 174 (editors' note)" }]
+    - claim: >-
+        Some have held that he finished it before Tikkana began, which would explain why Tikkana credits Nannaya with three whole parvas.
+        The editors of Veeresalingam reject this, since Errana was probably not born in Tikkana's lifetime.
+      sources: [{ key: veeresalingam-akc, loc: "Eṟṟāpragaḍa, pp. 196–197 (editors' note)" }]
+  sources:
+    - { key: veeresalingam-akc, loc: "Eṟṟāpragaḍa, pp. 174–176, 179" }
+    - { key: somasekharasarma1948, loc: "pp. 496–498" }
+    - { key: vavilla1928-aranya, loc: "4.142–143" }
+  reading: [narayanarao-shulman2002]
+  region: Guḍlūru, in today's Andhra Pradesh
+  terms: [parva, prabandha]
+  image:
+    file: Errapragada.jpg
+    caption: A modern statue of Errana on Tank Bund in Hyderabad.
+    credit: Chavakiran
+    license: Public domain
   detail: corpus/03-literature/01-kavitrayam.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
+
+- id: vijayanagara-founded
+  kind: polity
+  year: 1336
+  approx: true
+  title: Vijayanagara is founded
+  te: విజయనగరము
+  summary: >-
+    The brothers Harihara and Bukka, sons of Saṅgama, built a kingdom on the Tungabhadra in the years after the armies of Delhi had broken the old powers of the south.
+
+    Two copper-plate grants dated 1336 tell the story of the city.
+    Harihara, out hunting on the south bank of the river, saw a hare bite a hound.
+    He told the sage Vidyāraṇya, who said that the place deserved "to be the residence of a family of great kings", and Harihara built the city there.
+
+    Both grants have been condemned as spurious, and N. Venkataramanayya, who examined them in 1933, would not take them as proof.
+    He still thought the date roughly right.
+    By 1339-40 Harihara's inscriptions call him lord of the land from the eastern to the western sea, which would have taken some years to win, and inscriptions name Vijayanagara as the capital from 1347.
+
+    The kingdom came to rule Kannada, Telugu and Tamil country, and its inscriptions are in all three languages and in Sanskrit.
+    Most of the Telugu ones belong to the years after 1500.
+  actors: [Harihara I, Bukka I, Vidyāraṇya]
+  tags: [scholarly, traditional, disputed]
+  variants:
+    - claim: >-
+        The founders came from the Telugu country. Their grandfather held part of Nellore under the Kākatīya king Pratāparudra, argues Venkataramanayya, and they brought Kākatīya institutions with them.
+      sources: [{ key: venkataramanayya1933, loc: "pp. 100, 111" }]
+    - claim: >-
+        The founders were Kannada chiefs who served the Hoysaḷa king Ballāḷa III on his northern frontier.
+        Venkataramanayya reports this view and rejects it; many other historians hold it.
+      sources: [{ key: venkataramanayya1933, loc: "pp. 57–59" }, { key: wp-origin-vijayanagara, loc: "Kannadiga origin theory" }]
+    - claim: >-
+        Bukka, not Harihara, built the "city of Victory", says an inscription of 1378.
+      sources: [{ key: venkataramanayya1933, loc: "pp. 52–53" }]
+  sources:
+    - { key: venkataramanayya1933, loc: "pp. 48–54, 130" }
+    - { key: wp-vijayanagara-empire, loc: "lead and the section on language" }
+  reading: [narayanarao-shulman2002]
+  region: Hampi, on the Tungabhadra
+  terms: [copper-plate-grant]
+  image:
+    file: Virupaksha - Hemakuta Hill - 5.jpg
+    caption: The temple of Virūpākṣa at Hampi, the god of the founding story, seen from Hēmakūṭa hill.
+    credit: Ingo Mehling
+    license: CC BY-SA 4.0
+  status: verified
+  verified_on: 2026-12-18

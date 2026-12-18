@@ -40,15 +40,15 @@
 
 ## Errana (fourteenth century)
 
-- **Completing the Araṇya parva.** Errāpragaḍa, at the court of Prōlaya Vēma Reḍḍi, finishes the part Nannaya left incomplete. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/03-kavitraya-age.md#errana-completes-bharatamu)
-- **The join.** The opening of his addition is written in Nannaya's manner, so that the seam between the two poets would not show.
-- **The trinity.** With Errana's work the Telugu Mahābhārata is complete, and the three poets are honoured together as the Kavitrayam.
+- **Completing the Araṇya parva.** Errāpragaḍa of Guḍlūru finishes the part Nannaya left incomplete, from canto 4, verse 143. When, and under whose patronage, is not known; it came before his Nr̥siṁhapurāṇamu, which mentions it. ([Somasekhara Sarma 1948](../../SOURCES.md#somasekharasarma1948), pp. 496–498; [Āraṇyaparvamu, ed. Vavilla 1928](../../SOURCES.md#vavilla1928-aranya), 4.142–143) `disputed` date → [event](../../timeline/03-kavitraya-age.md#errana-completes-bharatamu)
+  - *Variant:* He wrote it at Guḍlūru, before he came to the court of Prōlaya Vēma Reḍḍi. ([Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Eṟṟāpragaḍa, p. 174)
+- **The join.** He wrote in Nannaya's name, kept the dedication to Rājarāja, and made the style almost indistinguishable from that of his predecessors. ([Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Eṟṟāpragaḍa, p. 176; [Somasekhara Sarma 1948](../../SOURCES.md#somasekharasarma1948), p. 497)
+- **At the Reḍḍi court.** Malla Reḍḍi presented him to his brother Prōlaya Vēma, for whom he wrote a Rāmāyaṇa, now lost but for quotations, and the Harivaṁśamu. ([Somasekhara Sarma 1948](../../SOURCES.md#somasekharasarma1948), pp. 496–498)
+- **The trinity.** With Errana's work the Telugu Mahābhārata is complete, and the three poets are honoured together as the Kavitrayam, whose usage later poets took as their guide. ([Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Eṟṟāpragaḍa, p. 179; [Somasekhara Sarma 1948](../../SOURCES.md#somasekharasarma1948), p. 497)
 
 ## Sources
 
 - [Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu)
-- [Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)
-- [Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)
 - [Kavijanāśrayamu, ed. Ramayya 1917](../../SOURCES.md#ramayya1917)
 - [Kavijanāśrayamu, ed. Vavilla 1950](../../SOURCES.md#venkatarao1950)
 - [Ramayya 1920](../../SOURCES.md#ramayya1920)
@@ -63,3 +63,4 @@
 - [Tikkana, Nirvacanōttara Rāmāyaṇamu](../../SOURCES.md#tikkana-nirvachanottara)
 - [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc)
 - [Parabrahma Sastry 1975](../../SOURCES.md#parabrahmasastry1975)
+- [Somasekhara Sarma 1948](../../SOURCES.md#somasekharasarma1948)

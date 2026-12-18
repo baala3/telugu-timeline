@@ -8,16 +8,32 @@ Court poetry under the Reddi kings, Potana's Bhāgavatamu, and Annamayya's songs
 
 ---
 
-## c. 1410: Śrīnātha at the Reḍḍi court
+## c. 1410: Śrīnātha at the Reḍḍi courts
 
 <a id="srinatha-court-poet"></a>
 
-**శ్రీనాథుడు** · People: Śrīnātha, Pedakōmaṭi Vēma
+**శ్రీనాథుడు** · People: Śrīnātha, Pedakōmaṭi Vēma, Māmiḍi Siṅgana, Vīrabhadra Reḍḍi
 
-Śrīnātha, celebrated as kavisārvabhauma, emperor of poets, writes Śr̥ṅgāra Naiṣadhamu and Kāśīkhaṇḍamu under the Kondaveedu Reḍḍis, and the heroic Palnāṭi Vīracaritra.
-He is remembered as the archetype of the worldly, travelling court poet.
+Śrīnātha was vidyādhikāri, the officer for learning, at the Koṇḍavīḍu court of Pedakōmaṭi Vēma.
+He judged the scholars who came there, in Sanskrit as well as Telugu, and drafted the king's grants; a stone inscription of February 1410 at Phirangipuram is his.
+A Telugu poet in that post was a sign, for M.
+Somasekhara Sarma, that Telugu had caught up with Sanskrit at court.
+The king's minister Māmiḍi Siṅgana asked him to put Harṣa's Sanskrit Naiṣadha into Telugu, and the Śr̥ṅgāra Naiṣadhamu opens with the scene.
+Siṅgana there compares the original to a coconut, and says that lazy readers cannot praise it.
+When Koṇḍavīḍu fell he moved to the rival Reḍḍi court at Rājamahēndravaram, and gave its king, Vīrabhadra Reḍḍi, his Kāśīkhaṇḍamu.
+At Vijayanagara he defeated the court poet Gauḍa Ḍiṇḍima in debate.
+A verse in his name recalls it: he broke the loser's bronze drum, took the title sārvabhauma, "emperor", and was bathed in gold coins in the Pearl Hall.
+Other verses remembered as his tell of an old age in poverty, punished for taxes he could not pay.
 
-Kind: Literature · Tags: `scholarly` `traditional` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
+Image: [The title page of an edition of Śrīnātha's Kāśīkhaṇḍamu printed at Madras in 1888.](https://commons.wikimedia.org/wiki/File:Kasikhandamu_(Telugu%2C_1888)_Cover_page_(page_7_crop).jpg) (Śrīnātha; scan from the Internet Archive, Public domain).
+
+- *Variant:* He was born about 1378 and lived to about 1454, when the Gajapatis of Orissa held the coast. ([Somasekhara Sarma 1948](../SOURCES.md#somasekharasarma1948), pp. 521–522)
+- *Variant:* He was born about 1365, and wrote the Naiṣadhamu about 1395, at thirty. ([Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Śrīnāthuḍu, p. 477)
+- *Variant:* The Palnāṭi Vīracaritra, a ballad of the heroes of Palnāḍu, names Śrīnātha as its author, and he is usually credited with it. Others, the authors of the Āndhra Kavi Taraṅgiṇi among them, hold that the surviving text is not his. ([Palnāṭi Vīracaritra](../SOURCES.md#palnati-viracaritra), opening lines; [Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Śrīnāthuḍu, p. 474 (editors' note))
+
+- *Kāvya (కావ్యము):* Poetry as a learned art, in the Sanskrit tradition: verse, or verse and prose, with elaborate figures of speech and set descriptions. Telugu court poets took over its subjects and standards, often by remaking a Sanskrit poem in Telugu.
+
+Kind: Literature · Region: Koṇḍavīḍu, and later Rājamahēndravaram · Tags: `scholarly` `traditional` `disputed` · Status: `verified` (2026-12-18) · Sources: [Śrīnātha, Śr̥ṅgāra Naiṣadhamu](../SOURCES.md#srinatha-naishadhamu), 1.9–18, pp. 3–6; [Somasekhara Sarma 1948](../SOURCES.md#somasekharasarma1948), pp. 493, 520–526; [Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Śrīnāthuḍu, pp. 452, 492–493 · Further reading (not checked for this event): [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002) · More: [Court Poetry from Śrīnātha to the Prabandha](../corpus/03-literature/02-court-poetry.md)
 
 ---
 
@@ -25,28 +41,58 @@ Kind: Literature · Tags: `scholarly` `traditional` · Status: `unverified` · S
 
 <a id="niccolo-conti-italian"></a>
 
-Telugu is widely said to have been called "the Italian of the East" by the Venetian traveller Niccolò de' Conti, who passed through South India in the fifteenth century.
-The comparison is probably prompted by Telugu words ending in vowels.
+People: Niccolò de' Conti, Poggio Bracciolini, A. D. Campbell, C. P. Brown
 
-- *Variant:* No passage in Conti's surviving account, as recorded by Poggio Bracciolini, has been produced that contains the comparison. Treat the attribution as unproven. ([Mitchell 2009](../SOURCES.md#mitchell2009))
+The Venetian merchant Niccolò de' Conti travelled through India in the early fifteenth century and came home in 1444.
+He is widely said to have called Telugu "the Italian of the East", because its words, like those of Italian, end in vowels.
+The account we have does not say so.
+Pope Eugene IV made Conti tell his adventures to the papal secretary Poggio Bracciolini, who wrote them down in Latin.
+In the English translation of 1857 Conti visits "Bizenegalia", which is Vijayanagara, and describes its walls, its army and its king's wives.
+Telugu is never mentioned.
+On the languages of India he says only that "there are many languages and dialects in use among the Indians".
+The phrase itself is at least two centuries old.
+The earliest use found for this timeline is in A.
+D.
+Campbell's Telugu grammar, printed at Madras in 1816, which calls Telugu "a language that has often been termed the Italian of the East".
+Campbell does not say who termed it so, and does not name Conti.
+C.
+P.
+Brown wrote in 1857 that Telugu "has been called the Italian of India", and thought it might merit the name in poems and in the speech of retired villages.
 
-Kind: Language · Tags: `disputed` · Status: `unverified` · Sources: [Mitchell 2009](../SOURCES.md#mitchell2009)
+Image: [Poggio Bracciolini, who wrote down Conti's story, in a manuscript of the book that contains it.](https://commons.wikimedia.org/wiki/File:Poggio_Bracciolini_68_Urb._lat._224.jpg) (Unknown artist, 15th century, Public domain).
+
+- *Variant:* Conti coined the phrase in India, on noticing that Telugu words end in vowels as Italian ones do. ([Wikipedia: Niccolò de' Conti](../SOURCES.md#wp-niccolo-conti), account of his travels in India)
+
+Kind: Language · Region: Vijayanagara, Florence and Madras · Tags: `disputed` · Status: `verified` (2026-12-18) · Sources: [Major 1857](../SOURCES.md#major1857), introduction, pp. lx–lxi; Travels of Nicolò Conti, pp. 6, 31; [Campbell 1816](../SOURCES.md#campbell1816), Introduction, p. viii; [Brown 1857](../SOURCES.md#brown1857), Preface, p. v · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009)
 
 ---
 
-## c. 1430: Annamayya's sankīrtanas at Tirumala
+## 1424: Annamayya's sankīrtanas at Tirumala
 
 <a id="annamayya-sankirtanas"></a>
 
-**అన్నమయ్య** · People: Annamācārya
+**అన్నమయ్య** · People: Annamācārya, Peda Tirumalācārya, Cina Tiruvēṅgaḷanātha
 
-Tāḷḷapāka Annamācārya (1408 to 1503) composes devotional and erotic songs to Veṅkaṭēśvara in an everyday Telugu register.
-His family later inscribes the songs on copper plates kept at the Tirumala temple.
+Tāḷḷapāka Annamācārya began to compose in Śaka 1346 (1424), in his sixteenth year, after a vision of the god Vēṅkaṭēśvara.
+So says the prologue to his songs on the copper plates at Tirumala.
+He went on for some eighty years, singing one or more songs a day before the god, until 23 February 1503, when his son took up the work.
+The songs are of two kinds.
+In the śr̥ṅgāra songs the poet speaks as a woman in love, and coaxes, scolds and praises the god, her lover.
+The adhyātma songs speak to ordinary people about devotion and a life wasted without it.
+His grandson Cina Tiruvēṅgaḷanātha wrote his life in verse.
+In it King Narasiṅgarāya hears a love song to the god and asks for one like it about himself.
+Annamayya covers his ears and refuses; the king has him chained, and a song makes the chains fall off.
+The family had the songs engraved on copper and kept them in a small stone room beside the shrine.
+Some three thousand plates, with about nine thousand songs by Annamayya, his son and his grandson, had been transcribed by 1930.
 
-- *Variant:* Tradition says he composed 32,000 songs. ([Narayana Rao & Shulman 2005](../SOURCES.md#narayanarao-shulman2005))
-- *Variant:* Several thousand survive on the copper plates. The traditional figure cannot be checked. ([Narayana Rao & Shulman 2005](../SOURCES.md#narayanarao-shulman2005))
+Image: [A modern statue of Annamayya with his tambura.](https://commons.wikimedia.org/wiki/File:Statue_of_Annamayya_in_Telugu_Museum.jpg) (IM3847, CC BY-SA 4.0).
 
-Kind: Song & performance · Tags: `scholarly` `traditional` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2005](../SOURCES.md#narayanarao-shulman2005) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
+- *Variant:* He composed thirty-two thousand songs, says his grandson's life of him. ([Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu](../SOURCES.md#annamacharya-charitramu), pp. 48–49)
+- *Variant:* Of these, 14,904 survive. ([Wikipedia: Annamacharya](../SOURCES.md#wp-annamacharya), lead)
+
+- *Saṅkīrtana (సంకీర్తన):* A song in praise of a god, made to be sung. The Tāḷḷapāka poets also called it a padam, and sorted theirs into songs of love (śr̥ṅgāra) and songs of the spirit (adhyātma).
+
+Kind: Song & performance · Region: Tirumala · Tags: `scholarly` `traditional` · Status: `verified` (2026-12-18) · Sources: [Subrahmanya Sastry 1930](../SOURCES.md#subrahmanyasastry1930), pp. 2, 279–285; [Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu](../SOURCES.md#annamacharya-charitramu), pp. 35–42; [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra), vol. 5, p. 207; [Veeresalingam, Āndhra Kavula Caritramu](../SOURCES.md#veeresalingam-akc), Tāḷḷapāka Annayācāryulu, p. 625 · Further reading (not checked for this event): [Narayana Rao & Shulman 2005](../SOURCES.md#narayanarao-shulman2005) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
 
 ---
 

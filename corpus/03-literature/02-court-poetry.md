@@ -5,7 +5,11 @@
 
 ## The fifteenth century
 
-- **Śrīnātha.** The *kavisārvabhauma*, emperor of poets, at the Kondaveedu Reḍḍi court. His Śr̥ṅgāra Naiṣadhamu and Kāśīkhaṇḍamu are learned and ornate. His Palnāṭi Vīracaritra takes up a local heroic story. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/04-srinatha-age.md#srinatha-court-poet)
+- **Śrīnātha at Koṇḍavīḍu.** As *vidyādhikāri* to Pedakōmaṭi Vēma he drafted the king's grants and examined visiting scholars in Sanskrit and Telugu. His Śr̥ṅgāra Naiṣadhamu, a Telugu version of Harṣa's Sanskrit poem, is dedicated to the king's minister Māmiḍi Siṅgana. ([Somasekhara Sarma 1948](../../SOURCES.md#somasekharasarma1948), pp. 493, 520; [Śrīnātha, Śr̥ṅgāra Naiṣadhamu](../../SOURCES.md#srinatha-naishadhamu), 1.9–18) → [event](../../timeline/04-srinatha-age.md#srinatha-court-poet)
+- **Śrīnātha at Rājamahēndravaram.** After the fall of Koṇḍavīḍu he joined the rival Reḍḍi court, and dedicated his Kāśīkhaṇḍamu to its king, Vīrabhadra Reḍḍi. ([Somasekhara Sarma 1948](../../SOURCES.md#somasekharasarma1948), pp. 520, 524–525)
+- **Emperor of poets.** A verse in his name says that he defeated Gauḍa Ḍiṇḍima at Vijayanagara and won the title *sārvabhauma*. ([Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Śrīnāthuḍu, p. 452; [Somasekhara Sarma 1948](../../SOURCES.md#somasekharasarma1948), pp. 525–526) `traditional`
+- **Palnāṭi Vīracaritra.** A ballad of the heroes of Palnāḍu that names Śrīnātha as its author. ([Palnāṭi Vīracaritra](../../SOURCES.md#palnati-viracaritra), opening lines) `disputed` authorship
+  - *Variant:* The surviving text is not his. ([Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Śrīnāthuḍu, p. 474)
 - **Bammera Pōtana.** His Āndhra Mahābhāgavatamu is the best-loved devotional text in Telugu. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/04-srinatha-age.md#potana-bhagavatamu)
   - *Variant (traditional):* Pōtana refused to dedicate his work to a king and offered it to Rāma.
   - *Variant (regional):* Bammera near Warangal and Ontimitta near Kadapa both claim him. ([Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)) `disputed`
@@ -32,3 +36,7 @@
 - [Reddy 2010](../../SOURCES.md#reddy2010)
 - [Āmuktamālyada](../../SOURCES.md#amuktamalyada)
 - [Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)
+- [Somasekhara Sarma 1948](../../SOURCES.md#somasekharasarma1948)
+- [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc)
+- [Śrīnātha, Śr̥ṅgāra Naiṣadhamu](../../SOURCES.md#srinatha-naishadhamu)
+- [Palnāṭi Vīracaritra](../../SOURCES.md#palnati-viracaritra)

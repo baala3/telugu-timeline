@@ -329,6 +329,37 @@
   url: https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B1%8D%E0%B0%B5%E0%B0%9A%E0%B0%A8%E0%B1%8B%E0%B0%A4%E0%B1%8D%E0%B0%A4%E0%B0%B0%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81
   note: Read on Telugu Wikisource.
 
+- key: srinatha-naishadhamu
+  short: "Śrīnātha, Śr̥ṅgāra Naiṣadhamu"
+  kind: primary
+  author: Śrīnātha
+  title: Śr̥ṅgāra Naiṣadhamu
+  te: శృంగారనైషధము
+  publisher: Edition of 1951, on Telugu Wikisource
+  year: 1951
+  url: https://te.wikisource.org/wiki/%E0%B0%B6%E0%B1%83%E0%B0%82%E0%B0%97%E0%B0%BE%E0%B0%B0%E0%B0%A8%E0%B1%88%E0%B0%B7%E0%B0%A7%E0%B0%AE%E0%B1%81
+
+- key: palnati-viracaritra
+  short: "Palnāṭi Vīracaritra"
+  kind: primary
+  author: Attributed to Śrīnātha
+  title: Palanāṭi Vīracaritra
+  te: పలనాటి వీరచరిత్ర
+  publisher: Telugu Wikisource
+  url: https://te.wikisource.org/w/index.php?oldid=277062
+  note: The Wikisource text does not name the printed edition it follows.
+
+- key: annamacharya-charitramu
+  short: "Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu"
+  kind: primary
+  author: Tāḷḷapāka Cina Tiruvēṅgaḷanātha
+  title: Tāḷḷapāka Annamācāryula Jīvitacaritramu
+  te: తాళ్లపాక అన్నమాచార్యుల జీవితచరిత్రము
+  publisher: Edition of 2000, on Telugu Wikisource
+  year: 2000
+  url: https://te.wikisource.org/wiki/%E0%B0%A4%E0%B0%BE%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B0%AA%E0%B0%BE%E0%B0%95_%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%B2_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81
+  note: A sixteenth-century life in dvipada verse by Annamayya's grandson.
+
 - key: ramayya1917
   short: "Kavijanāśrayamu, ed. Ramayya 1917"
   kind: primary
@@ -432,7 +463,8 @@
   author: Arudra
   title: Samagra Āndhra Sāhityam
   te: సమగ్ర ఆంధ్ర సాహిత్యం
-  note: Multi-volume history of Telugu literature, the fullest survey in Telugu.
+  url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%AE%E0%B0%97%E0%B1%8D%E0%B0%B0_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%BE%E0%B0%B9%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82_(5)
+  note: Multi-volume history of Telugu literature, the fullest survey in Telugu. The link is to volume 5 (1989).
 
 # --- History and society ---
 
@@ -473,6 +505,35 @@
   publisher: University of Madras
   year: 1942
   url: https://archive.org/details/in.ernet.dli.2015.282110
+
+- key: venkataramanayya1933
+  short: "Venkataramanayya 1933"
+  kind: secondary
+  author: N. Venkataramanayya
+  title: "Vijayanagara: Origin of the City and the Empire"
+  publisher: University of Madras
+  year: 1933
+  url: https://archive.org/details/in.ernet.dli.2015.283978
+
+- key: subrahmanyasastry1930
+  short: "Subrahmanya Sastry 1930"
+  kind: secondary
+  author: Sadhu Subrahmanya Sastry
+  title: Report on the Inscriptions of the Devasthanam Collection
+  publisher: Tirupati Sri Mahant's Press, Madras
+  year: 1930
+  url: https://archive.org/details/mpl.411.7548.sub.1734
+  note: The temple archaeologist's report, with an account of the copper plates of the Tāḷḷapāka poets.
+
+- key: major1857
+  short: "Major 1857"
+  kind: primary
+  author: R. H. Major (ed.)
+  title: India in the Fifteenth Century, being a Collection of Narratives of Voyages to India
+  publisher: Hakluyt Society, London
+  year: 1857
+  url: https://archive.org/details/indiainfifteenth00majo
+  note: Contains J. Winter Jones's translation of Niccolò de' Conti's travels, from Poggio Bracciolini's Latin.
 
 - key: somasekharasarma1948
   short: "Somasekhara Sarma 1948"
@@ -534,6 +595,7 @@
   title: A Grammar of the Teloogoo Language
   publisher: College Press, Madras
   year: 1816
+  url: https://archive.org/details/bub_gb_PubopwMmteIC
   note: Includes F. W. Ellis's prefatory note arguing for a family of South Indian languages.
 
 - key: brown1829
@@ -549,6 +611,15 @@
   author: C. P. Brown
   title: A Dictionary, Telugu and English
   year: 1852
+
+- key: brown1857
+  short: "Brown 1857"
+  kind: primary
+  author: C. P. Brown
+  title: A Grammar of the Telugu Language (second edition)
+  publisher: Christian Knowledge Society's Press, Madras
+  year: 1857
+  url: https://archive.org/details/brown-a-grammar-of-the-telugu-language
 
 - key: chinnayasuri-balavyakaranamu
   short: "Cinnayasūri, Bāla Vyākaraṇamu"
@@ -817,3 +888,31 @@
   title: Tikkana
   publisher: Wikipedia, revision of 26 November 2026
   url: https://en.wikipedia.org/w/index.php?title=Tikkana&oldid=1388081229
+
+- key: wp-vijayanagara-empire
+  short: "Wikipedia: Vijayanagara Empire"
+  kind: reference
+  title: Vijayanagara Empire
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Vijayanagara_Empire&oldid=1387767640
+
+- key: wp-origin-vijayanagara
+  short: "Wikipedia: Origin of the Vijayanagara Empire"
+  kind: reference
+  title: Origin of the Vijayanagara Empire
+  publisher: Wikipedia, revision of 7 October 2026
+  url: https://en.wikipedia.org/w/index.php?title=Origin_of_the_Vijayanagara_Empire&oldid=1379047887
+
+- key: wp-niccolo-conti
+  short: "Wikipedia: Niccolò de' Conti"
+  kind: reference
+  title: Niccolò de' Conti
+  publisher: Wikipedia, revision of 26 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Niccol%C3%B2_de%27_Conti&oldid=1388041253
+
+- key: wp-annamacharya
+  short: "Wikipedia: Annamacharya"
+  kind: reference
+  title: Annamacharya
+  publisher: Wikipedia, revision of 23 October 2026
+  url: https://en.wikipedia.org/w/index.php?title=Annamacharya&oldid=1381659086

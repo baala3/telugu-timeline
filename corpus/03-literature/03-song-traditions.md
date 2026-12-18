@@ -5,9 +5,11 @@
 
 ## Annamayya at Tirumala
 
-- **Tāḷḷapāka Annamācārya** (1408 to 1503) composes songs to Veṅkaṭēśvara, devotional and erotic, in a Telugu much closer to everyday speech than court kāvya. ([Narayana Rao & Shulman 2005](../../SOURCES.md#narayanarao-shulman2005)) → [event](../../timeline/04-srinatha-age.md#annamayya-sankirtanas)
-  - *Variant (traditional):* 32,000 songs.
-  - *Variant (documentary):* Several thousand survive on the family's copper plates. The traditional total cannot be checked. ([Narayana Rao & Shulman 2005](../../SOURCES.md#narayanarao-shulman2005))
+- **Tāḷḷapāka Annamācārya** (1408 to 1503) composes songs to Vēṅkaṭēśvara from 1424 until February 1503. ([Subrahmanya Sastry 1930](../../SOURCES.md#subrahmanyasastry1930), p. 280; [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Tāḷḷapāka Annayācāryulu, p. 625) → [event](../../timeline/04-srinatha-age.md#annamayya-sankirtanas)
+- **Two kinds of song.** In the *śr̥ṅgāra* songs the poet speaks as a woman in love with the god; the *adhyātma* songs teach devotion to the layman. ([Subrahmanya Sastry 1930](../../SOURCES.md#subrahmanyasastry1930), p. 280)
+- **How many.** About 3,000 copper plates with some 9,000 songs, by Annamayya, his son and his grandson, had been transcribed by 1930. ([Subrahmanya Sastry 1930](../../SOURCES.md#subrahmanyasastry1930), p. 2)
+  - *Variant (traditional):* Annamayya alone composed 32,000, says his grandson. ([Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu](../../SOURCES.md#annamacharya-charitramu), pp. 48–49)
+  - *Variant:* 14,904 of his songs survive. ([Wikipedia: Annamacharya](../../SOURCES.md#wp-annamacharya), lead)
 - **Rediscovery.** The copper plates came to light in a sealed room at Tirumala in 1922, and their publication brought Annamayya back into literature and concert music. → [event](../../timeline/08-spoken-word-age.md#tallapaka-plates-found)
 
 ## The courtesan's voice: Kṣētrayya
@@ -32,9 +34,12 @@
 
 ## Sources
 
-- [Narayana Rao & Shulman 2005](../../SOURCES.md#narayanarao-shulman2005)
 - [Ramanujan et al. 1994](../../SOURCES.md#ramanujan-et-al1994)
 - [Schmitthenner 2001](../../SOURCES.md#schmitthenner2001)
 - [Brown 1829](../../SOURCES.md#brown1829)
 - [Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)
 - [Jackson 1991](../../SOURCES.md#jackson1991)
+- [Subrahmanya Sastry 1930](../../SOURCES.md#subrahmanyasastry1930)
+- [Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu](../../SOURCES.md#annamacharya-charitramu)
+- [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc)
+- [Wikipedia: Annamacharya](../../SOURCES.md#wp-annamacharya)
