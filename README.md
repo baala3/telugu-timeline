@@ -5,9 +5,9 @@ Every event carries its sources, its reliability tags and the disagreements arou
 
 Explore it at [kaalachakram.balashekhar.me](https://kaalachakram.balashekhar.me/).
 
-> **Status: seed corpus.**
-> The structure, tools and website are complete; the content is a first draft.
-> Every event is marked `unverified` until someone checks it against the cited sources.
+> **Status: every event verified.**
+> All the events have been checked against the sources they cite, by December 2026.
+> A new event is marked `unverified` until someone checks it in the same way.
 > See [AGENTS.md](AGENTS.md) for how verification works.
 
 ## The method

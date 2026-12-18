@@ -439,43 +439,164 @@
   kind: polity
   year: 2008
   title: Telugu is declared a classical language
+  te: ప్రాచీన భాషగా తెలుగు
   summary: >-
-    The Government of India adds Telugu, together with Kannada, to its list of classical languages,
-    on the grounds of antiquity and an independent literary tradition.
+    On 31 October 2008 the culture minister, Ambika Soni, told reporters in New Delhi that Telugu and Kannada would be declared classical languages.
+    The day chosen was 1 November, when Andhra Pradesh and Karnataka both mark their founding.
+    Only Tamil, in 2004, and Sanskrit, in 2005, had the title before them.
+
+    The test was an official one.
+    A language needed early texts or a recorded history going back 1,500 to 2,000 years, a body of ancient literature, and a literary tradition of its own.
+    A committee of linguists found that Telugu met it, though not all of its members agreed.
+
+    A lawyer in Madras, R. Gandhi, had gone to court to argue that only Tamil and Sanskrit deserved the name.
+    The case lasted until August 2016.
+    To show how old Telugu was, the state governments dated the Bhaṭṭiprōlu relic casket to 3000 BCE.
+    The judges corrected them: the third century was meant, "and not to the Millennium".
+    But they let the declaration stand, saying that one language does not lose its prominence when another rises.
+
+    A centre for the study of classical Telugu, first housed in Mysuru, was moved to Nellore by 2019.
+  actors: [Ambika Soni, R. Gandhi]
   tags: [scholarly]
-  sources: [moc-classical2008]
+  variants:
+    - claim: A later government list dates the notification of Telugu to 31 October 2008, the day of the announcement, and not to 1 November.
+      sources: [{ key: pib-classical2024, loc: "table of languages and dates" }]
+    - claim: Wikipedia's article on Telugu gives 8 August 2008, which in the court's account is the day of a meeting of the expert committee.
+      sources:
+        - { key: wp-telugu-language, loc: "Legal status" }
+        - { key: madras-hc-classical2016, loc: "para. 15" }
+  sources:
+    - { key: moc-classical2008, loc: "whole statement" }
+    - { key: pib-classical2024, loc: "Point Wise Detail & Background" }
+    - { key: madras-hc-classical2016, loc: "paras. 6, 11, 15, 32–38" }
+    - { key: dh-classical-centre2019, loc: "whole report" }
+  region: New Delhi and Madras
+  terms: [classical-language]
+  image:
+    file: Ancient Telugu Script displayed at Telugu Museum 3.jpg
+    caption: A display on the evolution of the Telugu script in the Telugu Museum on Kailasagiri hill, Visakhapatnam.
+    credit: IM3847
+    license: CC BY-SA 4.0
   detail: corpus/05-language-movements/02-linguistic-states.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-19
 
 - id: census-2011
   kind: language
   year: 2011
   title: About 81 million first-language speakers
   summary: >-
-    The 2011 census counts about 81 million people with Telugu as their mother tongue, the fourth-largest in India
-    after Hindi, Bengali and Marathi.
+    The census of 2011 asked everyone in India for their mother tongue, and 81,127,740 people were counted under Telugu.
+    That was 6.7 per cent of the country.
+    The figures for language came out only in June 2018.
+
+    Telugu stood fourth, after Hindi, Bengali and Marathi.
+    In the four censuses before, from 1971 to 2001, it had been third.
+    The number of its speakers was still growing, by nearly ten per cent in ten years, but Marathi and most of the other large languages grew faster.
+
+    About seven in every eight of these speakers lived in Andhra Pradesh, which then still included Telangana.
+    More than ten million lived elsewhere, above all in Tamil Nadu, Karnataka and Maharashtra.
+
+    The enumerators were told to write down whatever people answered, and not to argue.
+    Experts then sorted the answers into languages.
+    The total for Telugu takes in about 198,000 people who had named Vadari as their mother tongue.
   tags: [scholarly]
-  sources: [census2011-language]
-  status: unverified
+  sources:
+    - { key: census2011-language, loc: "General Note, paras. 2–4, pp. 3–4; Statements 1 and 4–7, pp. 6–18; Table C-16, Part A, p. 30" }
+    - { key: census2011-language-catalogue, loc: "Date published" }
+  region: India
+  terms: [mother-tongue-census]
+  image:
+    file: Telugu speaker map India.svg
+    caption: Where Telugu was the largest mother tongue in 2011 (red), and where more than a quarter of people spoke it (light red).
+    credit: C1MM
+    license: CC BY 4.0
+  status: verified
+  verified_on: 2026-12-19
 
 - id: ravuri-jnanpith
   kind: literature
   year: 2012
   title: Rāvūri Bharadvāja wins the Jnanpith
-  summary: Awarded for his fiction, including the novel Pākuḍu Rāḷḷu, set in the Telugu film world.
+  te: రావూరి భరద్వాజకు జ్ఞానపీఠం
+  summary: >-
+    Rāvūri Bharadvāja left school after the seventh or eighth class, too poor to go on.
+    He worked on farms, in factories and in a printing press, then on magazines, and from 1959 at All India Radio in Hyderabad.
+    Along the way he wrote more than thirty volumes of short stories and seventeen novels.
+
+    On 17 April 2013 he was chosen for the Jnanpith Award for 2012.
+    He was the third Telugu writer to win it, and the first who was above all a storyteller.
+    "I have never even dreamt of Jnanpith", he told a newspaper.
+
+    His best-known novel is Pākuḍurāḷḷu, "slippery stones".
+    It follows Mangamma, a girl who acts with a drama troupe near Guntur, as she goes to Madras, renames herself Manjari and becomes a film star.
+    It shows the film world from behind the screen, and it first ran as a serial in the magazine Kr̥ṣṇā Patrika.
+
+    Critics called his language plain.
+    "You cannot adorn harsh realities with flowery language", he answered.
+    The award was presented to him in Delhi on 11 October 2013, and he died a week later.
   actors: [Rāvūri Bharadvāja]
   tags: [scholarly]
-  sources: [jnanpith-laureates]
-  status: unverified
+  variants:
+    - claim: The award was for the novel Pākuḍurāḷḷu. The committee's statement, as the Press Trust of India reported it, praises his work as a whole and names the novel only among others.
+      sources:
+        - { key: hansindia-ravuri2013, loc: "first and second paragraphs" }
+        - { key: chandramouli2014, loc: "on the Jnanpith Award" }
+        - { key: pti-ravuri2013, loc: "whole report" }
+  sources:
+    - { key: jnanpith-laureates2014, loc: "no. 53" }
+    - { key: pti-ravuri2013, loc: "whole report" }
+    - { key: hansindia-ravuri-interview2013, loc: "introduction; on critics" }
+    - { key: deccanherald-ravuri2013, loc: "whole report" }
+    - { key: chandramouli2014, loc: "on his schooling, work and the award" }
+    - { key: wp-ravuri, loc: "lead" }
+    - { key: tewp-ravuri, loc: "ప్రారంభ జీవితం; పాకుడురాళ్ళు" }
+    - { key: tewp-pakudurallu, loc: "lead; నవలా స్వరూపం" }
+  region: Hyderabad and Delhi
+  terms: [jnanpith-award]
+  image:
+    file: Ravuri Bharadhwaja bharat-s-tiwari-photography-IMG 8916 October 11, 2013.jpg
+    caption: Rāvūri Bharadvāja on 11 October 2013, the day he received the Jnanpith Award in Delhi.
+    credit: Tiwaribharat
+    license: CC BY-SA 4.0
+  status: verified
+  verified_on: 2026-12-19
 
 - id: telangana-formed
   kind: polity
   year: 2014
   title: Telangana becomes a separate state
+  te: తెలంగాణ రాష్ట్ర అవతరణ
   summary: >-
-    On 2 June the Telangana region separates from Andhra Pradesh, so there are now two Telugu-majority states.
-    The movement drew on claims of a distinct Telangana history and dialect, as well as economic grievance.
+    On 2 June 2014 ten districts of Andhra Pradesh became the state of Telangana.
+    The Telugu-speaking districts, joined in one state since 1956, now made two.
+    Hyderabad went to Telangana, but was to serve both as capital for up to ten years.
+
+    The demand was old.
+    It had flared up in 1969, and again in 2009.
+    Many in Telangana felt that promises made to them in 1956 had not been kept, and that their region was neglected in jobs, water and schools.
+
+    Language was part of the quarrel.
+    Supporters of a single state said that Telugu held its regions together.
+    People in Telangana answered that their own Telugu, rich in Urdu words, was mocked as an "Ordinary Dialect", and that schoolbooks in the coastal standard made their children learn "an alien Telugu".
+
+    A government committee under Justice B. N. Srikrishna weighed this in 2010.
+    It agreed that coastal Telugu had come to be treated as the superior form, but thought a difference of dialect a poor reason for a new state, and it preferred to keep Andhra Pradesh whole.
+    Parliament decided otherwise in February 2014.
   tags: [scholarly]
-  sources: [ap-reorganisation-act2014]
+  sources:
+    - { key: ap-reorganisation-act2014, loc: "ss. 2–5" }
+    - { key: ap-removal-of-difficulties2014, loc: "preamble" }
+    - { key: srikrishna2010, loc: "§§7.14.01–7.14.08, pp. 391–395; §9.3, pp. 453–454" }
+    - { key: wp-telangana, loc: "Modern period" }
+    - { key: wp-ap-reorganisation, loc: "lead" }
+  region: Hyderabad and New Delhi
+  terms: [telangana-region]
+  image:
+    file: Students Rally in Osmania University 2010 Telangana Agitation.jpg
+    caption: Students at Osmania University, Hyderabad, march during the Telangana agitation. The placard on the left asks for the Telangana bill to be brought to Parliament at once.
+    credit: K Suree Yadav
+    license: CC0
   detail: corpus/05-language-movements/02-linguistic-states.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-19

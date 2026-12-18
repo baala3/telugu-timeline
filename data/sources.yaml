@@ -781,9 +781,10 @@
 
 - key: ap-reorganisation-act2014
   short: "AP Reorganisation Act 2014"
-  kind: reference
-  title: The Andhra Pradesh Reorganisation Act, 2014
-  publisher: Government of India
+  kind: primary
+  title: The Andhra Pradesh Reorganisation Act, 2014 (Act 6 of 2014)
+  publisher: Gazette of India, 1 March 2014; copy on the website of the High Court of Tripura
+  url: https://thc.nic.in/Central%20Governmental%20Acts/Andhra%20Pradesh%20Reorganisation%20Act,%202014..pdf
 
 - key: ap-official-language-act1966
   short: "AP Official Language Act 1966"
@@ -796,18 +797,18 @@
 
 - key: moc-classical2008
   short: "Ministry of Culture 2008"
-  kind: reference
+  kind: primary
   title: Declaration of Telugu and Kannada as classical languages
-  publisher: Ministry of Culture, Government of India
-  year: 2008
+  publisher: Press Information Bureau, Government of India, 31 October 2008
+  url: https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=44340
 
 - key: census2011-language
   short: "Census of India 2011"
-  kind: reference
+  kind: primary
   title: "Census of India 2011: Language (Paper 1 of 2018)"
   publisher: Office of the Registrar General, India
   year: 2018
-  url: https://censusindia.gov.in/
+  url: https://censusindia.gov.in/nada/index.php/catalog/42458/download/46089/C-16_25062018.pdf
 
 - key: unicode-telugu
   short: "Unicode, Telugu block"
@@ -816,12 +817,13 @@
   publisher: Unicode Consortium
   url: https://www.unicode.org/charts/PDF/U0C00.pdf
 
-- key: jnanpith-laureates
-  short: "Jnanpith laureates"
+- key: jnanpith-laureates2014
+  short: "Jnanpith laureates, 2014"
   kind: reference
-  title: Jnanpith Award, list of laureates
+  title: Jnanpith Laureates, as listed in December 2014
   publisher: Bharatiya Jnanpith
-  url: https://jnanpith.net/
+  year: 2014
+  url: https://web.archive.org/web/20141224060638/http://jnanpith.net/page/jnanpith-laureates
 
 # --- Encyclopedias (each link is the revision that was checked) ---
 
@@ -1991,3 +1993,123 @@
   title: Telugu Wikipedia
   publisher: Wikipedia, revision of 19 September 2026
   url: https://en.wikipedia.org/w/index.php?title=Telugu_Wikipedia&oldid=1375721074
+
+- key: pib-classical2024
+  short: "Press Information Bureau 2024"
+  kind: primary
+  title: Cabinet approves conferring status of Classical Language to Marathi, Pali, Prakrit, Assamese and Bengali languages
+  publisher: Press Information Bureau, Government of India, 3 October 2024
+  url: https://pib.gov.in/PressReleasePage.aspx?PRID=2061661
+  note: Gives the history of the status, the criteria and the date of each language.
+
+- key: madras-hc-classical2016
+  short: "Madras High Court 2016"
+  kind: primary
+  title: R. Gandhi vs The Secretary to the Government (W.P. 28334 of 2008 and others)
+  publisher: Madras High Court, 8 August 2016; copy on Indian Kanoon
+  url: https://indiankanoon.org/doc/24294042/
+
+- key: dh-classical-centre2019
+  short: "Deccan Herald 2019"
+  kind: reference
+  author: Prakash Kumar
+  title: Union govt shifts Telugu studies centre from Mysuru
+  publisher: Deccan Herald, 19 November 2019
+  url: https://www.deccanherald.com/india/karnataka/union-govt-shifts-telugu-studies-centre-from-mysuru-777824.html
+
+- key: census2011-language-catalogue
+  short: "Census Digital Library, Paper 1 of 2018"
+  kind: reference
+  title: "Language (Paper 1 of 2018) - Census of India 2011: catalogue entry"
+  publisher: Office of the Registrar General, India
+  url: https://censusindia.gov.in/nada/index.php/catalog/42458
+
+- key: pti-ravuri2013
+  short: "Press Trust of India 2013"
+  kind: reference
+  title: Telugu writer chosen for Jnanpith award
+  publisher: Press Trust of India, in Business Standard, 17 April 2013
+  url: https://www.business-standard.com/article/pti-stories/telugu-writer-chosen-for-jnanpith-award-113041700390_1.html
+
+- key: deccanherald-ravuri2013
+  short: "Deccan Herald 2013"
+  kind: reference
+  title: Telugu author wins Jnanpith
+  publisher: Deccan Herald, 18 April 2013
+  url: https://www.deccanherald.com/india/telugu-author-wins-jnanpith-2255337
+
+- key: hansindia-ravuri2013
+  short: "The Hans India 2013"
+  kind: reference
+  title: Ravuri gets Jnanpith
+  publisher: The Hans India
+  year: 2013
+  url: https://www.thehansindia.com/posts/index/Top-Stories/2013-07-26/Ravuri-gets-Jnanpith/26992
+
+- key: hansindia-ravuri-interview2013
+  short: "Bharadvāja, interview 2013"
+  kind: primary
+  author: Rāvūri Bharadvāja, interviewed by Rajeshwari Kalyanam
+  title: "'I have never dreamt of Jnanpith'"
+  publisher: The Hans India
+  year: 2013
+  url: https://www.thehansindia.com/posts/index/Andhra-Pradesh/2013-07-26/I-have-never-dreamt-of-Jnanpith/27067
+
+- key: chandramouli2014
+  short: "Chandra Mouli 2014"
+  kind: secondary
+  author: T. S. Chandra Mouli
+  title: "Incarnation of Humility: Ravuri Bharadwaja"
+  publisher: Boloji, 23 March 2014
+  url: https://www.boloji.com/articles/15666/incarnation-of-humility-ravuri-bharadwaja
+
+- key: wp-ravuri
+  short: "Wikipedia: Ravuri Bharadhwaja"
+  kind: reference
+  title: Ravuri Bharadhwaja
+  publisher: Wikipedia, revision of 26 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Ravuri_Bharadhwaja&oldid=1388057209
+
+- key: tewp-ravuri
+  short: "తెలుగు వికీపీడియా: రావూరి భరద్వాజ"
+  kind: reference
+  title: రావూరి భరద్వాజ
+  publisher: Telugu Wikipedia, revision of 21 October 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=4985213
+
+- key: tewp-pakudurallu
+  short: "తెలుగు వికీపీడియా: పాకుడురాళ్ళు"
+  kind: reference
+  title: పాకుడురాళ్ళు
+  publisher: Telugu Wikipedia, revision of 22 September 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=4964127
+
+- key: ap-removal-of-difficulties2014
+  short: "AP Reorganisation (Removal of Difficulties) Order 2014"
+  kind: primary
+  title: The Andhra Pradesh Reorganisation (Removal of Difficulties) Order, 2014
+  publisher: Gazette of India, 15 October 2014; copy on the website of the High Court of Tripura
+  url: https://www.thc.nic.in/Central%20Governmental%20Ordinances/Andhra%20Pradesh%20Reorganisation%20(Removal%20of%20Difficulties)%20Order,%202014..pdf
+  note: Cites notification S.O. 655(E) of 4 March 2014, which fixed 2 June 2014 as the appointed day.
+
+- key: srikrishna2010
+  short: "Srikrishna Committee 2010"
+  kind: primary
+  author: Committee for Consultations on the Situation in Andhra Pradesh (B. N. Srikrishna, chairperson)
+  title: Report
+  publisher: Ministry of Home Affairs, Government of India, December 2010
+  url: https://web.archive.org/web/20210316150534/https://www.mha.gov.in/sites/default/files/CCSAP-REPORT-060111.pdf
+
+- key: wp-telangana
+  short: "Wikipedia: Telangana"
+  kind: reference
+  title: Telangana
+  publisher: Wikipedia, revision of 5 December 2026
+  url: https://en.wikipedia.org/w/index.php?title=Telangana&oldid=1389791565
+
+- key: wp-ap-reorganisation
+  short: "Wikipedia: Andhra Pradesh Reorganisation Act, 2014"
+  kind: reference
+  title: Andhra Pradesh Reorganisation Act, 2014
+  publisher: Wikipedia, revision of 13 December 2026
+  url: https://en.wikipedia.org/w/index.php?title=Andhra_Pradesh_Reorganisation_Act,_2014&oldid=1391360492
