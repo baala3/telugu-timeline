@@ -287,6 +287,48 @@
   url: https://archive.org/details/in.ernet.dli.2015.395051
   note: The text with a word-by-word commentary; the preface (pp. i–iv) reviews the dates proposed for Nannecōḍa.
 
+- key: palkuriki-basavapuranamu
+  short: "Sōmanātha, Basavapurāṇamu"
+  kind: primary
+  author: Pālkuriki Sōmanātha; edited by Veturi Prabhakara Sastri
+  title: Basavapurāṇamu
+  te: బసవపురాణము
+  publisher: Tirumala Tirupati Devasthanams, Tirupati
+  year: 2013
+  url: https://te.wikisource.org/wiki/%E0%B0%AC%E0%B0%B8%E0%B0%B5%E0%B0%AA%E0%B1%81%E0%B0%B0%E0%B0%BE%E0%B0%A3%E0%B0%AE%E0%B1%81
+  note: Read on Telugu Wikisource. The editor's long preface argues for a date of about 1190.
+
+- key: ranganatha-ramayanamu
+  short: "Raṅganātha Rāmāyaṇamu, 1949"
+  kind: primary
+  author: Gōna Buddhārāḍḍi or Raṅganātha; introduction by Janamanchi Venkata Subrahmanya Sarma
+  title: Raṅganātha Rāmāyaṇamu
+  te: రంగనాథరామాయణము
+  publisher: Rayalu & Co., Kadapa
+  year: 1949
+  url: https://te.wikisource.org/wiki/%E0%B0%B0%E0%B0%82%E0%B0%97%E0%B0%A8%E0%B0%BE%E0%B0%A5%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81
+  note: Read on Telugu Wikisource. The introduction (Samālōcanamu) has no page numbers.
+
+- key: tikkana-virata
+  short: "Tikkana, Virāṭaparvamu"
+  kind: primary
+  author: Tikkana
+  title: "Śrīmadāndhra Bhāratamu: Virāṭa and Udyōga parvas"
+  te: శ్రీమదాంధ్రభారతము, విరాటోద్యోగపర్వములు
+  publisher: Vavilla Ramaswami Sastrulu & Sons, Madras
+  year: 1915
+  url: https://te.wikisource.org/wiki/%E0%B0%AD%E0%B0%BE%E0%B0%B0%E0%B0%A4%E0%B0%82-%E0%B0%B5%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%9F%E0%B1%8B%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B1%8B%E0%B0%97%E0%B0%82
+  note: Read on Telugu Wikisource. Verses are cited as parva canto.verse.
+
+- key: tikkana-nirvachanottara
+  short: "Tikkana, Nirvacanōttara Rāmāyaṇamu"
+  kind: primary
+  author: Tikkana
+  title: Nirvacanōttara Rāmāyaṇamu
+  te: నిర్వచనోత్తరరామాయణము
+  url: https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B1%8D%E0%B0%B5%E0%B0%9A%E0%B0%A8%E0%B1%8B%E0%B0%A4%E0%B1%8D%E0%B0%A4%E0%B0%B0%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81
+  note: Read on Telugu Wikisource.
+
 - key: ramayya1917
   short: "Kavijanāśrayamu, ed. Ramayya 1917"
   kind: primary
@@ -422,6 +464,34 @@
   publisher: Vedam Venkataraya Sastry & Bros., Madras
   year: 1950
   url: https://archive.org/details/venkataramanayya-n.-the-eastern-calukyas-of-vengi
+
+- key: venkataramanayya1942
+  short: "Venkataramanayya 1942"
+  kind: secondary
+  author: N. Venkataramanayya
+  title: The Early Muslim Expansion in South India
+  publisher: University of Madras
+  year: 1942
+  url: https://archive.org/details/in.ernet.dli.2015.282110
+
+- key: somasekharasarma1948
+  short: "Somasekhara Sarma 1948"
+  kind: secondary
+  author: M. Somasekhara Sarma
+  title: History of the Reddi Kingdoms (circa 1325 A.D. to circa 1448 A.D.)
+  publisher: Andhra University, Waltair
+  year: 1948
+  url: https://archive.org/details/dli.ernet.11500
+
+- key: elliot-dowson1871
+  short: "Elliot & Dowson 1871"
+  kind: primary
+  author: H. M. Elliot, edited by John Dowson
+  title: "The History of India, as Told by Its Own Historians: The Muhammadan Period, vol. III"
+  publisher: Trübner, London (read in the Kitab Mahal reprint, Allahabad)
+  year: 1871
+  url: https://archive.org/details/xfgf_the-history-of-india-as-told-by-its-own-historians-the-muhammadan-period-vo
+  note: Translated extracts from the Persian chronicles, including Barani's Tārīkh-i Fīrūz Shāhī.
 
 - key: talbot2001
   short: "Talbot 2001"
@@ -733,3 +803,17 @@
   title: Kakatiya dynasty
   publisher: Wikipedia, revision of 25 November 2026
   url: https://en.wikipedia.org/w/index.php?title=Kakatiya_dynasty&oldid=1387700955
+
+- key: wp-ranganatha-ramayanamu
+  short: "Wikipedia: Ranganatha Ramayanamu"
+  kind: reference
+  title: Ranganatha Ramayanamu
+  publisher: Wikipedia, revision of 30 October 2026
+  url: https://en.wikipedia.org/w/index.php?title=Ranganatha_Ramayanamu&oldid=1382784782
+
+- key: wp-tikkana
+  short: "Wikipedia: Tikkana"
+  kind: reference
+  title: Tikkana
+  publisher: Wikipedia, revision of 26 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Tikkana&oldid=1388081229

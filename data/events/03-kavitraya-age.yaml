@@ -214,79 +214,221 @@
 
 - id: palkuriki-somanatha
   kind: literature
-  year: 1250
+  year: 1190
   approx: true
   title: Pālkuriki Sōmanātha's Basavapurāṇamu in dvipada
   te: బసవపురాణము
   summary: >-
-    The Vīraśaiva poet Pālkuriki Sōmanātha tells the lives of Śaiva saints in the native couplet metre dvipada
-    and in a deliberately local, accessible Telugu, against the Sanskritic campū style.
-  actors: [Pālkuriki Sōmanātha]
+    The Basavapurāṇamu tells the life of Basava, the twelfth-century teacher of the Vīraśaivas, together with the stories of many other devotees of Śiva.
+    Its author, Pālkuriki Sōmanātha, is placed by P. V. Parabrahma Sastry at Pālakurti, near Warangal.
+    He says that he pieced the book together from the songs of earlier devotees, with Basava's life running through them like the thread through beads.
+
+    He also says why it sounds the way it does.
+    Jānu tenugu, plain Telugu, is more pleasing than weighty compositions of prose and verse, and it is common to everyone, so he will write in dvipada couplets.
+    "Do not say that these are only Telugu words", he adds; take them as equal to the Vedas.
+
+    Not everyone agreed.
+    A later Śaiva poet tells how King Pratāparudra came upon devotees listening to the book in a temple at Orugallu, and how a brahmin beside him dismissed it as a new dvipada with no authority.
+
+    His date is disputed by more than a century.
+    Veturi Prabhakara Sastri, who edited the poem, put it about 1190: it mentions the ruin of the sons of King Bijjala, complete by 1183, and a Kannada poet praises Sōmanātha in a work of 1222.
+    His estimate, about 1190, is the date used here.
+  actors: [Pālkuriki Sōmanātha, Basava]
   tags: [scholarly, disputed]
   variants:
-    - claim: His dates are uncertain, with estimates from the late twelfth to the thirteenth century.
-      sources: [narayanarao-shulman2002]
-  sources: [narayanarao-shulman2002]
+    - claim: About 1180, under the Kākatīya Rudradēva (Kandukuri Veeresalingam); about 1195 (the Karnataka Kavi Caritre, as he reports it).
+      sources: [{ key: veeresalingam-akc, loc: "Pālakuriki Sōmanāthuḍu, pp. 245–246" }]
+    - claim: A contemporary of Pratāparudra, the last Kākatīya king, who ruled from 1289 to 1323.
+      sources: [{ key: parabrahmasastry1975, loc: "pp. 412, 445" }]
+  sources:
+    - { key: palkuriki-basavapuranamu, loc: "canto 1, p. 5; preface, pp. 3–8" }
+    - { key: veeresalingam-akc, loc: "Pālakuriki Sōmanāthuḍu, pp. 245–248" }
+    - { key: parabrahmasastry1975, loc: "p. 445" }
+  reading: [narayanarao-shulman2002]
+  region: Pālakurti, near Warangal, in today's Telangana
+  terms: [dvipada, virashaiva, janu-tenugu]
   detail: corpus/03-literature/01-kavitrayam.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
+
+- id: ranganatha-ramayanamu
+  kind: literature
+  year: 1230
+  approx: true
+  title: Raṅganātha Rāmāyaṇamu, the Rāmāyaṇa in Telugu couplets
+  te: రంగనాథ రామాయణము
+  summary: >-
+    The Raṅganātha Rāmāyaṇamu retells the Rāmāyaṇa in some seventeen thousand dvipada couplets.
+    P. V. Parabrahma Sastry calls it "the greatest of the Telugu dvipada poems".
+    It adds episodes that Vālmīki does not have, such as the stories of Kālanēmi and Sulōcana.
+
+    The poem never mentions a Raṅganātha.
+    Its opening tells how Viṭhala, a chief of the Gōna family, asked for a Rāmāyaṇa in Telugu in his own name, and how his son Buddha undertook it;
+    the closing lines of its books again name "Gōna Buddha, lord of the earth" as the author.
+    Yet people have always called it Raṅganātha's, and scholars have argued over the reason ever since.
+
+    Kandukuri Veeresalingam dated it to about 1230–40, two or three decades before Tikkana's own Rāmāyaṇa poem.
+    One clue is an inscription of Śaka 1198 (1276) by Kuppāmbikā, Buddha's daughter, made late in her life.
+
+    The editor of the 1949 edition wrote that no village was without it, that it was the Rāmāyaṇa read aloud to gatherings, and that puppet players sang its passages as they performed.
+  actors: [Gōna Buddhārāḍḍi, Raṅganātha]
+  tags: [scholarly, disputed]
+  variants:
+    - claim: >-
+        A court poet named Raṅganātha wrote it and put his patron's name on it.
+        Veeresalingam argues that a scholar would not praise himself as the poem praises Buddha, and that later poets list Raṅganātha among the great poets.
+      sources:
+        - { key: veeresalingam-akc, loc: "Raṅganāthuḍu, pp. 254–255" }
+        - { key: ranganatha-ramayanamu, loc: "Samālōcanamu (editor's introduction)" }
+    - claim: >-
+        Gōna Buddhārāḍḍi wrote it, as the poem says; the title comes from his father's name, Viṭhala being Pāṇḍuraṅga.
+        Veeresalingam's later editors report this view and say that many reject the explanation of the title.
+      sources: [{ key: veeresalingam-akc, loc: "Raṅganāthuḍu, pp. 259–260" }]
+  sources:
+    - { key: ranganatha-ramayanamu, loc: "Bālakāṇḍamu, pp. 3–4; Yuddhakāṇḍamu, p. 544; Samālōcanamu" }
+    - { key: veeresalingam-akc, loc: "Raṅganāthuḍu, pp. 254–260" }
+    - { key: parabrahmasastry1975, loc: "p. 443" }
+    - { key: wp-ranganatha-ramayanamu, loc: "lead" }
+  reading: [narayanarao-shulman2002, arudra-samagra]
+  region: The country of the Gōna chiefs, whom some place at Dūpāḍu
+  terms: [dvipada]
+  image:
+    file: Hanuman and Ravana in Tholu Bommalata, the shadow puppet tradition of Andhra Pradesh, India.JPG
+    caption: Rāvaṇa and Hanumān as leather puppets of tōlu bommalāṭa, the Andhra shadow theatre; the poem's 1949 editor says puppet players sang from it.
+    credit: Ekabhishek
+    license: CC BY-SA 3.0
+  detail: corpus/03-literature/01-kavitrayam.md
+  status: verified
+  verified_on: 2026-12-18
 
 - id: tikkana-bharatamu
   kind: literature
-  year: 1260
+  year: 1270
   approx: true
   title: Tikkana renders fifteen parvas of the Mahābhārata
   te: తిక్కన
   summary: >-
-    Tikkana Sōmayāji of Nellore, associated with the court of Manumasiddhi, skips the unfinished Araṇya parva
-    and translates the Virāṭa through Svargārōhaṇa parvas. His dramatic, Telugu-heavy style becomes a model.
-  actors: [Tikkana, Manumasiddhi]
-  tags: [scholarly]
-  sources: [narayanarao-shulman2002]
-  detail: corpus/03-literature/01-kavitrayam.md
-  status: unverified
+    Tikkana was a poet at the court of Manumasiddhi II, the Telugu Cōḍa king of Nellore.
+    When rebels drove the king from his capital, it was Tikkana who went to the Kākatīya Gaṇapatidēva to ask for help, and an army was sent that put Manumasiddhi back on his throne.
 
-- id: ranganatha-ramayanamu
-  kind: literature
-  year: 1300
-  approx: true
-  title: Raṅganātha Rāmāyaṇamu, the first Telugu Rāmāyaṇa
-  te: రంగనాథ రామాయణము
-  summary: >-
-    A Rāmāyaṇa in dvipada couplets associated with Gōna Buddhārāḍḍi.
-    It became the popular Telugu Rāmāyaṇa, sung and performed for centuries.
-  actors: [Gōna Buddhārāḍḍi]
-  tags: [scholarly, disputed]
+    At the head of the Virāṭa parva he sets out his plan.
+    Nannaya had made "three works", beginning from the first; he himself would compose the fourth, the Virāṭa, and the rest to the end, "fifteen in all, in the Telugu tongue".
+    He does not say that Nannaya's third, the Araṇya parva, had been left unfinished.
+    Why he passed over the gap is not known; Veeresalingam thought he feared Nannaya's fate, since Nannaya was believed to have died for attempting that book.
+
+    He had dedicated an earlier poem, the Nirvacanōttara Rāmāyaṇamu, to Manumasiddhi.
+    The Mahābhārata has no king for a patron.
+    Tikkana tells how his dead father came to him in a dream, and after him the god Hariharanātha, Viṣṇu and Śiva in one form, who asked to be the one to whom the work is given.
+
+    Parabrahma Sastry describes his language as "simple and homely Telugu words", without the long Sanskrit compounds, and the poem as so free with its original that "one feels it to be an independent poem".
+  actors: [Tikkana, Manumasiddhi II, Gaṇapatidēva]
+  tags: [scholarly]
   variants:
-    - claim: The name Raṅganātha in the title has been read as a separate author, so the attribution is contested.
-      sources: [arudra-samagra]
-  sources: [narayanarao-shulman2002, arudra-samagra]
+    - claim: >-
+        The dates are estimates. The authors of the Āndhra Kavi Taraṅgiṇi place the Mahābhārata between 1270 and 1280, after Manumasiddhi's death, and Tikkana's life at about 1220 to 1300.
+      sources: [{ key: veeresalingam-akc, loc: "Tikkana Sōmayāji, p. 143 (editors' note)" }]
+    - claim: Tikkana lived from 1205 to 1288.
+      sources: [{ key: wp-tikkana, loc: "lead" }]
+  sources:
+    - { key: tikkana-virata, loc: "Virāṭa 1.6–7 and the dream that follows, pp. 1–4" }
+    - { key: tikkana-nirvachanottara, loc: "canto 1, verse 4, p. 1" }
+    - { key: parabrahmasastry1975, loc: "pp. 157–158, 441–442" }
+    - { key: veeresalingam-akc, loc: "Tikkana Sōmayāji, pp. 140, 143, 156" }
+  reading: [narayanarao-shulman2002]
+  region: Nellore
+  terms: [parva]
+  image:
+    file: Tikkana.jpg
+    caption: A modern statue of Tikkana on Tank Bund in Hyderabad.
+    credit: Chavakiran
+    license: Public domain
   detail: corpus/03-literature/01-kavitrayam.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: kakatiya-fall
   kind: polity
   year: 1323
   title: The fall of Orugallu
+  te: ఓరుగల్లు
   summary: >-
-    The Delhi Sultanate army under Ulugh Khan, later Muhammad bin Tughluq, takes Warangal and captures Pratāparudra.
-    Political unity in the Telugu country breaks up into successor states.
+    The Sultan of Delhi, Ghiyās-ud-Dīn Tughluq, sent his son Ulugh Khan, the later Muhammad bin Tughluq, to conquer the Kākatīya kingdom.
+    The first siege of Orugallu (Warangal) failed.
+    A false report that the Sultan was dead spread through the camp, the army broke up, and the Kākatīya forces chased it out of the country.
+
+    Within four months Ulugh Khan was back.
+    The chronicler Isāmī, the earliest to write about it, says that King Pratāparudra had celebrated his victory by selling off the grain stored in the fort and sending his soldiers back to their fields.
+    The fort held out for about five months, until hunger forced him to open the gates.
+
+    Pratāparudra was sent towards Delhi and did not arrive.
+    A copper plate of Prōlaya Nāyaka, of about 1330, says that he died on the bank of the Narmada; another, of 1423, says that he went to the gods "by his own desire".
+
+    Barani records that Orugallu was renamed Sultānpur.
+    The Telugu country passed under the governors of Delhi, but not for long: within a few years local chiefs had taken back the coast.
   actors: [Pratāparudra, Ulugh Khan]
   tags: [scholarly]
-  sources: [talbot2001]
-  status: unverified
+  variants:
+    - claim: >-
+        The chronicler Barani makes the second siege a matter of "a few days" of arrows and stones, not five months.
+      sources: [{ key: elliot-dowson1871, loc: "Barani, Tārīkh-i Fīrūz Shāhī, p. 233" }]
+    - claim: >-
+        Ibn Battuta says that Ulugh Khan himself had the false report spread, hoping to be made Sultan.
+        Parabrahma Sastry notes that scholars doubt this, and prefers Isāmī's account, in which the astrologer ʿUbaid spread it.
+      sources: [{ key: parabrahmasastry1975, loc: "pp. 195–198" }]
+  sources:
+    - { key: elliot-dowson1871, loc: "Barani, Tārīkh-i Fīrūz Shāhī, pp. 231–233" }
+    - { key: venkataramanayya1942, loc: "pp. 115–120" }
+    - { key: parabrahmasastry1975, loc: "pp. 193–201" }
+    - { key: somasekharasarma1948, loc: "pp. 16–17" }
+  reading: [talbot2001]
+  region: Orugallu (Warangal), in today's Telangana
+  image:
+    file: Kakatiya Kala Toranam also called Warangal Gate at Warangal Fort Telangana.jpg
+    caption: One of the carved stone gateways that still stand inside Warangal fort, the Kākatīya capital.
+    credit: Kavali Chandrakanth KCK
+    license: CC BY-SA 4.0
+  status: verified
+  verified_on: 2026-12-18
 
 - id: reddi-kingdom
   kind: polity
   year: 1325
   approx: true
   title: Prōlaya Vēma founds the Reḍḍi kingdom
+  te: రెడ్డి రాజ్యము
   summary: >-
-    A new state in coastal Andhra, centred at Addanki and later Kondaveedu.
-    Its rulers become major patrons of Telugu poetry for a century.
-  actors: [Prōlaya Vēma Reḍḍi]
+    Two years after the fall of Orugallu the chiefs of coastal Andhra had thrown off the rule of Delhi.
+    One of them was Vēma, son of Prōlaya Reḍḍi, a chieftain of Pākanāḍu.
+    His inscription at Mallavaram, of Śaka 1247 (1325), shows him as ruler of the country around Addaṅki, and M. Somasekhara Sarma begins the Reḍḍi kingdom there.
+
+    It began as what he calls "a small principality".
+    Vēma at first acknowledged the leaders of the revolt, Prōlaya Nāyaka and then Kāpaya Nāyaka, as his superiors, though in practice he ruled for himself.
+    Addaṅki was his capital; his son Anavōta, pressed by Vijayanagara, moved it to the stronger fort of Koṇḍavīḍu.
+    The kings of Koṇḍavīḍu held out until 1424.
+
+    The court mattered to Telugu from the start.
+    Errāpragaḍa, the last of the three poets of the Mahābhārata, was brought to Vēma by his brother Malla Reḍḍi and became the first poet known at the Reḍḍi court.
+  actors: [Prōlaya Vēma Reḍḍi, Malla Reḍḍi, Anavōta Reḍḍi, Errana]
   tags: [scholarly]
-  sources: [talbot2001]
-  status: unverified
+  variants:
+    - claim: >-
+        Local records put the start in 1320. Somasekhara Sarma rejects this, because the coast was still under Delhi in 1324.
+      sources: [{ key: somasekharasarma1948, loc: "pp. 40–41" }]
+    - claim: >-
+        Vēma became independent only after the death of his overlord Kāpaya Nāyaka, says a Reḍḍi grant of 1423.
+        Somasekhara Sarma calls this wrong: Vēma made grants in his own name from 1332, and Kāpaya outlived him.
+      sources: [{ key: somasekharasarma1948, loc: "pp. 80–81" }]
+  sources:
+    - { key: somasekharasarma1948, loc: "pp. 40–41, 47, 76–81, 104, 496" }
+  reading: [talbot2001]
+  region: Addaṅki, and later Koṇḍavīḍu, in coastal Andhra
+  image:
+    file: Kondavid1.jpg
+    caption: The hill fort of Koṇḍavīḍu, which Prōlaya Vēma's son made the Reḍḍi capital, seen from below.
+    credit: Abdaal
+    license: CC BY 3.0
+  status: verified
+  verified_on: 2026-12-18
 
 - id: vijayanagara-founded
   kind: polity

@@ -26,13 +26,17 @@
 - **Nannecōḍa.** His Kumārasambhavamu promises to set out its feelings "simply, in jānu tenugu", and credits "the Cāḷukya king and many others" with first making dēśi poetry in Telugu. ([Kumārasambhavamu, ed. Mrutyunjaya Rao 1994](../../SOURCES.md#mrutyunjayarao1994), 1.23, 1.35) `disputed` date → [event](../../timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu)
   - *Variant:* About 940, before Nannaya (Manavalli Ramakrishna Kavi); about 1125–30 (the 1994 editor); other estimates run to the early fourteenth century. ([Kumārasambhavamu, ed. Mrutyunjaya Rao 1994](../../SOURCES.md#mrutyunjayarao1994), Preface, pp. i–iv)
   - *Note:* Jānu tenugu is read either as Telugu clear to everyone or as Telugu free of Sanskrit words. ([Kumārasambhavamu, ed. Mrutyunjaya Rao 1994](../../SOURCES.md#mrutyunjayarao1994), p. 36; [Nannaya, Bhāratamu](../../SOURCES.md#nannaya-bharatamu), English preface, p. 8)
-- **Pālkuriki Sōmanātha.** The Vīraśaiva poet writes the Basavapurāṇamu in *dvipada* couplets, a native metre, in a deliberately accessible Telugu. It is a conscious alternative to the Sanskritic campū of the Mahābhārata poets. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/03-kavitraya-age.md#palkuriki-somanatha)
-- **Raṅganātha Rāmāyaṇamu.** The first Telugu Rāmāyaṇa, also in dvipada, associated with Gōna Buddhārāḍḍi. ([Arudra, Samagra Āndhra Sāhityam](../../SOURCES.md#arudra-samagra)) → [event](../../timeline/03-kavitraya-age.md#ranganatha-ramayanamu)
+- **Pālkuriki Sōmanātha.** His Basavapurāṇamu tells the life of Basava and the stories of other Śaiva devotees in *dvipada* couplets. He chooses jānu tenugu over "weighty compositions of prose and verse", because it is common to everyone. ([Sōmanātha, Basavapurāṇamu](../../SOURCES.md#palkuriki-basavapuranamu), canto 1, p. 5; [Parabrahma Sastry 1975](../../SOURCES.md#parabrahmasastry1975), p. 445) `disputed` date → [event](../../timeline/03-kavitraya-age.md#palkuriki-somanatha)
+  - *Variant:* About 1190 (his editor, Veturi Prabhakara Sastri); about 1180 (Veeresalingam); a contemporary of Pratāparudra, 1289–1323 (Parabrahma Sastry). ([Sōmanātha, Basavapurāṇamu](../../SOURCES.md#palkuriki-basavapuranamu), preface, pp. 3–8; [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Pālakuriki Sōmanāthuḍu, pp. 245–246; [Parabrahma Sastry 1975](../../SOURCES.md#parabrahmasastry1975), pp. 412, 445)
+- **Raṅganātha Rāmāyaṇamu.** A Rāmāyaṇa in dvipada, dated by Veeresalingam to about 1230–40. The poem names Gōna Buddha, son of Viṭhala, as its author and never mentions a Raṅganātha. ([Raṅganātha Rāmāyaṇamu, 1949](../../SOURCES.md#ranganatha-ramayanamu), Bālakāṇḍamu, pp. 3–4, and Yuddhakāṇḍamu, p. 544; [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Raṅganāthuḍu, pp. 255–256) `disputed` authorship → [event](../../timeline/03-kavitraya-age.md#ranganatha-ramayanamu)
+  - *Variant:* A court poet called Raṅganātha wrote it in his patron's name. ([Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Raṅganāthuḍu, pp. 254–255; [Raṅganātha Rāmāyaṇamu, 1949](../../SOURCES.md#ranganatha-ramayanamu), Samālōcanamu)
 
 ## Tikkana (thirteenth century)
 
-- **Fifteen parvas.** Tikkana Sōmayāji of Nellore leaves the unfinished Araṇya parva aside and renders the Virāṭa through Svargārōhaṇa parvas. ([Narayana Rao & Shulman 2002](../../SOURCES.md#narayanarao-shulman2002)) → [event](../../timeline/03-kavitraya-age.md#tikkana-bharatamu)
-- **Style.** His verse is dramatic and dialogue-driven, with more native Telugu vocabulary than Nannaya's. Later poets treat it as a model.
+- **Fifteen parvas.** Tikkana, poet at the Nellore court of Manumasiddhi II, says that Nannaya made the first three parvas and that he will render the Virāṭa and the rest, "fifteen in all". The unfinished Araṇya parva he passes over in silence. ([Tikkana, Virāṭaparvamu](../../SOURCES.md#tikkana-virata), Virāṭa 1.6–7, pp. 1–2; [Parabrahma Sastry 1975](../../SOURCES.md#parabrahmasastry1975), pp. 157–158, 441) → [event](../../timeline/03-kavitraya-age.md#tikkana-bharatamu)
+- **No king for a patron.** He dedicated his earlier Nirvacanōttara Rāmāyaṇamu to Manumasiddhi, but the Mahābhārata to the god Hariharanātha, who asks for it in a dream. ([Tikkana, Nirvacanōttara Rāmāyaṇamu](../../SOURCES.md#tikkana-nirvachanottara), canto 1, verse 4, p. 1; [Tikkana, Virāṭaparvamu](../../SOURCES.md#tikkana-virata), pp. 2–4)
+- **Date.** Estimates put his Mahābhārata between 1270 and 1280, after Manumasiddhi's death. ([Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc), Tikkana Sōmayāji, p. 143)
+- **Style.** He uses "simple and homely Telugu words", avoids long Sanskrit compounds, and abridges or expands the original freely. ([Parabrahma Sastry 1975](../../SOURCES.md#parabrahmasastry1975), pp. 441–442)
 
 ## Errana (fourteenth century)
 
@@ -53,3 +57,9 @@
 - [Kumārasambhavamu, ed. Mrutyunjaya Rao 1994](../../SOURCES.md#mrutyunjayarao1994)
 - [Venkataramanayya 1950](../../SOURCES.md#venkataramanayya1950)
 - [Wikipedia: Nannayya](../../SOURCES.md#wp-nannayya)
+- [Sōmanātha, Basavapurāṇamu](../../SOURCES.md#palkuriki-basavapuranamu)
+- [Raṅganātha Rāmāyaṇamu, 1949](../../SOURCES.md#ranganatha-ramayanamu)
+- [Tikkana, Virāṭaparvamu](../../SOURCES.md#tikkana-virata)
+- [Tikkana, Nirvacanōttara Rāmāyaṇamu](../../SOURCES.md#tikkana-nirvachanottara)
+- [Veeresalingam, Āndhra Kavula Caritramu](../../SOURCES.md#veeresalingam-akc)
+- [Parabrahma Sastry 1975](../../SOURCES.md#parabrahmasastry1975)
