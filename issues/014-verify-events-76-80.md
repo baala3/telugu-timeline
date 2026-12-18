@@ -1,7 +1,8 @@
 ---
 id: 014
 title: "Verify events 76-80: Telugu University to Telugu Wikipedia"
-status: open
+status: done
+done_in: "All five events verified. Telugu University is set against the abolition of the state academies; the Jnanpith for 1988 was no longer tied to one book; Unicode 1.0 was read in the original scan; Krishnamurti's preface disclaims a comparative grammar; the first Telugu Wikipedia main page is dated 10 December 2003. Mitchell 2009 moved to further reading."
 depends_on: []
 ---
 
@@ -41,11 +42,11 @@ Confirm each one in the source before relying on it.
 
 ## Done when
 
-- [ ] Each of the 5 events is `status: verified` with `verified_on`, and every citation, variants included, has a `loc` from a source you actually opened.
-- [ ] Claims that could not be confirmed are removed or moved into variants with the source that makes them, and the commit body says which.
-- [ ] Each event has a summary of a few short paragraphs, a `region`, the `terms` a newcomer needs (new ones added to `data/glossary.yaml`), and an `image` where Commons has a fitting file with a clear licence.
-- [ ] The corpus bullets that make the same claims agree with the events.
-- [ ] New sources in `data/sources.yaml` have an open `url`, and Wikipedia sources are pinned to an `oldid`.
-- [ ] `npm run verify` passes.
-- [ ] Each event panel has been looked at in the browser at desktop and phone widths, and looks right.
-- [ ] One commit, subject `Verify events 76-80: Telugu University to Telugu Wikipedia`, with this file set to `status: done` in it, on its own branch, with a pull request against `main`, squash-merged once the `verify` check passes.
+- [x] Each of the 5 events is `status: verified` with `verified_on`, and every citation, variants included, has a `loc` from a source you actually opened.
+- [x] Claims that could not be confirmed are removed or moved into variants with the source that makes them, and the commit body says which.
+- [x] Each event has a summary of a few short paragraphs, a `region`, the `terms` a newcomer needs (new ones added to `data/glossary.yaml`), and an `image` where Commons has a fitting file with a clear licence.
+- [x] The corpus bullets that make the same claims agree with the events.
+- [x] New sources in `data/sources.yaml` have an open `url`, and Wikipedia sources are pinned to an `oldid`.
+- [x] `npm run verify` passes.
+- [x] Each event panel has been looked at in the browser at desktop and phone widths, and looks right.
+- [x] One commit, subject `Verify events 76-80: Telugu University to Telugu Wikipedia`, with this file set to `status: done` in it, on its own branch, with a pull request against `main`, squash-merged once the `verify` check passes.

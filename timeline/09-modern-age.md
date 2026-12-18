@@ -116,7 +116,7 @@ Rama Raju wrote in 1977, but friends and foes alike agreed on his genius.
 
 Image: [Viśvanātha Satyanārāyaṇa, known as Kavi Samrāṭ, "emperor of poets".](https://commons.wikimedia.org/wiki/File:Kavisamrat_Viswanadha_Satyanarayana.jpg) (Viswanadhamsp, CC BY-SA 3.0).
 
-- *Jnanpith Award (జ్ఞానపీఠ పురస్కారం):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and writers in any of the main Indian languages could win it.
+- *Jnanpith Award (జ్ఞానపీఠ పురస్కారం):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and later to a writer's work as a whole. Writers in any of the main Indian languages could win it.
 
 Kind: Literature · Region: Vijayawada and Delhi · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Jnanpith citation for Viśvanātha](../SOURCES.md#jnanpith-citation1971), English text, first paragraph; [Jnanpith nameplate for Viśvanātha](../SOURCES.md#jnanpith-nameplate1971), whole text; [Jnanpith laureates, 2005](../SOURCES.md#jnanpith-laureates2005), 1970; [Rama Raju 1977](../SOURCES.md#ramaraju1977), whole article; [Wikipedia: Jnanpith Award](../SOURCES.md#wp-jnanpith), Background; [Wikipedia: Viswanatha Satyanarayana](../SOURCES.md#wp-viswanatha), lead; Awards; [తెలుగు వికీపీడియా: రామాయణ కల్పవృక్షం](../SOURCES.md#tewp-kalpavrikshamu), పరిచయం
 
@@ -186,10 +186,31 @@ Kind: Grammar & scholarship · Region: Hyderabad, Stanford and London · Tags: `
 
 <a id="telugu-university"></a>
 
-A state university dedicated to Telugu language, literature and arts is established in Hyderabad.
-It is later named after Poṭṭi Śrīrāmulu.
+**తెలుగు విశ్వవిద్యాలయం** · People: N. T. Rama Rao
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Mitchell 2009](../SOURCES.md#mitchell2009)
+Andhra Pradesh had state academies for literature, music, theatre, dance and the fine arts.
+In 1983 the new chief minister, N.
+T.
+Rama Rao, had them reviewed by a committee of one and then abolished them.
+Artists and writers protested loudly.
+What came in their place was a university for Telugu.
+The legislature passed its Act in 1985, and the university began work in Hyderabad on 2 December.
+It took over the work of the academies, along with the International Telugu Institute, which the world conference of 1975 had led to.
+The Act gave it a wide task.
+It was to be "a high level research centre in Telugu language, literature and culture", to teach people "within and beyond India", to collect inscriptions and the words of trades and dialects, and to translate in both directions.
+It was also "to develop Telugu as a language of modern knowledge and medium of instruction".
+Its name has followed the politics of the state.
+In the 1990s it was named after Poṭṭi Śrīrāmulu, whose fast to the death had led to Andhra State.
+In March 2025 the assembly of Telangana voted to name it instead after Suravaram Pratāpa Reḍḍi, a Telangana writer and freedom fighter.
+Andhra Pradesh then ordered a Poṭṭi Śrīrāmulu Telugu University of its own, at Rajahmundry.
+
+Image: [The university's auditorium in Hyderabad in 2010, with the name of N. T. Rama Rao over the stage.](https://commons.wikimedia.org/wiki/File:Telugu_University_Auditorium.jpg) (Hindustanilanguage, CC BY-SA 3.0).
+
+- *Variant:* The Act was changed to carry Poṭṭi Śrīrāmulu's name by a law of 1996, but the Telugu Wikipedia article dates the new name to 1998. ([Telugu University Act 1985](../SOURCES.md#telugu-university-act1985), s. 1(1) and its footnote; [తెలుగు వికీపీడియా: సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం](../SOURCES.md#tewp-telugu-university), lead)
+
+- *Telangana (తెలంగాణ):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
+
+Kind: States & movements · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Telugu University Act 1985](../SOURCES.md#telugu-university-act1985), long title; ss. 1, 3, 4; [Telugu University, About Us](../SOURCES.md#telugu-university-about), University Profile; [తెలుగు వికీపీడియా: సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం](../SOURCES.md#tewp-telugu-university), lead; చరిత్ర; [Deccan Chronicle 2025](../SOURCES.md#deccan-chronicle2025), whole article; [The News Minute 2025](../SOURCES.md#newsminute2025), whole article; [తెలుగు వికీపీడియా: పొట్టి శ్రీరాములు తెలుగు విశ్వవిద్యాలయం (రాజమహేంద్రవరం)](../SOURCES.md#tewp-telugu-university-rajahmundry), lead; నేపధ్యం · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009)
 
 ---
 
@@ -197,11 +218,30 @@ Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources
 
 <a id="cnr-jnanpith"></a>
 
-People: C. Nārāyaṇa Reḍḍi
+**సి. నారాయణరెడ్డికి జ్ఞానపీఠం** · People: C. Nārāyaṇa Reḍḍi
 
-Awarded for Viśvambhara, a long poem on the human story.
+The Jnanpith Award for 1988 went to C.
+Nārāyaṇa Reḍḍi, the second writer in Telugu to receive it, eighteen years after Viśvanātha Satyanārāyaṇa.
+Readers know him as Sināre, from his initials.
+He was born in 1931 to a farming family in a Telangana village under the Nizam.
+Schooling there was in Urdu, so he studied Telugu privately.
+He became a professor of Telugu, and the writer of more than 3,000 songs for films.
+The book named with the prize is Viśvambhara, a long poem in free verse from 1980.
+The title is a name for the Earth.
+Its hero is Man, its stage is the universe, and it tells the human story without dates.
+Man appears in many forms, among them Alexander, the Buddha, Lincoln, Marx and Gandhi, and is wounded again and again but not defeated.
+When poetry raises its voice, in Amarendra's English translation, "the tapering swords became plowshares" and "spears became vibrant pens".
+Viśvanātha's prize had been for a Rāmāyaṇa in verse.
+This was an epic too, its author said, but in free verse and with no old story behind it.
 
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Jnanpith laureates](../SOURCES.md#jnanpith-laureates)
+Image: [C. Nārāyaṇa Reḍḍi in later life.](https://commons.wikimedia.org/wiki/File:C.narayanareddy.jpg) (Kvr.lohith, CC BY-SA 4.0).
+
+- *Variant:* The prize is usually said to be for Viśvambhara, but by then it was no longer tied to one book, and Wikipedia's list of winners gives "Lifetime contribution". ([Wikipedia: Jnanpith Award](../SOURCES.md#wp-jnanpith), lead; List of recipients, 1982 and 1988)
+
+- *Jnanpith Award (జ్ఞానపీఠ పురస్కారం):* India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain. Until 1981 it went to a single outstanding book, and later to a writer's work as a whole. Writers in any of the main Indian languages could win it.
+- *Telangana (తెలంగాణ):* The inland north-west of the Telugu country, around Hyderabad and Warangal. The Nizams of Hyderabad ruled it until 1948 while the rest was under the British, so its schools, offices and everyday speech took in much more Urdu.
+
+Kind: Literature · Region: Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Jnanpith laureates, 2005](../SOURCES.md#jnanpith-laureates2005), 1970, 1988; [Chandra Mouli on Viśvambhara](../SOURCES.md#chandramouli-viswambhara), whole article; [Wikipedia: Viswambhara](../SOURCES.md#wp-viswambhara), lead; [Wikipedia: C. Narayana Reddy](../SOURCES.md#wp-narayana-reddy), lead; Early life and career; Film career; [తెలుగు వికీపీడియా: సింగిరెడ్డి నారాయణరెడ్డి](../SOURCES.md#tewp-narayana-reddy), lead; బాల్యం - విద్యాభ్యాసం
 
 ---
 
@@ -209,10 +249,28 @@ Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Jnanp
 
 <a id="unicode-telugu"></a>
 
-The Telugu block, U+0C00 to U+0C7F, is part of the Unicode Standard from its first version.
-Rendering conjuncts correctly on screens takes another decade of font and shaping-engine work.
+**యూనికోడ్‌లో తెలుగు**
 
-Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sources: [Unicode, Telugu block](../SOURCES.md#unicode-telugu) · More: [From Brāhmī to Unicode: The Evolution of the Telugu Script](../corpus/01-script/01-script-evolution.md)
+A computer stores text as numbers, and for Telugu to travel from one machine to another both must agree which number means which letter.
+Unicode set out to give one number to every character of every script.
+Its first version came out in October 1991, and Telugu was in it, at U+0C00 to U+0C7F.
+The order of the letters came from India.
+Unicode followed ISCII, a code that the Indian government had issued in 1988, and gave nine Indian scripts the same layout.
+So క, the Telugu ka, sits at the same place in its block as ka does in Devanagari or Tamil.
+Having numbers for the letters did not put them on the screen.
+Telugu writes joined consonants by tucking one under another, and the standard gave these shapes no numbers of their own.
+The software had to build them.
+Microsoft Windows could not do this for Telugu until Windows XP, in 2001.
+The next year a programmer asked why Telugu web pages came out wrong on an older system, and was told that support "was just added".
+Letters have been added since.
+Two rarer ones, ౘ (tsa) and ౙ (dza), came in 2008.
+
+Image: [The InScript keyboard for Telugu, as drawn by the Fedora Linux project in 2008.](https://commons.wikimedia.org/wiki/File:I18N_Indic_TeluguInscript.png) (Fedora project, CC BY-SA 3.0).
+
+- *Unicode (యూనికోడ్):* The standard that gives every character of every script its own number, used by almost all computers and phones. Before it, Telugu text made with one font or program often could not be read with another.
+- *Conjunct (ఒత్తు):* Two or more consonants written as one unit, with no vowel between them. In Telugu the second one usually sits below the first and often changes shape: క and క make క్క, kka.
+
+Kind: Script & inscriptions · Region: Worldwide · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Unicode 1.0](../SOURCES.md#unicode1991), vol. 1, pp. 55, 57, 65, 139; [Unicode release dates](../SOURCES.md#unicode-dates), Unicode Release Dates, 1.0.0 and 5.1.0; [Unicode, Derived Age](../SOURCES.md#unicode-derived-age), U+0C01–U+0C7F; [Unicode, Telugu block](../SOURCES.md#unicode-telugu), title page, range; [Wissink 2002](../SOURCES.md#wissink2002), whole message; [Wikipedia: Uniscribe](../SOURCES.md#wp-uniscribe), table of versions, Windows XP · More: [From Brāhmī to Unicode: The Evolution of the Telugu Script](../corpus/01-script/01-script-evolution.md)
 
 ---
 
@@ -222,9 +280,28 @@ Kind: Script & inscriptions · Tags: `scholarly` · Status: `unverified` · Sour
 
 People: Bhadriraju Krishnamurti
 
-The Telugu linguist Bhadriraju Krishnamurti publishes the standard survey of the Dravidian family, replacing Caldwell's after nearly 150 years.
+For nearly a century, Bhadriraju Krishnamurti wrote, Robert Caldwell's grammar of 1856 had been "the solitary model in the field".
+A full modern survey of the family came from Krishnamurti himself, a scholar of Telugu from Ongole.
+Cambridge University Press published it in 2003.
+He wrote it between 1999 and 2001, at Princeton, at Stanford and in Australia, and called the work his tapas, his penance.
+By then some twenty-six Dravidian languages were known, many of them described only in the previous fifty years.
+He brought them together: their sounds, scripts, words, grammar and shared history.
+He also argued for a new family tree.
+In it Telugu belongs with Gondi, Konda and their neighbours, in a branch he calls South Dravidian II.
+He was modest about the result.
+"I do not claim this book to be a comparative grammar of the Dravidian languages", the preface says, only a foundation for one.
+He dedicated it to his teacher, M.
+B.
+Emeneau, as "a lifetime labour of love".
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Krishnamurti 2003](../SOURCES.md#krishnamurti2003) · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
+Image: [Where Dravidian languages are spoken, from Tamil in the south to Brahui in Pakistan.](https://commons.wikimedia.org/wiki/File:Dravidische_Sprachen.png) (BishkekRocks, CC BY-SA 3.0).
+
+- *Variant:* Wikipedia's account of his life says that the book replaces Caldwell's grammar as the authoritative reference, which is more than its preface claims. ([Wikipedia: Bhadriraju Krishnamurti](../SOURCES.md#wp-krishnamurti), Contribution to linguistics)
+
+- *The Dravidian family:* The language family of Telugu, Tamil, Kannada, Malayalam and many smaller languages, spoken mostly in southern and central India, with outliers such as Brahui in Pakistan. It is a separate family from Indo-European, to which Sanskrit and Hindi belong.
+- *South-Central Dravidian (South Dravidian II):* The branch of the Dravidian family that Telugu belongs to. Its other members, among them Gondi, Koya, Konda, Kui, Kuvi, Pengo and Manda, are spoken in central and eastern India, mostly without a long written tradition.
+
+Kind: Grammar & scholarship · Region: Princeton, Stanford and Melbourne · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [Wikipedia: Bhadriraju Krishnamurti](../SOURCES.md#wp-krishnamurti), lead; Positions held; [Krishnamurti 2003](../SOURCES.md#krishnamurti2003), copyright page; preface, pp. xv–xvii; acknowledgements, pp. xviii–xix; [Devi 2006](../SOURCES.md#devi2006), Description, chs. 1–11; Critical evaluation; [Wikipedia: Dravidian languages](../SOURCES.md#wp-dravidian-languages), Classification · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
 
 ---
 
@@ -232,9 +309,27 @@ Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sour
 
 <a id="telugu-wikipedia"></a>
 
-One of the earliest Indian-language Wikipedias, it becomes a major body of encyclopedic text in modern Telugu.
+**తెలుగు వికీపీడియా** · People: Venna Nāgārjuna
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Telugu Wikipedia](../SOURCES.md#wikimedia-te)
+On 10 December 2003 somebody saved the first version of a main page for an encyclopedia in Telugu.
+Apart from a line of English left over from the template, it held one word: తెలుగు, "Telugu".
+The start came from Venna Nāgārjuna, an engineer in Boston.
+He had made Padma, a tool that let people write Telugu on an English keyboard.
+A Wikipedia administrator wrote to him, offering to set up a Telugu edition if he would look after it.
+For months nothing happened, and by August 2004 there was still not one article.
+Nāgārjuna went looking for writers in Telugu groups online.
+An early piece that drew people in was about pickles, and took its flavours from two classical poems, one of them Kr̥ṣṇadēvarāya's Āmuktamālyada.
+In 2005 volunteers used a program to make pages for the districts and mandals of Andhra Pradesh, and others filled them in.
+The edition passed 100,000 articles in September 2024.
+Its sister dictionary, the Telugu Wiktionary, holds the whole of C.
+P.
+Brown's English-Telugu dictionary.
+
+Image: [The main page of Telugu Wikipedia on 15 December 2013, ten years after it began.](https://commons.wikimedia.org/wiki/File:Telugu_Wikipedia_main_page_screenshot_15.12.2013.png) (Telugu Wikipedia contributors, CC BY-SA 4.0).
+
+- *Unicode (యూనికోడ్):* The standard that gives every character of every script its own number, used by almost all computers and phones. Before it, Telugu text made with one font or program often could not be read with another.
+
+Kind: Grammar & scholarship · Region: Online · Tags: `scholarly` · Status: `verified` (2026-12-19) · Sources: [తెలుగు వికీపీడియా: the first main page](../SOURCES.md#tewp-first-main-page), whole text; date of the revision; [తెలుగు వికీపీడియా: తెలుగు వికీపీడియా](../SOURCES.md#tewp-telugu-wikipedia), ఆవిర్భావం; అభివృద్ధి; [Wikipedia: Telugu Wikipedia](../SOURCES.md#wp-telugu-wikipedia), lead; History
 
 ---
 

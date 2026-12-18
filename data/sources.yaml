@@ -15,7 +15,8 @@
   title: The Dravidian Languages
   publisher: Cambridge University Press
   year: 2003
-  note: The standard comparative reference. Covers subgrouping, Proto-Dravidian reconstruction and the early attestation of Telugu.
+  url: https://assets.cambridge.org/97805217/71115/frontmatter/9780521771115_frontmatter.pdf
+  note: The standard comparative reference; only the front matter is open to read. Covers subgrouping, Proto-Dravidian reconstruction and the early attestation of Telugu.
 
 - key: krishnamurti-gwynn1985
   short: "Krishnamurti & Gwynn 1985"
@@ -821,13 +822,6 @@
   title: Jnanpith Award, list of laureates
   publisher: Bharatiya Jnanpith
   url: https://jnanpith.net/
-
-- key: wikimedia-te
-  short: "Telugu Wikipedia"
-  kind: reference
-  title: Telugu Wikipedia, project history
-  publisher: Wikimedia Foundation
-  url: https://te.wikipedia.org/
 
 # --- Encyclopedias (each link is the revision that was checked) ---
 
@@ -1843,3 +1837,157 @@
   publisher: Bulletin of the School of Oriental and African Studies
   url: https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/bh-krishnamurti-and-j-p-l-gwynn-a-grammar-of-modern-telugu-xxii-459-pp-delhi-oxford-university-press-1985-pub-1986-25/4FDCDB995D72D763DC290136C679E5A0
   note: Only the heading is open to read.
+
+- key: telugu-university-act1985
+  short: "Telugu University Act 1985"
+  kind: primary
+  title: The Telugu University Act, 1985 (Act No. 27 of 1985), with later amendments
+  publisher: India Code
+  year: 1985
+  url: https://www.indiacode.nic.in/bitstream/123456789/17054/1/act_no_27_of_1985.pdf
+
+- key: telugu-university-about
+  short: "Telugu University, About Us"
+  kind: primary
+  title: University Profile
+  publisher: Potti Sreeramulu Telugu University, Hyderabad
+  year: 2016
+  url: https://web.archive.org/web/20161202172541/http://teluguuniversity.ac.in/about-us/
+
+- key: tewp-telugu-university
+  short: "తెలుగు వికీపీడియా: సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం"
+  kind: reference
+  title: సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం
+  publisher: Telugu Wikipedia, revision of 4 October 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=4975388
+
+- key: tewp-telugu-university-rajahmundry
+  short: "తెలుగు వికీపీడియా: పొట్టి శ్రీరాములు తెలుగు విశ్వవిద్యాలయం (రాజమహేంద్రవరం)"
+  kind: reference
+  title: పొట్టి శ్రీరాములు తెలుగు విశ్వవిద్యాలయం (రాజమహేంద్రవరం)
+  publisher: Telugu Wikipedia, revision of 25 November 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=5030146
+
+- key: deccan-chronicle2025
+  short: "Deccan Chronicle 2025"
+  kind: secondary
+  title: Telugu Varsity Renamed After Suravaram, Nature Cure Hospital After Rosaiah
+  publisher: Deccan Chronicle
+  year: 2025
+  url: https://www.deccanchronicle.com/southern-states/telangana/telugu-varsity-renamed-after-suravaram-nature-cure-hospital-after-rosaiah-1867503
+
+- key: newsminute2025
+  short: "The News Minute 2025"
+  kind: secondary
+  title: Telangana renames Telugu University after Suravaram Pratap Reddy
+  publisher: The News Minute
+  year: 2025
+  url: https://www.thenewsminute.com/telangana/telangana-renames-telugu-university-after-suravaram-pratap-reddy
+
+- key: chandramouli-viswambhara
+  short: "Chandra Mouli on Viśvambhara"
+  kind: secondary
+  author: T. S. Chandra Mouli
+  title: "Dialectics of Man's Evolution: Viswambhara, A Modern Epic"
+  publisher: Boloji.com
+  url: https://www.boloji.com/poem-articles/24/dialectics-of-mans-evolution
+  note: Reports the poet's foreword and quotes the English translation by Amarendra.
+
+- key: wp-viswambhara
+  short: "Wikipedia: Viswambhara"
+  kind: reference
+  title: Viswambhara
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Viswambhara&oldid=1387768711
+
+- key: wp-narayana-reddy
+  short: "Wikipedia: C. Narayana Reddy"
+  kind: reference
+  title: C. Narayana Reddy
+  publisher: Wikipedia, revision of 26 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=C._Narayana_Reddy&oldid=1387990077
+
+- key: tewp-narayana-reddy
+  short: "తెలుగు వికీపీడియా: సింగిరెడ్డి నారాయణరెడ్డి"
+  kind: reference
+  title: సింగిరెడ్డి నారాయణరెడ్డి
+  publisher: Telugu Wikipedia, revision of 18 September 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=4960940
+
+- key: unicode1991
+  short: "Unicode 1.0"
+  kind: primary
+  author: The Unicode Consortium
+  title: "The Unicode Standard, Version 1.0"
+  publisher: Addison-Wesley
+  year: 1991
+  url: https://www.unicode.org/versions/Unicode1.0.0/
+  note: Scanned from the printed book. The Telugu block is described on p. 65 and charted on p. 139 of volume 1.
+
+- key: unicode-dates
+  short: "Unicode release dates"
+  kind: reference
+  title: History of Unicode Release and Publication Dates
+  publisher: Unicode Consortium
+  url: https://www.unicode.org/history/publicationdates.html
+
+- key: unicode-derived-age
+  short: "Unicode, Derived Age"
+  kind: reference
+  title: "Unicode Character Database: DerivedAge.txt"
+  publisher: Unicode Consortium
+  url: https://www.unicode.org/Public/UCD/latest/ucd/DerivedAge.txt
+  note: Lists the version of Unicode in which each character was added, from version 1.1 on.
+
+- key: wissink2002
+  short: "Wissink 2002"
+  kind: primary
+  author: Cathy Wissink
+  title: "Re: Rendering Problem in indian languages"
+  publisher: Unicode mailing list, 7 May 2002
+  url: https://unicode.org/mail-arch/unicode-ml/y2002-m05/0065.html
+  note: A reply from Microsoft, with the question it answers.
+
+- key: wp-uniscribe
+  short: "Wikipedia: Uniscribe"
+  kind: reference
+  title: Uniscribe
+  publisher: Wikipedia, revision of 4 January 2026
+  url: https://en.wikipedia.org/w/index.php?title=Uniscribe&oldid=1331082470
+
+- key: devi2006
+  short: "Devi 2006"
+  kind: secondary
+  author: Basanti Devi
+  title: "Review of Krishnamurti, The Dravidian Languages"
+  publisher: LINGUIST List 17.1541
+  year: 2006
+  url: https://listserv.linguistlist.org/pipermail/linguist/2006-May/031250.html
+
+- key: wp-krishnamurti
+  short: "Wikipedia: Bhadriraju Krishnamurti"
+  kind: reference
+  title: Bhadriraju Krishnamurti
+  publisher: Wikipedia, revision of 25 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Bhadriraju_Krishnamurti&oldid=1387669310
+
+- key: tewp-first-main-page
+  short: "తెలుగు వికీపీడియా: the first main page"
+  kind: primary
+  title: మొదటి పేజీ
+  publisher: Telugu Wikipedia, revision of 10 December 2003
+  url: https://te.wikipedia.org/w/index.php?oldid=2
+
+- key: tewp-telugu-wikipedia
+  short: "తెలుగు వికీపీడియా: తెలుగు వికీపీడియా"
+  kind: reference
+  title: తెలుగు వికీపీడియా
+  publisher: Telugu Wikipedia, revision of 7 September 2026
+  url: https://te.wikipedia.org/w/index.php?oldid=4954029
+
+- key: wp-telugu-wikipedia
+  short: "Wikipedia: Telugu Wikipedia"
+  kind: reference
+  title: Telugu Wikipedia
+  publisher: Wikipedia, revision of 19 September 2026
+  url: https://en.wikipedia.org/w/index.php?title=Telugu_Wikipedia&oldid=1375721074

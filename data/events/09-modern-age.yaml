@@ -235,57 +235,205 @@
   kind: polity
   year: 1985
   title: Telugu University is founded
+  te: తెలుగు విశ్వవిద్యాలయం
   summary: >-
-    A state university dedicated to Telugu language, literature and arts is established in Hyderabad.
-    It is later named after Poṭṭi Śrīrāmulu.
+    Andhra Pradesh had state academies for literature, music, theatre, dance and the fine arts.
+    In 1983 the new chief minister, N. T. Rama Rao, had them reviewed by a committee of one and then abolished them.
+    Artists and writers protested loudly.
+
+    What came in their place was a university for Telugu.
+    The legislature passed its Act in 1985, and the university began work in Hyderabad on 2 December.
+    It took over the work of the academies, along with the International Telugu Institute, which the world conference of 1975 had led to.
+
+    The Act gave it a wide task.
+    It was to be "a high level research centre in Telugu language, literature and culture", to teach people "within and beyond India", to collect inscriptions and the words of trades and dialects, and to translate in both directions.
+    It was also "to develop Telugu as a language of modern knowledge and medium of instruction".
+
+    Its name has followed the politics of the state.
+    In the 1990s it was named after Poṭṭi Śrīrāmulu, whose fast to the death had led to Andhra State.
+    In March 2025 the assembly of Telangana voted to name it instead after Suravaram Pratāpa Reḍḍi, a Telangana writer and freedom fighter.
+    Andhra Pradesh then ordered a Poṭṭi Śrīrāmulu Telugu University of its own, at Rajahmundry.
+  actors: [N. T. Rama Rao]
   tags: [scholarly]
-  sources: [mitchell2009]
-  status: unverified
+  variants:
+    - claim: The Act was changed to carry Poṭṭi Śrīrāmulu's name by a law of 1996, but the Telugu Wikipedia article dates the new name to 1998.
+      sources: [{ key: telugu-university-act1985, loc: "s. 1(1) and its footnote" }, { key: tewp-telugu-university, loc: "lead" }]
+  sources:
+    - { key: telugu-university-act1985, loc: "long title; ss. 1, 3, 4" }
+    - { key: telugu-university-about, loc: "University Profile" }
+    - { key: tewp-telugu-university, loc: "lead; చరిత్ర" }
+    - { key: deccan-chronicle2025, loc: "whole article" }
+    - { key: newsminute2025, loc: "whole article" }
+    - { key: tewp-telugu-university-rajahmundry, loc: "lead; నేపధ్యం" }
+  reading: [mitchell2009]
+  region: Hyderabad
+  terms: [telangana-region]
+  image:
+    file: Telugu University Auditorium.jpg
+    caption: The university's auditorium in Hyderabad in 2010, with the name of N. T. Rama Rao over the stage.
+    credit: Hindustanilanguage
+    license: CC BY-SA 3.0
+  status: verified
+  verified_on: 2026-12-19
 
 - id: cnr-jnanpith
   kind: literature
   year: 1988
   title: C. Nārāyaṇa Reḍḍi wins the Jnanpith
-  summary: Awarded for Viśvambhara, a long poem on the human story.
+  te: సి. నారాయణరెడ్డికి జ్ఞానపీఠం
+  summary: >-
+    The Jnanpith Award for 1988 went to C. Nārāyaṇa Reḍḍi, the second writer in Telugu to receive it, eighteen years after Viśvanātha Satyanārāyaṇa.
+    Readers know him as Sināre, from his initials.
+
+    He was born in 1931 to a farming family in a Telangana village under the Nizam.
+    Schooling there was in Urdu, so he studied Telugu privately.
+    He became a professor of Telugu, and the writer of more than 3,000 songs for films.
+
+    The book named with the prize is Viśvambhara, a long poem in free verse from 1980.
+    The title is a name for the Earth.
+    Its hero is Man, its stage is the universe, and it tells the human story without dates.
+    Man appears in many forms, among them Alexander, the Buddha, Lincoln, Marx and Gandhi, and is wounded again and again but not defeated.
+    When poetry raises its voice, in Amarendra's English translation, "the tapering swords became plowshares" and "spears became vibrant pens".
+
+    Viśvanātha's prize had been for a Rāmāyaṇa in verse.
+    This was an epic too, its author said, but in free verse and with no old story behind it.
   actors: [C. Nārāyaṇa Reḍḍi]
   tags: [scholarly]
-  sources: [jnanpith-laureates]
-  status: unverified
+  variants:
+    - claim: The prize is usually said to be for Viśvambhara, but by then it was no longer tied to one book, and Wikipedia's list of winners gives "Lifetime contribution".
+      sources: [{ key: wp-jnanpith, loc: "lead; List of recipients, 1982 and 1988" }]
+  sources:
+    - { key: jnanpith-laureates2005, loc: "1970, 1988" }
+    - { key: chandramouli-viswambhara, loc: "whole article" }
+    - { key: wp-viswambhara, loc: "lead" }
+    - { key: wp-narayana-reddy, loc: "lead; Early life and career; Film career" }
+    - { key: tewp-narayana-reddy, loc: "lead; బాల్యం - విద్యాభ్యాసం" }
+  region: Hyderabad
+  terms: [jnanpith-award, telangana-region]
+  image:
+    file: C.narayanareddy.jpg
+    caption: C. Nārāyaṇa Reḍḍi in later life.
+    credit: Kvr.lohith
+    license: CC BY-SA 4.0
+  status: verified
+  verified_on: 2026-12-19
 
 - id: unicode-telugu
   kind: script
   year: 1991
   title: Telugu is encoded in Unicode
+  te: యూనికోడ్‌లో తెలుగు
   summary: >-
-    The Telugu block, U+0C00 to U+0C7F, is part of the Unicode Standard from its first version.
-    Rendering conjuncts correctly on screens takes another decade of font and shaping-engine work.
+    A computer stores text as numbers, and for Telugu to travel from one machine to another both must agree which number means which letter.
+    Unicode set out to give one number to every character of every script.
+    Its first version came out in October 1991, and Telugu was in it, at U+0C00 to U+0C7F.
+
+    The order of the letters came from India.
+    Unicode followed ISCII, a code that the Indian government had issued in 1988, and gave nine Indian scripts the same layout.
+    So క, the Telugu ka, sits at the same place in its block as ka does in Devanagari or Tamil.
+
+    Having numbers for the letters did not put them on the screen.
+    Telugu writes joined consonants by tucking one under another, and the standard gave these shapes no numbers of their own.
+    The software had to build them.
+    Microsoft Windows could not do this for Telugu until Windows XP, in 2001.
+    The next year a programmer asked why Telugu web pages came out wrong on an older system, and was told that support "was just added".
+
+    Letters have been added since.
+    Two rarer ones, ౘ (tsa) and ౙ (dza), came in 2008.
   tags: [scholarly]
-  sources: [unicode-telugu]
+  sources:
+    - { key: unicode1991, loc: "vol. 1, pp. 55, 57, 65, 139" }
+    - { key: unicode-dates, loc: "Unicode Release Dates, 1.0.0 and 5.1.0" }
+    - { key: unicode-derived-age, loc: "U+0C01–U+0C7F" }
+    - { key: unicode-telugu, loc: "title page, range" }
+    - { key: wissink2002, loc: "whole message" }
+    - { key: wp-uniscribe, loc: "table of versions, Windows XP" }
+  region: Worldwide
+  terms: [unicode, conjunct]
+  image:
+    file: I18N Indic TeluguInscript.png
+    caption: The InScript keyboard for Telugu, as drawn by the Fedora Linux project in 2008.
+    credit: Fedora project
+    license: CC BY-SA 3.0
   detail: corpus/01-script/01-script-evolution.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-19
 
 - id: krishnamurti-dravidian-languages
   kind: scholarship
   year: 2003
   title: Krishnamurti's The Dravidian Languages
   summary: >-
-    The Telugu linguist Bhadriraju Krishnamurti publishes the standard survey of the Dravidian family,
-    replacing Caldwell's after nearly 150 years.
+    For nearly a century, Bhadriraju Krishnamurti wrote, Robert Caldwell's grammar of 1856 had been "the solitary model in the field".
+    A full modern survey of the family came from Krishnamurti himself, a scholar of Telugu from Ongole.
+    Cambridge University Press published it in 2003.
+
+    He wrote it between 1999 and 2001, at Princeton, at Stanford and in Australia, and called the work his tapas, his penance.
+    By then some twenty-six Dravidian languages were known, many of them described only in the previous fifty years.
+    He brought them together: their sounds, scripts, words, grammar and shared history.
+
+    He also argued for a new family tree.
+    In it Telugu belongs with Gondi, Konda and their neighbours, in a branch he calls South Dravidian II.
+
+    He was modest about the result.
+    "I do not claim this book to be a comparative grammar of the Dravidian languages", the preface says, only a foundation for one.
+    He dedicated it to his teacher, M. B. Emeneau, as "a lifetime labour of love".
   actors: [Bhadriraju Krishnamurti]
   tags: [scholarly]
-  sources: [krishnamurti2003]
+  variants:
+    - claim: Wikipedia's account of his life says that the book replaces Caldwell's grammar as the authoritative reference, which is more than its preface claims.
+      sources: [{ key: wp-krishnamurti, loc: "Contribution to linguistics" }]
+  sources:
+    - { key: wp-krishnamurti, loc: "lead; Positions held" }
+    - { key: krishnamurti2003, loc: "copyright page; preface, pp. xv–xvii; acknowledgements, pp. xviii–xix" }
+    - { key: devi2006, loc: "Description, chs. 1–11; Critical evaluation" }
+    - { key: wp-dravidian-languages, loc: "Classification" }
+  region: Princeton, Stanford and Melbourne
+  terms: [dravidian-family, south-dravidian-ii]
+  image:
+    file: Dravidische Sprachen.png
+    caption: Where Dravidian languages are spoken, from Tamil in the south to Brahui in Pakistan.
+    credit: BishkekRocks
+    license: CC BY-SA 3.0
   detail: corpus/00-foundations/01-language-family.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-19
 
 - id: telugu-wikipedia
   kind: scholarship
   year: 2003
   title: Telugu Wikipedia is launched
+  te: తెలుగు వికీపీడియా
   summary: >-
-    One of the earliest Indian-language Wikipedias, it becomes a major body of encyclopedic text in modern Telugu.
+    On 10 December 2003 somebody saved the first version of a main page for an encyclopedia in Telugu.
+    Apart from a line of English left over from the template, it held one word: తెలుగు, "Telugu".
+
+    The start came from Venna Nāgārjuna, an engineer in Boston.
+    He had made Padma, a tool that let people write Telugu on an English keyboard.
+    A Wikipedia administrator wrote to him, offering to set up a Telugu edition if he would look after it.
+
+    For months nothing happened, and by August 2004 there was still not one article.
+    Nāgārjuna went looking for writers in Telugu groups online.
+    An early piece that drew people in was about pickles, and took its flavours from two classical poems, one of them Kr̥ṣṇadēvarāya's Āmuktamālyada.
+    In 2005 volunteers used a program to make pages for the districts and mandals of Andhra Pradesh, and others filled them in.
+
+    The edition passed 100,000 articles in September 2024.
+    Its sister dictionary, the Telugu Wiktionary, holds the whole of C. P. Brown's English-Telugu dictionary.
+  actors: [Venna Nāgārjuna]
   tags: [scholarly]
-  sources: [wikimedia-te]
-  status: unverified
+  sources:
+    - { key: tewp-first-main-page, loc: "whole text; date of the revision" }
+    - { key: tewp-telugu-wikipedia, loc: "ఆవిర్భావం; అభివృద్ధి" }
+    - { key: wp-telugu-wikipedia, loc: "lead; History" }
+  region: Online
+  terms: [unicode]
+  image:
+    file: Telugu Wikipedia main page screenshot 15.12.2013.png
+    caption: The main page of Telugu Wikipedia on 15 December 2013, ten years after it began.
+    credit: Telugu Wikipedia contributors
+    license: CC BY-SA 4.0
+  status: verified
+  verified_on: 2026-12-19
 
 - id: classical-language
   kind: polity

@@ -417,7 +417,8 @@
   te: జ్ఞానపీఠ పురస్కారం
   note: >-
     India's highest literary prize, given since 1965 by the Bharatiya Jnanpith, a cultural institute founded by the industrialist Shanti Prasad Jain.
-    Until 1981 it went to a single outstanding book, and writers in any of the main Indian languages could win it.
+    Until 1981 it went to a single outstanding book, and later to a writer's work as a whole.
+    Writers in any of the main Indian languages could win it.
 
 - key: ugadi
   term: Ugādi
@@ -425,3 +426,17 @@
   note: >-
     The Telugu new year, which falls in March or April.
     Families mark it with ugādi paccaḍi, a relish that mixes sweet, sour and bitter tastes.
+
+- key: unicode
+  term: Unicode
+  te: యూనికోడ్
+  note: >-
+    The standard that gives every character of every script its own number, used by almost all computers and phones.
+    Before it, Telugu text made with one font or program often could not be read with another.
+
+- key: conjunct
+  term: Conjunct
+  te: ఒత్తు
+  note: >-
+    Two or more consonants written as one unit, with no vowel between them.
+    In Telugu the second one usually sits below the first and often changes shape: క and క make క్క, kka.
