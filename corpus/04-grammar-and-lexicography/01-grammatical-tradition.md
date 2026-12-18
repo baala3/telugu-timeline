@@ -13,9 +13,12 @@
 
 ## Colonial grammars and dictionaries
 
-- **Carey, 1814.** The Serampore mission prints a grammar of "the Telinga language". ([Carey 1814](../../SOURCES.md#carey1814)) → [event](../../timeline/07-print-age.md#carey-grammar)
-- **Campbell, 1816.** A. D. Campbell's grammar, printed in Madras, carries F. W. Ellis's argument for a Dravidian family. ([Campbell 1816](../../SOURCES.md#campbell1816)) → [event](../../timeline/07-print-age.md#ellis-dravidian-proof)
-- **C. P. Brown.** Charles Philip Brown edits and prints Telugu classics, publishes Vēmana in 1829 and compiles the Telugu-English dictionary of 1852, still in print. ([Brown 1852](../../SOURCES.md#brown1852); [Schmitthenner 2001](../../SOURCES.md#schmitthenner2001)) → [event](../../timeline/07-print-age.md#brown-dictionary)
+- **Schultze, about 1728.** The missionary Benjamin Schultze, the first European to study Telugu thoroughly, writes a grammar of it at Madras and translates the Bible. ([Linguistic Survey of India 4](../../SOURCES.md#lsi4), p. 581; [Fenger 1863](../../SOURCES.md#fenger1863), p. 141) → [event](../../timeline/06-southern-courts.md#schultze-bible)
+- **Madras, 1807.** A grammar of "the Gentoo language" by a Company official is printed at Madras. ([Linguistic Survey of India 4](../../SOURCES.md#lsi4), pp. 581–582)
+- **Carey, 1814.** The Serampore mission prints William Carey's grammar of "the Telinga language", written with the Telugu pandit Subba Śāstri. It traces Telugu, like the northern languages, to Sanskrit. ([Carey 1814](../../SOURCES.md#carey1814), preface, pp. i–iii) → [event](../../timeline/07-print-age.md#carey-grammar)
+- **Campbell, 1816.** A. D. Campbell's grammar, printed at Madras, rejects Carey's view and carries F. W. Ellis's argument for a separate southern family. ([Campbell 1816](../../SOURCES.md#campbell1816), introduction, pp. xviii–xxiv; note to the introduction, pp. 1–3) → [event](../../timeline/07-print-age.md#ellis-dravidian-proof)
+- **Brown's Vēmana, 1829.** Charles Philip Brown collates nine manuscripts and prints a selection of Vēmana's verses with translations. ([Brown 1829](../../SOURCES.md#brown1829), preface, pp. i–ii; [Barnett 1912](../../SOURCES.md#barnett1912), cols. 269–270) → [event](../../timeline/07-print-age.md#brown-vemana)
+- **Brown's dictionary, 1852.** Brown edits and prints Telugu classics and compiles the Telugu-English dictionary of 1852, still in print. ([Brown 1852](../../SOURCES.md#brown1852); [Schmitthenner 2001](../../SOURCES.md#schmitthenner2001)) → [event](../../timeline/07-print-age.md#brown-dictionary)
   - *Note:* Schmitthenner argues that Brown's printed editions helped fix a single canon and text for works that had circulated in variant manuscripts.
 
 ## Cinnayasūri and the grānthika standard
@@ -39,3 +42,7 @@
 - [Schmitthenner 2001](../../SOURCES.md#schmitthenner2001)
 - [Cinnayasūri, Bāla Vyākaraṇamu](../../SOURCES.md#chinnayasuri-balavyakaranamu)
 - [Krishnamurti & Gwynn 1985](../../SOURCES.md#krishnamurti-gwynn1985)
+- [Linguistic Survey of India 4](../../SOURCES.md#lsi4)
+- [Fenger 1863](../../SOURCES.md#fenger1863)
+- [Brown 1829](../../SOURCES.md#brown1829)
+- [Barnett 1912](../../SOURCES.md#barnett1912)

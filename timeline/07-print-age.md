@@ -13,11 +13,28 @@ Colonial Madras proves the Dravidian family, and the first Telugu novels and pla
 
 <a id="carey-grammar"></a>
 
-People: William Carey
+People: William Carey, Subba Śāstri
 
-The Baptist missionary press at Serampore prints a grammar of "the Telinga language", part of its programme of grammars and Bible translations for Indian languages.
+William Carey, a Baptist missionary in Bengal, taught Sanskrit, Bengali and Marathi to the East India Company's young officials.
+In 1814 his mission's press at Serampore, far from the Telugu country, printed his Grammar of the Telinga Language.
+Of the five southern languages he names, Carey thought Telugu "the most polished".
+It was also "a very difficult language", because its words run together.
+A vowel drops or changes, and a beginner no longer recognizes the word.
+He put rules for this at the end of the book.
+He did not work alone.
+Subba Śāstri, a Telugu pandit attached to the high court in Calcutta, helped "in every part".
+It is owing to him, says Carey, that many points "are freed from the darkness with which they were enveloped".
+It was not the first Telugu grammar for English readers, since one had been printed at Madras in 1807.
+One sentence in the preface turned out to be wrong.
+Carey says there that the languages of the south "have the same origin" as those of the north, which he traced to Sanskrit.
+Two years later, in Madras, that sentence was quoted in order to be refuted.
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Carey 1814](../SOURCES.md#carey1814) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
+Image: [William Carey at work with the Bengal pandit Mr̥tyuñjaya Vidyālaṅkāra, painted by Robert Home in 1811.](https://commons.wikimedia.org/wiki/File:Robert_Home_(1752-1834)_-_William_Carey_(1761%E2%80%931834)_and_His_Indian_Pundit_Mrityunjaya_Vidyalankar_(c.1762%E2%80%931819)_-_HH1_-_Regent's_Park_College.jpg) (Robert Home, Public domain).
+
+- *The Serampore mission:* A Baptist mission founded in 1800 at Serampore, a Danish town near Calcutta, by William Carey and his colleagues. Its press cut type for many Asian scripts, and printed Bibles, grammars and dictionaries in dozens of languages.
+- *Gentoo and Telinga:* Old European names for Telugu. Gentoo comes from a Portuguese word for "heathen", and Telinga from the name of the country, Telingana. Early missionaries also wrote Warugian, from the Tamil name for the language, Vaṭuku.
+
+Kind: Grammar & scholarship · Region: Serampore, Bengal · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Carey 1814](../SOURCES.md#carey1814), title page; preface, pp. i–iii; [Linguistic Survey of India 4](../SOURCES.md#lsi4), pp. 581–582; [Campbell 1816](../SOURCES.md#campbell1816), introduction, pp. xviii–xix; note, pp. 1–2; [Barnett 1912](../SOURCES.md#barnett1912), col. 45 · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
 
 ---
 
@@ -25,17 +42,31 @@ Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sour
 
 <a id="ellis-dravidian-proof"></a>
 
-People: Francis Whyte Ellis, A. D. Campbell
+People: Francis Whyte Ellis, A. D. Campbell, Paṭṭābhirāma Śāstri
 
-In a note prefaced to A.
+The leading European scholars of the day held that Telugu came from Sanskrit.
+Francis Whyte Ellis, a Company official who headed the board of the College of Fort St.
+George, quoted three of them and set out to show that they were wrong.
+Tamil, Telugu and their relatives, he wrote, "form a distinct family of languages", with which Sanskrit has mixed but "has no radical connexion".
+His proof is a set of lists.
+He put forty Telugu roots beside Sanskrit ones, and not one agreed.
+He put Telugu roots beside Tamil and Kannada, and they were "not similar merely, but the same".
+Then he did it again with everyday words, and with whole sentences.
+Apart from some terms of religion and learning, he concluded, Telugu could do without Sanskrit altogether.
+Telugu scholars had prepared the ground.
+The roots came from a list by Paṭṭābhirāma Śāstri, the college's head Telugu master, and the words from a book by another Telugu scholar, Māmiḍi Veṅkayya.
+Telugu grammarians had long sorted their words into Sanskrit ones and the "language of the land".
+Ellis had no name for the family beyond "the dialects of Southern India".
+His essay came out as a note in A.
 D.
-Campbell's Telugu grammar, F.
-W.
-Ellis of the College of Fort St.
-George shows that Telugu, Tamil, Kannada and related languages share a common, non-Sanskrit core.
-Trautmann calls this "the Dravidian proof".
+Campbell's Telugu grammar, and he died three years later.
+Forty years on Robert Caldwell, who made the family famous as "Dravidian", named Ellis as "the first to break ground in the field".
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Campbell 1816](../SOURCES.md#campbell1816); [Trautmann 2006](../SOURCES.md#trautmann2006) · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
+- *The College of Fort St. George:* A college opened at Madras in 1812 to teach South Indian languages to the East India Company's new officials. Indian scholars taught there, and its press printed grammars and texts in Tamil, Telugu and other languages.
+- *The Dravidian family:* The language family of Telugu, Tamil, Kannada, Malayalam and many smaller languages, spoken mostly in southern and central India, with outliers such as Brahui in Pakistan. It is a separate family from Indo-European, to which Sanskrit and Hindi belong.
+- *Dēśya words (దేశ్యము):* Words that come neither from Sanskrit nor by regular sound change from it. Prakrit grammarians listed them separately as "local", and some of them are Dravidian.
+
+Kind: Grammar & scholarship · Region: Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Campbell 1816](../SOURCES.md#campbell1816), introduction, pp. xviii–xxv; note to the introduction, pp. 1–4, 12, 19, 23; [Wikipedia: Francis Whyte Ellis](../SOURCES.md#wp-ellis), Biography; Dravidian language hypothesis · Further reading (not checked for this event): [Trautmann 2006](../SOURCES.md#trautmann2006) · More: [Telugu in the Dravidian Family](../corpus/00-foundations/01-language-family.md)
 
 ---
 
@@ -43,12 +74,29 @@ Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sour
 
 <a id="brown-vemana"></a>
 
-People: C. P. Brown
+**వేమన పద్యములు** · People: C. P. Brown, Vēmana
 
-The East India Company official Charles Philip Brown prints Vēmana's verses with English translations.
-It is the start of a lifetime spent collecting, editing and printing Telugu manuscripts.
+In 1824 Charles Philip Brown, a young East India Company official at Masulipatam, wanted something popular and easy to learn Telugu from.
+People gave him manuscripts of Vēmana.
+They were "full of errors of every kind", and no two had the verses in the same order.
+So he sent for more, from Vizagapatam, Nellore, Guntur, Cuddapah and Madras.
+He indexed nine manuscripts against each other and counted some two thousand different verses.
+Then he sorted them by subject: religious, moral, satirical, mystic and miscellaneous.
+In 1829 the College Press at Madras printed about a third of them, with his English translation.
+"Is not one verse, if worth reading, sufficient?" asks one of the first.
+The choice was his own.
+He left out the mystic and miscellaneous verses, more than half the work, as "devoid of interest and utility".
+Vēmana, he wrote, was useful to a beginner, "though neither poetical nor classical".
+Brown went on to collect, copy and print Telugu manuscripts for another twenty-five years, often with his own money.
+"In 1825, I found Telugu literature dead", he claimed later.
+"In 30 years I raised it to life".
 
-Kind: Grammar & scholarship · Tags: `scholarly` · Status: `unverified` · Sources: [Brown 1829](../SOURCES.md#brown1829); [Schmitthenner 2001](../SOURCES.md#schmitthenner2001) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
+Image: [A bust of C. P. Brown in Kadapa, where he once served. The inscription calls him "the Telugu sun".](https://commons.wikimedia.org/wiki/File:C_P_Brown_bust_in_Kadapa_JEG_IMG_20260825_161119987.jpg) (PJeganathan, CC BY-SA 4.0).
+
+- *Śatakam (శతకము):* A set of about a hundred verses, often addressed to a god, each complete in itself. Every verse usually ends with the same words, the makuṭam or "crown".
+- *The College of Fort St. George:* A college opened at Madras in 1812 to teach South Indian languages to the East India Company's new officials. Indian scholars taught there, and its press printed grammars and texts in Tamil, Telugu and other languages.
+
+Kind: Grammar & scholarship · Region: Masulipatam and Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Brown 1829](../SOURCES.md#brown1829), preface, pp. i–iii; verse 1.4; [Barnett 1912](../SOURCES.md#barnett1912), cols. 269–270; [Brown 1852](../SOURCES.md#brown1852), p. xiv; [Wikipedia: Charles Philip Brown](../SOURCES.md#wp-brown), Background; Biography; Legacy · Further reading (not checked for this event): [Schmitthenner 2001](../SOURCES.md#schmitthenner2001) · More: [The Grammatical Tradition](../corpus/04-grammar-and-lexicography/01-grammatical-tradition.md)
 
 ---
 

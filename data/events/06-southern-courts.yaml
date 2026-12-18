@@ -247,15 +247,43 @@
 - id: schultze-bible
   kind: scholarship
   year: 1727
-  approx: true
+  end: 1732
   title: Benjamin Schultze translates the Bible into Telugu
   summary: >-
-    A German missionary of the Danish-Halle mission completes a Telugu translation of the Bible, one of the first long prose texts
-    written in Telugu by a European. It was not printed in his lifetime.
+    Benjamin Schultze was a German missionary of the Danish mission at Tranquebar, and in 1726 he moved north to Madras.
+    He stood at his door every morning between nine and ten and preached to whoever passed.
+    Much of the town, he found, spoke Telugu, which he did not know.
+    "I saw the need of learning it", he wrote in his journal that October, and he engaged a Brahmin to teach him for an hour a day.
+
+    He already knew Tamil, and he thought the two were as close as German and Danish.
+    By 1727 he was translating the New Testament, and by 1732 he had finished the whole Bible.
+    He worked from the Greek and the Hebrew, and wrote a Telugu grammar as well.
+    The Linguistic Survey of India calls him the first European to study the language thoroughly.
+
+    The Bible was never printed, for reasons that a history of Bible translations still called "unexplained" in 1860.
+    After he went home to Halle in 1743 he had Telugu type cast there, and printed a catechism and other small books with it in 1746 and 1747.
+    Telugu Gospels were printed at Serampore in 1812, but from a new translation made at Vizagapatam.
   actors: [Benjamin Schultze]
   tags: [scholarly]
-  sources: [schmitthenner2001]
-  status: unverified
+  variants:
+    - claim: What he translated between 1727 and 1732 was the whole New Testament, not the whole Bible.
+      sources: [{ key: vormbaum1850, loc: "p. 23" }]
+  sources:
+    - { key: schultze-notices, loc: "journal, 16 October 1726, p. 25" }
+    - { key: fenger1863, loc: "pp. 141, 144" }
+    - { key: bible-every-land, loc: "Telinga, pp. 139–140" }
+    - { key: lsi4, loc: "p. 581" }
+    - { key: barnett1912, loc: "cols. 46, 193" }
+  reading: [schmitthenner2001]
+  region: Madras
+  terms: [danish-halle-mission, gentoo]
+  image:
+    file: Benjamin Schultze.jpg
+    caption: Benjamin Schultze at fifty-eight, after twenty-four years as a missionary in India, in an eighteenth-century engraving.
+    credit: Unknown author
+    license: Public domain
+  status: verified
+  verified_on: 2026-12-18
 
 - id: tyagaraja
   kind: song
@@ -263,11 +291,47 @@
   title: Tyāgarāja is born
   te: త్యాగరాజు
   summary: >-
-    Tyāgarāja (1767 to 1847), from a Telugu family settled in Tiruvaiyaru in the Tamil country,
-    composes the kr̥tis that become the core of Carnatic music. Almost all are in Telugu.
-    Telugu becomes the main language of South Indian classical song.
+    "Tell me in truth, mind", sings Tyāgarāja, "is treasure highly gratifying or the enjoyment of the presence of the Lord?"
+    The story goes that this song, Nidhi cāla sukhamā, was his answer when the king of Tanjavur invited him to court.
+    He lived on alms instead, and went about singing to Rāma.
+
+    His family were Telugu Brahmins who had long been settled in the Tamil country.
+    He was born at Tiruvarur and lived at Tiruvaiyaru, on the Kaveri.
+    The Telugu of his songs is the simple, everyday kind that such families spoke at home.
+    Tradition says he composed 24,000 songs, to match the verses of the Rāmāyaṇa.
+    About 700 or 800 are known today, most of them in Telugu and some in Sanskrit.
+
+    He died on 6 January 1847, soon after becoming a sannyāsi, a man who has given up the world.
+    Each year on that day of the lunar calendar musicians gather at his grave and sing five of his songs together.
+    With his contemporaries Śyāma Śāstri and Muttusvāmi Dīkṣitar he makes up the Trinity of Carnatic music.
+
+    Many who sing him do not speak his language.
+    A Telugu writer of the 1930s remarked that Tamil and Kannada singers loved these songs more than their own.
+    A Telugu who wanted to learn them had to go to Tanjore or Mysore.
   actors: [Tyāgarāja]
-  tags: [scholarly]
-  sources: [jackson1991]
+  tags: [scholarly, traditional, disputed]
+  variants:
+    - claim: He was born on 4 May 1767.
+      sources: [{ key: raghavan1957, loc: "p. 9, as one tradition" }, { key: wp-tyagaraja, loc: "lead" }]
+    - claim: >-
+        He was born in 1759, and lived to eighty-eight.
+        He is said to have given his own age as seventy-nine in 1838.
+      sources: [{ key: ramaswami-aiyar, loc: "pp. 30–31" }, { key: narayanarao1937, loc: "preface, p. ix, as the general opinion" }]
+    - claim: He was born at Tiruvaiyaru, not at Tiruvarur.
+      sources: [{ key: wp-tyagaraja, loc: "Biography, as the view of B. M. Sundaram" }]
+  sources:
+    - { key: raghavan1957, loc: "pp. 6–9, 13–14, 25, 33, 59" }
+    - { key: ramaswami-aiyar, loc: "pp. 27–28" }
+    - { key: narayanarao1937, loc: "preface, pp. iii–iv" }
+    - { key: wp-tyagaraja, loc: "lead; Musical career; Remembrance; Compositions" }
+  reading: [jackson1991]
+  region: Tiruvaiyaru, on the Kaveri
+  terms: [kriti, carnatic-music]
+  image:
+    file: Sri Tyagaraja Swamy samadhi mandir in Tiruvaiyaru.JPG
+    caption: The shrine at Tyāgarāja's grave in Tiruvaiyaru, where musicians gather every year.
+    credit: Msvamsi
+    license: CC BY-SA 4.0
   detail: corpus/03-literature/03-song-traditions.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
