@@ -21,6 +21,10 @@
 
 ## When did Telugu become Telugu?
 
+- **Approximate dates used here.** The timeline places Proto-Dravidian at c. 2500 BCE, Telugu's branch at c. 1100 BCE and the spread of apical displacement at c. 600 BCE. These are estimates by linguists, not records.
+- **The branch, c. 1100 BCE.** Krishnamurti has South Dravidian II, with pre-Telugu, part from South Dravidian I around the 11th century BCE. ([Wikipedia: Dravidian languages](../../SOURCES.md#wp-dravidian-languages), "Proto-Dravidian and onset of diversification")
+  - *Variant:* Andronov places the split of Telugu at about 1000 BCE. ([Wikipedia: Telugu language](../../SOURCES.md#wp-telugu-language), "History")
+- **Pre-historic Telugu, c. 600-200 BCE.** The period before Old Telugu, in which apical displacement was under way. ([Wikipedia: Telugu language](../../SOURCES.md#wp-telugu-language), "Linguistics of Pre-historic Telugu")
 - **No settled date.** Telugu separated from its nearest relatives before it was written down, and proposed dates for Proto-Dravidian vary widely: about 4,500 years ago (95% interval 3,000 to 6,500) in a Bayesian study, the early third millennium BCE for Krishnamurti, and around 13,000 years ago for Pagel and colleagues. ([Kolipakam et al. 2018](../../SOURCES.md#kolipakam2018), §4.3) `disputed` → [event](../../timeline/00-dravidian-roots.md#proto-dravidian)
 - **The written record starts late.** Telugu words appear in Prakrit inscriptions in the last centuries BCE and the first full Telugu inscription dates to about 575 CE. See [Early Telugu inscriptions](../02-inscriptions/01-early-telugu-inscriptions.md).
 
@@ -47,6 +51,8 @@
 - [Glottolog 5.4](../../SOURCES.md#glottolog)
 - [DEDR](../../SOURCES.md#burrow-emeneau1984)
 - [Wikipedia: Dravidian languages](../../SOURCES.md#wp-dravidian-languages)
+- [Wikipedia: Telugu language](../../SOURCES.md#wp-telugu-language)
+- [Wikipedia: Old Telugu](../../SOURCES.md#wp-old-telugu)
 - [Caldwell 1856](../../SOURCES.md#caldwell1856)
 - [Campbell 1816](../../SOURCES.md#campbell1816)
 - [Trautmann 2006](../../SOURCES.md#trautmann2006)

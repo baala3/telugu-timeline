@@ -16,6 +16,7 @@ None of them says what language that people spoke.
 Reading them as early evidence of Telugu is a later identification, and the corpus records it as such.
 
 - **Aitareya Brāhmaṇa.** A Vedic text names the Andhras, with the Puṇḍras, Śabaras, Pulindas and Mūtibas, among the descendants of Viśvāmitra's cursed sons who "live in large numbers beyond the borders". ([Aitareya Brāhmaṇa](../../SOURCES.md#aitareya-brahmana), 7.18; [Keith 1920](../../SOURCES.md#keith1920), p. 307) `disputed` → [event](../../timeline/00-dravidian-roots.md#aitareya-andhras)
+  - *Date:* Placed here at c. 700 BCE, a middle value. Published estimates run from about 800 to about 500 BCE. ([Wikipedia: Aitareya Brahmana](../../SOURCES.md#wp-aitareya-brahmana), "Date of composition")
 - **Megasthenes, via Pliny.** The Andarae are described as a powerful people with thirty walled towns and a large army; the passage is attributed to Megasthenes by modern editors, not by Pliny himself. ([Pliny, Natural History 6](../../SOURCES.md#pliny-nh), 6.22; [McCrindle 1877](../../SOURCES.md#mccrindle1877), pp. 129, 138) → [event](../../timeline/01-prakrit-age.md#megasthenes-andarae)
 - **Aśoka.** Rock Edict XIII, of about 257 BCE, counts the Andhras among the peoples "here in the king's territory" who follow his teaching. ([Aśoka, Rock Edict XIII](../../SOURCES.md#ashoka-re13), XIII R; [Hultzsch 1925](../../SOURCES.md#hultzsch1925), p. 48) → [event](../../timeline/01-prakrit-age.md#ashoka-andhras)
 
@@ -34,6 +35,7 @@ See [Linguistic states](../05-language-movements/02-linguistic-states.md).
 ## Sources
 
 - [Aitareya Brāhmaṇa](../../SOURCES.md#aitareya-brahmana)
+- [Wikipedia: Aitareya Brahmana](../../SOURCES.md#wp-aitareya-brahmana)
 - [Keith 1920](../../SOURCES.md#keith1920)
 - [Pliny, Natural History 6](../../SOURCES.md#pliny-nh)
 - [McCrindle 1877](../../SOURCES.md#mccrindle1877)

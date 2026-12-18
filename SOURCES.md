@@ -545,7 +545,7 @@
 - <a id="wp-telangana"></a>**Wikipedia: Telangana**: *Telangana*. Wikipedia, revision of 5 December 2026. <https://en.wikipedia.org/w/index.php?title=Telangana&oldid=1389791565>
   Cited by: [telangana-formed](timeline/09-modern-age.md#telangana-formed).
 - <a id="wp-telugu-language"></a>**Wikipedia: Telugu language**: *Telugu language*. Wikipedia, revision of 24 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_language&oldid=1387571769>
-  Cited by: [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [classical-language](timeline/09-modern-age.md#classical-language).
+  Cited by: [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [classical-language](timeline/09-modern-age.md#classical-language).
 - <a id="wp-telugu-people"></a>**Wikipedia: Telugu people**: *Telugu people*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_people&oldid=1387761275>
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="wp-telugu-script"></a>**Wikipedia: Telugu script**: *Telugu script*. Wikipedia, revision of 21 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_script&oldid=1386902690>
