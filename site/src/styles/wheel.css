@@ -239,9 +239,9 @@ button { font: inherit; color: inherit; }
 .s-url:hover { text-decoration: underline; }
 .d-note { margin: 0.45rem 0 0; padding: 0.65rem 0.85rem; background: var(--w-panel); border: 1px solid var(--w-line); border-radius: 6px; font-size: 0.9rem; line-height: 1.55; color: var(--w-ink-soft); }
 .d-note p { margin: 0.2rem 0 0; }
-.d-note .d-note-title { margin: 0; font-weight: 600; color: var(--w-ink); }
-.d-note-title span[lang] { font-weight: 400; color: var(--w-accent); margin-left: 0.3rem; white-space: nowrap; }
-.d-era-span { font-weight: 400; color: var(--w-muted); font-size: 0.8rem; margin-left: 0.3rem; white-space: nowrap; }
+.d-note .d-note-title { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.5rem; margin: 0; font-weight: 600; color: var(--w-ink); }
+.d-note-title span[lang] { font-weight: 400; color: var(--w-accent); white-space: nowrap; }
+.d-era-span { font-weight: 400; color: var(--w-muted); font-size: 0.8rem; white-space: nowrap; }
 .d-meta { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 1rem; margin: 1.4rem 0 0; font-size: 0.88rem; }
 .d-meta dt { color: var(--w-muted); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; padding-top: 0.15rem; }
 .d-meta dd { margin: 0; color: var(--w-ink-soft); }

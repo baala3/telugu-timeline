@@ -35,11 +35,14 @@
   - *His evidence:* The pronouns, numerals, inflexions and word order of the Dravidian languages are "originally and radically different from the Sanscrit". ([Caldwell 1856](../../SOURCES.md#caldwell1856), introduction, p. 30)
   - *Note:* He began without knowing of Ellis's work, and later named Ellis as the first in the field. ([Caldwell 1856](../../SOURCES.md#caldwell1856), preface, p. iv)
   - *Note:* He also tied Dravidian to a "Scythian" group that included Finnish. Most specialists now reject a link with Uralic, the family of Finnish. ([Caldwell 1856](../../SOURCES.md#caldwell1856), preface, p. v; [Wikipedia: Dravidian languages](../../SOURCES.md#wp-dravidian-languages), "Proposed relations with other families")
-- **Krishnamurti, 2003.** The Telugu linguist Bhadriraju Krishnamurti's *The Dravidian Languages* replaced Caldwell as the standard survey. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)) → [event](../../timeline/09-modern-age.md#krishnamurti-dravidian-languages)
+- **Krishnamurti, 2003.** The Telugu linguist Bhadriraju Krishnamurti's *The Dravidian Languages* is a comparative survey of some twenty-six languages, whose preface calls Caldwell's grammar "the solitary model in the field for nearly a century". ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003), preface, pp. xv–xvii) → [event](../../timeline/09-modern-age.md#krishnamurti-dravidian-languages)
+  - *Note:* Its preface says that it is not itself a comparative grammar of the family, but a foundation for one. ([Krishnamurti 2003](../../SOURCES.md#krishnamurti2003), preface, p. xvii)
+  - *Variant:* It replaces Caldwell's grammar as the authoritative reference. ([Wikipedia: Bhadriraju Krishnamurti](../../SOURCES.md#wp-krishnamurti), "Contribution to linguistics")
 
 ## Sources
 
 - [Krishnamurti 2003](../../SOURCES.md#krishnamurti2003)
+- [Wikipedia: Bhadriraju Krishnamurti](../../SOURCES.md#wp-krishnamurti)
 - [Kolipakam et al. 2018](../../SOURCES.md#kolipakam2018)
 - [Glottolog 5.4](../../SOURCES.md#glottolog)
 - [DEDR](../../SOURCES.md#burrow-emeneau1984)

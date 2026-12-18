@@ -176,6 +176,10 @@
   Cited by: [telugu-akademi](timeline/09-modern-age.md#telugu-akademi).
 - <a id="telugu-akademi-about"></a>**Telugu Akademi, About Us**: *Establishment of Telugu Akademi*. Telugu Akademi, Hyderabad. <https://teluguakademi.telangana.gov.in/aboutus.html>
   Cited by: [telugu-akademi](timeline/09-modern-age.md#telugu-akademi).
+- <a id="telugu-university-act1985"></a>**Telugu University Act 1985**: *The Telugu University Act, 1985 (Act No. 27 of 1985), with later amendments*. India Code, 1985. <https://www.indiacode.nic.in/bitstream/123456789/17054/1/act_no_27_of_1985.pdf>
+  Cited by: [telugu-university](timeline/09-modern-age.md#telugu-university).
+- <a id="telugu-university-about"></a>**Telugu University, About Us**: *University Profile*. Potti Sreeramulu Telugu University, Hyderabad, 2016. <https://web.archive.org/web/20161202172541/http://teluguuniversity.ac.in/about-us/>
+  Cited by: [telugu-university](timeline/09-modern-age.md#telugu-university).
 - <a id="tikkana-nirvachanottara"></a>**Tikkana, Nirvacanōttara Rāmāyaṇamu**: Tikkana, *Nirvacanōttara Rāmāyaṇamu* (నిర్వచనోత్తరరామాయణము). <https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B1%8D%E0%B0%B5%E0%B0%9A%E0%B0%A8%E0%B1%8B%E0%B0%A4%E0%B1%8D%E0%B0%A4%E0%B0%B0%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81>
   Read on Telugu Wikisource.
   Cited by: [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu).
@@ -187,6 +191,9 @@
 - <a id="turlapati"></a>**Turlapati, Nā Kalaṁ - Nā Gaḷaṁ**: Turlapāṭi Kuṭumbarāvu, *Nā Kalaṁ - Nā Gaḷaṁ* (నా కలం - నా గళం). Telugu Wikisource. <https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BE_%E0%B0%95%E0%B0%B2%E0%B0%82_-_%E0%B0%A8%E0%B0%BE_%E0%B0%97%E0%B0%B3%E0%B0%82/%E0%B0%86%E0%B0%A4%E0%B1%8D%E0%B0%AE%E0%B0%95%E0%B0%A5_%E0%B0%B5%E0%B0%BF%E0%B0%B7%E0%B0%AF%E0%B0%AA%E0%B1%87%E0%B0%9C%E0%B1%80%E0%B0%B2%E0%B1%81>
   Memoirs of a newspaper editor who went with the party leaders to Poṭṭi Śrīrāmulu's bedside.
   Cited by: [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu).
+- <a id="unicode1991"></a>**Unicode 1.0**: The Unicode Consortium, *The Unicode Standard, Version 1.0*. Addison-Wesley, 1991. <https://www.unicode.org/versions/Unicode1.0.0/>
+  Scanned from the printed book. The Telugu block is described on p. 65 and charted on p. 139 of volume 1.
+  Cited by: [unicode-telugu](timeline/09-modern-age.md#unicode-telugu).
 - <a id="kridabhiramamu"></a>**Vallabharāya, Krīḍābhirāmamu**: Vinukoṇḍa Vallabharāya, *Krīḍābhirāmamu* (క్రీడాభిరామము). Emesco edition of 1972, on Telugu Wikisource, 1972. <https://te.wikisource.org/wiki/%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%A1%E0%B0%BE%E0%B0%AD%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%81_(%E0%B0%8E%E0%B0%AE%E0%B1%86%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%8B)/%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%A1%E0%B0%BE%E0%B0%AD%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%81>
   A street play set in Warangal.
   Cited by: [amuktamalyada](timeline/05-prabandha-age.md#amuktamalyada).
@@ -200,6 +207,11 @@
   Cited by: [rajasekhara-charitramu](timeline/07-print-age.md#rajasekhara-charitramu).
 - <a id="vogel1929"></a>**Vogel 1929**: J. Ph. Vogel, *Prakrit Inscriptions from a Buddhist Site at Nagarjunikonda*. Epigraphia Indica 20, pp. 1–37, 1929. <https://archive.org/details/in.ernet.dli.2015.56671>
   Cited by: [ikshvaku-nagarjunakonda](timeline/01-prakrit-age.md#ikshvaku-nagarjunakonda).
+- <a id="wissink2002"></a>**Wissink 2002**: Cathy Wissink, *Re: Rendering Problem in indian languages*. Unicode mailing list, 7 May 2002. <https://unicode.org/mail-arch/unicode-ml/y2002-m05/0065.html>
+  A reply from Microsoft, with the question it answers.
+  Cited by: [unicode-telugu](timeline/09-modern-age.md#unicode-telugu).
+- <a id="tewp-first-main-page"></a>**తెలుగు వికీపీడియా: the first main page**: *మొదటి పేజీ*. Telugu Wikipedia, revision of 10 December 2003. <https://te.wikipedia.org/w/index.php?oldid=2>
+  Cited by: [telugu-wikipedia](timeline/09-modern-age.md#telugu-wikipedia).
 
 ## Scholarship
 
@@ -227,8 +239,15 @@
 - <a id="narayanarao1937"></a>**C. Narayana Rao, Songs of Tyāgarāja**: C. Narayana Rao, *The Songs of Tyāgarāja, English Translation with Originals*. Sarada Press, Madras. <https://archive.org/details/songsoftyagarajanarayanaraoc.>
   Undated; the preface was written ninety years after Tyāgarāja's death, so about 1937.
   Cited by: [tyagaraja](timeline/06-southern-courts.md#tyagaraja).
+- <a id="chandramouli-viswambhara"></a>**Chandra Mouli on Viśvambhara**: T. S. Chandra Mouli, *Dialectics of Man's Evolution: Viswambhara, A Modern Epic*. Boloji.com. <https://www.boloji.com/poem-articles/24/dialectics-of-mans-evolution>
+  Reports the poet's foreword and quotes the English translation by Amarendra.
+  Cited by: [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith).
 - <a id="chenchiah1928"></a>**Chenchiah & Bhujanga Rao 1928**: P. Chenchiah and Raja M. Bhujanga Rao, *A History of Telugu Literature*. Association Press, Calcutta, and Oxford University Press, London (The Heritage of India Series), 1928. <https://archive.org/details/historyoftelugul00chen>
   Cited by: [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [amuktamalyada](timeline/05-prabandha-age.md#amuktamalyada), [manucharitramu](timeline/05-prabandha-age.md#manucharitramu), [ashtadiggajas](timeline/05-prabandha-age.md#ashtadiggajas), [molla-ramayanamu](timeline/05-prabandha-age.md#molla-ramayanamu), [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [kalapurnodayamu](timeline/05-prabandha-age.md#kalapurnodayamu), [talikota](timeline/05-prabandha-age.md#talikota), [yayati-charitramu](timeline/05-prabandha-age.md#yayati-charitramu), [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [vemana](timeline/06-southern-courts.md#vemana), [rajasekhara-charitramu](timeline/07-print-age.md#rajasekhara-charitramu).
+- <a id="deccan-chronicle2025"></a>**Deccan Chronicle 2025**: *Telugu Varsity Renamed After Suravaram, Nature Cure Hospital After Rosaiah*. Deccan Chronicle, 2025. <https://www.deccanchronicle.com/southern-states/telangana/telugu-varsity-renamed-after-suravaram-nature-cure-hospital-after-rosaiah-1867503>
+  Cited by: [telugu-university](timeline/09-modern-age.md#telugu-university).
+- <a id="devi2006"></a>**Devi 2006**: Basanti Devi, *Review of Krishnamurti, The Dravidian Languages*. LINGUIST List 17.1541, 2006. <https://listserv.linguistlist.org/pipermail/linguist/2006-May/031250.html>
+  Cited by: [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
 - <a id="eswararao1986"></a>**Eswara Rao 1986**: Setti Eswara Rao (editor), *Gurajāḍa Racanalu: Kanyāśulkam, the 1897 and 1909 editions* (గురజాడ రచనలు - కన్యాశుల్కం). Visalaandhra Publishing House, Hyderabad, 1986. <https://archive.org/details/in.ernet.dli.2015.377165>
   Both versions of the play, with a chronology of the author's life and an essay by the editor.
   Cited by: [kanyasulkam](timeline/07-print-age.md#kanyasulkam).
@@ -248,8 +267,8 @@
 - <a id="telugu-bhasha-charitra"></a>**Krishnamurti 1979**: Bhadriraju Krishnamurti (editor), *Telugu Bhāṣā Caritra* (తెలుగు భాషాచరిత్ర). Andhra Pradesh Sahitya Akademi, 1979. <https://te.wikisource.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%AD%E0%B0%BE%E0%B0%B7%E0%B0%BE%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0>
   A history of the Telugu language by several authors, first printed in 1974.
   Cited by: [telugu-akademi](timeline/09-modern-age.md#telugu-akademi), [krishnamurti-gwynn-grammar](timeline/09-modern-age.md#krishnamurti-gwynn-grammar).
-- <a id="krishnamurti2003"></a>**Krishnamurti 2003**: Bhadriraju Krishnamurti, *The Dravidian Languages*. Cambridge University Press, 2003.
-  The standard comparative reference. Covers subgrouping, Proto-Dravidian reconstruction and the early attestation of Telugu.
+- <a id="krishnamurti2003"></a>**Krishnamurti 2003**: Bhadriraju Krishnamurti, *The Dravidian Languages*. Cambridge University Press, 2003. <https://assets.cambridge.org/97805217/71115/frontmatter/9780521771115_frontmatter.pdf>
+  The standard comparative reference; only the front matter is open to read. Covers subgrouping, Proto-Dravidian reconstruction and the early attestation of Telugu.
   Cited by: [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
   Further reading for: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [apical-displacement](timeline/00-dravidian-roots.md#apical-displacement), [nagabu-claim](timeline/01-prakrit-age.md#nagabu-claim), [satavahana-names](timeline/01-prakrit-age.md#satavahana-names), [kalamalla-inscription](timeline/02-inscriptional-age.md#kalamalla-inscription), [renati-chola-records](timeline/02-inscriptional-age.md#renati-chola-records), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [andhra-shabdachintamani](timeline/03-kavitraya-age.md#andhra-shabdachintamani).
 - <a id="krishnaswami1919"></a>**Krishnaswami Aiyangar 1919**: S. Krishnaswami Aiyangar, *Sources of Vijayanagar History*. University of Madras, 1919. <https://archive.org/details/cu31924024120150>
@@ -264,8 +283,7 @@
   Translates the fragments of Megasthenes collected by Schwanbeck, with notes.
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
 - <a id="mitchell2009"></a>**Mitchell 2009**: Lisa Mitchell, *Language, Emotion, and Politics in South India: The Making of a Mother Tongue*. Indiana University Press, 2009.
-  Cited by: [telugu-university](timeline/09-modern-age.md#telugu-university).
-  Further reading for: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras), [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913), [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies), [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu), [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [telugu-akademi](timeline/09-modern-age.md#telugu-akademi), [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference).
+  Further reading for: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras), [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913), [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies), [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu), [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [telugu-akademi](timeline/09-modern-age.md#telugu-akademi), [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference), [telugu-university](timeline/09-modern-age.md#telugu-university).
 - <a id="narayanarao-shulman2002"></a>**Narayana Rao & Shulman 2002**: Velcheru Narayana Rao and David Shulman, *Classical Telugu Poetry: An Anthology*. University of California Press, 2002. <https://publishing.cdlib.org/ucpressebooks/public/book/classical-telugu-poetry-an-anthology.html>
   Translations with a long historical introduction covering Nannaya to the nineteenth century.
   Cited by: [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams), [bhadrachala-ramadasu](timeline/06-southern-courts.md#bhadrachala-ramadasu).
@@ -331,6 +349,8 @@
   Cited by: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas), [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
 - <a id="talbot2001"></a>**Talbot 2001**: Cynthia Talbot, *Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra*. Oxford University Press, 2001.
   Further reading for: [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [kakatiya-rise](timeline/03-kavitraya-age.md#kakatiya-rise), [kakatiya-fall](timeline/03-kavitraya-age.md#kakatiya-fall), [reddi-kingdom](timeline/03-kavitraya-age.md#reddi-kingdom), [golconda-falls](timeline/06-southern-courts.md#golconda-falls).
+- <a id="newsminute2025"></a>**The News Minute 2025**: *Telangana renames Telugu University after Suravaram Pratap Reddy*. The News Minute, 2025. <https://www.thenewsminute.com/telangana/telangana-renames-telugu-university-after-suravaram-pratap-reddy>
+  Cited by: [telugu-university](timeline/09-modern-age.md#telugu-university).
 - <a id="trautmann2006"></a>**Trautmann 2006**: Thomas R. Trautmann, *Languages and Nations: The Dravidian Proof in Colonial Madras*. University of California Press, 2006.
   Further reading for: [ellis-dravidian-proof](timeline/07-print-age.md#ellis-dravidian-proof), [caldwell-comparative-grammar](timeline/07-print-age.md#caldwell-comparative-grammar).
 - <a id="veeresalingam-akc"></a>**Veeresalingam, Āndhra Kavula Caritramu**: Kandukuri Veeresalingam, *Āndhra Kavula Caritramu, part 1 (Pūrvāndhra kavulu)* (ఆంధ్ర కవుల చరిత్రము). Hitakarini Samajam, Rajahmundry (reprint; Wikisource dates it 1949). <https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%B5%E0%B1%81%E0%B0%B2_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/%E0%B0%A8%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AF%E0%B0%AD%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%81>
@@ -381,9 +401,9 @@
 - <a id="glottolog"></a>**Glottolog 5.4**: Harald Hammarström, Robert Forkel, Martin Haspelmath and Sebastian Bank, *Glottolog 5.4: South Dravidian II*. Max Planck Institute for Evolutionary Anthropology, Leipzig. <https://glottolog.org/resource/languoid/id/sout3139>
   Cited by: [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian).
 - <a id="jnanpith-laureates"></a>**Jnanpith laureates**: *Jnanpith Award, list of laureates*. Bharatiya Jnanpith. <https://jnanpith.net/>
-  Cited by: [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith), [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
+  Cited by: [ravuri-jnanpith](timeline/09-modern-age.md#ravuri-jnanpith).
 - <a id="jnanpith-laureates2005"></a>**Jnanpith laureates, 2005**: *Jnanpith Laureates, as listed in February 2005*. Bharatiya Jnanpith, 2005. <https://web.archive.org/web/20050204223023/http://jnanpith.net/laureates/index.html>
-  Cited by: [viswanatha-jnanpith](timeline/09-modern-age.md#viswanatha-jnanpith).
+  Cited by: [viswanatha-jnanpith](timeline/09-modern-age.md#viswanatha-jnanpith), [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith).
 - <a id="lsi4"></a>**Linguistic Survey of India 4**: Edited by G. A. Grierson, *Linguistic Survey of India, vol. 4: Muṇḍā and Dravidian Languages*. Superintendent of Government Printing, Calcutta, 1906. <https://archive.org/details/india.history.resource.89129>
   The Telugu chapter lists the early European accounts and grammars of the language.
   Cited by: [schultze-bible](timeline/06-southern-courts.md#schultze-bible), [carey-grammar](timeline/07-print-age.md#carey-grammar).
@@ -399,10 +419,13 @@
   Cited by: [andhra-pradesh-formed](timeline/09-modern-age.md#andhra-pradesh-formed).
 - <a id="syamsundar2019"></a>**Syam Sundar 2019**: V. L. Syam Sundar, *Bapatla played crucial role in freeing Andhra from Madras Presidency*. The Hans India, 1 November, 2019. <https://thehansindia.com/andhra-pradesh/bapatla-played-crucial-role-in-freeing-andhra-from-madras-presidency-577390>
   Cited by: [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913).
-- <a id="wikimedia-te"></a>**Telugu Wikipedia**: *Telugu Wikipedia, project history*. Wikimedia Foundation. <https://te.wikipedia.org/>
-  Cited by: [telugu-wikipedia](timeline/09-modern-age.md#telugu-wikipedia).
 - <a id="bible-every-land"></a>**The Bible of Every Land**: *The Bible of Every Land: A History of the Sacred Scriptures in Every Language and Dialect into Which Translations Have Been Made*. Samuel Bagster and Sons, London (new edition), 1860. <https://archive.org/details/bibleofeveryla00samu>
   Cited by: [schultze-bible](timeline/06-southern-courts.md#schultze-bible).
+- <a id="unicode-dates"></a>**Unicode release dates**: *History of Unicode Release and Publication Dates*. Unicode Consortium. <https://www.unicode.org/history/publicationdates.html>
+  Cited by: [unicode-telugu](timeline/09-modern-age.md#unicode-telugu).
+- <a id="unicode-derived-age"></a>**Unicode, Derived Age**: *Unicode Character Database: DerivedAge.txt*. Unicode Consortium. <https://www.unicode.org/Public/UCD/latest/ucd/DerivedAge.txt>
+  Lists the version of Unicode in which each character was added, from version 1.1 on.
+  Cited by: [unicode-telugu](timeline/09-modern-age.md#unicode-telugu).
 - <a id="unicode-telugu"></a>**Unicode, Telugu block**: *The Unicode Standard: Telugu block, U+0C00–U+0C7F*. Unicode Consortium. <https://www.unicode.org/charts/PDF/U0C00.pdf>
   Cited by: [unicode-telugu](timeline/09-modern-age.md#unicode-telugu).
 - <a id="wp-aitareya-brahmana"></a>**Wikipedia: Aitareya Brahmana**: *Aitareya Brahmana*. Wikipedia, revision of 15 September 2026. <https://en.wikipedia.org/w/index.php?title=Aitareya_Brahmana&oldid=1375035182>
@@ -421,14 +444,18 @@
   Cited by: [talikota](timeline/05-prabandha-age.md#talikota).
 - <a id="wp-ramadasu"></a>**Wikipedia: Bhadrachala Ramadasu**: *Bhadrachala Ramadasu*. Wikipedia, revision of 10 October 2026. <https://en.wikipedia.org/w/index.php?title=Bhadrachala_Ramadasu&oldid=1379593889>
   Cited by: [bhadrachala-ramadasu](timeline/06-southern-courts.md#bhadrachala-ramadasu).
+- <a id="wp-krishnamurti"></a>**Wikipedia: Bhadriraju Krishnamurti**: *Bhadriraju Krishnamurti*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Bhadriraju_Krishnamurti&oldid=1387669310>
+  Cited by: [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
 - <a id="wp-bhattiprolu-script"></a>**Wikipedia: Bhattiprolu script**: *Bhattiprolu script*. Wikipedia, revision of 29 June 2026. <https://en.wikipedia.org/w/index.php?title=Bhattiprolu_script&oldid=1361699772>
   Cited by: [bhattiprolu-script](timeline/01-prakrit-age.md#bhattiprolu-script).
 - <a id="wp-bommalagutta"></a>**Wikipedia: Bommalagutta**: *Bommalagutta*. Wikipedia, revision of 26 November 2026. <https://en.wikipedia.org/w/index.php?title=Bommalagutta&oldid=1387985164>
   Cited by: [kurkyala-inscription](timeline/02-inscriptional-age.md#kurkyala-inscription).
+- <a id="wp-narayana-reddy"></a>**Wikipedia: C. Narayana Reddy**: *C. Narayana Reddy*. Wikipedia, revision of 26 November 2026. <https://en.wikipedia.org/w/index.php?title=C._Narayana_Reddy&oldid=1387990077>
+  Cited by: [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith).
 - <a id="wp-brown"></a>**Wikipedia: Charles Philip Brown**: *Charles Philip Brown*. Wikipedia, revision of 13 September 2026. <https://en.wikipedia.org/w/index.php?title=Charles_Philip_Brown&oldid=1374617660>
   Cited by: [brown-vemana](timeline/07-print-age.md#brown-vemana).
 - <a id="wp-dravidian-languages"></a>**Wikipedia: Dravidian languages**: *Dravidian languages*. Wikipedia, revision of 24 November 2026. <https://en.wikipedia.org/w/index.php?title=Dravidian_languages&oldid=1387573640>
-  Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [caldwell-comparative-grammar](timeline/07-print-age.md#caldwell-comparative-grammar).
+  Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian), [caldwell-comparative-grammar](timeline/07-print-age.md#caldwell-comparative-grammar), [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
 - <a id="wp-eastern-chalukyas"></a>**Wikipedia: Eastern Chalukyas**: *Eastern Chalukyas*. Wikipedia, revision of 21 November 2026. <https://en.wikipedia.org/w/index.php?title=Eastern_Chalukyas&oldid=1386903317>
   Cited by: [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi).
 - <a id="wp-edicts-of-ashoka"></a>**Wikipedia: Edicts of Ashoka**: *Edicts of Ashoka*. Wikipedia, revision of 22 August 2026. <https://en.wikipedia.org/w/index.php?title=Edicts_of_Ashoka&oldid=1370762019>
@@ -440,7 +467,7 @@
 - <a id="wp-indica"></a>**Wikipedia: Indica (Megasthenes)**: *Indica (Megasthenes)*. Wikipedia, revision of 23 November 2026. <https://en.wikipedia.org/w/index.php?title=Indica_(Megasthenes)&oldid=1387341363>
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
 - <a id="wp-jnanpith"></a>**Wikipedia: Jnanpith Award**: *Jnanpith Award*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Jnanpith_Award&oldid=1387699304>
-  Cited by: [viswanatha-jnanpith](timeline/09-modern-age.md#viswanatha-jnanpith).
+  Cited by: [viswanatha-jnanpith](timeline/09-modern-age.md#viswanatha-jnanpith), [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith).
 - <a id="wp-kakatiya-dynasty"></a>**Wikipedia: Kakatiya dynasty**: *Kakatiya dynasty*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Kakatiya_dynasty&oldid=1387700955>
   Cited by: [kakatiya-rise](timeline/03-kavitraya-age.md#kakatiya-rise).
 - <a id="wp-kanyasulkam"></a>**Wikipedia: Kanyasulkam**: *Kanyasulkam*. Wikipedia, revision of 26 September 2026. <https://en.wikipedia.org/w/index.php?title=Kanyasulkam&oldid=1376804090>
@@ -493,14 +520,20 @@
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
 - <a id="wp-telugu-script"></a>**Wikipedia: Telugu script**: *Telugu script*. Wikipedia, revision of 21 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_script&oldid=1386902690>
   Cited by: [bhattiprolu-script](timeline/01-prakrit-age.md#bhattiprolu-script), [telugu-kannada-script](timeline/02-inscriptional-age.md#telugu-kannada-script).
+- <a id="wp-telugu-wikipedia"></a>**Wikipedia: Telugu Wikipedia**: *Telugu Wikipedia*. Wikipedia, revision of 19 September 2026. <https://en.wikipedia.org/w/index.php?title=Telugu_Wikipedia&oldid=1375721074>
+  Cited by: [telugu-wikipedia](timeline/09-modern-age.md#telugu-wikipedia).
 - <a id="wp-telugu-kannada-alphabet"></a>**Wikipedia: Telugu-Kannada alphabet**: *Telugu-Kannada alphabet*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Telugu-Kannada_alphabet&oldid=1387761255>
   Cited by: [telugu-kannada-script](timeline/02-inscriptional-age.md#telugu-kannada-script).
 - <a id="wp-tikkana"></a>**Wikipedia: Tikkana**: *Tikkana*. Wikipedia, revision of 26 November 2026. <https://en.wikipedia.org/w/index.php?title=Tikkana&oldid=1388081229>
   Cited by: [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu).
 - <a id="wp-tyagaraja"></a>**Wikipedia: Tyagaraja**: *Tyagaraja*. Wikipedia, revision of 26 November 2026. <https://en.wikipedia.org/w/index.php?title=Tyagaraja&oldid=1388083001>
   Cited by: [tyagaraja](timeline/06-southern-courts.md#tyagaraja).
+- <a id="wp-uniscribe"></a>**Wikipedia: Uniscribe**: *Uniscribe*. Wikipedia, revision of 4 January 2026. <https://en.wikipedia.org/w/index.php?title=Uniscribe&oldid=1331082470>
+  Cited by: [unicode-telugu](timeline/09-modern-age.md#unicode-telugu).
 - <a id="wp-vijayanagara-empire"></a>**Wikipedia: Vijayanagara Empire**: *Vijayanagara Empire*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Vijayanagara_Empire&oldid=1387767640>
   Cited by: [vijayanagara-founded](timeline/03-kavitraya-age.md#vijayanagara-founded).
+- <a id="wp-viswambhara"></a>**Wikipedia: Viswambhara**: *Viswambhara*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Viswambhara&oldid=1387768711>
+  Cited by: [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith).
 - <a id="wp-viswanatha"></a>**Wikipedia: Viswanatha Satyanarayana**: *Viswanatha Satyanarayana*. Wikipedia, revision of 26 November 2026. <https://en.wikipedia.org/w/index.php?title=Viswanatha_Satyanarayana&oldid=1388087460>
   Cited by: [viswanatha-jnanpith](timeline/09-modern-age.md#viswanatha-jnanpith).
 - <a id="wp-wtc"></a>**Wikipedia: World Telugu Conference**: *World Telugu Conference*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=World_Telugu_Conference&oldid=1387769777>
@@ -514,8 +547,12 @@
 - <a id="tewp-gidugu"></a>**తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి**: *గిడుగు వెంకట రామమూర్తి*. Telugu Wikipedia, revision of 10 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5006646>
   Quotes the closing words of his last appeal, to newspaper editors in January 1940.
   Cited by: [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies).
+- <a id="tewp-telugu-wikipedia"></a>**తెలుగు వికీపీడియా: తెలుగు వికీపీడియా**: *తెలుగు వికీపీడియా*. Telugu Wikipedia, revision of 7 September 2026. <https://te.wikipedia.org/w/index.php?oldid=4954029>
+  Cited by: [telugu-wikipedia](timeline/09-modern-age.md#telugu-wikipedia).
 - <a id="tewp-chinnayasuri"></a>**తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి**: *పరవస్తు చిన్నయ సూరి*. Telugu Wikipedia, revision of 19 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5022257>
   Cited by: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu).
+- <a id="tewp-telugu-university-rajahmundry"></a>**తెలుగు వికీపీడియా: పొట్టి శ్రీరాములు తెలుగు విశ్వవిద్యాలయం (రాజమహేంద్రవరం)**: *పొట్టి శ్రీరాములు తెలుగు విశ్వవిద్యాలయం (రాజమహేంద్రవరం)*. Telugu Wikipedia, revision of 25 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5030146>
+  Cited by: [telugu-university](timeline/09-modern-age.md#telugu-university).
 - <a id="tewp-mahaprasthanam"></a>**తెలుగు వికీపీడియా: మహాప్రస్థానం**: *మహాప్రస్థానం*. Telugu Wikipedia, revision of 15 September 2026. <https://te.wikipedia.org/w/index.php?oldid=4959001>
   Cited by: [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
 - <a id="tewp-kalpavrikshamu"></a>**తెలుగు వికీపీడియా: రామాయణ కల్పవృక్షం**: *రామాయణ కల్పవృక్షం*. Telugu Wikipedia, revision of 20 September 2026. <https://te.wikipedia.org/w/index.php?oldid=4963299>
@@ -523,3 +560,7 @@
 - <a id="tewp-srisri"></a>**తెలుగు వికీపీడియా: శ్రీశ్రీ**: *శ్రీశ్రీ*. Telugu Wikipedia, revision of 22 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5025101>
   Quotes Śrī Śrī's own preface to the London edition of 1981.
   Cited by: [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
+- <a id="tewp-narayana-reddy"></a>**తెలుగు వికీపీడియా: సింగిరెడ్డి నారాయణరెడ్డి**: *సింగిరెడ్డి నారాయణరెడ్డి*. Telugu Wikipedia, revision of 18 September 2026. <https://te.wikipedia.org/w/index.php?oldid=4960940>
+  Cited by: [cnr-jnanpith](timeline/09-modern-age.md#cnr-jnanpith).
+- <a id="tewp-telugu-university"></a>**తెలుగు వికీపీడియా: సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం**: *సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం*. Telugu Wikipedia, revision of 4 October 2026. <https://te.wikipedia.org/w/index.php?oldid=4975388>
+  Cited by: [telugu-university](timeline/09-modern-age.md#telugu-university).

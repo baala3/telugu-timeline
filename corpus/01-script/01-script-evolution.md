@@ -18,7 +18,9 @@
 ## Into print and onto screens
 
 - **Metal type.** Missionary and colonial presses at Serampore and Madras cut Telugu type in the early nineteenth century, which pushed letterforms toward standard shapes. See [the grammatical tradition](../04-grammar-and-lexicography/01-grammatical-tradition.md).
-- **Unicode.** Telugu has had its own block, U+0C00 to U+0C7F, since the first version of the Unicode Standard. Displaying conjuncts correctly depended on shaping engines and OpenType fonts that matured over the following decades. ([Unicode, Telugu block](../../SOURCES.md#unicode-telugu)) → [event](../../timeline/09-modern-age.md#unicode-telugu)
+- **Unicode.** Telugu has had its own block, U+0C00 to U+0C7F, since the first version of the Unicode Standard, of October 1991. ([Unicode 1.0](../../SOURCES.md#unicode1991), vol. 1, pp. 65, 139; [Unicode release dates](../../SOURCES.md#unicode-dates), 1.0.0; [Unicode, Telugu block](../../SOURCES.md#unicode-telugu), range) The order of the letters follows ISCII, the Indian government's code of 1988, which gives nine Indian scripts the same layout. ([Unicode 1.0](../../SOURCES.md#unicode1991), vol. 1, p. 57) → [event](../../timeline/09-modern-age.md#unicode-telugu)
+- **Conjuncts on screen.** The standard does not encode conjuncts as characters, so software must build them from the separate letters. ([Unicode 1.0](../../SOURCES.md#unicode1991), vol. 1, p. 55) Windows had no support for Telugu before Windows XP. ([Wissink 2002](../../SOURCES.md#wissink2002)) → [event](../../timeline/09-modern-age.md#unicode-telugu)
+- **Later letters.** ౘ (tsa) and ౙ (dza) were added in version 5.1, of April 2008. ([Unicode, Derived Age](../../SOURCES.md#unicode-derived-age), U+0C58–U+0C59; [Unicode release dates](../../SOURCES.md#unicode-dates), 5.1.0)
 
 ## Sources
 
@@ -29,3 +31,7 @@
 - [Budaraju 1971](../../SOURCES.md#budaraju1971)
 - [Wikipedia: Telugu-Kannada alphabet](../../SOURCES.md#wp-telugu-kannada-alphabet)
 - [Unicode, Telugu block](../../SOURCES.md#unicode-telugu)
+- [Unicode 1.0](../../SOURCES.md#unicode1991)
+- [Unicode release dates](../../SOURCES.md#unicode-dates)
+- [Unicode, Derived Age](../../SOURCES.md#unicode-derived-age)
+- [Wissink 2002](../../SOURCES.md#wissink2002)
