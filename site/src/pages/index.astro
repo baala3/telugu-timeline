@@ -116,6 +116,13 @@ const json = JSON.stringify(payload).replace(/</g, "\\u003c");
           <button type="button" data-jump="last">Latest</button>
           <button type="button" data-jump="random">Surprise me</button>
           <button type="button" class="method-open">Method</button>
+          <button type="button" class="sound-toggle" aria-label="Sound" aria-pressed="true" aria-keyshortcuts="m" title="Sound on or off (M)">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M2 6v4h2.5L8 13V3L4.5 6Z" />
+              <path class="waves" d="M10.5 5.75a3.2 3.2 0 0 1 0 4.5M12.5 3.75a6 6 0 0 1 0 8.5" />
+              <path class="cross" d="m10.75 6 4 4m0-4-4 4" />
+            </svg>
+          </button>
         </nav>
       </header>
 
