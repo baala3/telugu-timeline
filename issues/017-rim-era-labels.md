@@ -1,7 +1,7 @@
 ---
 id: 017
 title: "Era names on the rim are cut short on small wheels"
-status: open
+status: closed
 depends_on: []
 ---
 
@@ -34,3 +34,7 @@ A label must never be a lone article such as "The…".
 - [ ] Screenshots at the three sizes have been looked at.
 - [ ] `npm run verify` passes.
 - [ ] One commit, subject `Keep era names on the rim readable on small wheels`, with this file set to `status: done` in it, on its own branch, with a pull request against `main`, squash-merged once the `verify` check passes.
+
+## Closed
+
+Closed without doing it: the owner decided against changing the era labels on the rim.

@@ -1,7 +1,7 @@
 ---
 id: 018
 title: "The event picture pushes the panel down when it loads"
-status: open
+status: closed
 depends_on: []
 ---
 
@@ -31,3 +31,7 @@ The first is better: no letterboxing, and no jump.
 - [ ] Checked in the browser at 1440 x 900 and 390 x 844, with a throttled network.
 - [ ] `npm run verify` passes.
 - [ ] One commit, with this file set to `status: done` in it, on its own branch, with a pull request against `main`, squash-merged once the `verify` check passes.
+
+## Closed
+
+Closed without doing it: the owner decided against changing how the event picture loads.
