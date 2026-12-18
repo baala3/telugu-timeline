@@ -51,7 +51,7 @@ timeline/<era>.md      generated: one readable file per era
 SOURCES.md             generated: the bibliography
 tools/                 generator, checker and tests (Node)
 site/                  the website (Astro): one page, the కాలచక్రం wheel, built from data/
-.github/workflows/     checks and publishes the website on every push to main
+.github/workflows/     checks every pull request, and publishes the website on every push to main
 ```
 
 Start with the [corpus](corpus/README.md) to read by topic, or with the [timeline](TIMELINE.md) to read in order.
