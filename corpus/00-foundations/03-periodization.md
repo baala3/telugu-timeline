@@ -16,7 +16,7 @@
 | 575 CE | The Kalamalla inscription: the start of continuous written Telugu. |
 | 1020 | Close to the start of Rājarāja Narēndra's reign and Nannaya's Mahābhārata: the start of Telugu literature. |
 | 1400 | The Kavitrayam is complete and the Reḍḍi courts begin the age of Śrīnātha. |
-| 1500 | The eve of Kṛṣṇadēvarāya's reign and the prabandha. |
+| 1500 | The eve of Kr̥ṣṇadēvarāya's reign and the prabandha. |
 | 1600 | After Talikota, patronage moves to the Nāyaka courts in the south and to Golconda. |
 | 1800 | Colonial scholarship and printing begin to reshape the written language. |
 | 1900 | The spoken-language movement and the Andhra movement begin. |

@@ -4,15 +4,41 @@
   kind: polity
   year: 1509
   end: 1529
-  title: Kṛṣṇadēvarāya rules Vijayanagara
+  title: Kr̥ṣṇadēvarāya rules Vijayanagara
   te: శ్రీకృష్ణదేవరాయలు
   summary: >-
-    Under Kṛṣṇadēvarāya the empire is at its height, and Telugu becomes the first language of its literary court,
-    alongside Sanskrit, Kannada and Tamil.
-  actors: [Kṛṣṇadēvarāya]
+    Kr̥ṣṇadēvarāya came to the throne of Vijayanagara in 1509, after his half-brother Vīranarasiṁha.
+    Under him the empire was at its height.
+    He took the forts of Udayagiri, Koṇḍavīḍu and Koṇḍapalli from the Gajapati king of Orissa, whose daughter he married, and in 1520 he won Raichur from the sultan of Bijapur.
+
+    The Portuguese traveller Domingo Paes saw him about that year.
+    He describes a cheerful man, marked by smallpox, "a great ruler and a man of much justice, but subject to sudden fits of rage".
+    He sums him up as "gallant and perfect" in all things.
+
+    The king supported poets in Sanskrit, Kannada and Tamil, but Telugu was the main literary language of his court.
+    He wrote in it himself.
+    In his Āmuktamālyada a god addresses him as the king of Kannada, and asks him for a poem in Telugu.
+  actors: [Kr̥ṣṇadēvarāya, Domingo Paes]
   tags: [scholarly]
-  sources: [narayanarao-shulman2002, reddy2010]
-  status: unverified
+  variants:
+    - claim: He died on 17 October 1529.
+      sources: [{ key: wp-krishnadevaraya, loc: "lead" }]
+    - claim: His reign ran to 1530, the year in which his brother Acyuta followed him.
+      sources: [{ key: sewell1900, loc: "p. 180 (table)" }, { key: veeresalingam-akc2, loc: "Kr̥ṣṇadēvarāyalu, p. 9" }, { key: arudra-samagra, loc: "vol. 5, p. 101" }]
+  sources:
+    - { key: sewell1900, loc: "pp. 120–122; Narrative of Domingo Paes, pp. 246–247" }
+    - { key: reddy2011, loc: "pp. 44, 49–50, 61, 67–68, 119" }
+  reading: [narayanarao-shulman2002, reddy2010]
+  region: Vijayanagara (Hampi), on the Tungabhadra
+  terms: [vijayanagara]
+  image:
+    file: Bronze statues of King Krishnadevaraya and his queen consorts, Chinna Devi and Tirumala Devi.jpg
+    caption: Bronze statues of Kr̥ṣṇadēvarāya and his queens Cinnādēvi and Tirumaladēvi in the temple at Tirumala, photographed for a report of 1930.
+    credit: The Tirupati Devasthanam Epigraphical Report (1930)
+    license: Public domain
+  detail: corpus/03-literature/02-court-poetry.md
+  status: verified
+  verified_on: 2026-12-18
 
 - id: amuktamalyada
   kind: literature
@@ -21,14 +47,49 @@
   title: Āmuktamālyada and "dēśa bhāṣalandu telugu lessa"
   te: దేశ భాషలందు తెలుగు లెస్స
   summary: >-
-    The emperor's own Telugu poem tells the story of Āṇḍāḷ.
-    In its opening, the god Āndhra Viṣṇu tells him to write in Telugu, because among the regional languages Telugu is the finest.
-    The line is still the most quoted praise of the language.
-  actors: [Kṛṣṇadēvarāya]
+    On his way to war in Kaliṅga, Kr̥ṣṇadēvarāya writes, he fasted for a day at the temple of Āndhra Viṣṇu at Śrīkākuḷam, in the Krishna delta.
+    Before dawn the god came to him in a dream.
+    You have written all these works in Sanskrit, he said; is a poem in Telugu beyond you?
+
+    Then comes the most quoted praise of the language.
+    Why Telugu?
+    Because the country is Telugu, the god is a Telugu king, and Telugu is one of a kind.
+    "After speaking with all your lords at court, didn't you realize - among all the regional languages, Telugu is the best!"
+
+    The line has an older twin.
+    A verse in Vinukoṇḍa Vallabharāya's play Krīḍābhirāmamu, of about a century before, has the same words, "dēśa bhāṣalandu tenugu lessa".
+    There Sanskrit is the mother of all languages, and Telugu the daughter who is finer than her mother.
+
+    The story the god asks for is his own wedding to Āṇḍāḷ, the Tamil poet-saint who wore his garlands before they were offered to him.
+    Āmuktamālyada means "she who gave the garland she had worn".
+  actors: [Kr̥ṣṇadēvarāya, Āṇḍāḷ, Vinukoṇḍa Vallabharāya]
   tags: [scholarly]
-  sources: [amuktamalyada, reddy2010]
+  variants:
+    - claim: The dream, if it is to be dated, fell on 27 January 1519, or on 3 November of that year.
+      sources: [{ key: arudra-samagra, loc: "vol. 5, p. 92" }]
+    - claim: Verses in the poem recall the king's battles as late as 1522 and 1523, so it was finished after them.
+      sources: [{ key: reddy2011, loc: "p. 67 (table)" }]
+    - claim: >-
+        Allasāni Peddana wrote the poem for the king.
+        Arudra traces the claim to the grammarian Appakavi, and both he and Veeresalingam reject it.
+      sources: [{ key: arudra-samagra, loc: "vol. 5, pp. 89–92" }, { key: veeresalingam-akc2, loc: "Kr̥ṣṇadēvarāyalu, p. 34" }]
+  sources:
+    - { key: amuktamalyada, loc: "1.11–17, pp. 3–5" }
+    - { key: reddy2011, loc: "pp. 4, 49–50, 119–120" }
+    - { key: kridabhiramamu, loc: "verse 37, p. 95" }
+    - { key: chenchiah1928, loc: "pp. 66, 70–71" }
+    - { key: arudra-samagra, loc: "vol. 5, pp. 76–77" }
+  reading: [reddy2010]
+  region: Śrīkākuḷam, Krishna delta
+  terms: [alvars, prabandha]
+  image:
+    file: Amuktamalyada by Krishnadevaraya.jpg
+    caption: The title page of an edition of the Āmuktamālyada with a Telugu commentary, printed at Madras in 1907.
+    credit: Telugu Collection for the British Library, London
+    license: Public domain
   detail: corpus/03-literature/02-court-poetry.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: manucharitramu
   kind: literature
@@ -37,13 +98,39 @@
   title: Allasāni Peddana's Manucaritramu, the model prabandha
   te: మనుచరిత్రము
   summary: >-
-    Peddana expands a short Purāṇic episode into an ornate, self-contained narrative poem.
-    Manucaritramu sets the pattern for the prabandha, and Peddana is honoured as āndhra kavitā pitāmaha, grandfather of Telugu poetry.
-  actors: [Allasāni Peddana, Kṛṣṇadēvarāya]
-  tags: [scholarly]
-  sources: [narayanarao-shulman2002]
+    Kr̥ṣṇadēvarāya sat among scholars in his hall Bhuvanavijaya, "Conquest of the World", and asked Allasāni Peddana for a poem.
+    Of the seven things a man can leave behind, from a son to a temple, only a poem does not decay, he said.
+    He called Peddana āndhra kavitā pitāmaha, the grandfather of Telugu poetry, and chose the subject himself: the birth of Svārōciṣa Manu, as the Mārkaṇḍēya Purāṇa tells it.
+    So Peddana describes it at the start of the Manucaritramu, which he dedicated to the king.
+
+    In the story a pious Brahmin travels by magic to the Himalaya, where a heavenly woman falls in love with him.
+    He refuses her.
+    A gandharva who wants her takes on the Brahmin's shape and is accepted, and the Manu is descended from their union.
+
+    Earlier Telugu poets had mostly retold whole epics and Purāṇas.
+    Peddana took one episode and filled it out with description and invention of his own, and poets took his way of doing it as their model.
+
+    In a verse said to be Peddana's, written after the king's death, he remembers that Kr̥ṣṇadēvarāya lifted his palanquin with his own hand when the poem was presented.
+  actors: [Allasāni Peddana, Kr̥ṣṇadēvarāya]
+  tags: [scholarly, traditional]
+  variants:
+    - claim: The founder of the prabandha was the king himself, with the Āmuktamālyada; Peddana made it the standard form.
+      sources: [{ key: chenchiah1928, loc: "pp. 70, 72" }]
+    - claim: >-
+        The Manucaritramu came first.
+        The Āmuktamālyada takes most of its praise of the royal line from it.
+      sources: [{ key: reddy2011, loc: "p. 111" }, { key: arudra-samagra, loc: "vol. 5, pp. 89–90" }]
+  sources:
+    - { key: manucharitramu-text, loc: "1.13–17, pp. 16–18; colophon of canto 1, p. 80" }
+    - { key: veeresalingam-akc2, loc: "Allasāni Peddanna, pp. 39, 42–43" }
+    - { key: chenchiah1928, loc: "pp. 72–74" }
+    - { key: krishnaswami1919, loc: "pp. 132, 152–153" }
+  reading: [narayanarao-shulman2002]
+  region: Vijayanagara (Hampi), on the Tungabhadra
+  terms: [prabandha, vijayanagara]
   detail: corpus/03-literature/02-court-poetry.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: ashtadiggajas
   kind: literature
@@ -52,20 +139,46 @@
   title: The Aṣṭadiggajas, the eight elephants of the court
   te: అష్టదిగ్గజాలు
   summary: >-
-    Tradition seats eight great poets at Kṛṣṇadēvarāya's court, usually Peddana, Nandi Timmana, Dhūrjaṭi,
-    Mādayagāri Mallana, Ayyalarāju Rāmabhadruḍu, Piṅgaḷi Sūranna, Rāmarājabhūṣaṇuḍu and Tenāli Rāmakr̥ṣṇa.
-  tags: [traditional, folk]
+    Tradition seats eight great Telugu poets around Kr̥ṣṇadēvarāya, as the eight elephants of the directions stand around the world.
+    The usual list is Allasāni Peddana, Nandi Timmana, Ayyalarāju Rāmabhadruḍu, Dhūrjaṭi, Mādayagāri Mallana, Piṅgaḷi Sūranna, Rāmarājabhūṣaṇuḍu and Tenāli Rāmakr̥ṣṇa.
+
+    There does seem to have been such a group.
+    An inscription from Tippalūru, in the Kadapa country, says that the king had given that village to the aṣṭadiggajas.
+    But it was set up later, by others, and it does not name the poets or say in what languages they wrote.
+
+    The names are therefore guesswork, and they do not all fit.
+    Peddana and Timmana dedicated poems to the king.
+    The last three on the list almost certainly wrote after his time, under Rāma Rāya, who was defeated at Talikota in 1565, or later still.
+
+    Tenāli Rāmakr̥ṣṇa is remembered across the Telugu country as the court jester of a hundred stories.
+    The poet who wrote the Pāṇḍuraṅga Māhātmyamu under that name is serious and devout.
+  actors: [Allasāni Peddana, Nandi Timmana, Dhūrjaṭi, Piṅgaḷi Sūranna, Tenāli Rāmakr̥ṣṇa, Kr̥ṣṇadēvarāya]
+  tags: [traditional, disputed, folk]
   variants:
     - claim: >-
-        The list is a later tradition. Several of the eight wrote after Kṛṣṇadēvarāya's death,
-        and the membership differs between sources.
-      sources: [narayanarao-shulman2002]
-    - claim: >-
-        Tenāli Rāmakr̥ṣṇa's fame as the court jester comes from folk tales that are separate from the poet's own work.
-      sources: [narayanarao-shulman2002]
-  sources: [narayanarao-shulman2002]
+        The eight cannot be named for certain, and need not all have been Telugu poets.
+        Scholars have drawn up differing lists, some of which bring in Rādhāmādhavakavi or Rudrakavi.
+      sources: [{ key: arudra-samagra, loc: "vol. 5, pp. 95–97" }]
+    - claim: Ayyalarāju Rāmabhadruḍu was a very young poet in the king's time, and began a book at his order.
+      sources: [{ key: veeresalingam-akc2, loc: "Kr̥ṣṇadēvarāyalu, p. 30" }]
+    - claim: Rāmabhadruḍu lived about 1550, and it cannot be said whether he was there in the king's time.
+      sources: [{ key: arudra-samagra, loc: "vol. 6, p. 55" }]
+  sources:
+    - { key: arudra-samagra, loc: "vol. 5, pp. 95–96" }
+    - { key: veeresalingam-akc2, loc: "Kr̥ṣṇadēvarāyalu, pp. 29–30" }
+    - { key: chenchiah1928, loc: "pp. 26, 72, 83" }
+    - { key: reddy2011, loc: "p. 50" }
+  reading: [narayanarao-shulman2002]
+  region: Vijayanagara (Hampi), on the Tungabhadra
+  terms: [diggaja, prabandha, vijayanagara]
+  image:
+    file: Model of court in Sri Krishnadevaraya asthanam.jpg
+    caption: A modern model of Kr̥ṣṇadēvarāya's court, with the eight poets seated on either side of the king.
+    credit: IM3847
+    license: CC BY-SA 4.0
   detail: corpus/03-literature/02-court-poetry.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18
 
 - id: molla-ramayanamu
   kind: literature

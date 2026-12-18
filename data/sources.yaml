@@ -385,9 +385,45 @@
 - key: amuktamalyada
   short: "Āmuktamālyada"
   kind: primary
-  author: Kṛṣṇadevarāya
+  author: Kr̥ṣṇadēvarāya
   title: Āmuktamālyada
   te: ఆముక్తమాల్యద
+  publisher: Edition of 1966, on Telugu Wikisource
+  year: 1966
+  url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%AE%E0%B1%81%E0%B0%95%E0%B1%8D%E0%B0%A4%E0%B0%AE%E0%B0%BE%E0%B0%B2%E0%B1%8D%E0%B0%AF%E0%B0%A6/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81
+  note: The link is to the first canto, which has the dream of Āndhra Viṣṇu.
+
+- key: potana-bhagavatamu-text
+  short: "Pōtana, Bhāgavatamu"
+  kind: primary
+  author: Bammera Pōtana
+  title: Āndhra Mahābhāgavatamu
+  te: పోతన తెలుగు భాగవతము
+  publisher: Telugu Wikisource, with a modern paraphrase
+  url: https://te.wikisource.org/wiki/%E0%B0%AA%E0%B1%8B%E0%B0%A4%E0%B0%A8_%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%B5%E0%B0%A4%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B0%82%E0%B0%A7%E0%B0%AE%E0%B1%81/%E0%B0%95%E0%B1%83%E0%B0%A4%E0%B0%BF%E0%B0%AA%E0%B0%A4%E0%B0%BF_%E0%B0%A8%E0%B0%BF%E0%B0%B0%E0%B1%8D%E0%B0%A3%E0%B0%AF%E0%B0%AE%E0%B1%81
+  note: The link is to the part of the preface where Pōtana tells how and for whom he wrote the poem.
+
+- key: manucharitramu-text
+  short: "Peddana, Manucaritramu"
+  kind: primary
+  author: Allasāni Peddana
+  title: Manucaritramu
+  te: మనుచరిత్రము
+  publisher: Edition of 1951, on Telugu Wikisource
+  year: 1951
+  url: https://te.wikisource.org/wiki/%E0%B0%AE%E0%B0%A8%E0%B1%81%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81
+  note: With a Telugu commentary. The link is to the first canto.
+
+- key: kridabhiramamu
+  short: "Vallabharāya, Krīḍābhirāmamu"
+  kind: primary
+  author: Vinukoṇḍa Vallabharāya
+  title: Krīḍābhirāmamu
+  te: క్రీడాభిరామము
+  publisher: Emesco edition of 1972, on Telugu Wikisource
+  year: 1972
+  url: https://te.wikisource.org/wiki/%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%A1%E0%B0%BE%E0%B0%AD%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%81_(%E0%B0%8E%E0%B0%AE%E0%B1%86%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B1%8B)/%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%A1%E0%B0%BE%E0%B0%AD%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%AE%E0%B1%81
+  note: A street play set in Warangal.
 
 - key: reddy2010
   short: "Reddy 2010"
@@ -396,6 +432,16 @@
   title: "Giver of the Worn Garland: Krishnadevaraya's Amuktamalyada"
   publisher: Penguin
   year: 2010
+
+- key: reddy2011
+  short: "Reddy 2011"
+  kind: secondary
+  author: Srinivas G. Reddy
+  title: "The Amuktamalyada of Krsnadevaraya: Language, Power & Devotion in Sixteenth Century South India"
+  publisher: Doctoral dissertation, University of California, Berkeley
+  year: 2011
+  url: https://archive.org/details/amuktamalyada_202412
+  note: Translates and annotates selected verses, the dream of Āndhra Viṣṇu among them.
 
 # --- Literature: scholarship and anthologies ---
 
@@ -464,7 +510,7 @@
   title: Samagra Āndhra Sāhityam
   te: సమగ్ర ఆంధ్ర సాహిత్యం
   url: https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%AE%E0%B0%97%E0%B1%8D%E0%B0%B0_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%BE%E0%B0%B9%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%AF%E0%B0%82_(5)
-  note: Multi-volume history of Telugu literature, the fullest survey in Telugu. The link is to volume 5 (1989).
+  note: Multi-volume history of Telugu literature, the fullest survey in Telugu. The link is to volume 5 (1989); volume 6 is on Telugu Wikisource too.
 
 # --- History and society ---
 
@@ -477,6 +523,45 @@
   publisher: Hitakarini Samajam, Rajahmundry (reprint; Wikisource dates it 1949)
   url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%B5%E0%B1%81%E0%B0%B2_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/%E0%B0%A8%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AF%E0%B0%AD%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%81
   note: The first history of Telugu poets. Its chapter on Nannaya argues at length that the Āndhra Śabdacintāmaṇi is not his.
+
+- key: veeresalingam-akc2
+  short: "Veeresalingam, Āndhra Kavula Caritramu 2"
+  kind: secondary
+  author: Kandukuri Veeresalingam
+  title: Āndhra Kavula Caritramu, part 2 (Madhya kavulu)
+  te: ఆంధ్ర కవుల చరిత్రము, రెండవ భాగము
+  publisher: Telugu Wikisource, which dates the edition 1949
+  url: https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%95%E0%B0%B5%E0%B1%81%E0%B0%B2_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81_-_%E0%B0%B0%E0%B1%86%E0%B0%82%E0%B0%A1%E0%B0%B5_%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/%E0%B0%95%E0%B1%83%E0%B0%B7%E0%B1%8D%E0%B0%A3%E0%B0%A6%E0%B1%87%E0%B0%B5%E0%B0%B0%E0%B0%BE%E0%B0%AF%E0%B0%B2%E0%B1%81
+  note: The poets from Kr̥ṣṇadēvarāya's time on. The link is to the chapter on the king.
+
+- key: chenchiah1928
+  short: "Chenchiah & Bhujanga Rao 1928"
+  kind: secondary
+  author: P. Chenchiah and Raja M. Bhujanga Rao
+  title: A History of Telugu Literature
+  publisher: Association Press, Calcutta, and Oxford University Press, London (The Heritage of India Series)
+  year: 1928
+  url: https://archive.org/details/historyoftelugul00chen
+
+- key: sewell1900
+  short: "Sewell 1900"
+  kind: secondary
+  author: Robert Sewell
+  title: "A Forgotten Empire (Vijayanagar): A Contribution to the History of India"
+  publisher: Swan Sonnenschein, London
+  year: 1900
+  url: https://archive.org/details/a-forgotten-empire
+  note: Contains translations of the accounts of the Portuguese travellers Domingo Paes and Fernão Nuniz.
+
+- key: krishnaswami1919
+  short: "Krishnaswami Aiyangar 1919"
+  kind: secondary
+  author: S. Krishnaswami Aiyangar
+  title: Sources of Vijayanagar History
+  publisher: University of Madras
+  year: 1919
+  url: https://archive.org/details/cu31924024120150
+  note: Extracts from Sanskrit and Telugu works, with summaries in English.
 
 - key: parabrahmasastry1975
   short: "Parabrahma Sastry 1975"
@@ -916,3 +1001,10 @@
   title: Annamacharya
   publisher: Wikipedia, revision of 23 October 2026
   url: https://en.wikipedia.org/w/index.php?title=Annamacharya&oldid=1381659086
+
+- key: wp-krishnadevaraya
+  short: "Wikipedia: Krishnadevaraya"
+  kind: reference
+  title: Krishnadevaraya
+  publisher: Wikipedia, revision of 21 November 2026
+  url: https://en.wikipedia.org/w/index.php?title=Krishnadevaraya&oldid=1386872675
