@@ -38,6 +38,8 @@ const SOURCE_KEYS = new Set(["key", "short", "kind", "author", "title", "te", "p
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ERA_ID_RE = /^\d\d-[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const TELUGU_RE = /[ఀ-౿]/;
+// Letters that only scholarly romanization uses: names are written in Telugu script instead.
+const ROMANIZED_RE = /[āīūēōṛṭḍṇḷḻṟṅñśṣṁḥ]|r\u0325/i;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 /** Human-readable year: -300 -> "300 BCE", 575 -> "575 CE", 1509 -> "1509". */
@@ -61,6 +63,9 @@ export function formatEraSpan(era) {
   if (era.end === undefined) return `${formatYear(era.start)} to the present`;
   return `${formatYear(era.start)}–${formatYear(era.end)}`;
 }
+
+/** True when a name is romanized with diacritics ("Śrīnātha") rather than written as "శ్రీనాథుడు (Srinatha)". */
+export const isRomanized = (s) => ROMANIZED_RE.test(String(s).normalize("NFC"));
 
 /** A source citation can be "key" or { key, loc }. */
 function normalizeCitation(c) {
@@ -155,6 +160,7 @@ function validateGlossary(glossary, errors) {
     keys.add(g.key);
     for (const f of ["term", "note"]) if (!isText(g[f])) errors.push(`${where}: missing ${f}`);
     if (g.te !== undefined && (!isText(g.te) || !TELUGU_RE.test(g.te))) errors.push(`${where}: te must be Telugu script`);
+    if (isText(g.term) && isRomanized(g.term)) errors.push(`${where}: write term in plain English letters and the Telugu in te`);
   });
   return keys;
 }
@@ -190,6 +196,9 @@ function validateEvent(root, ev, era, where, sourceKeys, termKeys, errors) {
   }
 
   if (ev.actors !== undefined && (!Array.isArray(ev.actors) || !ev.actors.every(isText))) errors.push(`${where}: actors must be a list of names`);
+  for (const s of [ev.title, ev.region, ev.image?.caption, ...(Array.isArray(ev.actors) ? ev.actors : [])]) {
+    if (isText(s) && isRomanized(s)) errors.push(`${where}: write names in Telugu script with plain English in brackets, not "${s}"`);
+  }
   const tags = ev.tags ?? [];
   if (!Array.isArray(tags)) errors.push(`${where}: tags must be a list`);
   else for (const t of tags) if (!(t in TAGS)) errors.push(`${where}: unknown tag "${t}" (allowed: ${Object.keys(TAGS).join(", ")})`);

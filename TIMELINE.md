@@ -20,16 +20,16 @@
    The first full Telugu inscriptions, then the first Telugu verse carved in stone. Telugu becomes a language of record before it becomes a language of literature.
 
 4. **[From Nannaya to Errana](timeline/03-kavitraya-age.md)** (కవిత్రయ యుగం) · 1020–1400 · 12 events  
-   Nannaya begins the Telugu Mahābhārata and the literary language is born. Śaiva poets push toward native forms, Tikkana and Errana complete the epic, and the Kākatīya state rises and falls.
+   నన్నయ (Nannaya) begins the Telugu మహాభారతం (Mahabharata) and the literary language is born. శైవ (Shaiva) poets push toward native forms, తిక్కన (Tikkana) and ఎర్రన (Errana) complete the epic, and the కాకతీయ (Kakatiya) state rises and falls.
 
-5. **[The Age of Śrīnātha and Potana](timeline/04-srinatha-age.md)** (శ్రీనాథ యుగం) · 1400–1500 · 4 events  
-   Court poetry under the Reddi kings, Potana's Bhāgavatamu, and Annamayya's songs at Tirumala.
+5. **[The Age of Srinatha and Potana](timeline/04-srinatha-age.md)** (శ్రీనాథ యుగం) · 1400–1500 · 4 events  
+   Court poetry under the Reddi kings, పోతన's భాగవతము (Potana's Bhagavatamu), and అన్నమయ్య (Annamayya)'s songs at Tirumala.
 
 6. **[The Prabandha Age](timeline/05-prabandha-age.md)** (ప్రబంధ యుగం) · 1500–1600 · 9 events  
-   Vijayanagara under Kr̥ṣṇadēvarāya makes Telugu its prestige literary language. The prabandha becomes the defining classical form.
+   విజయనగరం (Vijayanagara) under కృష్ణదేవరాయలు (Krishnadevaraya) makes Telugu its prestige literary language. The prabandha becomes the defining classical form.
 
 7. **[The Southern and Deccan Courts](timeline/06-southern-courts.md)** (దక్షిణాంధ్ర యుగం) · 1600–1800 · 7 events  
-   After Vijayanagara, Telugu literature flourishes in the Nāyaka courts of the Tamil country and at Golconda: dance-drama, padams and the songs of the composers.
+   After విజయనగరం (Vijayanagara), Telugu literature flourishes in the నాయక (Nayaka) courts of the Tamil country and at Golconda: dance-drama, padams and the songs of the composers.
 
 8. **[Print and the Colonial Encounter](timeline/07-print-age.md)** (ముద్రణ యుగం) · 1800–1900 · 9 events  
    Grammars, dictionaries and printing presses. Colonial Madras proves the Dravidian family, and the first Telugu novels and plays appear.

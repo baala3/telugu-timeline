@@ -4,12 +4,12 @@
   kind: polity
   year: 1509
   end: 1529
-  title: Kr̥ṣṇadēvarāya rules Vijayanagara
+  title: కృష్ణదేవరాయలు (Krishnadevaraya) rules విజయనగరం (Vijayanagara)
   te: శ్రీకృష్ణదేవరాయలు
   summary: >-
-    Kr̥ṣṇadēvarāya came to the throne of Vijayanagara in 1509, after his half-brother Vīranarasiṁha.
+    కృష్ణదేవరాయలు (Krishnadevaraya) came to the throne of విజయనగరం (Vijayanagara) in 1509, after his half-brother వీరనరసింహుడు (Viranarasimha).
     Under him the empire was at its height.
-    He took the forts of Udayagiri, Koṇḍavīḍu and Koṇḍapalli from the Gajapati king of Orissa, whose daughter he married, and in 1520 he won Raichur from the sultan of Bijapur.
+    He took the forts of Udayagiri, కొండవీడు (Kondavidu) and కొండపల్లి (Kondapalli) from the Gajapati king of Orissa, whose daughter he married, and in 1520 he won Raichur from the sultan of Bijapur.
 
     The Portuguese traveller Domingo Paes saw him about that year.
     He describes a cheerful man, marked by smallpox, "a great ruler and a man of much justice, but subject to sudden fits of rage".
@@ -17,23 +17,23 @@
 
     The king supported poets in Sanskrit, Kannada and Tamil, but Telugu was the main literary language of his court.
     He wrote in it himself.
-    In his Āmuktamālyada a god addresses him as the king of Kannada, and asks him for a poem in Telugu.
-  actors: [Kr̥ṣṇadēvarāya, Domingo Paes]
+    In his ఆముక్తమాల్యద (Amuktamalyada) a god addresses him as the king of Kannada, and asks him for a poem in Telugu.
+  actors: [కృష్ణదేవరాయలు (Krishnadevaraya), Domingo Paes]
   tags: [scholarly]
   variants:
     - claim: He died on 17 October 1529.
       sources: [{ key: wp-krishnadevaraya, loc: "lead" }]
     - claim: His reign ran to 1530, the year in which his brother Acyuta followed him.
-      sources: [{ key: sewell1900, loc: "p. 180 (table)" }, { key: veeresalingam-akc2, loc: "Kr̥ṣṇadēvarāyalu, p. 9" }, { key: arudra-samagra, loc: "vol. 5, p. 101" }]
+      sources: [{ key: sewell1900, loc: "p. 180 (table)" }, { key: veeresalingam-akc2, loc: "కృష్ణదేవరాయలు, p. 9" }, { key: arudra-samagra, loc: "vol. 5, p. 101" }]
   sources:
     - { key: sewell1900, loc: "pp. 120–122; Narrative of Domingo Paes, pp. 246–247" }
     - { key: reddy2011, loc: "pp. 44, 49–50, 61, 67–68, 119" }
   reading: [narayanarao-shulman2002, reddy2010]
-  region: Vijayanagara (Hampi), on the Tungabhadra
+  region: విజయనగరం (Vijayanagara, Hampi), on the Tungabhadra
   terms: [vijayanagara]
   image:
     file: Bronze statues of King Krishnadevaraya and his queen consorts, Chinna Devi and Tirumala Devi.jpg
-    caption: Bronze statues of Kr̥ṣṇadēvarāya and his queens Cinnādēvi and Tirumaladēvi in the temple at Tirumala, photographed for a report of 1930.
+    caption: Bronze statues of కృష్ణదేవరాయలు (Krishnadevaraya) and his queens చిన్నాదేవి (Chinnadevi) and తిరుమలదేవి (Tirumaladevi) in the temple at Tirumala, photographed for a report of 1930.
     credit: The Tirupati Devasthanam Epigraphical Report (1930)
     license: Public domain
   detail: corpus/03-literature/02-court-poetry.md
@@ -44,10 +44,10 @@
   kind: literature
   year: 1520
   approx: true
-  title: Āmuktamālyada and "dēśa bhāṣalandu telugu lessa"
+  title: ఆముక్తమాల్యద (Amuktamalyada) and "దేశ భాషలందు తెలుగు లెస్స" (desa bhashalandu telugu lessa)
   te: దేశ భాషలందు తెలుగు లెస్స
   summary: >-
-    On his way to war in Kaliṅga, Kr̥ṣṇadēvarāya writes, he fasted for a day at the temple of Āndhra Viṣṇu at Śrīkākuḷam, in the Krishna delta.
+    On his way to war in కళింగ (Kalinga), కృష్ణదేవరాయలు (Krishnadevaraya) writes, he fasted for a day at the temple of ఆంధ్ర విష్ణువు (Andhra Vishnu) at శ్రీకాకుళం (Srikakulam), in the Krishna delta.
     Before dawn the god came to him in a dream.
     You have written all these works in Sanskrit, he said; is a poem in Telugu beyond you?
 
@@ -57,12 +57,12 @@
     "After speaking with all your lords at court, didn't you realize - among all the regional languages, Telugu is the best!"
 
     The line has an older twin.
-    A verse in Vinukoṇḍa Vallabharāya's play Krīḍābhirāmamu, of about a century before, has the same words, "dēśa bhāṣalandu tenugu lessa".
+    A verse in వినుకొండ వల్లభరాయుడు (Vinukonda Vallabharaya)'s play క్రీడాభిరామము (Kridabhiramamu), of about a century before, has the same words, "దేశ భాషలందు తెనుగు లెస్స" (desa bhashalandu tenugu lessa).
     There Sanskrit is the mother of all languages, and Telugu the daughter who is finer than her mother.
 
-    The story the god asks for is his own wedding to Āṇḍāḷ, the Tamil poet-saint who wore his garlands before they were offered to him.
-    Āmuktamālyada means "she who gave the garland she had worn".
-  actors: [Kr̥ṣṇadēvarāya, Āṇḍāḷ, Vinukoṇḍa Vallabharāya]
+    The story the god asks for is his own wedding to ఆండాళ్ (Andal), the Tamil poet-saint who wore his garlands before they were offered to him.
+    ఆముక్తమాల్యద (Amuktamalyada) means "she who gave the garland she had worn".
+  actors: [కృష్ణదేవరాయలు (Krishnadevaraya), ఆండాళ్ (Andal), వినుకొండ వల్లభరాయుడు (Vinukonda Vallabharaya)]
   tags: [scholarly]
   variants:
     - claim: The dream, if it is to be dated, fell on 27 January 1519, or on 3 November of that year.
@@ -70,9 +70,9 @@
     - claim: Verses in the poem recall the king's battles as late as 1522 and 1523, so it was finished after them.
       sources: [{ key: reddy2011, loc: "p. 67 (table)" }]
     - claim: >-
-        Allasāni Peddana wrote the poem for the king.
-        Arudra traces the claim to the grammarian Appakavi, and both he and Veeresalingam reject it.
-      sources: [{ key: arudra-samagra, loc: "vol. 5, pp. 89–92" }, { key: veeresalingam-akc2, loc: "Kr̥ṣṇadēvarāyalu, p. 34" }]
+        అల్లసాని పెద్దన (Allasani Peddana) wrote the poem for the king.
+        ఆరుద్ర (Arudra) traces the claim to the grammarian అప్పకవి (Appakavi), and both he and వీరేశలింగం (Veeresalingam) reject it.
+      sources: [{ key: arudra-samagra, loc: "vol. 5, pp. 89–92" }, { key: veeresalingam-akc2, loc: "కృష్ణదేవరాయలు, p. 34" }]
   sources:
     - { key: amuktamalyada, loc: "1.11–17, pp. 3–5" }
     - { key: reddy2011, loc: "pp. 4, 49–50, 119–120" }
@@ -80,11 +80,11 @@
     - { key: chenchiah1928, loc: "pp. 66, 70–71" }
     - { key: arudra-samagra, loc: "vol. 5, pp. 76–77" }
   reading: [reddy2010]
-  region: Śrīkākuḷam, Krishna delta
+  region: శ్రీకాకుళం (Srikakulam), Krishna delta
   terms: [alvars, prabandha]
   image:
     file: Amuktamalyada by Krishnadevaraya.jpg
-    caption: The title page of an edition of the Āmuktamālyada with a Telugu commentary, printed at Madras in 1907.
+    caption: The title page of an edition of the ఆముక్తమాల్యద (Amuktamalyada) with a Telugu commentary, printed at Madras in 1907.
     credit: Telugu Collection for the British Library, London
     license: Public domain
   detail: corpus/03-literature/02-court-poetry.md
@@ -95,38 +95,38 @@
   kind: literature
   year: 1520
   approx: true
-  title: Allasāni Peddana's Manucaritramu, the model prabandha
+  title: అల్లసాని పెద్దన's మనుచరిత్రము (Allasani Peddana's Manucharitramu), the model prabandha
   te: మనుచరిత్రము
   summary: >-
-    Kr̥ṣṇadēvarāya sat among scholars in his hall Bhuvanavijaya, "Conquest of the World", and asked Allasāni Peddana for a poem.
+    కృష్ణదేవరాయలు (Krishnadevaraya) sat among scholars in his hall Bhuvanavijaya, "Conquest of the World", and asked అల్లసాని పెద్దన (Allasani Peddana) for a poem.
     Of the seven things a man can leave behind, from a son to a temple, only a poem does not decay, he said.
-    He called Peddana āndhra kavitā pitāmaha, the grandfather of Telugu poetry, and chose the subject himself: the birth of Svārōciṣa Manu, as the Mārkaṇḍēya Purāṇa tells it.
-    So Peddana describes it at the start of the Manucaritramu, which he dedicated to the king.
+    He called పెద్దన ఆంధ్ర కవితా పితామహ (andhra kavita pitamaha), the grandfather of Telugu poetry, and chose the subject himself: the birth of స్వారోచిష మనువు (Svarochisha Manu), as the మార్కండేయ పురాణం (Markandeya Purana) tells it.
+    So పెద్దన describes it at the start of the మనుచరిత్రము (Manucharitramu), which he dedicated to the king.
 
     In the story a pious Brahmin travels by magic to the Himalaya, where a heavenly woman falls in love with him.
     He refuses her.
     A gandharva who wants her takes on the Brahmin's shape and is accepted, and the Manu is descended from their union.
 
-    Earlier Telugu poets had mostly retold whole epics and Purāṇas.
-    Peddana took one episode and filled it out with description and invention of his own, and poets took his way of doing it as their model.
+    Earlier Telugu poets had mostly retold whole epics and పురాణాలు.
+    పెద్దన took one episode and filled it out with description and invention of his own, and poets took his way of doing it as their model.
 
-    In a verse said to be Peddana's, written after the king's death, he remembers that Kr̥ṣṇadēvarāya lifted his palanquin with his own hand when the poem was presented.
-  actors: [Allasāni Peddana, Kr̥ṣṇadēvarāya]
+    In a verse said to be పెద్దన's, written after the king's death, he remembers that కృష్ణదేవరాయలు lifted his palanquin with his own hand when the poem was presented.
+  actors: [అల్లసాని పెద్దన (Allasani Peddana), కృష్ణదేవరాయలు (Krishnadevaraya)]
   tags: [scholarly, traditional]
   variants:
-    - claim: The founder of the prabandha was the king himself, with the Āmuktamālyada; Peddana made it the standard form.
+    - claim: The founder of the prabandha was the king himself, with the ఆముక్తమాల్యద (Amuktamalyada); పెద్దన made it the standard form.
       sources: [{ key: chenchiah1928, loc: "pp. 70, 72" }]
     - claim: >-
-        The Manucaritramu came first.
-        The Āmuktamālyada takes most of its praise of the royal line from it.
+        The మనుచరిత్రము came first.
+        The ఆముక్తమాల్యద takes most of its praise of the royal line from it.
       sources: [{ key: reddy2011, loc: "p. 111" }, { key: arudra-samagra, loc: "vol. 5, pp. 89–90" }]
   sources:
     - { key: manucharitramu-text, loc: "1.13–17, pp. 16–18; colophon of canto 1, p. 80" }
-    - { key: veeresalingam-akc2, loc: "Allasāni Peddanna, pp. 39, 42–43" }
+    - { key: veeresalingam-akc2, loc: "అల్లసాని పెద్దన్న, pp. 39, 42–43" }
     - { key: chenchiah1928, loc: "pp. 72–74" }
     - { key: krishnaswami1919, loc: "pp. 132, 152–153" }
   reading: [narayanarao-shulman2002]
-  region: Vijayanagara (Hampi), on the Tungabhadra
+  region: విజయనగరం (Vijayanagara, Hampi), on the Tungabhadra
   terms: [prabandha, vijayanagara]
   detail: corpus/03-literature/02-court-poetry.md
   status: verified
@@ -136,44 +136,44 @@
   kind: literature
   year: 1520
   approx: true
-  title: The Aṣṭadiggajas, the eight elephants of the court
+  title: The అష్టదిగ్గజాలు (Ashtadiggajas), the eight elephants of the court
   te: అష్టదిగ్గజాలు
   summary: >-
-    Tradition seats eight great Telugu poets around Kr̥ṣṇadēvarāya, as the eight elephants of the directions stand around the world.
-    The usual list is Allasāni Peddana, Nandi Timmana, Ayyalarāju Rāmabhadruḍu, Dhūrjaṭi, Mādayagāri Mallana, Piṅgaḷi Sūranna, Rāmarājabhūṣaṇuḍu and Tenāli Rāmakr̥ṣṇa.
+    Tradition seats eight great Telugu poets around కృష్ణదేవరాయలు (Krishnadevaraya), as the eight elephants of the directions stand around the world.
+    The usual list is అల్లసాని పెద్దన (Allasani Peddana), నంది తిమ్మన (Nandi Timmana), అయ్యలరాజు రామభద్రుడు (Ayyalaraju Ramabhadrudu), ధూర్జటి (Dhurjati), మాదయగారి మల్లన (Madayagari Mallana), పింగళి సూరన్న (Pingali Suranna), రామరాజభూషణుడు (Ramarajabhushanudu) and తెనాలి రామకృష్ణుడు (Tenali Ramakrishna).
 
     There does seem to have been such a group.
-    An inscription from Tippalūru, in the Kadapa country, says that the king had given that village to the aṣṭadiggajas.
+    An inscription from తిప్పలూరు (Tippaluru), in the Kadapa country, says that the king had given that village to the అష్టదిగ్గజాలు (ashtadiggajas).
     But it was set up later, by others, and it does not name the poets or say in what languages they wrote.
 
     The names are therefore guesswork, and they do not all fit.
-    Peddana and Timmana dedicated poems to the king.
-    The last three on the list almost certainly wrote after his time, under Rāma Rāya, who was defeated at Talikota in 1565, or later still.
+    పెద్దన and తిమ్మన dedicated poems to the king.
+    The last three on the list almost certainly wrote after his time, under రామరాయలు (Rama Raya), who was defeated at Talikota in 1565, or later still.
 
-    Tenāli Rāmakr̥ṣṇa is remembered across the Telugu country as the court jester of a hundred stories.
-    The poet who wrote the Pāṇḍuraṅga Māhātmyamu under that name is serious and devout.
-  actors: [Allasāni Peddana, Nandi Timmana, Dhūrjaṭi, Piṅgaḷi Sūranna, Tenāli Rāmakr̥ṣṇa, Kr̥ṣṇadēvarāya]
+    తెనాలి రామకృష్ణుడు is remembered across the Telugu country as the court jester of a hundred stories.
+    The poet who wrote the పాండురంగ మాహాత్మ్యము (Panduranga Mahatmyamu) under that name is serious and devout.
+  actors: [అల్లసాని పెద్దన (Allasani Peddana), నంది తిమ్మన (Nandi Timmana), ధూర్జటి (Dhurjati), పింగళి సూరన్న (Pingali Suranna), తెనాలి రామకృష్ణుడు (Tenali Ramakrishna), కృష్ణదేవరాయలు (Krishnadevaraya)]
   tags: [traditional, disputed, folk]
   variants:
     - claim: >-
         The eight cannot be named for certain, and need not all have been Telugu poets.
-        Scholars have drawn up differing lists, some of which bring in Rādhāmādhavakavi or Rudrakavi.
+        Scholars have drawn up differing lists, some of which bring in రాధామాధవకవి (Radhamadhavakavi) or Rudrakavi.
       sources: [{ key: arudra-samagra, loc: "vol. 5, pp. 95–97" }]
-    - claim: Ayyalarāju Rāmabhadruḍu was a very young poet in the king's time, and began a book at his order.
-      sources: [{ key: veeresalingam-akc2, loc: "Kr̥ṣṇadēvarāyalu, p. 30" }]
-    - claim: Rāmabhadruḍu lived about 1550, and it cannot be said whether he was there in the king's time.
+    - claim: అయ్యలరాజు రామభద్రుడు was a very young poet in the king's time, and began a book at his order.
+      sources: [{ key: veeresalingam-akc2, loc: "కృష్ణదేవరాయలు, p. 30" }]
+    - claim: రామభద్రుడు lived about 1550, and it cannot be said whether he was there in the king's time.
       sources: [{ key: arudra-samagra, loc: "vol. 6, p. 55" }]
   sources:
     - { key: arudra-samagra, loc: "vol. 5, pp. 95–96" }
-    - { key: veeresalingam-akc2, loc: "Kr̥ṣṇadēvarāyalu, pp. 29–30" }
+    - { key: veeresalingam-akc2, loc: "కృష్ణదేవరాయలు, pp. 29–30" }
     - { key: chenchiah1928, loc: "pp. 26, 72, 83" }
     - { key: reddy2011, loc: "p. 50" }
   reading: [narayanarao-shulman2002]
-  region: Vijayanagara (Hampi), on the Tungabhadra
+  region: విజయనగరం (Vijayanagara, Hampi), on the Tungabhadra
   terms: [diggaja, prabandha, vijayanagara]
   image:
     file: Model of court in Sri Krishnadevaraya asthanam.jpg
-    caption: A modern model of Kr̥ṣṇadēvarāya's court, with the eight poets seated on either side of the king.
+    caption: A modern model of కృష్ణదేవరాయలు (Krishnadevaraya)'s court, with the eight poets seated on either side of the king.
     credit: IM3847
     license: CC BY-SA 4.0
   detail: corpus/03-literature/02-court-poetry.md
@@ -184,49 +184,49 @@
   kind: literature
   year: 1550
   approx: true
-  title: Molla's Rāmāyaṇamu
+  title: మొల్ల's రామాయణము (Molla's Ramayanamu)
   te: మొల్ల రామాయణము
   summary: >-
-    I know nothing of metre, grammar or figures of speech, Molla says at the start of her Rāmāyaṇamu.
-    She learned to make poems by the grace of Śrīkaṇṭha Mallēśvara, the god of Gōpavaram, near Nellore.
-    She names her father, Ātukūri Kēsana, a devotee of Śiva, and says that Rāma himself told her to write.
+    I know nothing of metre, grammar or figures of speech, మొల్ల (Molla) says at the start of her రామాయణము (Ramayanamu).
+    She learned to make poems by the grace of శ్రీకంఠ మల్లేశ్వరుడు (Srikantha Malleswara), the god of గోపవరం (Gopavaram), near Nellore.
+    She names her father, ఆతుకూరి కేసన (Atukuri Kesana), a devotee of శివుడు (Shiva), and says that రాముడు (Rama) himself told her to write.
 
     Then she says exactly what a poem should be.
     Telugu should touch the tongue like honey, with its meaning plain at once.
     A poem stitched from obscure words is "the mute chatting with the deaf".
 
     The poem is short, 871 verses and prose passages in all.
-    She did not simply follow Vālmīki.
-    In one scene the boatman Guha has heard that the dust of Rāma's feet turned a stone into a woman, and he washes them before he lets him near the boat.
-    Boys once learned the poem in village schools, and in 1928 it was called the most widely read of all the Telugu Rāmāyaṇas.
+    She did not simply follow వాల్మీకి (Valmiki).
+    In one scene the boatman Guha has heard that the dust of రాముడు's feet turned a stone into a woman, and he washes them before he lets him near the boat.
+    Boys once learned the poem in village schools, and in 1928 it was called the most widely read of all the Telugu రామాయణాలు (Ramayanas).
 
-    She is remembered as Kummari Molla, Molla of the potters.
+    She is remembered as కుమ్మరి మొల్ల (Kummari Molla), మొల్ల of the potters.
     The poem itself does not mention her caste.
-  actors: [Ātukūri Molla]
+  actors: [ఆతుకూరి మొల్ల (Atukuri Molla)]
   tags: [scholarly, traditional, disputed]
   variants:
     - claim: >-
-        She lived in Kr̥ṣṇadēvarāya's time (1509 to 1529).
+        She lived in కృష్ణదేవరాయలు (Krishnadevaraya)'s time (1509 to 1529).
         Many stories put her there, and she praises none of his poets, as a later writer might have done.
       sources: [{ key: veeresalingam-akc2, loc: "Kummara Molla, p. 90" }, { key: chenchiah1928, loc: "pp. 54, 77, 103" }]
     - claim: >-
-        She wrote a little after 1550, since some of her verses resemble those of Baicarāju Vēṅkaṭanātha, and before 1581.
+        She wrote a little after 1550, since some of her verses resemble those of బైచరాజు వేంకటనాథుడు (Baicharaju Venkatanatha), and before 1581.
       sources: [{ key: arudra-samagra, loc: "vol. 6, pp. 50–51" }]
     - claim: >-
-        She was of the time of Tikkana, in the thirteenth century.
-        Veeresalingam rejects this, because she praises Śrīnātha, who lived long after Tikkana.
+        She was of the time of తిక్కన (Tikkana), in the thirteenth century.
+        వీరేశలింగం (Veeresalingam) rejects this, because she praises శ్రీనాథుడు (Srinatha), who lived long after తిక్కన.
       sources: [{ key: veeresalingam-akc2, loc: "Kummara Molla, pp. 89–90" }]
     - claim: >-
-        She offered the poem to the Kākatīya king Pratāparudra.
-        His scholars objected that it was the work of a Śūdra, and he honoured her but took another Rāmāyaṇa.
-        The story is in Ēkāmranātha's Pratāpacaritra, written after 1581.
+        She offered the poem to the కాకతీయ (Kakatiya) king ప్రతాపరుద్రుడు (Prataparudra).
+        His scholars objected that it was the work of a శూద్రుడు (Sudra), and he honoured her but took another రామాయణం.
+        The story is in ఏకామ్రనాథుడు's ప్రతాపచరిత్ర (Ekamranatha's Pratapacharitra), written after 1581.
       sources: [{ key: arudra-samagra, loc: "vol. 6, pp. 50–51" }]
   sources:
-    - { key: molla-ramayanamu-text, loc: "preface, verses 9–17; colophon of the Bālakāṇḍa" }
+    - { key: molla-ramayanamu-text, loc: "preface, verses 9–17; colophon of the బాలకాండ" }
     - { key: arudra-samagra, loc: "vol. 6, pp. 48–51" }
     - { key: veeresalingam-akc2, loc: "Kummara Molla, pp. 89–91" }
     - { key: chenchiah1928, loc: "p. 103" }
-  region: Gōpavaram, near Nellore
+  region: గోపవరం (Gopavaram), near Nellore
   terms: [sudra]
   detail: corpus/03-literature/02-court-poetry.md
   status: verified
@@ -236,31 +236,31 @@
   kind: polity
   year: 1550
   end: 1580
-  title: Ibrāhīm Quṭb Shāh patronizes Telugu poets at Golconda
+  title: ఇబ్రహీం కుతుబ్ షా (Ibrahim Qutb Shah) patronizes Telugu poets at Golconda
   te: మల్కిభరాముడు
   summary: >-
-    Before he was sultan of Golconda, Ibrāhīm Quṭb Shāh was a refugee.
-    While his brother Jamshīd ruled, he lived at Vijayanagara under the protection of Rāma Rāya.
-    Veeresalingam says it was there, in the company of poets, that he came to love Telugu literature.
+    Before he was sultan of Golconda, ఇబ్రహీం కుతుబ్ షా (Ibrahim Qutb Shah) was a refugee.
+    While his brother జంషీద్ (Jamshid) ruled, he lived at విజయనగరం (Vijayanagara) under the protection of రామరాయలు (Rama Raya).
+    వీరేశలింగం (Veeresalingam) says it was there, in the company of poets, that he came to love Telugu literature.
     He was crowned on 27 July 1550, and reigned until his death on 2 June 1580.
 
-    Telugu poets turned his name into Malkibharāma.
-    Addaṅki Gaṅgādhara, a Brahmin poet of his court, dedicated to him the Tapatī Saṁvaraṇamu, a love story from the Mahābhārata.
+    Telugu poets turned his name into మల్కిభరాముడు (Malkibharama).
+    అద్దంకి గంగాధరుడు (Addanki Gangadhara), a Brahmin poet of his court, dedicated to him the తపతీ సంవరణము (Tapati Samvaranamu), a love story from the మహాభారతం (Mahabharata).
     In its preface the sultan chooses the subject himself.
-    He has been given many poems, he says, but as Kr̥ṣṇa among all the cowherd girls loved Rādhā best, so he longs for this one.
+    He has been given many poems, he says, but as కృష్ణుడు (Krishna) among all the cowherd girls loved రాధ (Radha) best, so he longs for this one.
 
-    The poem describes his court, with scholars of the Vedas and Purāṇas in one place and poets in another.
-    It is the only surviving poem known to be dedicated to him, though one of his officers received another, the Yayāti Caritramu.
-  actors: [Ibrāhīm Quṭb Shāh, Addaṅki Gaṅgādhara, Rāma Rāya]
+    The poem describes his court, with scholars of the Vedas and పురాణాలు (Puranas) in one place and poets in another.
+    It is the only surviving poem known to be dedicated to him, though one of his officers received another, the యయాతి చరిత్రము (Yayati Charitramu).
+  actors: [ఇబ్రహీం కుతుబ్ షా (Ibrahim Qutb Shah), అద్దంకి గంగాధరుడు (Addanki Gangadhara), రామరాయలు (Rama Raya)]
   tags: [scholarly]
   variants:
-    - claim: It was Kr̥ṣṇadēvarāya who gave him refuge.
+    - claim: It was కృష్ణదేవరాయలు (Krishnadevaraya) who gave him refuge.
       sources: [{ key: chenchiah1928, loc: "p. 84" }]
     - claim: He reigned until 1581.
-      sources: [{ key: veeresalingam-akc2, loc: "Addaṅki Gaṅgādharakavi, p. 122" }]
+      sources: [{ key: veeresalingam-akc2, loc: "అద్దంకి గంగాధరకవి, p. 122" }]
   sources:
     - { key: briggs-ferishta3, loc: "pp. 391–394, 445" }
-    - { key: veeresalingam-akc2, loc: "Addaṅki Gaṅgādharakavi, pp. 118–122" }
+    - { key: veeresalingam-akc2, loc: "అద్దంకి గంగాధరకవి, pp. 118–122" }
     - { key: arudra-samagra, loc: "vol. 6, pp. 67–70" }
     - { key: krishnaswami1919, loc: "p. 238" }
   reading: [narayanarao-shulman2002]
@@ -268,7 +268,7 @@
   terms: [qutb-shahis, prabandha]
   image:
     file: Tomb of Ibrahim Quli Qutb Shah.jpg
-    caption: The tomb of Ibrāhīm Quṭb Shāh at Hyderabad.
+    caption: The tomb of ఇబ్రహీం కుతుబ్ షా (Ibrahim Qutb Shah) at Hyderabad.
     credit: Bernard Gagnon
     license: CC BY-SA 3.0
   detail: corpus/03-literature/02-court-poetry.md
@@ -279,36 +279,36 @@
   kind: literature
   year: 1560
   approx: true
-  title: Piṅgaḷi Sūranna's Kaḷāpūrṇōdayamu, an original plot
+  title: పింగళి సూరన్న's కళాపూర్ణోదయము (Pingali Suranna's Kalapurnodayamu), an original plot
   te: కళాపూర్ణోదయము
   summary: >-
-    Telugu poets took their stories from the epics and Purāṇas.
-    Piṅgaḷi Sūranna made one up.
-    In his preface he promises Kr̥ṣṇarāja, the lord of Nandyāla who had asked him for a poem, "a most unheard-of story, wonderfully put together".
+    Telugu poets took their stories from the epics and పురాణాలు (Puranas).
+    పింగళి సూరన్న (Pingali Suranna) made one up.
+    In his preface he promises కృష్ణరాజు (Krishnaraja), the lord of నంద్యాల (Nandyala) who had asked him for a poem, "a most unheard-of story, wonderfully put together".
 
     It begins with a boast.
-    The heavenly dancer Rambhā is sure that no one can part her from her lover Nalakūbara, and the sage Nārada foretells that she will meet her double.
-    Soon there are two Rambhās and two Nalakūbaras, because a courtesan of Dvārakā and Nārada's own pupil have taken on their shapes.
+    The heavenly dancer రంభ (Rambha) is sure that no one can part her from her lover నలకూబరుడు (Nalakubara), and the sage నారదుడు (Narada) foretells that she will meet her double.
+    Soon there are two రంభలు and two నలకూబరులు, because a courtesan of ద్వారక (Dvaraka) and నారదుడు's own pupil have taken on their shapes.
     The tale moves on to magicians, human sacrifice and rebirth.
     Midway, a child two months old explains to a king's court who everyone there had been in their last lives.
 
     Much of this is told out of order, by the characters themselves.
     Critics have reached for other forms to describe it.
-    Arudra finds it part novel, part play and part film, and a history of 1928 calls it Telugu's Comedy of Errors.
-  actors: [Piṅgaḷi Sūranna, Kr̥ṣṇarāja of Nandyāla]
+    ఆరుద్ర (Arudra) finds it part novel, part play and part film, and a history of 1928 calls it Telugu's Comedy of Errors.
+  actors: [పింగళి సూరన్న (Pingali Suranna), కృష్ణరాజు (Krishnaraja) of నంద్యాల (Nandyala)]
   tags: [scholarly]
   variants:
     - claim: It was written around 1550.
       sources: [{ key: arudra-samagra, loc: "vol. 6, p. 106" }]
-    - claim: Its patron lived around 1560, going by his descent from Āravīṭi Bukkarāju.
-      sources: [{ key: veeresalingam-akc2, loc: "Piṅgaḷi Sūranāryuḍu, pp. 108, 114" }]
+    - claim: Its patron lived around 1560, going by his descent from ఆరవీటి బుక్కరాజు (Araviti Bukkaraju).
+      sources: [{ key: veeresalingam-akc2, loc: "పింగళి సూరనార్యుడు, pp. 108, 114" }]
   sources:
     - { key: kalapurnodayamu-text, loc: "1.10–16, pp. 3–6" }
     - { key: chenchiah1928, loc: "pp. 77–80" }
     - { key: arudra-samagra, loc: "vol. 6, pp. 105–106, 116" }
-    - { key: veeresalingam-akc2, loc: "Piṅgaḷi Sūranāryuḍu, p. 116" }
+    - { key: veeresalingam-akc2, loc: "పింగళి సూరనార్యుడు, p. 116" }
   reading: [narayanarao-shulman2002]
-  region: Nandyāla, Rayalaseema
+  region: నంద్యాల (Nandyala), Rayalaseema
   terms: [kavya, prabandha]
   detail: corpus/03-literature/02-court-poetry.md
   status: verified
@@ -320,29 +320,29 @@
   title: The battle of Talikota
   te: తళ్ళికోట యుద్ధం
   summary: >-
-    By the 1560s Vijayanagara was ruled by Rāma Rāya, who held the power while the king, Sadāśiva, lived in seclusion.
+    By the 1560s విజయనగరం (Vijayanagara) was ruled by రామరాయలు (Rama Raya), who held the power while the king, సదాశివ రాయలు (Sadasiva), lived in seclusion.
     The sultans of Ahmadnagar, Bijapur, Bidar and Golconda sealed an alliance with two royal marriages and marched against him.
-    Ibrāhīm Quṭb Shāh of Golconda, whom he had once sheltered, was among them.
+    ఇబ్రహీం కుతుబ్ షా (Ibrahim Qutb Shah) of Golconda, whom he had once sheltered, was among them.
 
     The armies met in January 1565 south of the Krishna, some twenty miles from the town of Talikota.
     The old regent directed the battle from a litter.
     His bearers dropped it when an elephant charged, and he was captured and beheaded.
     His head was raised on a spear, and his army fled.
 
-    The victors went on to plunder the capital, Vijayanagara, which never recovered.
-    The court moved to Penukoṇḍa.
+    The victors went on to plunder the capital, విజయనగరం, which never recovered.
+    The court moved to పెనుకొండ (Penukonda).
 
     For Telugu it was a turning point too.
-    Poets trained in the great days kept the kāvya going for about half a century more.
+    Poets trained in the great days kept the కావ్యం (kavya) going for about half a century more.
     After that, new work came mostly from the far south, from Tanjavur, Madurai, Pudukkottai and Mysore.
-  actors: [Rāma Rāya, Ḥusain Niẓām Shāh, ʿAlī ʿĀdil Shāh, Ibrāhīm Quṭb Shāh]
+  actors: [రామరాయలు (Rama Raya), హుసేన్ నిజాం షా (Husain Nizam Shah), అలీ ఆదిల్ షా (Ali Adil Shah), ఇబ్రహీం కుతుబ్ షా (Ibrahim Qutb Shah)]
   tags: [scholarly, disputed]
   variants:
     - claim: The battle was fought on Tuesday, 23 January 1565.
       sources: [{ key: sewell1900, loc: "p. 202" }, { key: wp-talikota, loc: "lead" }]
     - claim: It was fought on Friday, 25 January 1565.
       sources: [{ key: briggs-ferishta3, loc: "p. 414" }]
-    - claim: Vijayanagara lost because two Muslim commanders in its army changed sides.
+    - claim: విజయనగరం lost because two Muslim commanders in its army changed sides.
       sources: [{ key: briggs-ferishta3, loc: "p. 130, note, after Caesar Frederick" }]
     - claim: Many scholars reject the story of treachery, and explain the defeat by the sultans' better use of gunpowder.
       sources: [{ key: wp-talikota, loc: "Analysis of defeat" }]
@@ -359,8 +359,8 @@
   terms: [vijayanagara, deccan-sultanates, kavya]
   image:
     file: Battle of Talikota (formatted).jpg
-    caption: The battle, and the beheading of Rāma Rāya before Ḥusain Niẓām Shāh, in the Taʿrīf-i Ḥusain Shāhī, a chronicle made for the sultan's court.
-    credit: Unknown artist, Taʿrīf-i Ḥusain Shāhī
+    caption: The battle, and the beheading of రామరాయలు (Rama Raya) before హుసేన్ నిజాం షా (Husain Nizam Shah), in the Tarif-i Husain Shahi, a chronicle made for the sultan's court.
+    credit: Unknown artist, Tarif-i Husain Shahi
     license: Public domain
   detail: corpus/03-literature/02-court-poetry.md
   status: verified
@@ -370,32 +370,32 @@
   kind: literature
   year: 1578
   approx: true
-  title: Yayāti Caritramu, a kāvya in pure Telugu
+  title: యయాతి చరిత్రము (Yayati Charitramu), a కావ్యం (kavya) in pure Telugu
   te: యయాతి చరిత్రము
   summary: >-
     Earlier poets had sometimes slipped a verse of accha telugu, Telugu without Sanskrit words, into a poem, and people marvelled at it.
-    Ponnikaṇṭi Telaganna wrote a whole book that way, in five cantos.
+    పొన్నికంటి తెలగన్న (Ponnikanti Telaganna) wrote a whole book that way, in five cantos.
     It is the first known.
 
     He says in his preface how it came about.
-    Amīn Khān, an officer of Ibrāhīm Quṭb Shāh of Golconda, heard of the poem and asked for it through a go-between, Maringaṇṭi Appana.
+    అమీన్ ఖాన్ (Amin Khan), an officer of ఇబ్రహీం కుతుబ్ షా (Ibrahim Qutb Shah) of Golconda, heard of the poem and asked for it through a go-between, మరింగంటి అప్పన (Maringanti Appana).
     If one such verse wins praise, the poet was told, think what they will say of a whole book.
-    Telaganna allowed himself one exception.
+    తెలగన్న allowed himself one exception.
     Names and titles sound wrong in translation, so he left them "in the language of the gods".
 
-    The poem tells how king Yayāti came to marry both Dēvayāni and Śarmiṣṭhā, a story from the Mahābhārata.
+    The poem tells how king యయాతి (Yayati) came to marry both దేవయాని (Devayani) and శర్మిష్ఠ (Sarmishtha), a story from the మహాభారతం (Mahabharata).
     Its preface is also a portrait of a Golconda household that read Telugu.
-    Amīn Khān's wife Baḍē Bībī gives dowries to brides and milk to infants, and his sons write Telugu along with Arabic and Persian.
-  actors: [Ponnikaṇṭi Telaganna, Amīn Khān, Ibrāhīm Quṭb Shāh]
+    అమీన్ ఖాన్'s wife బడే బీబీ (Bade Bibi) gives dowries to brides and milk to infants, and his sons write Telugu along with Arabic and Persian.
+  actors: [పొన్నికంటి తెలగన్న (Ponnikanti Telaganna), అమీన్ ఖాన్ (Amin Khan), ఇబ్రహీం కుతుబ్ షా (Ibrahim Qutb Shah)]
   tags: [scholarly]
   variants:
-    - claim: It was written between 1574 and 1581, since it mentions both Śrīraṅga Rāya as king and Ibrāhīm as sultan.
-      sources: [{ key: veeresalingam-akc2, loc: "Ponnikaṇṭi Telaganna, pp. 124–125" }]
+    - claim: It was written between 1574 and 1581, since it mentions both శ్రీరంగ రాయలు (Sriranga Raya) as king and ఇబ్రహీం as sultan.
+      sources: [{ key: veeresalingam-akc2, loc: "పొన్నికంటి తెలగన్న, pp. 124–125" }]
     - claim: It appeared in 1575.
       sources: [{ key: arudra-samagra, loc: "vol. 6, p. 73" }]
   sources:
     - { key: yayati-text, loc: "1.1–15, pp. 1–4" }
-    - { key: veeresalingam-akc2, loc: "Ponnikaṇṭi Telaganna, pp. 123–125" }
+    - { key: veeresalingam-akc2, loc: "పొన్నికంటి తెలగన్న, pp. 123–125" }
     - { key: arudra-samagra, loc: "vol. 6, pp. 73–76" }
     - { key: chenchiah1928, loc: "pp. 84, 89" }
     - { key: krishnaswami1919, loc: "p. 236" }

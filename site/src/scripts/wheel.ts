@@ -79,7 +79,7 @@ export function startWheel() {
     const b = document.createElement("button");
     b.type = "button";
     b.style.setProperty("--c", kindById.get(e.kind)?.color ?? "#fff");
-    b.innerHTML = `<span class="when">${esc(e.when)}</span><span class="title">${esc(e.title)}</span>`;
+    b.innerHTML = `<span class="when">${esc(e.when)}</span><span class="title">${rich(e.title)}</span>`;
     b.addEventListener("click", () => select(i));
     li.append(b);
     list.append(li);
@@ -363,7 +363,7 @@ export function startWheel() {
     const i = events.indexOf(e);
     const kind = kindById.get(e.kind);
     const era = eraById.get(e.era)!;
-    const label = (c: WheelCitation) => esc(data.sources[c.key].short + (c.loc ? `, ${c.loc}` : ""));
+    const label = (c: WheelCitation) => rich(data.sources[c.key].short + (c.loc ? `, ${c.loc}` : ""));
     const link = (s: WheelSource) =>
       s.url ? ` <a class="s-url" href="${attr(s.url)}" target="_blank" rel="noopener">${esc(new URL(s.url).host.replace(/^www\./, ""))} ↗</a>` : "";
     // Every source the event relies on, its own and its variants', given in full in place.
@@ -379,12 +379,12 @@ export function startWheel() {
       const list = cited.filter((c) => data.sources[c.key].kind === k);
       return list.length ? `<p class="s-group">${heading}</p><ul class="d-sources">${list.map((c) => {
         const s = data.sources[c.key];
-        return `<li><span class="s-short">${label(c)}</span><span class="s-full">${esc(s.full)}${link(s)}</span>${
-          s.note ? `<span class="s-note">${esc(s.note)}</span>` : ""}</li>`;
+        return `<li><span class="s-short">${label(c)}</span><span class="s-full">${rich(s.full)}${link(s)}</span>${
+          s.note ? `<span class="s-note">${rich(s.note)}</span>` : ""}</li>`;
       }).join("")}</ul>` : "";
     }).join("");
     const reading = e.reading.length ? `<p class="s-group">Further reading <span>not checked for this entry</span></p><ul class="d-sources">${
-      e.reading.map((k) => { const s = data.sources[k]; return `<li><span class="s-short">${esc(s.short)}</span><span class="s-full">${esc(s.full)}${link(s)}</span></li>`; }).join("")}</ul>` : "";
+      e.reading.map((k) => { const s = data.sources[k]; return `<li><span class="s-short">${rich(s.short)}</span><span class="s-full">${rich(s.full)}${link(s)}</span></li>`; }).join("")}</ul>` : "";
     const badge = e.when === "Undated" ? "Undated: placed in sequence, without a year"
       : e.when.startsWith("c. ") ? "Approximate date: an estimate or a convention" : "";
     const prev = nextVisible(i, -1), next = nextVisible(i, 1);
@@ -397,22 +397,22 @@ export function startWheel() {
       <p class="kind"><span class="dot"></span>${esc(kind?.label ?? e.kind)}</p>
       <p class="d-when">${esc(e.when)}</p>
       ${badge ? `<p class="d-badge">${esc(badge)}</p>` : ""}
-      <h2>${esc(e.title)}</h2>
-      ${e.te ? `<p class="d-te" lang="te">${esc(e.te)}</p>` : ""}
+      <h2>${rich(e.title)}</h2>
+      ${e.te && !e.title.includes(e.te) ? `<p class="d-te" lang="te">${esc(e.te)}</p>` : ""}
       ${e.image ? `<figure class="d-figure" data-id="${attr(e.id)}">
         <a href="${attr(e.image.page)}" target="_blank" rel="noopener"><img src="${attr(e.image.src)}" alt="${attr(e.image.caption)}" decoding="async"></a>
-        <figcaption>${esc(e.image.caption)} <span class="credit">${esc(e.image.credit)} · ${esc(e.image.license)}&nbsp;· <span class="nowrap"><a href="${attr(e.image.page)}" target="_blank" rel="noopener">Wikimedia Commons ↗</a></span></span></figcaption>
+        <figcaption>${rich(e.image.caption)} <span class="credit">${rich(e.image.credit)} · ${esc(e.image.license)}&nbsp;· <span class="nowrap"><a href="${attr(e.image.page)}" target="_blank" rel="noopener">Wikimedia Commons ↗</a></span></span></figcaption>
       </figure>` : ""}
-      <div class="d-summary">${e.summary.split(/\n+/).map((p) => `<p>${esc(p)}</p>`).join("")}</div>
-      ${e.actors.length ? `<p class="d-people"><span class="label">People</span>${e.actors.map(esc).join(" · ")}</p>` : ""}
+      <div class="d-summary">${e.summary.split(/\n+/).map((p) => `<p>${rich(p)}</p>`).join("")}</div>
+      ${e.actors.length ? `<p class="d-people"><span class="label">People</span>${e.actors.map(rich).join(" · ")}</p>` : ""}
       ${e.variants.length ? `<h3>Where the sources disagree</h3><ul class="d-variants">${e.variants.map((v) =>
-        `<li>${esc(v.claim)} <span class="cite">(${v.sources.map(label).join("; ")})</span></li>`).join("")}</ul>` : ""}
+        `<li>${rich(v.claim)} <span class="cite">(${v.sources.map(label).join("; ")})</span></li>`).join("")}</ul>` : ""}
       <h3>The age</h3>
-      <div class="d-note"><p class="d-note-title">${esc(era.title)} <span lang="te">${esc(era.te)}</span> <span class="d-era-span">${esc(era.span)}</span></p><p>${esc(era.summary)}</p></div>
+      <div class="d-note"><p class="d-note-title">${esc(era.title)} <span lang="te">${esc(era.te)}</span> <span class="d-era-span">${esc(era.span)}</span></p><p>${rich(era.summary)}</p></div>
       ${e.terms.length ? `<h3>Background</h3>${e.terms.map((t) =>
-        `<div class="d-note"><p class="d-note-title">${esc(t.term)}${t.te ? ` <span lang="te">${esc(t.te)}</span>` : ""}</p><p>${esc(t.note)}</p></div>`).join("")}` : ""}
+        `<div class="d-note"><p class="d-note-title">${t.te ? `<span lang="te">${esc(t.te)}</span> <span class="d-gloss">${esc(t.term)}</span>` : esc(t.term)}</p><p>${rich(t.note)}</p></div>`).join("")}` : ""}
       <dl class="d-meta">
-        ${e.region ? `<dt>Region</dt><dd>${esc(e.region)}</dd>` : ""}
+        ${e.region ? `<dt>Region</dt><dd>${rich(e.region)}</dd>` : ""}
         <dt>Era</dt><dd>${esc(era.title)}</dd>
         <dt>Position</dt><dd>${i + 1} of ${N}</dd>
       </dl>
@@ -421,7 +421,7 @@ export function startWheel() {
         <span class="w-chip status-${attr(e.status)}" title="${e.status === "verified" ? "Checked against the sources below, at the places given" : "Not yet checked against the cited sources"}">${esc(e.status)}</span>
       </div>
       ${e.related.length ? `<h3>Travel onward to related moments</h3><div class="d-related">${e.related.map((j) =>
-        `<button type="button" data-go="${j}"><small>${esc(events[j].when)}</small><span>${esc(events[j].title)}</span></button>`).join("")}</div>` : ""}
+        `<button type="button" data-go="${j}"><small>${esc(events[j].when)}</small><span>${rich(events[j].title)}</span></button>`).join("")}</div>` : ""}
       <div class="d-nav">
         <button type="button" data-go="${prev}" ${prev === i ? "disabled" : ""}>← Earlier</button>
         <button type="button" class="copy-link">Copy link</button>
@@ -641,3 +641,8 @@ function esc(s: string) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 }
 const attr = esc;
+
+/** Escaped text with each run of Telugu marked as Telugu, for its font and for screen readers. */
+function rich(s: string) {
+  return esc(s).replace(/[\u0C00-\u0C7F\u200C]+(?: [\u0C00-\u0C7F\u200C]+)*/g, (t) => `<span lang="te">${t}</span>`);
+}

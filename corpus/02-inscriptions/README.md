@@ -15,4 +15,4 @@ They show the language as one of record (grants, gifts, boundaries) long before 
 ## Planned
 
 - A register of dated Telugu inscriptions before 1100, one entry per inscription with its published edition
-- Kākatīya inscriptions and the language of the Telangana country
+- కాకతీయ (Kakatiya) inscriptions and the language of the Telangana country

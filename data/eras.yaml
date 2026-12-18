@@ -39,18 +39,18 @@
   start: 1020
   end: 1400
   summary: >-
-    Nannaya begins the Telugu Mahābhārata and the literary language is born.
-    Śaiva poets push toward native forms, Tikkana and Errana complete the epic,
-    and the Kākatīya state rises and falls.
+    నన్నయ (Nannaya) begins the Telugu మహాభారతం (Mahabharata) and the literary language is born.
+    శైవ (Shaiva) poets push toward native forms, తిక్కన (Tikkana) and ఎర్రన (Errana) complete the epic,
+    and the కాకతీయ (Kakatiya) state rises and falls.
 
 - id: 04-srinatha-age
-  title: The Age of Śrīnātha and Potana
+  title: The Age of Srinatha and Potana
   te: శ్రీనాథ యుగం
   start: 1400
   end: 1500
   summary: >-
-    Court poetry under the Reddi kings, Potana's Bhāgavatamu,
-    and Annamayya's songs at Tirumala.
+    Court poetry under the Reddi kings, పోతన's భాగవతము (Potana's Bhagavatamu),
+    and అన్నమయ్య (Annamayya)'s songs at Tirumala.
 
 - id: 05-prabandha-age
   title: The Prabandha Age
@@ -58,7 +58,7 @@
   start: 1500
   end: 1600
   summary: >-
-    Vijayanagara under Kr̥ṣṇadēvarāya makes Telugu its prestige literary language.
+    విజయనగరం (Vijayanagara) under కృష్ణదేవరాయలు (Krishnadevaraya) makes Telugu its prestige literary language.
     The prabandha becomes the defining classical form.
 
 - id: 06-southern-courts
@@ -67,7 +67,7 @@
   start: 1600
   end: 1800
   summary: >-
-    After Vijayanagara, Telugu literature flourishes in the Nāyaka courts of the Tamil country
+    After విజయనగరం (Vijayanagara), Telugu literature flourishes in the నాయక (Nayaka) courts of the Tamil country
     and at Golconda: dance-drama, padams and the songs of the composers.
 
 - id: 07-print-age

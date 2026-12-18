@@ -26,7 +26,7 @@ Explore it at [kaalachakram.balashekhar.me](https://kaalachakram.balashekhar.me/
 | 300 BCE–575 CE | [Telugu in the Prakrit Age](timeline/01-prakrit-age.md) | ప్రాకృత యుగం | 8 |
 | 575 CE–1020 | [The Inscriptional Age](timeline/02-inscriptional-age.md) | శాసన యుగం | 8 |
 | 1020–1400 | [From Nannaya to Errana](timeline/03-kavitraya-age.md) | కవిత్రయ యుగం | 12 |
-| 1400–1500 | [The Age of Śrīnātha and Potana](timeline/04-srinatha-age.md) | శ్రీనాథ యుగం | 4 |
+| 1400–1500 | [The Age of Srinatha and Potana](timeline/04-srinatha-age.md) | శ్రీనాథ యుగం | 4 |
 | 1500–1600 | [The Prabandha Age](timeline/05-prabandha-age.md) | ప్రబంధ యుగం | 9 |
 | 1600–1800 | [The Southern and Deccan Courts](timeline/06-southern-courts.md) | దక్షిణాంధ్ర యుగం | 7 |
 | 1800–1900 | [Print and the Colonial Encounter](timeline/07-print-age.md) | ముద్రణ యుగం | 9 |

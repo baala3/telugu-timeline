@@ -8,56 +8,56 @@ The fight to write as people speak, new poetry, and the movement that made Andhr
 
 ---
 
-## c. 1910: Giḍugu Rāmamūrti's campaign for spoken Telugu
+## c. 1910: గిడుగు రామమూర్తి (Gidugu Ramamurti)'s campaign for spoken Telugu
 
 <a id="vyavaharika-movement"></a>
 
-**వ్యావహారిక భాషోద్యమం** · People: Giḍugu Vēṅkaṭa Rāmamūrti, Gurajāḍa Appārāvu, J. A. Yates, P. T. Srinivasa Iyengar, Jayanti Rāmayya
+**వ్యావహారిక భాషోద్యమం** · People: గిడుగు వేంకట రామమూర్తి (Gidugu Venkata Ramamurti), గురజాడ అప్పారావు (Gurajada Apparao), J. A. Yates, P. T. Srinivasa Iyengar, జయంతి రామయ్య (Jayanti Ramayya)
 
 In 1906 J.
 A.
 Yates, an English inspector of schools who was learning Telugu, asked why the language of books was so far from the one people spoke.
-He was sent to two men: Gurajāḍa Appārāvu, who had already written a play in spoken Telugu, and Giḍugu Vēṅkaṭa Rāmamūrti, a history lecturer at Parlakimidi.
-Rāmamūrti asked for time to study the question.
+He was sent to two men: గురజాడ అప్పారావు (Gurajada Apparao), who had already written a play in spoken Telugu, and గిడుగు వేంకట రామమూర్తి (Gidugu Venkata Ramamurti), a history lecturer at Parlakimidi.
+రామమూర్తి asked for time to study the question.
 In 1909 and 1910 he told conferences of teachers that languages change, and that schools should teach pupils to write living Telugu.
 The pandits answered with a petition to the government, signed by thousands.
 They called the leaders, an Englishman, a Tamil and two Telugus, the "wicked four".
 In 1914 the University of Madras declared itself "unable to accept what is known as Modern Telugu".
-Rāmamūrti then toured the country with a cartload of books and manuscripts, showing that the old poets, and his opponents too, used the very forms they condemned.
+రామమూర్తి then toured the country with a cartload of books and manuscripts, showing that the old poets, and his opponents too, used the very forms they condemned.
 His plea was for prose, not for poetry.
-It was no revolution, he said: people had written prose that way until Cinnayasūri put a stop to it.
+It was no revolution, he said: people had written prose that way until చిన్నయసూరి (Chinnayasuri) put a stop to it.
 By the time he died in 1940 writers and newspapers had taken up spoken Telugu, but the universities had not.
 Madras allowed it in examinations only in the 1950s.
 
-Image: [Giḍugu Rāmamūrti, his hand on a pile of books, in the library journal Andhra Granthalayam in 1940, the year he died.](https://commons.wikimedia.org/wiki/File:Gidugu_Venkata_Ramamurthy_from_Andhra_Granthalayam_1940_03%2C06_01_Volume_No_01_Issue_No_03%2C04_1_(page_5_crop).jpg) (Andhra Desa library association, Public domain).
+Image: [గిడుగు రామమూర్తి (Gidugu Ramamurti), his hand on a pile of books, in the library journal Andhra Granthalayam in 1940, the year he died.](https://commons.wikimedia.org/wiki/File:Gidugu_Venkata_Ramamurthy_from_Andhra_Granthalayam_1940_03%2C06_01_Volume_No_01_Issue_No_03%2C04_1_(page_5_crop).jpg) (Andhra Desa library association, Public domain).
 
-- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
-- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+- *గ్రాంథికము (Granthika):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *వ్యావహారికము (Vyavaharika):* "Of use": the Telugu that educated people speak, as against the గ్రాంథిక (granthika) of books. Its defenders wanted it for prose and for schools; its enemies called it గ్రామ్య (gramya), "vulgar".
 
-Kind: States & movements · Region: Parlakimidi and Visakhapatnam · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 139–145; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Giḍugu Vēṅkaṭa Rāmamūrti, pp. 354–355; [Gurajāḍa, Kanyāśulkam](../SOURCES.md#kanyasulkam1909), preface of 1 May 1909 · Further reading (not checked for this event): [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985); [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
+Kind: States & movements · Region: Parlakimidi and Visakhapatnam · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 139–145; [సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము 3](../SOURCES.md#sangraha-vijnana3), గిడుగు వేంకట రామమూర్తి, pp. 354–355; [గురజాడ, కన్యాశుల్కం](../SOURCES.md#kanyasulkam1909), preface of 1 May 1909 · Further reading (not checked for this event): [Krishnamurti & Gwynn 1985](../SOURCES.md#krishnamurti-gwynn1985); [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
 
 ---
 
-## 1913: The first Andhra Mahāsabha meets at Bapatla
+## 1913: The first ఆంధ్ర మహాసభ (Andhra Mahasabha) meets at Bapatla
 
 <a id="andhra-mahasabha-1913"></a>
 
-**ప్రథమాంధ్ర మహాసభ** · People: Bayyā Narasiṁhēśvara Śarma, Koṇḍa Vēṅkaṭappayya, Vēmavarapu Rāmadāsu
+**ప్రథమాంధ్ర మహాసభ** · People: బయ్యా నరసింహేశ్వర శర్మ (Bayya Narasimheswara Sarma), కొండ వేంకటప్పయ్య (Konda Venkatappayya), వేమవరపు రామదాసు (Vemavarapu Ramadasu)
 
 In 1911 the British undid the partition of Bengal and drew new provinces, much of them along lines of language.
 In the Telugu districts of Madras Presidency, young men at Guntur began to ask why there should not be an Andhra province too.
-The first Andhra Mahāsabha, or great assembly, met at Bapatla on 26 May 1913, the day after a political conference of Guntur district.
-The president, Bayyā Narasiṁhēśvara Śarma, was garlanded like a prince on his way to be crowned and led in with music.
+The first ఆంధ్ర మహాసభ (Andhra Mahasabha), or great assembly, met at Bapatla on 26 May 1913, the day after a political conference of Guntur district.
+The president, బయ్యా నరసింహేశ్వర శర్మ (Bayya Narasimheswara Sarma), was garlanded like a prince on his way to be crowned and led in with music.
 He spoke of the old Andhra kings, and only hinted at a province.
-Then Vēmavarapu Rāmadāsu moved that a separate Andhra province be formed, and the hall was in uproar.
+Then వేమవరపు రామదాసు (Vemavarapu Ramadasu) moved that a separate Andhra province be formed, and the hall was in uproar.
 Three of the best-known Telugu politicians were against it, and an official in the audience protested that nobody had warned him it would be raised.
-Koṇḍa Vēṅkaṭappayya, who wanted the province himself, feared that a split would kill the young movement.
+కొండ వేంకటప్పయ్య (Konda Venkatappayya), who wanted the province himself, feared that a split would kill the young movement.
 At his urging the assembly put off the demand, and set up a standing committee to win people over first.
 The assembly met every year after that.
 In 1917 the Congress agreed to make the Telugu districts a province within its own organization.
 
-- *Variant:* The assembly first passed the demand for a province at its fourth meeting, at Kakinada in 1916, says Ayyadēvara Kāḷēśvararāvu. ([Kaleswara Rao 1959](../SOURCES.md#kaleswararao1959), pp. 225–226)
-- *Variant:* It had already asked the government for a province at its third, at Visakhapatnam in 1915, says Koṇḍa Vēṅkaṭappayya. ([Konda Venkatappayya 1952](../SOURCES.md#konda1952), p. 222)
+- *Variant:* The assembly first passed the demand for a province at its fourth meeting, at Kakinada in 1916, says అయ్యదేవర కాళేశ్వరరావు (Ayyadevara Kaleswara Rao). ([Kaleswara Rao 1959](../SOURCES.md#kaleswararao1959), pp. 225–226)
+- *Variant:* It had already asked the government for a province at its third, at Visakhapatnam in 1915, says కొండ వేంకటప్పయ్య. ([Konda Venkatappayya 1952](../SOURCES.md#konda1952), p. 222)
 
 - *Madras Presidency:* The British province that covered most of South India, governed from Madras (now Chennai). It took in speakers of Telugu, Tamil, Kannada and Malayalam. The Telugu-speaking districts to its north-west, around Hyderabad, belonged to the Nizam's state instead.
 
@@ -65,77 +65,77 @@ Kind: States & movements · Region: Bapatla, Guntur district · Tags: `scholarly
 
 ---
 
-## c. 1913: Bhāva kavitvam, romantic poetry
+## c. 1913: భావ కవిత్వం (Bhava kavitvam), romantic poetry
 
 <a id="bhava-kavitvam"></a>
 
-**భావ కవిత్వం** · People: Rāyaprōlu Subbārāvu, Dēvulapalli Kr̥ṣṇaśāstri, G. Harisarvōttama Rāvu
+People: రాయప్రోలు సుబ్బారావు (Rayaprolu Subbarao), దేవులపల్లి కృష్ణశాస్త్రి (Devulapalli Krishnasastri), G. హరిసర్వోత్తమరావు (Harisarvottama Rao)
 
 Two young people love each other but cannot marry.
 They promise to be friends for life, he ties a bracelet of grass wet with tears on her wrist, and they call each other brother and sister.
-This is Tr̥ṇakaṅkaṇamu, "The Bracelet of Grass", by Rāyaprōlu Subbārāvu, who was about twenty when he wrote it.
+This is తృణకంకణము (Trinakankanamu), "The Bracelet of Grass", by రాయప్రోలు సుబ్బారావు (Rayaprolu Subbarao), who was about twenty when he wrote it.
 Young poets who had read Keats and Shelley took it as a beginning.
 They wrote short poems about their own joys and sorrows, about nature, and about love, above all love in separation.
 Their publisher advertised the books in 1916 under an English heading, "The Telugu Romantic Poetry".
-Dēvulapalli Kr̥ṣṇaśāstri became one of the most famous of them.
+దేవులపల్లి కృష్ణశాస్త్రి (Devulapalli Krishnasastri) became one of the most famous of them.
 The name came later.
 G.
-Harisarvōttama Rāvu, editor of the newspaper Andhra Patrika, coined bhāva kavitvam, "poetry of feeling", in 1920.
+హరిసర్వోత్తమరావు (Harisarvottama Rao), editor of the newspaper Andhra Patrika, coined భావ కవిత్వం (bhava kavitvam), "poetry of feeling", in 1920.
 Older critics were offended: was there no feeling in the classics?
 The answer was that the old poets had worked to bring out a rasa, and the new ones cared for the feeling itself.
 
-Image: [The title page of Tenugu Tōṭa, "The Telugu Garden", another of Rāyaprōlu Subbārāvu's early books, in the silver jubilee edition of 1938.](https://commons.wikimedia.org/wiki/File:Tenugu_Thota_Cover_page_(page_3_crop).jpg) (Rayaprolu Subba Rao, Public domain).
+Image: [The title page of తెనుగు తోట (Tenugu Tota), "The Telugu Garden", another of రాయప్రోలు సుబ్బారావు (Rayaprolu Subbarao)'s early books, in the silver jubilee edition of 1938.](https://commons.wikimedia.org/wiki/File:Tenugu_Thota_Cover_page_(page_3_crop).jpg) (Rayaprolu Subba Rao, Public domain).
 
-- *Variant:* Gurajāḍa Appārāvu came first. His Mutyāla Saramulu, in a new metre taken from folk song, was written two years before Tr̥ṇakaṅkaṇamu. ([Raju 1944](../SOURCES.md#raju1944), p. 59; [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 175, 177)
-- *Variant:* It was Subbārāvu himself who gave bhāva kavitvam its name. ([Madhunapantula 1940](../SOURCES.md#andhra-racayitalu), Rāyaprōlu Subbārāvu, p. 462)
+- *Variant:* గురజాడ అప్పారావు (Gurajada Apparao) came first. His ముత్యాల సరములు (Mutyala Saramulu), in a new metre taken from folk song, was written two years before తృణకంకణము. ([Raju 1944](../SOURCES.md#raju1944), p. 59; [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 175, 177)
+- *Variant:* It was సుబ్బారావు himself who gave భావ కవిత్వం its name. ([Madhunapantula 1940](../SOURCES.md#andhra-racayitalu), రాయప్రోలు సుబ్బారావు, p. 462)
 
-- *Prabandha (ప్రబంధము):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of Kr̥ṣṇadēvarāya, in the sixteenth century.
-- *Rasa (రసము):* The lasting mood, such as love, pity or courage, that a poem or play should leave its audience with. Sanskrit critics counted eight or nine, each built up from passing feelings called bhāvas.
+- *ప్రబంధము (Prabandha):* A literary composition; in Telugu, above all a long, ornate poem that develops a single story. The form had its great age at the court of కృష్ణదేవరాయలు (Krishnadevaraya), in the sixteenth century.
+- *రసము (Rasa):* The lasting mood, such as love, pity or courage, that a poem or play should leave its audience with. Sanskrit critics counted eight or nine, each built up from passing feelings called భావాలు (bhavas).
 
-Kind: Literature · Region: Coastal Andhra · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Rāyaprōlu, Tr̥ṇakaṅkaṇamu](../SOURCES.md#trinakankanamu), opening page, "Silver Jubilee Edition: 1913–1938"; [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 116, 175–181; [Raju 1944](../SOURCES.md#raju1944), pp. 59–61; [Granthālaya Sarvasvamu 1916](../SOURCES.md#sarvasvamu1916), advertisement, p. 86 · Further reading (not checked for this event): [Narayana Rao 2003](../SOURCES.md#narayanarao2003)
+Kind: Literature · Region: Coastal Andhra · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [రాయప్రోలు, తృణకంకణము](../SOURCES.md#trinakankanamu), opening page, "Silver Jubilee Edition: 1913–1938"; [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 116, 175–181; [Raju 1944](../SOURCES.md#raju1944), pp. 59–61; [గ్రంథాలయ సర్వస్వము 1916](../SOURCES.md#sarvasvamu1916), advertisement, p. 86 · Further reading (not checked for this event): [Narayana Rao 2003](../SOURCES.md#narayanarao2003)
 
 ---
 
-## 1922: The Tāḷḷapāka copper plates come to light
+## 1922: The తాళ్ళపాక (Tallapaka) copper plates come to light
 
 <a id="tallapaka-plates-found"></a>
 
-People: Sadhu Subrahmanya Sastry, Vēṭūri Prabhākara Śāstri, Rāḷḷapalli Anantakr̥ṣṇa Śarma
+People: సాధు సుబ్రహ్మణ్య శాస్త్రి (Sadhu Subrahmanya Sastry), వేటూరి ప్రభాకరశాస్త్రి (Veturi Prabhakara Sastri), రాళ్ళపల్లి అనంతకృష్ణ శర్మ (Rallapalli Anantakrishna Sarma)
 
-In the sixteenth century the songs of Annamayya and his family were cut into copper plates.
-They were kept at Tirumala in a small stone room beside the shrine, called the saṅkīrtana bhāṇḍāram, the treasury of songs.
+In the sixteenth century the songs of అన్నమయ్య (Annamayya) and his family were cut into copper plates.
+They were kept at Tirumala in a small stone room beside the shrine, called the సంకీర్తన భాండారం (sankirtana bhandaram), the treasury of songs.
 In time the songs dropped out of use and the room was forgotten.
 The plates are usually said to have been rediscovered in 1922.
-By 1930 the temple's archaeologist, Sadhu Subrahmanya Sastry, could report about three thousand of them.
+By 1930 the temple's archaeologist, సాధు సుబ్రహ్మణ్య శాస్త్రి (Sadhu Subrahmanya Sastry), could report about three thousand of them.
 The historian K.
 A.
 Nilakanta Sastri, introducing his report, asked for a large selection to be printed.
 The temple published them slowly, from the 1930s on.
-Vēṭūri Prabhākara Śāstri, who took charge of the plates, wrote that it had been his first wish on coming to Tirupati to make all the Tāḷḷapāka poets' work known.
-Rāḷḷapalli Anantakr̥ṣṇa Śarma set songs to new music, since the plates name the rāgas but the old tunes were lost.
+వేటూరి ప్రభాకరశాస్త్రి (Veturi Prabhakara Sastri), who took charge of the plates, wrote that it had been his first wish on coming to Tirupati to make all the తాళ్ళపాక (Tallapaka) poets' work known.
+రాళ్ళపల్లి అనంతకృష్ణ శర్మ (Rallapalli Anantakrishna Sarma) set songs to new music, since the plates name the రాగాలు (ragas) but the old tunes were lost.
 They are now an integral part of Carnatic concerts.
 
 - *Variant:* They had never been quite lost. A. D. Campbell heard of "some thousand sheets of copper" in the temple before 1816 and sent a man to look. He had a treatise on grammar copied, and passed over the rest as "nothing but voluminous hymns in praise of the deity". ([Campbell 1816](../SOURCES.md#campbell1816), introduction, p. xv, note)
 - *Variant:* The government epigraphist's report for 1915 already mentions plates in "the Tallapakamvari-kottu on the Tirupati hill". ([Subrahmanya Sastry 1930](../SOURCES.md#subrahmanyasastry1930), p. 281)
-- *Variant:* They were discovered by Vēṭūri Prabhākara Śāstri, in the late 1940s. ([Rajanikanta Rao 1978](../SOURCES.md#rajanikantarao1978), opening paragraphs)
+- *Variant:* They were discovered by వేటూరి ప్రభాకరశాస్త్రి, in the late 1940s. ([Rajanikanta Rao 1978](../SOURCES.md#rajanikantarao1978), opening paragraphs)
 
-- *Saṅkīrtana (సంకీర్తన):* A song in praise of a god, made to be sung. The Tāḷḷapāka poets also called it a padam, and sorted theirs into songs of love (śr̥ṅgāra) and songs of the spirit (adhyātma).
+- *సంకీర్తన (Sankirtana):* A song in praise of a god, made to be sung. The తాళ్ళపాక (Tallapaka) poets also called it a padam, and sorted theirs into songs of love (శృంగార) and songs of the spirit (అధ్యాత్మ).
 
-Kind: Song & performance · Region: Tirumala · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Sriram V. 2019](../SOURCES.md#sriram2019), whole article; [Subrahmanya Sastry 1930](../SOURCES.md#subrahmanyasastry1930), foreword by K. A. Nilakanta Sastri; pp. 279–290; [Veturi 1945](../SOURCES.md#veturi1945), preface, pp. xvi–xviii; [Veturi, Annamācārya Caritra Pīṭhika](../SOURCES.md#veturi-pithika), p. 118 · Further reading (not checked for this event): [Narayana Rao & Shulman 2005](../SOURCES.md#narayanarao-shulman2005) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
+Kind: Song & performance · Region: Tirumala · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Sriram V. 2019](../SOURCES.md#sriram2019), whole article; [Subrahmanya Sastry 1930](../SOURCES.md#subrahmanyasastry1930), foreword by K. A. Nilakanta Sastri; pp. 279–290; [వేటూరి 1945](../SOURCES.md#veturi1945), preface, pp. xvi–xviii; [వేటూరి, అన్నమాచార్య చరిత్ర పీఠిక](../SOURCES.md#veturi-pithika), p. 118 · Further reading (not checked for this event): [Narayana Rao & Shulman 2005](../SOURCES.md#narayanarao-shulman2005) · More: [Telugu in Song: అన్నమయ్య (Annamayya) to త్యాగరాజు (Tyagaraja)](../corpus/03-literature/03-song-traditions.md)
 
 ---
 
-## 1940: Giḍugu Rāmamūrti dies
+## 1940: గిడుగు రామమూర్తి (Gidugu Ramamurti) dies
 
 <a id="gidugu-dies"></a>
 
-**గిడుగు వేంకట రామమూర్తి** · People: Giḍugu Vēṅkaṭa Rāmamūrti
+**గిడుగు వేంకట రామమూర్తి** · People: గిడుగు వేంకట రామమూర్తి (Gidugu Venkata Ramamurti)
 
-In January 1940 Giḍugu Rāmamūrti, aged seventy-six, came to Madras ill, to be treated.
+In January 1940 గిడుగు రామమూర్తి (Gidugu Ramamurti), aged seventy-six, came to Madras ill, to be treated.
 About a week before he died he spoke in a feeble voice to a small gathering of friends and newspaper editors.
 He was pleased with how far spoken Telugu had come.
 Hundreds of books had been written in it, and he thanked the journalists for taking it up.
-But the government and the universities still held to grānthika, the language of old books.
+But the government and the universities still held to గ్రాంథిక (granthika), the language of old books.
 That language, he told them, is seen in books and never heard, like an idol.
 "You have the newspapers in your hands", he said, and asked them to finish the work.
 He died away from the town where he had taught for thirty years.
@@ -143,57 +143,62 @@ When Orissa became a province in 1936, Parlakimidi was put in it.
 He had fought that, and he moved to Rajahmundry, vowing not to go back until the town was joined to the Telugu country again.
 Andhra Pradesh keeps his birthday, 29 August, as Telugu Language Day.
 
-Image: [A bust of Giḍugu Rāmamūrti in Srikakulam, the district where he was born.](https://commons.wikimedia.org/wiki/File:Gidugu_Ramamurthy2.JPG) (Rajasekhar1961, CC BY-SA 3.0).
+Image: [A bust of గిడుగు రామమూర్తి (Gidugu Ramamurti) in Srikakulam, the district where he was born.](https://commons.wikimedia.org/wiki/File:Gidugu_Ramamurthy2.JPG) (Rajasekhar1961, CC BY-SA 3.0).
 
-- *Variant:* He died on 20 January, says his son G. V. Sitapati, in two separate accounts. ([Sitapati 1968](../SOURCES.md#sitapati1968), p. 144; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Giḍugu Vēṅkaṭa Rāmamūrti, p. 355)
-- *Variant:* He died on 22 January, the date usually given now and already in print in a book of writers' lives dated 1940. ([Madhunapantula 1940, Giḍugu](../SOURCES.md#andhra-racayitalu-gidugu), p. 176; [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../SOURCES.md#tewp-gidugu), lead)
-- *Variant:* That same book puts his birth on 12 August 1863, not 29 August. ([Madhunapantula 1940, Giḍugu](../SOURCES.md#andhra-racayitalu-gidugu), p. 176)
+- *Variant:* He died on 20 January, says his son G. V. Sitapati, in two separate accounts. ([Sitapati 1968](../SOURCES.md#sitapati1968), p. 144; [సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము 3](../SOURCES.md#sangraha-vijnana3), గిడుగు వేంకట రామమూర్తి, p. 355)
+- *Variant:* He died on 22 January, the date usually given now and already in print in a book of writers' lives dated 1940. ([Madhunapantula 1940, గిడుగు](../SOURCES.md#andhra-racayitalu-gidugu), p. 176; [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../SOURCES.md#tewp-gidugu), lead)
+- *Variant:* That same book puts his birth on 12 August 1863, not 29 August. ([Madhunapantula 1940, గిడుగు](../SOURCES.md#andhra-racayitalu-gidugu), p. 176)
 
-- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
-- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+- *గ్రాంథికము (Granthika):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *వ్యావహారికము (Vyavaharika):* "Of use": the Telugu that educated people speak, as against the గ్రాంథిక (granthika) of books. Its defenders wanted it for prose and for schools; its enemies called it గ్రామ్య (gramya), "vulgar".
 
-Kind: States & movements · Region: Madras · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 144–145; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Giḍugu Vēṅkaṭa Rāmamūrti, p. 355; [Madhunapantula 1940, Giḍugu](../SOURCES.md#andhra-racayitalu-gidugu), pp. 176–177; [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../SOURCES.md#tewp-gidugu), వ్యక్తిత్వం; వచనభాష సంస్కరణోద్యమం · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
+Kind: States & movements · Region: Madras · Tags: `scholarly` `disputed` · Status: `verified` (2026-12-18) · Sources: [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 144–145; [సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము 3](../SOURCES.md#sangraha-vijnana3), గిడుగు వేంకట రామమూర్తి, p. 355; [Madhunapantula 1940, గిడుగు](../SOURCES.md#andhra-racayitalu-gidugu), pp. 176–177; [తెలుగు వికీపీడియా: గిడుగు వెంకట రామమూర్తి](../SOURCES.md#tewp-gidugu), వ్యక్తిత్వం; వచనభాష సంస్కరణోద్యమం · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
 
 ---
 
-## 1950: Śrī Śrī's Mahāprasthānam is published
+## 1950: శ్రీశ్రీ's మహాప్రస్థానం (Sri Sri's Mahaprasthanam) is published
 
 <a id="mahaprasthanam"></a>
 
-**మహాప్రస్థానం** · People: Śrī Śrī, Calam, Viśvanātha Satyanārāyaṇa
+People: శ్రీశ్రీ (Sri Sri), చలం (Chalam), విశ్వనాథ సత్యనారాయణ (Viswanatha Satyanarayana)
 
-"Another world, another world": the first poem in the book calls its readers to get up and march there. Śrīraṅgam Śrīnivāsarāvu, who signed himself Śrī Śrī, had begun as a romantic poet.
+"Another world, another world": the first poem in the book calls its readers to get up and march there.
+శ్రీరంగం శ్రీనివాసరావు (Srirangam Srinivasa Rao), who signed himself శ్రీశ్రీ (Sri Sri), had begun as a romantic poet.
 In the hungry 1930s he left that behind, along with the old metres, and wrote about labourers and the jobless, in the language people spoke.
 The poems were famous long before they were a book.
-At a writers' meeting he read out one of them, Kavitā! Ō Kavitā!, in a near-mumble.
-Viśvanātha Satyanārāyaṇa, already a celebrated poet, was in the chair.
-He embraced Śrī Śrī with tears in his eyes and offered to publish the poems himself.
-The writer Calam wrote a preface in 1940, but Viśvanātha's edition never came out.
-The book had to wait until 1950, when it was printed with money from Naḷinīkumār.
+At a writers' meeting he read out one of them, కవితా!
+ఓ కవితా!
+(Kavita!
+O Kavita!), in a near-mumble.
+విశ్వనాథ సత్యనారాయణ (Viswanatha Satyanarayana), already a celebrated poet, was in the chair.
+He embraced శ్రీశ్రీ with tears in his eyes and offered to publish the poems himself.
+The writer చలం (Chalam) wrote a preface in 1940, but విశ్వనాథ's edition never came out.
+The book had to wait until 1950, when it was printed with money from నళినీకుమార్ (Nalinikumar).
 Its forty poems are mostly from 1934 to 1940.
-They are often read as Marxist poems. Śrī Śrī said later that when he wrote them he did not know there was such a philosophy as Marxism behind writing of that kind.
+They are often read as Marxist poems.
+శ్రీశ్రీ said later that when he wrote them he did not know there was such a philosophy as Marxism behind writing of that kind.
 
-Image: [Śrī Śrī, on the right in white, at a theatre festival with the dramatist A. Krishna Rao, who is at the microphone.](https://commons.wikimedia.org/wiki/File:Attili_krishna_rao_speaking_at_microphone.jpg) (PPranati, CC BY 4.0).
+Image: [శ్రీశ్రీ (Sri Sri), on the right in white, at a theatre festival with the dramatist A. Krishna Rao, who is at the microphone.](https://commons.wikimedia.org/wiki/File:Attili_krishna_rao_speaking_at_microphone.jpg) (PPranati, CC BY 4.0).
 
-- *Abhyudaya kavitvam, progressive poetry (అభ్యుదయ కవిత్వం):* Poetry on the side of workers and the poor, written from the 1930s on in plain language and free rhythms. It turned away from the private feelings of bhāva kavitvam, the romantic poetry of the generation before.
-- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+- *అభ్యుదయ కవిత్వం (Abhyudaya kavitvam, progressive poetry):* Poetry on the side of workers and the poor, written from the 1930s on in plain language and free rhythms. It turned away from the private feelings of భావ కవిత్వం (bhava kavitvam), the romantic poetry of the generation before.
+- *వ్యావహారికము (Vyavaharika):* "Of use": the Telugu that educated people speak, as against the గ్రాంథిక (granthika) of books. Its defenders wanted it for prose and for schools; its enemies called it గ్రామ్య (gramya), "vulgar".
 
-Kind: Literature · Region: Visakhapatnam and Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 194–196; [తెలుగు వికీపీడియా: మహాప్రస్థానం](../SOURCES.md#tewp-mahaprasthanam), lead; రచనా నేపథ్యం; ఇతివృత్తాలు; యోగ్యతా పత్రం; [తెలుగు వికీపీడియా: శ్రీశ్రీ](../SOURCES.md#tewp-srisri), సాహితీ వ్యాసంగం; [Ammanuḍi, August 2015](../SOURCES.md#ammanudi2015), p. 39 · Further reading (not checked for this event): [Narayana Rao 2003](../SOURCES.md#narayanarao2003)
+Kind: Literature · Region: Visakhapatnam and Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Sitapati 1968](../SOURCES.md#sitapati1968), pp. 194–196; [తెలుగు వికీపీడియా: మహాప్రస్థానం](../SOURCES.md#tewp-mahaprasthanam), lead; రచనా నేపథ్యం; ఇతివృత్తాలు; యోగ్యతా పత్రం; [తెలుగు వికీపీడియా: శ్రీశ్రీ](../SOURCES.md#tewp-srisri), సాహితీ వ్యాసంగం; [అమ్మనుడి, August 2015](../SOURCES.md#ammanudi2015), p. 39 · Further reading (not checked for this event): [Narayana Rao 2003](../SOURCES.md#narayanarao2003)
 
 ---
 
-## 1952: Poṭṭi Śrīrāmulu dies fasting for an Andhra state
+## 1952: పొట్టి శ్రీరాములు (Potti Sriramulu) dies fasting for an Andhra state
 
 <a id="potti-sriramulu"></a>
 
-**పొట్టి శ్రీరాములు** · People: Poṭṭi Śrīrāmulu, Jawaharlal Nehru, Ṭaṅguṭūri Prakāśaṁ, Bulusu Sāmbamūrti
+People: పొట్టి శ్రీరాములు (Potti Sriramulu), Jawaharlal Nehru, టంగుటూరి ప్రకాశం (Tanguturi Prakasam), బులుసు సాంబమూర్తి (Bulusu Sambamurti)
 
-Poṭṭi Śrīrāmulu had left a railway job in Bombay to join Gandhi.
+పొట్టి శ్రీరాములు (Potti Sriramulu) had left a railway job in Bombay to join Gandhi.
 He had already fasted to have temples opened to the castes kept out of them.
 On 19 October 1952, in a house in Madras, he stopped eating again, this time for an Andhra state with Madras as its capital.
 Madras was the difficulty.
 Nehru was ready to make a state of the undisputed Telugu districts, but not to give it the city, which Tamils claimed too.
-On the fiftieth day party leaders came to the bedside and asked Śrīrāmulu to stop.
+On the fiftieth day party leaders came to the bedside and asked శ్రీరాములు to stop.
 "Has Nehru said he will give the Andhra state?" he asked.
 Told that nothing had been announced, he waved them away and turned his face to the wall.
 He died late on 15 December, the fifty-eighth day.
@@ -201,12 +206,12 @@ Crowds attacked public property across the Telugu districts, and police fire kil
 In parliament the next day Nehru paid his respects, and regretted that the question had become "entangled with the self sacrifice of this gentleman".
 On 19 December he announced that there would be an Andhra state, "but not including the city of Madras".
 
-Image: [A statue of Poṭṭi Śrīrāmulu at a street crossing. The plinth calls him amarajīvi, "the immortal".](https://commons.wikimedia.org/wiki/File:Potti_sriramulu_statue.jpg) (2300031135 Deekshitha Reddy, CC BY-SA 4.0).
+Image: [A statue of పొట్టి శ్రీరాములు (Potti Sriramulu) at a street crossing. The plinth calls him అమరజీవి (amarajivi), "the immortal".](https://commons.wikimedia.org/wiki/File:Potti_sriramulu_statue.jpg) (2300031135 Deekshitha Reddy, CC BY-SA 4.0).
 
 - *The JVP Committee:* A Congress committee of Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya, named after their initials. It reported in 1949 that states based on language should wait, but that Andhra could come first if the Telugu side gave up its claim to Madras city.
 - *Madras Presidency:* The British province that covered most of South India, governed from Madras (now Chennai). It took in speakers of Telugu, Tamil, Kannada and Malayalam. The Telugu-speaking districts to its north-west, around Hyderabad, belonged to the Nizam's state instead.
 
-Kind: States & movements · Region: Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Parliamentary Debates, 16 December 1952](../SOURCES.md#lok-sabha-1952-12-16), Part II, cols. 2439–2442; [Parliamentary Debates, 19 December 1952](../SOURCES.md#lok-sabha-1952-12-19), Part I, cols. 1864–1866; [Turlapati, Nā Kalaṁ - Nā Gaḷaṁ](../SOURCES.md#turlapati), pp. 43–46; [Janamaddi 1994](../SOURCES.md#janamaddi1994), pp. 11–13; [Time, 29 December 1952](../SOURCES.md#time1952), whole article; [Wikipedia: Potti Sreeramulu](../SOURCES.md#wp-sriramulu), Statehood for Andhra · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
+Kind: States & movements · Region: Madras · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Parliamentary Debates, 16 December 1952](../SOURCES.md#lok-sabha-1952-12-16), Part II, cols. 2439–2442; [Parliamentary Debates, 19 December 1952](../SOURCES.md#lok-sabha-1952-12-19), Part I, cols. 1864–1866; [Turlapati, నా కలం - నా గళం](../SOURCES.md#turlapati), pp. 43–46; [Janamaddi 1994](../SOURCES.md#janamaddi1994), pp. 11–13; [Time, 29 December 1952](../SOURCES.md#time1952), whole article; [Wikipedia: Potti Sreeramulu](../SOURCES.md#wp-sriramulu), Statehood for Andhra · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
 
 ---
 
@@ -214,9 +219,10 @@ Kind: States & movements · Region: Madras · Tags: `scholarly` · Status: `veri
 
 <a id="andhra-state"></a>
 
-**ఆంధ్ర రాష్ట్రం** · People: Ṭaṅguṭūri Prakāśaṁ
+**ఆంధ్ర రాష్ట్రం** · People: టంగుటూరి ప్రకాశం (Tanguturi Prakasam)
 
-On 1 October 1953 eleven districts of Madras State, and three taluks of a twelfth, became the State of Andhra. Ṭaṅguṭūri Prakāśaṁ, a veteran of the freedom movement, was its first chief minister.
+On 1 October 1953 eleven districts of Madras State, and three taluks of a twelfth, became the State of Andhra.
+టంగుటూరి ప్రకాశం (Tanguturi Prakasam), a veteran of the freedom movement, was its first chief minister.
 It had no obvious capital, since Madras had been refused.
 In June the Telugu legislators had chosen Kurnool, in the dry inland region of Rayalaseema, by a majority.
 In July the choice came up again in the Madras Assembly, and the Communists pressed for Vijayawada.
@@ -230,7 +236,7 @@ Under the British, Orissa had been made a province for speakers of Odia.
 
 Image: [The eleven districts of Andhra State. The Telangana districts to the north-west were still in Hyderabad State.](https://commons.wikimedia.org/wiki/File:Andhra_State_(1953_-_1956).png) (456legend, CC BY-SA 4.0).
 
-- *Rayalaseema (రాయలసీమ):* The dry inland south of the Telugu country, around Kurnool, Anantapur, Kadapa and Chittoor. It suffered repeated famines, and its people wanted guarantees that the richer coast would not run the new state for itself.
+- *రాయలసీమ (Rayalaseema):* The dry inland south of the Telugu country, around Kurnool, Anantapur, Kadapa and Chittoor. It suffered repeated famines, and its people wanted guarantees that the richer coast would not run the new state for itself.
 - *The JVP Committee:* A Congress committee of Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya, named after their initials. It reported in 1949 that states based on language should wait, but that Andhra could come first if the Telugu side gave up its claim to Madras city.
 
 Kind: States & movements · Region: Coastal Andhra and Rayalaseema · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Andhra State Act 1953](../SOURCES.md#andhra-state-act1953), ss. 2–4; [Madras Assembly Debates, 25 July 1953](../SOURCES.md#madras-assembly-1953-07-25), pp. 1383, 1396–1397, 1409–1411; [States Reorganisation Commission 1955](../SOURCES.md#src1955), paras. 68–71, pp. 18–19; [Wikipedia: Andhra State](../SOURCES.md#wp-andhra-state), Creation of Andhra State; [Wikipedia: States Reorganisation Commission](../SOURCES.md#wp-src), lead; Background · Further reading (not checked for this event): [Mitchell 2009](../SOURCES.md#mitchell2009) · More: [Linguistic States: Andhra, Andhra Pradesh and Telangana](../corpus/05-language-movements/02-linguistic-states.md)
