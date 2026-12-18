@@ -248,10 +248,24 @@ Kind: Literature · Region: Rajahmundry · Tags: `scholarly` `disputed` · Statu
 
 <a id="kanyasulkam"></a>
 
-**కన్యాశుల్కం** · People: Gurajāḍa Appārāvu
+**కన్యాశుల్కం** · People: Gurajāḍa Appārāvu, Ānanda Gajapati Rāju
 
-Gurajāḍa Appārāvu's play, first staged at Vizianagaram, satirizes the sale of young brides.
-Its dialogue is in the spoken Telugu of different castes and regions, which no serious literary work had done before.
-A revised version appeared in 1909.
+The Maharaja of Vizianagaram had a list made of Brahmin marriages in which the bride's father was paid.
+For the ordinary tracts of one district, over three years, it ran to 1,034.
+Ninety-nine of the girls were five years old, and three were one.
+Gurajāḍa Appārāvu, who worked for the Maharaja's family, answered with a comedy.
+A father means to sell his small daughter to a miserly old man, and the schemes to stop him end with the old man married to a boy in disguise.
+It was first staged at Vizianagaram on 13 August 1892, and the author says it drew crowded houses.
+He wrote it in the Telugu people spoke, because they would understand it better and because he thought it the proper language for comedy.
+Poets had loaded the literary language with Sanskrit and obsolete words, he wrote, and made it "doubly dead".
+The play was printed in 1897, and in 1909 he recast it so fully that he called it "almost a new work".
+That longer version is the one people know now.
+He believed it to be "the first ambitious work in the Spoken Dialect", though he gave Vēdam Vēṅkaṭarāya Śāstri the credit for bringing everyday speech into Telugu drama.
 
-Kind: Literature · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao 2007](../SOURCES.md#narayanarao2007) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)
+Image: [A portrait of Gurajāḍa Appārāvu in his house at Vizianagaram, now a memorial library.](https://commons.wikimedia.org/wiki/File:Gurazada_Apparao_portrait_01.jpg) (Adityamadhav83, CC BY-SA 3.0).
+
+- *Kanyāśulkam, the bride price (కన్యాశుల్కం):* Money paid to a girl's father by the man who marries her. Among some Brahmin families of the Telugu country it meant that small girls were married to old men who could pay, and were often left widows as children.
+- *Grānthika (గ్రాంథికము):* "Of books": formal written Telugu, which follows the grammar of the classical poets. It was far from anything people spoke, and from about 1900 reformers campaigned to replace it with the language of educated speech.
+- *Vyāvahārika (వ్యావహారికము):* "Of use": the Telugu that educated people speak, as against the grānthika of books. Its defenders wanted it for prose and for schools; its enemies called it grāmya, "vulgar".
+
+Kind: Literature · Region: Vizianagaram · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Gurajāḍa, Kanyāśulkam](../SOURCES.md#kanyasulkam1909), dedication; prefaces of 1 January 1897 and 1 May 1909; [Eswara Rao 1986](../SOURCES.md#eswararao1986), chronology of Gurajāḍa's life; p. 229; [తెలుగు వికీపీడియా: కన్యాశుల్కం (నాటకం)](../SOURCES.md#tewp-kanyasulkam), lead; [Wikipedia: Kanyasulkam](../SOURCES.md#wp-kanyasulkam), Characters · Further reading (not checked for this event): [Narayana Rao 2007](../SOURCES.md#narayanarao2007) · More: [The Spoken-Language Movement](../corpus/05-language-movements/01-spoken-language-movement.md)

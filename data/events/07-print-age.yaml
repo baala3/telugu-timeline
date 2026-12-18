@@ -333,11 +333,35 @@
   title: Gurajāḍa's Kanyāśulkam is staged
   te: కన్యాశుల్కం
   summary: >-
-    Gurajāḍa Appārāvu's play, first staged at Vizianagaram, satirizes the sale of young brides.
-    Its dialogue is in the spoken Telugu of different castes and regions, which no serious literary work had done before.
-    A revised version appeared in 1909.
-  actors: [Gurajāḍa Appārāvu]
+    The Maharaja of Vizianagaram had a list made of Brahmin marriages in which the bride's father was paid.
+    For the ordinary tracts of one district, over three years, it ran to 1,034.
+    Ninety-nine of the girls were five years old, and three were one.
+
+    Gurajāḍa Appārāvu, who worked for the Maharaja's family, answered with a comedy.
+    A father means to sell his small daughter to a miserly old man, and the schemes to stop him end with the old man married to a boy in disguise.
+    It was first staged at Vizianagaram on 13 August 1892, and the author says it drew crowded houses.
+
+    He wrote it in the Telugu people spoke, because they would understand it better and because he thought it the proper language for comedy.
+    Poets had loaded the literary language with Sanskrit and obsolete words, he wrote, and made it "doubly dead".
+
+    The play was printed in 1897, and in 1909 he recast it so fully that he called it "almost a new work".
+    That longer version is the one people know now.
+    He believed it to be "the first ambitious work in the Spoken Dialect", though he gave Vēdam Vēṅkaṭarāya Śāstri the credit for bringing everyday speech into Telugu drama.
+  actors: [Gurajāḍa Appārāvu, Ānanda Gajapati Rāju]
   tags: [scholarly]
-  sources: [narayanarao2007]
+  sources:
+    - { key: kanyasulkam1909, loc: "dedication; prefaces of 1 January 1897 and 1 May 1909" }
+    - { key: eswararao1986, loc: "chronology of Gurajāḍa's life; p. 229" }
+    - { key: tewp-kanyasulkam, loc: "lead" }
+    - { key: wp-kanyasulkam, loc: "Characters" }
+  reading: [narayanarao2007]
+  region: Vizianagaram
+  terms: [bride-price, granthika, vyavaharika]
+  image:
+    file: Gurazada Apparao portrait 01.jpg
+    caption: A portrait of Gurajāḍa Appārāvu in his house at Vizianagaram, now a memorial library.
+    credit: Adityamadhav83
+    license: CC BY-SA 3.0
   detail: corpus/05-language-movements/01-spoken-language-movement.md
-  status: unverified
+  status: verified
+  verified_on: 2026-12-18

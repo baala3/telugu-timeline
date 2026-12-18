@@ -5,7 +5,10 @@
 
 ## The Andhra movement
 
-- **1913, Bapatla.** The first Andhra Mahāsabha demands a separate province for the Telugu districts of Madras Presidency. ([Mitchell 2009](../../SOURCES.md#mitchell2009)) → [event](../../timeline/08-spoken-word-age.md#andhra-mahasabha-1913)
+- **1913, Bapatla.** The first Andhra Mahāsabha meets on 26 May. A motion for a separate Andhra province divides it, and it decides to win people over before making the demand. ([Konda Venkatappayya 1952](../../SOURCES.md#konda1952), pp. 207–211; [Kaleswara Rao 1959](../../SOURCES.md#kaleswararao1959), pp. 222–224; [Syam Sundar 2019](../../SOURCES.md#syamsundar2019)) → [event](../../timeline/08-spoken-word-age.md#andhra-mahasabha-1913)
+- **The demand.** The assembly first passes it at Kakinada in 1916. ([Kaleswara Rao 1959](../../SOURCES.md#kaleswararao1959), p. 226)
+  - *Variant:* It had already done so at Visakhapatnam in 1915. ([Konda Venkatappayya 1952](../../SOURCES.md#konda1952), p. 222)
+- **A Congress province.** In 1917 the Congress agrees to treat the Telugu districts of Madras as a province of its own. ([Pattabhi Sitaramayya 1935](../../SOURCES.md#pattabhi1935), p. 250)
 - **Language as identity.** Mitchell argues that the movement turned Telugu into a "mother tongue" in a new, emotional sense, so that devotion to the language came to stand for the people and the land. ([Mitchell 2009](../../SOURCES.md#mitchell2009))
 
 ## Poṭṭi Śrīrāmulu and Andhra State
@@ -26,6 +29,10 @@
 
 ## Sources
 
+- [Konda Venkatappayya 1952](../../SOURCES.md#konda1952)
+- [Kaleswara Rao 1959](../../SOURCES.md#kaleswararao1959)
+- [Syam Sundar 2019](../../SOURCES.md#syamsundar2019)
+- [Pattabhi Sitaramayya 1935](../../SOURCES.md#pattabhi1935)
 - [Mitchell 2009](../../SOURCES.md#mitchell2009)
 - [Andhra State Act 1953](../../SOURCES.md#andhra-state-act1953)
 - [States Reorganisation Act 1956](../../SOURCES.md#states-reorganisation-act1956)

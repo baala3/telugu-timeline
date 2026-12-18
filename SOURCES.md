@@ -39,7 +39,7 @@
   Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [caldwell-comparative-grammar](timeline/07-print-age.md#caldwell-comparative-grammar).
 - <a id="campbell1816"></a>**Campbell 1816**: A. D. Campbell, *A Grammar of the Teloogoo Language*. College Press, Madras, 1816. <https://archive.org/details/bub_gb_PubopwMmteIC>
   Includes F. W. Ellis's prefatory note arguing for a family of South Indian languages.
-  Cited by: [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [carey-grammar](timeline/07-print-age.md#carey-grammar), [ellis-dravidian-proof](timeline/07-print-age.md#ellis-dravidian-proof).
+  Cited by: [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [carey-grammar](timeline/07-print-age.md#carey-grammar), [ellis-dravidian-proof](timeline/07-print-age.md#ellis-dravidian-proof), [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
 - <a id="carey1814"></a>**Carey 1814**: William Carey, *A Grammar of the Telinga Language*. Mission Press, Serampore, 1814. <https://archive.org/details/10572550bsb>
   Cited by: [carey-grammar](timeline/07-print-age.md#carey-grammar).
 - <a id="annamacharya-charitramu"></a>**Cina Tiruvēṅgaḷanātha, Annamācārya Caritramu**: Tāḷḷapāka Cina Tiruvēṅgaḷanātha, *Tāḷḷapāka Annamācāryula Jīvitacaritramu* (తాళ్లపాక అన్నమాచార్యుల జీవితచరిత్రము). Edition of 2000, on Telugu Wikisource, 2000. <https://te.wikisource.org/wiki/%E0%B0%A4%E0%B0%BE%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B0%AA%E0%B0%BE%E0%B0%95_%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%B2_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81>
@@ -53,11 +53,20 @@
 - <a id="briggs-ferishta3"></a>**Ferishta, trans. Briggs, vol. 3**: Muḥammad Qāsim Ferishta, translated by John Briggs, *History of the Rise of the Mahomedan Power in India, till the Year A.D. 1612, vol. 3*. R. Cambray, Calcutta (reprint of 1910; first published 1829), 1910. <https://archive.org/details/historyofriseofm03feri>
   Ferishta wrote at Bijapur within a lifetime of the battle of Talikota. The volume also has a separate history of the kings of Golconda.
   Cited by: [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [talikota](timeline/05-prabandha-age.md#talikota).
+- <a id="sarvasvamu1916"></a>**Granthālaya Sarvasvamu 1916**: Andhra Desa Library Association, *Granthālaya Sarvasvamu, vol. 1, no. 1* (గ్రంథాలయ సర్వస్వము). 1916. <https://te.wikisource.org/wiki/%E0%B0%AA%E0%B1%81%E0%B0%9F%3AGrandaalaya_Sarvasvamu_V.1,_No.1_(1916).pdf/116>
+  The journal of the Andhra library movement. The link is to the publisher's advertisement for Rāyaprōlu Subbārāvu's books.
+  Cited by: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam).
+- <a id="kanyasulkam1909"></a>**Gurajāḍa, Kanyāśulkam**: Gurajāḍa Appārāvu, *Kanyāśulkam, revised edition* (కన్యాశుల్కము). V. Ramaswami Sastrulu & Sons, Madras, 1909. <https://archive.org/details/kanyasulkam_gurajada_apparao>
+  Reprints the dedication, the English preface and the press notices of the first edition (1897) with a new English preface.
+  Cited by: [kanyasulkam](timeline/07-print-age.md#kanyasulkam), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement).
 - <a id="hala-weber1881"></a>**Hāla, Sattasaī**: Hāla (attributed), *Gāhā Sattasaī, ed. Albrecht Weber, Das Saptaçatakam des Hâla*. Brockhaus, Leipzig; digital text by Andrew Ollett for GRETIL, 1881. <https://web.archive.org/web/20101110111335/http://www.sub.uni-goettingen.de/ebene_1/fiindolo/gretil/2_prakrt/halsatsu.htm>
   Cited by verse number (HSS).
   Cited by: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati).
 - <a id="hultzsch1925"></a>**Hultzsch 1925**: E. Hultzsch (editor and translator), *Inscriptions of Asoka (Corpus Inscriptionum Indicarum, vol. 1, new edition)*. Clarendon Press, Oxford, 1925. <https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch>
   Cited by: [ashoka-andhras](timeline/01-prakrit-age.md#ashoka-andhras).
+- <a id="kaleswararao1959"></a>**Kaleswara Rao 1959**: Ayyadēvara Kāḷēśvararāvu, *Nā Jīvita Katha - Navyāndhramu* (నా జీవిత కథ - నవ్యాంధ్రము). 1959. <https://te.wikisource.org/wiki/%E0%B0%A8%E0%B0%BE_%E0%B0%9C%E0%B1%80%E0%B0%B5%E0%B0%BF%E0%B0%A4_%E0%B0%95%E0%B0%A5_-_%E0%B0%A8%E0%B0%B5%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0%E0%B0%AE%E0%B1%81/%E0%B0%86%E0%B0%B0%E0%B0%B5_%E0%B0%85%E0%B0%A7%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%AF%E0%B0%AE%E0%B1%81>
+  Memoirs of a politician who was at Bapatla. The link is to the sixth chapter, on the Andhra movement.
+  Cited by: [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913).
 - <a id="ramayya1917"></a>**Kavijanāśrayamu, ed. Ramayya 1917**: Jayanti Ramayya Pantulu (ed.), *Kavijanāśrayamu* (కవిజనాశ్రయము). Andhra Sahitya Parishat, Madras, 1917. <https://archive.org/details/in.ernet.dli.2015.333291>
   The first complete edition, collated from ten manuscripts, with an English preface on the author and date.
   Cited by: [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam).
@@ -66,6 +75,9 @@
   Cited by: [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam).
 - <a id="keith1920"></a>**Keith 1920**: Arthur Berriedale Keith (translator), *Rigveda Brahmanas: The Aitareya and Kauṣītaki Brāhmaṇas of the Rigveda*. Harvard Oriental Series 25, Harvard University Press, 1920. <https://archive.org/details/rigvedabrahmana00keitgoog>
   Cited by: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras).
+- <a id="konda1952"></a>**Konda Venkatappayya 1952**: Koṇḍa Vēṅkaṭappayya, *Dēśabhakta Koṇḍa Vēṅkaṭappayya Pantulu Svīyacaritra* (దేశభక్త కొండ వేంకటప్పయ్య పంతులు స్వీయచరిత్ర). 1952. <https://te.wikisource.org/wiki/%E0%B0%A6%E0%B1%87%E0%B0%B6%E0%B0%AD%E0%B0%95%E0%B1%8D%E0%B0%A4_%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1_%E0%B0%B5%E0%B1%87%E0%B0%82%E0%B0%95%E0%B0%9F%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B0%AF%E0%B1%8D%E0%B0%AF_%E0%B0%AA%E0%B0%82%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B1%81_%E0%B0%B8%E0%B1%8D%E0%B0%B5%E0%B1%80%E0%B0%AF%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A5%E0%B0%AE%E0%B0%BE%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0%E0%B0%B8%E0%B0%AD>
+  Autobiography of the chairman of the reception committee at Bapatla. The link is to the chapter on the first Andhra Mahāsabha.
+  Cited by: [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913).
 - <a id="kshetrayya-vedukato"></a>**Kṣētrayya, Vēḍukatō**: Kṣētrayya, *Vēḍukatō naḍacukonna viṭarāyaḍē (padam)* (వేడుకతో నడచుకొన్న విటరాయడే). Telugu Wikisource. <https://te.wikisource.org/wiki/%E0%B0%B5%E0%B1%87%E0%B0%A1%E0%B1%81%E0%B0%95%E0%B0%A4%E0%B1%8B_%E0%B0%A8%E0%B0%A1%E0%B1%81%E0%B0%9A%E0%B1%81%E0%B0%95%E0%B1%8A%E0%B0%A8%E0%B1%8D%E0%B0%A8_-_%E0%B0%B5%E0%B0%BF%E0%B0%9F%E0%B0%B0%E0%B0%BE%E0%B0%AF%E0%B0%A1%E0%B1%87>
   The song in which he counts his padams and names the three courts he sang them for.
   Cited by: [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams).
@@ -118,6 +130,8 @@
 - <a id="ranganatha-ramayanamu"></a>**Raṅganātha Rāmāyaṇamu, 1949**: Gōna Buddhārāḍḍi or Raṅganātha; introduction by Janamanchi Venkata Subrahmanya Sarma, *Raṅganātha Rāmāyaṇamu* (రంగనాథరామాయణము). Rayalu & Co., Kadapa, 1949. <https://te.wikisource.org/wiki/%E0%B0%B0%E0%B0%82%E0%B0%97%E0%B0%A8%E0%B0%BE%E0%B0%A5%E0%B0%B0%E0%B0%BE%E0%B0%AE%E0%B0%BE%E0%B0%AF%E0%B0%A3%E0%B0%AE%E0%B1%81>
   Read on Telugu Wikisource. The introduction (Samālōcanamu) has no page numbers.
   Cited by: [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu).
+- <a id="trinakankanamu"></a>**Rāyaprōlu, Tr̥ṇakaṅkaṇamu**: Rāyaprōlu Subbārāvu, *Tr̥ṇakaṅkaṇamu* (తృణకంకణము). Navya Sahitya Parishad, Guntur (silver jubilee edition), 1938. <https://commons.wikimedia.org/wiki/File:TrxnaKankanamu.pdf>
+  Cited by: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam).
 - <a id="palkuriki-basavapuranamu"></a>**Sōmanātha, Basavapurāṇamu**: Pālkuriki Sōmanātha; edited by Veturi Prabhakara Sastri, *Basavapurāṇamu* (బసవపురాణము). Tirumala Tirupati Devasthanams, Tirupati, 2013. <https://te.wikisource.org/wiki/%E0%B0%AC%E0%B0%B8%E0%B0%B5%E0%B0%AA%E0%B1%81%E0%B0%B0%E0%B0%BE%E0%B0%A3%E0%B0%AE%E0%B1%81>
   Read on Telugu Wikisource. The editor's long preface argues for a date of about 1190.
   Cited by: [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha).
@@ -170,6 +184,9 @@
   Cited by: [tyagaraja](timeline/06-southern-courts.md#tyagaraja).
 - <a id="chenchiah1928"></a>**Chenchiah & Bhujanga Rao 1928**: P. Chenchiah and Raja M. Bhujanga Rao, *A History of Telugu Literature*. Association Press, Calcutta, and Oxford University Press, London (The Heritage of India Series), 1928. <https://archive.org/details/historyoftelugul00chen>
   Cited by: [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [amuktamalyada](timeline/05-prabandha-age.md#amuktamalyada), [manucharitramu](timeline/05-prabandha-age.md#manucharitramu), [ashtadiggajas](timeline/05-prabandha-age.md#ashtadiggajas), [molla-ramayanamu](timeline/05-prabandha-age.md#molla-ramayanamu), [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [kalapurnodayamu](timeline/05-prabandha-age.md#kalapurnodayamu), [talikota](timeline/05-prabandha-age.md#talikota), [yayati-charitramu](timeline/05-prabandha-age.md#yayati-charitramu), [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [vemana](timeline/06-southern-courts.md#vemana), [rajasekhara-charitramu](timeline/07-print-age.md#rajasekhara-charitramu).
+- <a id="eswararao1986"></a>**Eswara Rao 1986**: Setti Eswara Rao (editor), *Gurajāḍa Racanalu: Kanyāśulkam, the 1897 and 1909 editions* (గురజాడ రచనలు - కన్యాశుల్కం). Visalaandhra Publishing House, Hyderabad, 1986. <https://archive.org/details/in.ernet.dli.2015.377165>
+  Both versions of the play, with a chronology of the author's life and an essay by the editor.
+  Cited by: [kanyasulkam](timeline/07-print-age.md#kanyasulkam).
 - <a id="fenger1863"></a>**Fenger 1863**: J. Ferd. Fenger, translated by Emil Francke, *History of the Tranquebar Mission, Worked Out from the Original Papers*. Evangelical Lutheran Mission Press, Tranquebar, 1863. <https://archive.org/details/historyoftranque00fengrich>
   Cited by: [schultze-bible](timeline/06-southern-courts.md#schultze-bible).
 - <a id="jackson1991"></a>**Jackson 1991**: William J. Jackson, *Tyāgarāja: Life and Lyrics*. Oxford University Press, 1991.
@@ -178,8 +195,8 @@
   Open access. Dates the family and tests its subgrouping on lexical data, and summarizes earlier views, Krishnamurti's among them.
   Cited by: [proto-dravidian](timeline/00-dravidian-roots.md#proto-dravidian), [south-central-dravidian](timeline/00-dravidian-roots.md#south-central-dravidian).
 - <a id="krishnamurti-gwynn1985"></a>**Krishnamurti & Gwynn 1985**: Bhadriraju Krishnamurti and J. P. L. Gwynn, *A Grammar of Modern Telugu*. Oxford University Press, 1985.
-  Cited by: [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [krishnamurti-gwynn-grammar](timeline/09-modern-age.md#krishnamurti-gwynn-grammar).
-  Further reading for: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu).
+  Cited by: [krishnamurti-gwynn-grammar](timeline/09-modern-age.md#krishnamurti-gwynn-grammar).
+  Further reading for: [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement).
 - <a id="krishnamurti2003"></a>**Krishnamurti 2003**: Bhadriraju Krishnamurti, *The Dravidian Languages*. Cambridge University Press, 2003.
   The standard comparative reference. Covers subgrouping, Proto-Dravidian reconstruction and the early attestation of Telugu.
   Cited by: [krishnamurti-dravidian-languages](timeline/09-modern-age.md#krishnamurti-dravidian-languages).
@@ -187,35 +204,44 @@
 - <a id="krishnaswami1919"></a>**Krishnaswami Aiyangar 1919**: S. Krishnaswami Aiyangar, *Sources of Vijayanagar History*. University of Madras, 1919. <https://archive.org/details/cu31924024120150>
   Extracts from Sanskrit and Telugu works, with summaries in English.
   Cited by: [manucharitramu](timeline/05-prabandha-age.md#manucharitramu), [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [yayati-charitramu](timeline/05-prabandha-age.md#yayati-charitramu), [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas).
+- <a id="andhra-racayitalu"></a>**Madhunapantula 1940**: Madhunāpantula Satyanārāyaṇa Śāstri, *Āndhra Racayitalu* (ఆంధ్ర రచయితలు). 1940. <https://te.wikisource.org/wiki/%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B0%E0%B0%9A%E0%B0%AF%E0%B0%BF%E0%B0%A4%E0%B0%B2%E0%B1%81/%E0%B0%B0%E0%B0%BE%E0%B0%AF%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B1%8B%E0%B0%B2%E0%B1%81_%E0%B0%B8%E0%B1%81%E0%B0%AC%E0%B1%8D%E0%B0%AC%E0%B0%BE%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81>
+  Short lives of modern Telugu writers. The link is to the one on Rāyaprōlu Subbārāvu.
+  Cited by: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam).
 - <a id="mccrindle1877"></a>**McCrindle 1877**: J. W. McCrindle, *Ancient India as Described by Megasthenês and Arrian*. Trübner, London, 1877. <https://archive.org/details/ancientindiaasd02mccrgoog>
   Translates the fragments of Megasthenes collected by Schwanbeck, with notes.
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
 - <a id="mitchell2009"></a>**Mitchell 2009**: Lisa Mitchell, *Language, Emotion, and Politics in South India: The Making of a Mother Tongue*. Indiana University Press, 2009.
-  Cited by: [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913), [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies), [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu), [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [telugu-akademi](timeline/09-modern-age.md#telugu-akademi), [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference), [telugu-university](timeline/09-modern-age.md#telugu-university).
-  Further reading for: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras), [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian).
+  Cited by: [gidugu-dies](timeline/08-spoken-word-age.md#gidugu-dies), [potti-sriramulu](timeline/08-spoken-word-age.md#potti-sriramulu), [andhra-state](timeline/08-spoken-word-age.md#andhra-state), [telugu-akademi](timeline/09-modern-age.md#telugu-akademi), [world-telugu-conference](timeline/09-modern-age.md#world-telugu-conference), [telugu-university](timeline/09-modern-age.md#telugu-university).
+  Further reading for: [aitareya-andhras](timeline/00-dravidian-roots.md#aitareya-andhras), [niccolo-conti-italian](timeline/04-srinatha-age.md#niccolo-conti-italian), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913).
 - <a id="narayanarao-shulman2002"></a>**Narayana Rao & Shulman 2002**: Velcheru Narayana Rao and David Shulman, *Classical Telugu Poetry: An Anthology*. University of California Press, 2002. <https://publishing.cdlib.org/ucpressebooks/public/book/classical-telugu-poetry-an-anthology.html>
   Translations with a long historical introduction covering Nannaya to the nineteenth century.
   Cited by: [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas), [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams), [bhadrachala-ramadasu](timeline/06-southern-courts.md#bhadrachala-ramadasu).
   Further reading for: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati), [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada), [kurkyala-inscription](timeline/02-inscriptional-age.md#kurkyala-inscription), [kavijanasrayam](timeline/02-inscriptional-age.md#kavijanasrayam), [rajaraja-narendra](timeline/03-kavitraya-age.md#rajaraja-narendra), [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu), [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha), [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu), [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu), [errana-completes-bharatamu](timeline/03-kavitraya-age.md#errana-completes-bharatamu), [vijayanagara-founded](timeline/03-kavitraya-age.md#vijayanagara-founded), [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet), [potana-bhagavatamu](timeline/04-srinatha-age.md#potana-bhagavatamu), [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign), [manucharitramu](timeline/05-prabandha-age.md#manucharitramu), [ashtadiggajas](timeline/05-prabandha-age.md#ashtadiggajas), [ibrahim-qutb-shah](timeline/05-prabandha-age.md#ibrahim-qutb-shah), [kalapurnodayamu](timeline/05-prabandha-age.md#kalapurnodayamu), [talikota](timeline/05-prabandha-age.md#talikota), [yayati-charitramu](timeline/05-prabandha-age.md#yayati-charitramu), [viveka-vardhini](timeline/07-print-age.md#viveka-vardhini).
 - <a id="narayanarao-shulman2005"></a>**Narayana Rao & Shulman 2005**: Velcheru Narayana Rao and David Shulman, *God on the Hill: Temple Poems from Tirupati*. Oxford University Press, 2005.
   Annamayya's songs in translation, with an account of the Tallapaka copper plates.
-  Cited by: [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
-  Further reading for: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas).
+  Further reading for: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas), [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
 - <a id="narayanarao2003"></a>**Narayana Rao 2003**: Velcheru Narayana Rao, *Hibiscus on the Lake: Twentieth-Century Telugu Poetry from India*. University of Wisconsin Press, 2003.
-  Cited by: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam), [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
+  Cited by: [mahaprasthanam](timeline/08-spoken-word-age.md#mahaprasthanam).
+  Further reading for: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam).
 - <a id="narayanarao2007"></a>**Narayana Rao 2007**: Velcheru Narayana Rao (translator), *Girls for Sale: Kanyasulkam, a Play from Colonial India*. Indiana University Press, 2007.
-  Cited by: [kanyasulkam](timeline/07-print-age.md#kanyasulkam).
+  Further reading for: [kanyasulkam](timeline/07-print-age.md#kanyasulkam).
 - <a id="parabrahmasastry1975"></a>**Parabrahma Sastry 1975**: P. V. Parabrahma Sastry, *The Kakatiyas and their Times*. PhD thesis, Karnatak University, 1975. <https://archive.org/details/the-kakatiyas-and-their-times>
   A political history of the Kākatīyas built on their inscriptions, including the Anumakoṇḍa inscription of 1163.
   Cited by: [kakatiya-rise](timeline/03-kavitraya-age.md#kakatiya-rise), [palkuriki-somanatha](timeline/03-kavitraya-age.md#palkuriki-somanatha), [ranganatha-ramayanamu](timeline/03-kavitraya-age.md#ranganatha-ramayanamu), [tikkana-bharatamu](timeline/03-kavitraya-age.md#tikkana-bharatamu), [kakatiya-fall](timeline/03-kavitraya-age.md#kakatiya-fall).
 - <a id="parthasarathy1983"></a>**Parthasarathy 1983**: T. S. Parthasarathy, *Kshetrajna and Other Pada Composers*. Sangeet Natak, 1983. <https://archive.org/details/dli.ministry.15969>
   Cited by: [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams).
+- <a id="pattabhi1935"></a>**Pattabhi Sitaramayya 1935**: B. Pattabhi Sitaramayya, *The History of the Indian National Congress, 1885-1935*. Working Committee of the Congress, Madras, 1935. <https://archive.org/details/in.ernet.dli.2015.49855>
+  Cited by: [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913).
 - <a id="raghavan1957"></a>**Raghavan 1957**: V. Raghavan, with translations by C. Ramanujachari, *The Spiritual Heritage of Tyagaraja*. Ramakrishna Mission Students' Home, Madras, 1957. <https://archive.org/details/SpiritualHeritageOfThyagarajaByVRaghavan>
   The songs in Devanagari with English translations. Raghavan's introduction draws his life from the songs and from his pupils' families.
   Cited by: [tyagaraja](timeline/06-southern-courts.md#tyagaraja).
 - <a id="raghunathanayakabhyudayamu1951"></a>**Raghunāthanāyakābhyudayamu 1951**: *Raghunāthanāyakābhyudayamu of Vijayarāghava Nāyaka, editor's introduction* (రఘునాథనాయకాభ్యుదయము, పీఠిక). Tanjore Saraswathi Mahal Series 32 (Madras Government Oriental Series 49), 1951. <https://te.wikisource.org/wiki/%E0%B0%B0%E0%B0%98%E0%B1%81%E0%B0%A8%E0%B0%BE%E0%B0%A5%E0%B0%A8%E0%B0%BE%E0%B0%AF%E0%B0%95%E0%B0%BE%E0%B0%AD%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%A6%E0%B0%AF%E0%B0%AE%E0%B1%81/%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95>
   Works out the dates of Raghunātha and Vijayarāghava, and describes the poets of their courts. Pages are cited as printed, one less than Wikisource's numbering.
   Cited by: [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas).
+- <a id="rajanikantarao1978"></a>**Rajanikanta Rao 1978**: B. Rajanikanta Rao, *Literary Achievements of Tallapaka Poets*. Triveni, October-December, 1978. <https://www.wisdomlib.org/history/compilation/triveni-journal/d/doc70633.html>
+  Cited by: [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
+- <a id="raju1944"></a>**Raju 1944**: P. T. Raju, *Telugu Literature (Andhra Literature)*. International Book House, Bombay, for the P.E.N. All-India Centre, 1944. <https://archive.org/details/in.ernet.dli.2015.82096>
+  Cited by: [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam).
 - <a id="rallapalli1929"></a>**Rallapalli 1929**: Rallapalli Anantakrishna Sarma, *Vēmana* (వేమన). Andhra University, Waltair, 1929. <https://te.wikisource.org/wiki/%E0%B0%B5%E0%B1%87%E0%B0%AE%E0%B0%A8/%E0%B0%B0%E0%B1%86%E0%B0%82%E0%B0%A1%E0%B0%B5_%E0%B0%AF%E0%B1%81%E0%B0%AA%E0%B0%A8%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B8%E0%B0%AE%E0%B1%81>
   Lectures on the poet. The link is to the second, on his date and country, which weighs the earlier theories.
   Cited by: [vemana](timeline/06-southern-courts.md#vemana).
@@ -239,11 +265,16 @@
 - <a id="sewell1900"></a>**Sewell 1900**: Robert Sewell, *A Forgotten Empire (Vijayanagar): A Contribution to the History of India*. Swan Sonnenschein, London, 1900. <https://archive.org/details/a-forgotten-empire>
   Contains translations of the accounts of the Portuguese travellers Domingo Paes and Fernão Nuniz.
   Cited by: [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign), [talikota](timeline/05-prabandha-age.md#talikota).
+- <a id="sitapati1968"></a>**Sitapati 1968**: G. V. Sitapati, *History of Telugu Literature*. Sahitya Akademi, New Delhi, 1968. <https://archive.org/details/dli.bengal.10689.12227>
+  The author was Giḍugu Rāmamūrti's son and assistant, and tells the story of the spoken-Telugu campaign as a witness and partisan.
+  Cited by: [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement), [bhava-kavitvam](timeline/08-spoken-word-age.md#bhava-kavitvam).
 - <a id="somasekharasarma1948"></a>**Somasekhara Sarma 1948**: M. Somasekhara Sarma, *History of the Reddi Kingdoms (circa 1325 A.D. to circa 1448 A.D.)*. Andhra University, Waltair, 1948. <https://archive.org/details/dli.ernet.11500>
   Cited by: [kakatiya-fall](timeline/03-kavitraya-age.md#kakatiya-fall), [reddi-kingdom](timeline/03-kavitraya-age.md#reddi-kingdom), [errana-completes-bharatamu](timeline/03-kavitraya-age.md#errana-completes-bharatamu), [srinatha-court-poet](timeline/04-srinatha-age.md#srinatha-court-poet).
+- <a id="sriram2019"></a>**Sriram V. 2019**: Sriram V., *Annamayya and the College of Fort St George*. The Hindu, 17 May; also on the author's website, 2019. <https://sriramv.com/2019/05/17/annamayya-and-the-college-of-fort-st-george/>
+  Cited by: [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
 - <a id="subrahmanyasastry1930"></a>**Subrahmanya Sastry 1930**: Sadhu Subrahmanya Sastry, *Report on the Inscriptions of the Devasthanam Collection*. Tirupati Sri Mahant's Press, Madras, 1930. <https://archive.org/details/mpl.411.7548.sub.1734>
   The temple archaeologist's report, with an account of the copper plates of the Tāḷḷapāka poets.
-  Cited by: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas).
+  Cited by: [annamayya-sankirtanas](timeline/04-srinatha-age.md#annamayya-sankirtanas), [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
 - <a id="talbot2001"></a>**Talbot 2001**: Cynthia Talbot, *Precolonial India in Practice: Society, Region, and Identity in Medieval Andhra*. Oxford University Press, 2001.
   Further reading for: [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [kakatiya-rise](timeline/03-kavitraya-age.md#kakatiya-rise), [kakatiya-fall](timeline/03-kavitraya-age.md#kakatiya-fall), [reddi-kingdom](timeline/03-kavitraya-age.md#reddi-kingdom), [golconda-falls](timeline/06-southern-courts.md#golconda-falls).
 - <a id="trautmann2006"></a>**Trautmann 2006**: Thomas R. Trautmann, *Languages and Nations: The Dravidian Proof in Colonial Madras*. University of California Press, 2006.
@@ -265,6 +296,12 @@
   Cited by: [eastern-chalukyas-vengi](timeline/02-inscriptional-age.md#eastern-chalukyas-vengi), [addanki-inscription](timeline/02-inscriptional-age.md#addanki-inscription), [yuddhamalla-bezawada](timeline/02-inscriptional-age.md#yuddhamalla-bezawada), [rajaraja-narendra](timeline/03-kavitraya-age.md#rajaraja-narendra), [nannaya-bharatamu](timeline/03-kavitraya-age.md#nannaya-bharatamu), [nannechoda-kumarasambhavamu](timeline/03-kavitraya-age.md#nannechoda-kumarasambhavamu).
 - <a id="veturi1914"></a>**Veturi 1914**: Veturi Prabhakara Sastri, *Introduction to the history of Tanjavur, in Vēṭūrivāri Pīṭhikalu, part 1* (తంజావూరి చరిత్ర పీఠిక). 1914. <https://te.wikisource.org/wiki/%E0%B0%B5%E0%B1%87%E0%B0%9F%E0%B1%82%E0%B0%B0%E0%B0%BF%E0%B0%B5%E0%B0%BE%E0%B0%B0%E0%B0%BF_%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95%E0%B0%B2%E0%B1%81/%E0%B0%AE%E0%B1%8A%E0%B0%A6%E0%B0%9F%E0%B0%BF%E0%B0%AD%E0%B0%BE%E0%B0%97%E0%B0%AE%E0%B1%81/1._%E0%B0%A4%E0%B1%8A%E0%B0%A1%E0%B0%BF%E0%B0%AE_-_%E0%B0%A4%E0%B0%82%E0%B0%9C%E0%B0%BE%E0%B0%B5%E0%B1%82%E0%B0%B0%E0%B0%BF_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0_%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95_(_1914)>
   Cited by: [thanjavur-nayakas](timeline/06-southern-courts.md#thanjavur-nayakas).
+- <a id="veturi1945"></a>**Veturi 1945**: Veturi Prabhakara Sastri (editor), *Śrīvēṅkaṭēśvara Vacanamulu of Tāḷḷapāka Peda Tirumalācārya* (శ్రీవేంకటేశ్వరవచనములు). Sri Venkateswara Oriental Research Institute, Tirupati, 1945. <https://te.wikisource.org/wiki/%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%B5%E0%B1%87%E0%B0%82%E0%B0%95%E0%B0%9F%E0%B1%87%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%B0%E0%B0%B5%E0%B0%9A%E0%B0%A8%E0%B0%AE%E0%B1%81%E0%B0%B2%E0%B1%81/%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95>
+  The editor's preface tells how the prose songs reached print, first from manuscripts and then from the copper plates.
+  Cited by: [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
+- <a id="veturi-pithika"></a>**Veturi, Annamācārya Caritra Pīṭhika**: Veturi Prabhakara Sastri, *Annamācārya Caritra Pīṭhika* (అన్నమాచార్య చరిత్ర పీఠిక). Telugu Wikisource. <https://te.wikisource.org/wiki/%E0%B0%85%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF_%E0%B0%9A%E0%B0%B0%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0_%E0%B0%AA%E0%B1%80%E0%B0%A0%E0%B0%BF%E0%B0%95/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%9A%E0%B1%81%E0%B0%B0%E0%B0%A3_%E0%B0%B5%E0%B0%BF%E0%B0%B5%E0%B0%B0%E0%B0%BE%E0%B0%B2%E0%B1%81>
+  His long introduction to the life of Annamayya by the poet's grandson.
+  Cited by: [tallapaka-plates-found](timeline/08-spoken-word-age.md#tallapaka-plates-found).
 - <a id="vormbaum1850"></a>**Vormbaum 1850**: Reinhold Vormbaum, *Benjamin Schultze, evangelischer Missionar in Trankebar und Madras, und seine Mitarbeiter*. Schaub, Düsseldorf, 1850. <https://archive.org/details/dli.GkII72_Schultze>
   A short life in German. It calls Telugu "Warugian".
   Cited by: [schultze-bible](timeline/06-southern-courts.md#schultze-bible).
@@ -303,9 +340,11 @@
   Cited by: [bhadrachala-ramadasu](timeline/06-southern-courts.md#bhadrachala-ramadasu), [golconda-falls](timeline/06-southern-courts.md#golconda-falls).
 - <a id="sangraha-vijnana3"></a>**Saṅgraha Āndhra Vijñāna Kōśamu 3**: *Saṅgraha Āndhra Vijñāna Kōśamu, vol. 3* (సంగ్రహ ఆంధ్ర విజ్ఞాన కోశము, మూడవ సంపుటము). Telugu Wikisource. <https://te.wikisource.org/wiki/%E0%B0%B8%E0%B0%82%E0%B0%97%E0%B1%8D%E0%B0%B0%E0%B0%B9_%E0%B0%86%E0%B0%82%E0%B0%A7%E0%B1%8D%E0%B0%B0_%E0%B0%B5%E0%B0%BF%E0%B0%9C%E0%B1%8D%E0%B0%9E%E0%B0%BE%E0%B0%A8_%E0%B0%95%E0%B1%8B%E0%B0%B6%E0%B0%AE%E0%B1%81/%E0%B0%AE%E0%B1%82%E0%B0%A1%E0%B0%B5_%E0%B0%B8%E0%B0%82%E0%B0%AA%E0%B1%81%E0%B0%9F%E0%B0%AE%E0%B1%81/%E0%B0%95%E0%B1%8D%E0%B0%B7%E0%B1%87%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%AF%E0%B1%8D%E0%B0%AF-I>
   The link is to the first article on Kṣētrayya, by Vissa Appa Rao. The article on the Golconda sultans is in the same volume.
-  Cited by: [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams), [golconda-falls](timeline/06-southern-courts.md#golconda-falls), [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu).
+  Cited by: [kshetrayya-padams](timeline/06-southern-courts.md#kshetrayya-padams), [golconda-falls](timeline/06-southern-courts.md#golconda-falls), [chinnayasuri-balavyakaranamu](timeline/07-print-age.md#chinnayasuri-balavyakaranamu), [vyavaharika-movement](timeline/08-spoken-word-age.md#vyavaharika-movement).
 - <a id="states-reorganisation-act1956"></a>**States Reorganisation Act 1956**: *The States Reorganisation Act, 1956*. Government of India.
   Cited by: [andhra-pradesh-formed](timeline/09-modern-age.md#andhra-pradesh-formed).
+- <a id="syamsundar2019"></a>**Syam Sundar 2019**: V. L. Syam Sundar, *Bapatla played crucial role in freeing Andhra from Madras Presidency*. The Hans India, 1 November, 2019. <https://thehansindia.com/andhra-pradesh/bapatla-played-crucial-role-in-freeing-andhra-from-madras-presidency-577390>
+  Cited by: [andhra-mahasabha-1913](timeline/08-spoken-word-age.md#andhra-mahasabha-1913).
 - <a id="wikimedia-te"></a>**Telugu Wikipedia**: *Telugu Wikipedia, project history*. Wikimedia Foundation. <https://te.wikipedia.org/>
   Cited by: [telugu-wikipedia](timeline/09-modern-age.md#telugu-wikipedia).
 - <a id="bible-every-land"></a>**The Bible of Every Land**: *The Bible of Every Land: A History of the Sacred Scriptures in Every Language and Dialect into Which Translations Have Been Made*. Samuel Bagster and Sons, London (new edition), 1860. <https://archive.org/details/bibleofeveryla00samu>
@@ -344,6 +383,8 @@
   Cited by: [megasthenes-andarae](timeline/01-prakrit-age.md#megasthenes-andarae).
 - <a id="wp-kakatiya-dynasty"></a>**Wikipedia: Kakatiya dynasty**: *Kakatiya dynasty*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Kakatiya_dynasty&oldid=1387700955>
   Cited by: [kakatiya-rise](timeline/03-kavitraya-age.md#kakatiya-rise).
+- <a id="wp-kanyasulkam"></a>**Wikipedia: Kanyasulkam**: *Kanyasulkam*. Wikipedia, revision of 26 September 2026. <https://en.wikipedia.org/w/index.php?title=Kanyasulkam&oldid=1376804090>
+  Cited by: [kanyasulkam](timeline/07-print-age.md#kanyasulkam).
 - <a id="wp-krishnadevaraya"></a>**Wikipedia: Krishnadevaraya**: *Krishnadevaraya*. Wikipedia, revision of 21 November 2026. <https://en.wikipedia.org/w/index.php?title=Krishnadevaraya&oldid=1386872675>
   Cited by: [krishnadevaraya-reign](timeline/05-prabandha-age.md#krishnadevaraya-reign).
 - <a id="wp-telugu-chodas"></a>**Wikipedia: List of Telugu chodas**: *List of Telugu chodas*. Wikipedia, revision of 23 November 2026. <https://en.wikipedia.org/w/index.php?title=List_of_Telugu_chodas&oldid=1387261972>
@@ -392,6 +433,8 @@
   Cited by: [tyagaraja](timeline/06-southern-courts.md#tyagaraja).
 - <a id="wp-vijayanagara-empire"></a>**Wikipedia: Vijayanagara Empire**: *Vijayanagara Empire*. Wikipedia, revision of 25 November 2026. <https://en.wikipedia.org/w/index.php?title=Vijayanagara_Empire&oldid=1387767640>
   Cited by: [vijayanagara-founded](timeline/03-kavitraya-age.md#vijayanagara-founded).
+- <a id="tewp-kanyasulkam"></a>**తెలుగు వికీపీడియా: కన్యాశుల్కం (నాటకం)**: *కన్యాశుల్కం (నాటకం)*. Telugu Wikipedia, revision of 16 June 2026. <https://te.wikipedia.org/w/index.php?oldid=4871423>
+  Cited by: [kanyasulkam](timeline/07-print-age.md#kanyasulkam).
 - <a id="tewp-gatha-saptashati"></a>**తెలుగు వికీపీడియా: గాథా సప్తశతి**: *Gāthā Saptaśati (Telugu Wikipedia)* (గాథా సప్తశతి). Telugu Wikipedia, revision of 18 April 2026. <https://te.wikipedia.org/w/index.php?oldid=4804936>
   Cited by: [gatha-saptashati](timeline/01-prakrit-age.md#gatha-saptashati).
 - <a id="tewp-chinnayasuri"></a>**తెలుగు వికీపీడియా: పరవస్తు చిన్నయ సూరి**: *పరవస్తు చిన్నయ సూరి*. Telugu Wikipedia, revision of 19 November 2026. <https://te.wikipedia.org/w/index.php?oldid=5022257>
