@@ -8,16 +8,35 @@ After Vijayanagara, Telugu literature flourishes in the Nāyaka courts of the Ta
 
 ---
 
-## c. 1600: Telugu at the Tanjavur Nāyaka court
+## c. 1600–1673: Telugu at the Tanjavur Nāyaka court
 
 <a id="thanjavur-nayakas"></a>
 
-People: Raghunātha Nāyaka, Vijayarāghava Nāyaka
+**తంజావూరు నాయకులు** · People: Raghunātha Nāyaka, Vijayarāghava Nāyaka, Madhuravāṇi, Rāmabhadrāmba, Raṅgājamma
 
-In the Tamil country, the Telugu Nāyaka kings of Tanjavur, above all Raghunātha and Vijayarāghava, make their court the centre of Telugu letters: yakṣagāna dance-drama, prose and music.
-Literary historians call this the southern school.
+The Nāyakas of Tanjavur were a Telugu family, set over the Kaveri delta by Vijayanagara.
+They ruled a Tamil country and kept a Telugu court.
+Raghunātha Nāyaka, who came to the throne around 1600, wrote in both Telugu and Sanskrit.
+A poem in his praise says that as a boy he dictated a whole kāvya, the Pārijātāpaharaṇamu, in six hours, so fast that the scribes could hardly keep up.
+The courtesan Madhuravāṇi turned his Telugu Rāmāyaṇa into Sanskrit, and the poet Rāmabhadrāmba wrote his life.
+His son Vijayarāghava, who ruled from 1633, gave his heart to the stage.
+The yakṣagāna, a sung drama that had lived in out-of-the-way places, now came into the royal hall, and he wrote many himself.
+One has his father for its hero.
+Raṅgājamma, a courtesan of his court, retold the epics so well that he had her showered with gold.
+It ended in 1673, when Madurai attacked and Vijayarāghava, by then an old man, died fighting.
+Historians call the Telugu writing of these southern courts the Southern school.
 
-Kind: Song & performance · Tags: `scholarly` · Status: `unverified` · Sources: [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002)
+Image: [A courtyard of the palace at Tanjavur, first built by the Nāyakas and later enlarged by the Marathas.](https://commons.wikimedia.org/wiki/File:Thanjavur_Architecture_01.jpg) (Abilesh Kannah, CC BY-SA 4.0).
+
+- *Variant:* Raghunātha's reign began in 1614, when his father's ended. ([Yakṣagānamulu 1971](../SOURCES.md#yakshaganamulu1971), introduction, p. i)
+- *Variant:* The Southern school was mostly a decline. Cēmakūra Vēṅkaṭakavi's Vijayavilāsamu, written for Raghunātha, is "perhaps, the last work of real merit in Telugu literature". ([Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), pp. 91–92)
+- *Variant:* It was a new kind of literature. The king was worshipped as a god, and poetry passed from Brahmin scholars to non-Brahmin poets, kings and women. ([Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002), pp. 48–49)
+
+- *The Nāyakas (నాయక రాజులు):* Governors whom Vijayanagara placed over its southern lands, and who became kings in their own right as the empire weakened. The chief Nāyaka courts were at Tanjavur, Madurai and Senji, in the Tamil country. Their families were Telugu, and so was much of their literature.
+- *Yakṣagāna (యక్షగానము):* A play told in song and dance, with verse and prose between the songs. It began as popular entertainment, and the Nāyaka court at Tanjavur made it a courtly form.
+- *Kāvya (కావ్యము):* Poetry as a learned art, in the Sanskrit tradition: verse, or verse and prose, with elaborate figures of speech and set descriptions. Telugu court poets took over its subjects and standards, often by remaking a Sanskrit poem in Telugu.
+
+Kind: Song & performance · Region: Tanjavur, in the Kaveri delta · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Krishnaswami Aiyangar 1919](../SOURCES.md#krishnaswami1919), pp. 254–255, 269–270, 284; [Raghunāthanāyakābhyudayamu 1951](../SOURCES.md#raghunathanayakabhyudayamu1951), introduction, pp. 27, 31, 41–42; [Yakṣagānamulu 1971](../SOURCES.md#yakshaganamulu1971), introduction, pp. i–iii; [Veturi 1914](../SOURCES.md#veturi1914), pp. 16, 18, 28; [Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), p. 91; [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002), pp. 48–49, 293 · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
 
 ---
 
@@ -25,12 +44,30 @@ Kind: Song & performance · Tags: `scholarly` · Status: `unverified` · Sources
 
 <a id="kshetrayya-padams"></a>
 
-**క్షేత్రయ్య** · People: Kṣētrayya
+**క్షేత్రయ్య పదాలు** · People: Kṣētrayya, Vijayarāghava Nāyaka, Tirumala Nāyaka
 
-Kṣētrayya composes padams in which a courtesan speaks to the god Muvva Gōpāla as her lover.
-The songs pass into the repertoire of Bharatanatyam and Carnatic music.
+One of Kṣētrayya's songs adds up his own work.
+He sang two thousand padams for Tirumala Nāyaka of Madurai, a thousand for Vijayarāghava of Tanjavur, and fifteen hundred, in forty days, before the Pādshāh of Golconda.
+That song is the best evidence for when he lived, the middle of the seventeenth century.
+Fewer than four hundred of the padams survive.
+Most of them are spoken by a woman, usually a courtesan, to a lover who is also the god Muvva Gōpāla.
+She teases, quarrels, sulks and makes up.
+His translators place these songs in the courtesans' quarters of the Nāyaka towns rather than in the temple.
+An age that worshipped its kings as gods could let one song address a god, a king and a paying customer together.
+Courtesans kept the songs alive, and so did the Brahmin men of the Kūcipūḍi tradition who danced women's roles.
+They are still sung and danced.
+Nothing solid is known of his life.
+In a favourite story the poets of Tanjavur grew jealous of him, so he left a song two lines short and dared them to finish it.
+Three months later they gave up.
 
-Kind: Song & performance · Tags: `scholarly` · Status: `unverified` · Sources: [Ramanujan et al. 1994](../SOURCES.md#ramanujan-et-al1994) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
+- *Variant:* He came from Movva, near Kūcipūḍi in Krishna district, and his own name was Varadayya. ([Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Kṣētrayya I, p. 156)
+- *Variant:* The link with Movva is far from certain. There are other Muvvas further south, and Muvva Gōpāla may only mean "Gōpāla of the jingling bells". ([Ramanujan et al. 1994](../SOURCES.md#ramanujan-et-al1994), p. 3; [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002), p. 239)
+- *Variant:* He was a saint on pilgrimage, named for the holy places (kṣētras) he visited. His love songs stand for the soul's longing for god. ([Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Kṣētrayya I, pp. 156–158)
+
+- *Padam (పదము):* A short song, usually about love, made to be sung and often danced. It opens with a line, the pallavi, that returns as a refrain after each verse.
+- *The Nāyakas (నాయక రాజులు):* Governors whom Vijayanagara placed over its southern lands, and who became kings in their own right as the empire weakened. The chief Nāyaka courts were at Tanjavur, Madurai and Senji, in the Tamil country. Their families were Telugu, and so was much of their literature.
+
+Kind: Song & performance · Region: Tanjavur, Madurai and Golconda · Tags: `scholarly` `traditional` · Status: `verified` (2026-12-18) · Sources: [Kṣētrayya, Vēḍukatō](../SOURCES.md#kshetrayya-vedukato), all three verses; [Ramanujan et al. 1994](../SOURCES.md#ramanujan-et-al1994), pp. 3–4, 23–25, 31; [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002), pp. 239, 244; [Parthasarathy 1983](../SOURCES.md#parthasarathy1983), pp. 5–7 · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
 
 ---
 
@@ -40,12 +77,34 @@ Kind: Song & performance · Tags: `scholarly` · Status: `unverified` · Sources
 
 **వేమన** · People: Vēmana
 
-The āṭaveladi verses ending "Viśvadābhirāma vinura Vēma" mock caste, ritual and hypocrisy in blunt colloquial Telugu.
-They circulated orally and in manuscripts with no fixed text.
+"Why should you revile a Pariar when you see him?" asks Vēmana.
+"Of what caste is He who speaks in the Pariar?" His verses are short, in everyday Telugu, and most end with the same call: Viśvadābhirāma vinura Vēma.
+Nobody is sure what it means.
+C.
+P.
+Brown took it as "Listen, O Vema, dear to the Lord of all!"
+He has no patience with show.
+The hermit's solitude is that of a dog, he says, and the holy bath is the bathing of a frog.
+Why bow to stones, when god lives in the body?
+How can a man be a Brahmin, if his mother was never given the sacred thread?
+Brown began collecting the verses in 1824.
+No two manuscripts had the same order, and they varied in length "from two to eight hundred epigrams".
+He counted about two thousand different ones in all.
+Some are probably not Vēmana's: a later yogi took his name and wrote in his manner, and a few verses turn up under both.
+Of the man himself very little is known.
+Tradition makes him a farmer by birth, and his speech points to the south-west of the Telugu country.
 
-- *Variant:* Dates proposed for Vēmana range from the fourteenth to the eighteenth century, and some doubt a single author. ([Schmitthenner 2001](../SOURCES.md#schmitthenner2001))
+Image: [The statue of Vēmana on Tank Bund, Hyderabad.](https://commons.wikimedia.org/wiki/File:VEmana.jpg) (Chavakiran, Public domain).
 
-Kind: Literature · Tags: `disputed` `folk` · Status: `unverified` · Sources: [Schmitthenner 2001](../SOURCES.md#schmitthenner2001); [Brown 1829](../SOURCES.md#brown1829) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
+- *Variant:* He was a prince, the younger brother of a Reḍḍi king of Koṇḍavīḍu, in the fourteenth or early fifteenth century. This is the popular life. ([Rallapalli 1929](../SOURCES.md#rallapalli1929), lecture 2, p. 21, which rejects it)
+- *Variant:* He probably lived at the beginning of the fifteenth century. ([Chenchiah & Bhujanga Rao 1928](../SOURCES.md#chenchiah1928), p. 99)
+- *Variant:* He lived about the beginning of the seventeenth century. ([Brown 1829](../SOURCES.md#brown1829), preface, p. iii; [Rallapalli 1929](../SOURCES.md#rallapalli1929), lecture 2, pp. 31–32, giving Prabhākara Śāstri's view)
+- *Variant:* He lived late in the seventeenth century, or early in the eighteenth. One verse praises the minister Guṇṭupalli Muttanna, who died in 1623, so it cannot be older than that. ([Rallapalli 1929](../SOURCES.md#rallapalli1929), lecture 2, pp. 29, 32)
+
+- *Śatakam (శతకము):* A set of about a hundred verses, often addressed to a god, each complete in itself. Every verse usually ends with the same words, the makuṭam or "crown".
+- *Śūdra (శూద్రుడు):* The lowest of the four classes into which Brahmanical texts divide society, below Brahmins, warriors and merchants. Potters were counted in it, and orthodox scholars could hold that a Śūdra had no business writing sacred poetry.
+
+Kind: Literature · Region: Probably Rayalaseema · Tags: `disputed` `folk` · Status: `verified` (2026-12-18) · Sources: [Brown 1829](../SOURCES.md#brown1829), preface, pp. i–iv; verses 1.1, 1.102, 2.186–187, 3.190, 3.201; [Rallapalli 1929](../SOURCES.md#rallapalli1929), lecture 2, pp. 21–34 · Further reading (not checked for this event): [Schmitthenner 2001](../SOURCES.md#schmitthenner2001) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
 
 ---
 
@@ -53,12 +112,30 @@ Kind: Literature · Tags: `disputed` `folk` · Status: `unverified` · Sources: 
 
 <a id="bhadrachala-ramadasu"></a>
 
-**భద్రాచల రామదాసు** · People: Kañcerla Gōpanna, Abul Hasan Tānā Shāh
+**భద్రాచల రామదాసు** · People: Kañcerla Gōpanna, Abul Hasan Tānā Shāh, Akkanna, Mādanna
 
-Kañcerla Gōpanna, a revenue officer under the last Golconda sultan Abul Hasan Tānā Shāh, composes kīrtanas to Rāma of Bhadrachalam and the Dāśarathi Śatakamu.
-Tradition says he was jailed for spending state revenue on the temple.
+Kañcerla Gōpanna collected the revenue at Bhadrachalam, on the Godavari, for Abul Hasan Tānā Shāh, the last sultan of Golconda.
+His uncles were Akkanna and Mādanna, the Brahmin ministers who ran the kingdom.
+People know him as Rāmadāsu, the servant of Rāma.
+The story everyone tells is that he spent six lakhs of the sultan's money on Rāma's temple and was thrown into prison for it.
+He sang to Rāma from his cell.
+After twelve years Rāma and his brother Lakṣmaṇa came to the sultan in disguise, paid the whole sum and took a receipt, and he was freed.
+Besides his kīrtanas he left the Dāśarathi Śatakamu, whose verses call on Rāma as an ocean of compassion.
+In one he climbs an elephant and beats a drum to tell the world that there is no second god like Rāma.
+In another he is sorry that he once gave a poem away to wicked men.
+It is said that he threw the verses into the Godavari one by one, and kept those that swam back.
 
-Kind: Song & performance · Tags: `scholarly` `traditional` · Status: `unverified` · Sources: [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
+Image: [Reliefs of Rāma, Lakṣmaṇa and Hanumān in the cell at Golconda fort where Rāmadāsu is said to have been held, and to have carved them himself.](https://commons.wikimedia.org/wiki/File:Carvings_of_Hanuman%2C_Ram%2C_and_Lakshma_inside_the_jail_cell_within_Golconda_Fort%2C_in_Hyderabad.jpg) (Laszlo Ilyes, CC BY 2.0).
+
+- *Variant:* He was in prison for fourteen years. ([Wikipedia: Bhadrachala Ramadasu](../SOURCES.md#wp-ramadasu), lead; Career)
+- *Variant:* He came from Nēlakoṇḍapalli, near Khammam. ([Rāmadāsu, Dāśarathi Śatakamu](../SOURCES.md#dasarathi-satakamu), introduction, p. 182, as the older tradition; [Wikipedia: Bhadrachala Ramadasu](../SOURCES.md#wp-ramadasu), lead)
+- *Variant:* He came from Kañcarla, near Vinukoṇḍa. ([Rāmadāsu, Dāśarathi Śatakamu](../SOURCES.md#dasarathi-satakamu), introduction, p. 182, as the view of some)
+
+- *Śatakam (శతకము):* A set of about a hundred verses, often addressed to a god, each complete in itself. Every verse usually ends with the same words, the makuṭam or "crown".
+- *Saṅkīrtana (సంకీర్తన):* A song in praise of a god, made to be sung. The Tāḷḷapāka poets also called it a padam, and sorted theirs into songs of love (śr̥ṅgāra) and songs of the spirit (adhyātma).
+- *The Quṭb Shāhīs (కుతుబ్ షాహీలు):* The sultans of Golconda, who ruled much of the Telugu country from the early sixteenth century. Their state was one of those that replaced the Bahmani kingdom, and the Mughals conquered it in 1687.
+
+Kind: Song & performance · Region: Bhadrachalam, on the Godavari · Tags: `scholarly` `traditional` · Status: `verified` (2026-12-18) · Sources: [Rāmadāsu, Dāśarathi Śatakamu](../SOURCES.md#dasarathi-satakamu), introduction, pp. 181–183; verses 6–7, 34; [Narayana Rao & Shulman 2002](../SOURCES.md#narayanarao-shulman2002), pp. 247–248; [Sarkar 1930](../SOURCES.md#sarkar1930), p. 421; [Saṅgraha Āndhra Vijñāna Kōśamu 1](../SOURCES.md#sangraha-vijnana1), Akkanna Mādannalu, p. 65 · Further reading (not checked for this event): [Arudra, Samagra Āndhra Sāhityam](../SOURCES.md#arudra-samagra) · More: [Telugu in Song: Annamayya to Tyāgarāja](../corpus/03-literature/03-song-traditions.md)
 
 ---
 
@@ -66,10 +143,32 @@ Kind: Song & performance · Tags: `scholarly` `traditional` · Status: `unverifi
 
 <a id="golconda-falls"></a>
 
-The Mughal conquest ends the Quṭb Shāhī state and its Telugu patronage.
-The Telugu country is split among Mughal successors and, later, the Nizams.
+**గోలకొండ పతనం** · People: Aurangzeb, Abul Hasan Tānā Shāh, Mādanna, Akkanna, Abdur Razzāq Lārī
 
-Kind: States & movements · Tags: `scholarly` · Status: `unverified` · Sources: [Talbot 2001](../SOURCES.md#talbot2001)
+Golconda was the last sultanate left in the Deccan, and the Mughal emperor Aurangzeb wanted it.
+Among his complaints was that two Brahmins, Mādanna and Akkanna, governed it for the sultan, Abul Hasan Tānā Shāh.
+In March 1686 nobles of the sultan's own court had the brothers murdered in the street, and a mob attacked the Hindu quarter of the fort.
+It did not save the kingdom.
+Aurangzeb besieged Golconda early in 1687.
+His mines blew up his own men, and famine and floods wasted his camp.
+Nearly eight months in, at about three in the morning on 21 September, an officer inside who had been bribed left a small gate open.
+One man, Abdur Razzāq Lārī, rode alone at the Mughals as they poured in, and was found the next day with seventy wounds.
+Abul Hasan received his captors politely and finished his breakfast before they led him away.
+He died a prisoner at Daulatabad.
+The sultans of Golconda had been patrons of Telugu since Ibrāhīm Quṭb Shāh.
+Their kingdom became a Mughal province, governed from Hyderabad.
+In 1724 its governor, Āṣaf Jāh, made himself all but independent, and his line, the Nizams, ruled there until 1948.
+
+Image: [Aurangzeb, carried on a litter, directs the siege of Golconda, in an Indian painting of the mid to late eighteenth century.](https://commons.wikimedia.org/wiki/File:Emperor_Aurangzeb_at_the_Siege_of_Golconda%2C_1687.png) (Unknown artist, Public domain).
+
+- *Variant:* The officer who opened the gate was Abdullāh Pani, an Afghan who had already changed sides twice. ([Sarkar 1930](../SOURCES.md#sarkar1930), pp. 451–452)
+- *Variant:* He was a Golconda noble named Sarandāz Khān. ([Wikipedia: Siege of Golconda](../SOURCES.md#wp-siege-golconda), Capitulation)
+- *Variant:* On the night of the murders two thousand Brahmin families were killed, and countless palm-leaf books were burned. ([Saṅgraha Āndhra Vijñāna Kōśamu 1](../SOURCES.md#sangraha-vijnana1), Akkanna Mādannalu, pp. 70–71)
+
+- *The Quṭb Shāhīs (కుతుబ్ షాహీలు):* The sultans of Golconda, who ruled much of the Telugu country from the early sixteenth century. Their state was one of those that replaced the Bahmani kingdom, and the Mughals conquered it in 1687.
+- *The Deccan sultanates:* Five states that grew out of the Bahmani kingdom around 1500: Ahmadnagar, Bijapur, Bidar, Berar and Golconda. They fought one another as often as they fought Vijayanagara.
+
+Kind: States & movements · Region: Golconda, near Hyderabad · Tags: `scholarly` · Status: `verified` (2026-12-18) · Sources: [Sarkar 1930](../SOURCES.md#sarkar1930), pp. 416–419, 446–454; [Wikipedia: Siege of Golconda](../SOURCES.md#wp-siege-golconda), Prelude; Siege; Aftermath; [Saṅgraha Āndhra Vijñāna Kōśamu 3](../SOURCES.md#sangraha-vijnana3), Gōlakoṇḍa Sultānulu, pp. 485, 487; [Wikipedia: Nizam of Hyderabad](../SOURCES.md#wp-nizam), lead · Further reading (not checked for this event): [Talbot 2001](../SOURCES.md#talbot2001)
 
 ---
 
